@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6022alpha</title>
-      <pubDate>Sat, 28 Nov 2026 05:56:17 +0000</pubDate>
-      <sparkle:version>3.1.0.60221</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6022alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6024alpha</title>
+      <pubDate>Sat, 28 Nov 2026 18:31:52 +0000</pubDate>
+      <sparkle:version>3.1.0.60241</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6024alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Recent conversations: try WhatsApp Web's own request shape first and log every peer answer (#965)
+      <description xml:lang="en" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -67,8 +67,10 @@ WHAT'S NEW
 
 FIXES
 
-- Opening WinZapp: on a slow disk, WinZapp could stop at startup with "Database call timed out after 20s" while it saved the address book, and open normally on the next try. Saving a large number of contacts now waits as long as the other bulk saves, and a contact that cannot be saved at startup no longer stops WinZapp from opening.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Recent conversations: try WhatsApp Web's own request shape first and log every peer answer (#965)
+- Opening WinZapp: on a slow disk, WinZapp could stop at startup with "Database call timed out after 20s" while it saved the address book, and open normally on the next try. Saving a large number of contacts now waits as long as the other bulk saves, and a contact that cannot be saved at startup no longer stops WinZapp from opening.
+
+- Settings, online AI, "Tasks...": changing the task with the arrow keys in the combo box, or clearing the counters in "AI usage and failures...", showed an error instead of speaking the summary; WinZapp announces it again. The same error was fixed in the notice that the usage guide is unavailable.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -124,8 +126,10 @@ NOVIDADES
 
 CORREÇÕES
 
-- Abertura do WinZapp: em um disco lento, o WinZapp podia parar ao iniciar com "Database call timed out after 20s" enquanto salvava a lista de contatos, e abrir normalmente na tentativa seguinte. Salvar muitos contatos agora espera tanto quanto os outros salvamentos em lote, e um contato que não puder ser salvo na inicialização não impede mais o WinZapp de abrir.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Recent conversations: try WhatsApp Web's own request shape first and log every peer answer (#965)
+- Abertura do WinZapp: em um disco lento, o WinZapp podia parar ao iniciar com "Database call timed out after 20s" enquanto salvava a lista de contatos, e abrir normalmente na tentativa seguinte. Salvar muitos contatos agora espera tanto quanto os outros salvamentos em lote, e um contato que não puder ser salvo na inicialização não impede mais o WinZapp de abrir.
+
+- Configurações, IA online, "Tarefas...": trocar de tarefa com as setas na caixa de combinação, ou zerar os contadores em "Uso e falhas da IA...", mostrava um erro em vez de falar o resumo; o WinZapp volta a anunciar. O mesmo erro foi corrigido no aviso de que o guia de uso não está disponível.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -181,8 +185,10 @@ NOVIDADES
 
 CORREÇÕES
 
-- Abertura do WinZapp: num disco lento, o WinZapp podia parar ao iniciar com "Database call timed out after 20s" enquanto guardava a lista de contactos, e abrir normalmente na tentativa seguinte. Guardar muitos contactos passa a esperar tanto quanto as outras gravações em lote, e um contacto que não possa ser guardado no arranque já não impede o WinZapp de abrir.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Recent conversations: try WhatsApp Web's own request shape first and log every peer answer (#965)
+- Abertura do WinZapp: num disco lento, o WinZapp podia parar ao iniciar com "Database call timed out after 20s" enquanto guardava a lista de contactos, e abrir normalmente na tentativa seguinte. Guardar muitos contactos passa a esperar tanto quanto as outras gravações em lote, e um contacto que não possa ser guardado no arranque já não impede o WinZapp de abrir.
+
+- Definições, IA online, "Tarefas...": mudar de tarefa com as setas na caixa de combinação, ou repor os contadores em "Utilização e falhas da IA...", mostrava um erro em vez de falar o resumo; o WinZapp volta a anunciar. O mesmo erro foi corrigido no aviso de que o guia de utilização não está disponível.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -238,8 +244,10 @@ NOVEDADES
 
 CORRECCIONES
 
-- Apertura de WinZapp: en un disco lento, WinZapp podía detenerse al iniciar con "Database call timed out after 20s" mientras guardaba la lista de contactos, y abrirse con normalidad al intentarlo de nuevo. Guardar muchos contactos ahora espera tanto como los demás guardados en lote, y un contacto que no se pueda guardar al iniciar ya no impide que WinZapp se abra.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Recent conversations: try WhatsApp Web's own request shape first and log every peer answer (#965)
+- Apertura de WinZapp: en un disco lento, WinZapp podía detenerse al iniciar con "Database call timed out after 20s" mientras guardaba la lista de contactos, y abrirse con normalidad al intentarlo de nuevo. Guardar muchos contactos ahora espera tanto como los demás guardados en lote, y un contacto que no se pueda guardar al iniciar ya no impide que WinZapp se abra.
+
+- Configuración, IA en línea, "Proveedores por tarea...": cambiar de tarea con las flechas en el cuadro combinado, o restablecer los contadores en la ventana de uso y fallos de la IA, mostraba un error en lugar de leer el resumen; WinZapp vuelve a anunciarlo. El mismo error se corrigió en el aviso de que no se pudo abrir la guía de uso.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
 
 To wydanie przynosi poprawki do wersji 3.0.0.0.
 
@@ -295,8 +303,10 @@ NOWOŚCI
 
 POPRAWKI
 
-- Uruchamianie WinZapp: na wolnym dysku WinZapp mógł zatrzymać się przy starcie z komunikatem „Database call timed out after 20s” podczas zapisywania listy kontaktów, a przy kolejnej próbie otwierał się normalnie. Zapis dużej liczby kontaktów czeka teraz tak długo jak inne zapisy zbiorcze, a kontakt, którego nie da się zapisać przy starcie, nie uniemożliwia już otwarcia WinZapp.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Recent conversations: try WhatsApp Web's own request shape first and log every peer answer (#965)
+- Uruchamianie WinZapp: na wolnym dysku WinZapp mógł zatrzymać się przy starcie z komunikatem „Database call timed out after 20s” podczas zapisywania listy kontaktów, a przy kolejnej próbie otwierał się normalnie. Zapis dużej liczby kontaktów czeka teraz tak długo jak inne zapisy zbiorcze, a kontakt, którego nie da się zapisać przy starcie, nie uniemożliwia już otwarcia WinZapp.
+
+- Ustawienia, internetowa AI, „Dostawcy według zadań...”: zmiana zadania strzałkami w polu kombi lub zerowanie liczników w oknie użycia i błędów AI pokazywały błąd zamiast odczytać podsumowanie; WinZapp znów je ogłasza. Ten sam błąd naprawiono w komunikacie, że nie udało się otworzyć przewodnika użytkownika.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -352,8 +362,10 @@ YENİLİKLER
 
 DÜZELTMELER
 
-- WinZapp'ı açma: yavaş bir diskte WinZapp, kişi listesini kaydederken başlangıçta "Database call timed out after 20s" hatasıyla durabiliyor, bir sonraki denemede normal açılıyordu. Çok sayıda kişiyi kaydetmek artık diğer toplu kayıtlar kadar bekliyor ve başlangıçta kaydedilemeyen bir kişi WinZapp'ın açılmasını artık engellemiyor.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Recent conversations: try WhatsApp Web's own request shape first and log every peer answer (#965)
+- WinZapp'ı açma: yavaş bir diskte WinZapp, kişi listesini kaydederken başlangıçta "Database call timed out after 20s" hatasıyla durabiliyor, bir sonraki denemede normal açılıyordu. Çok sayıda kişiyi kaydetmek artık diğer toplu kayıtlar kadar bekliyor ve başlangıçta kaydedilemeyen bir kişi WinZapp'ın açılmasını artık engellemiyor.
+
+- Ayarlar, çevrimiçi yapay zekâ, "Görev başına sağlayıcılar...": açılır kutuda oku tuşlarıyla görev değiştirmek veya yapay zekâ kullanımı ve hataları penceresinde sayaçları sıfırlamak, özeti okumak yerine bir hata gösteriyordu; WinZapp özeti yeniden duyuruyor. Aynı hata, kullanım kılavuzunun açılamadığını bildiren iletide de düzeltildi.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -409,8 +421,10 @@ NOUTĂȚI
 
 CORECTĂRI
 
-- Deschiderea WinZapp: pe un disc lent, WinZapp se putea opri la pornire cu „Database call timed out after 20s” în timp ce salva lista de contacte, și se deschidea normal la următoarea încercare. Salvarea unui număr mare de contacte așteaptă acum la fel de mult ca celelalte salvări în bloc, iar un contact care nu poate fi salvat la pornire nu mai împiedică deschiderea WinZapp.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Recent conversations: try WhatsApp Web's own request shape first and log every peer answer (#965)
+- Deschiderea WinZapp: pe un disc lent, WinZapp se putea opri la pornire cu „Database call timed out after 20s” în timp ce salva lista de contacte, și se deschidea normal la următoarea încercare. Salvarea unui număr mare de contacte așteaptă acum la fel de mult ca celelalte salvări în bloc, iar un contact care nu poate fi salvat la pornire nu mai împiedică deschiderea WinZapp.
+
+- Setări, IA online, „Furnizori pe sarcini...”: schimbarea sarcinii cu săgețile în caseta combinată sau resetarea contoarelor în fereastra de utilizare și erori IA afișa o eroare în loc să citească rezumatul; WinZapp îl anunță din nou. Aceeași eroare a fost corectată în mesajul că ghidul de utilizare nu a putut fi deschis.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -466,8 +480,10 @@ WHAT'S NEW
 
 FIXES
 
-- فتح WinZapp: على قرص بطيء، كان WinZapp قد يتوقف عند بدء التشغيل مع الرسالة "Database call timed out after 20s" أثناء حفظ قائمة جهات الاتصال، ثم يفتح بشكل طبيعي في المحاولة التالية. أصبح حفظ عدد كبير من جهات الاتصال ينتظر مثل عمليات الحفظ المجمّعة الأخرى، ولم تعد جهة اتصال يتعذر حفظها عند بدء التشغيل تمنع WinZapp من الفتح.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Recent conversations: try WhatsApp Web's own request shape first and log every peer answer (#965)
+- فتح WinZapp: على قرص بطيء، كان WinZapp قد يتوقف عند بدء التشغيل مع الرسالة "Database call timed out after 20s" أثناء حفظ قائمة جهات الاتصال، ثم يفتح بشكل طبيعي في المحاولة التالية. أصبح حفظ عدد كبير من جهات الاتصال ينتظر مثل عمليات الحفظ المجمّعة الأخرى، ولم تعد جهة اتصال يتعذر حفظها عند بدء التشغيل تمنع WinZapp من الفتح.
+
+- الإعدادات، الذكاء الاصطناعي عبر الإنترنت، "الموفّرون حسب نوع المهمة…": كان تغيير المهمة بمفاتيح الأسهم في القائمة المنسدلة، أو إعادة تعيين العدّادات في نافذة استخدام الذكاء الاصطناعي وإخفاقاته، يعرض خطأً بدل نطق الملخص؛ يعلن WinZapp الآن الملخص من جديد. وأُصلح الخطأ نفسه في إشعار تعذّر فتح دليل الاستخدام.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -523,8 +539,10 @@ WHAT'S NEW
 
 FIXES
 
-- Opening WinZapp: on a slow disk, WinZapp could stop at startup with "Database call timed out after 20s" while it saved the address book, and open normally on the next try. Saving a large number of contacts now waits as long as the other bulk saves, and a contact that cannot be saved at startup no longer stops WinZapp from opening.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Recent conversations: try WhatsApp Web's own request shape first and log every peer answer (#965)
+- Opening WinZapp: on a slow disk, WinZapp could stop at startup with "Database call timed out after 20s" while it saved the address book, and open normally on the next try. Saving a large number of contacts now waits as long as the other bulk saves, and a contact that cannot be saved at startup no longer stops WinZapp from opening.
+
+- Impostazioni, IA online, "Provider per compito...": cambiare compito con le frecce nella casella combinata, o azzerare i contatori nella finestra di uso e errori dell'IA, mostrava un errore invece di leggere il riepilogo; WinZapp torna ad annunciarlo. Lo stesso errore è stato corretto nell'avviso che la guida all'uso non si può aprire.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -580,7 +598,18 @@ NOVINKY
 
 OPRAVY
 
-- Spuštění WinZapp: na pomalém disku se WinZapp mohl při spuštění zastavit s chybou „Database call timed out after 20s“, když ukládal seznam kontaktů, a při dalším pokusu se normálně otevřel. Uložení velkého počtu kontaktů nyní čeká stejně dlouho jako ostatní hromadná ukládání a kontakt, který se při spuštění nepodaří uložit, už WinZapp neznemožní otevřít.</description>
+- Spuštění WinZapp: na pomalém disku se WinZapp mohl při spuštění zastavit s chybou „Database call timed out after 20s“, když ukládal seznam kontaktů, a při dalším pokusu se normálně otevřel. Uložení velkého počtu kontaktů nyní čeká stejně dlouho jako ostatní hromadná ukládání a kontakt, který se při spuštění nepodaří uložit, už WinZapp neznemožní otevřít.
+
+- Nastavení, online AI, „Poskytovatelé pro jednotlivé úkoly...“: změna úkolu šipkami v rozbalovacím seznamu nebo vynulování počítadel v okně využití a selhání AI zobrazila chybu místo přečtení shrnutí; WinZapp ho opět oznámí. Stejná chyba byla opravena i v oznámení, že se návod k použití nepodařilo otevřít.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6024alpha/WinZapp-macOS-x86_64.zip" length="383464256" type="application/octet-stream" sparkle:edSignature="M4mGn7cT1LbHh7kCJ2VC7xCSu4/+zABrYTP/ycJFx7UKctS+f3L3tdHsh2ajTAMuBpV/8/eA2Z7bNmbT2sbYAQ=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6022alpha</title>
+      <pubDate>Sat, 28 Nov 2026 05:56:17 +0000</pubDate>
+      <sparkle:version>3.1.0.60221</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6022alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6022alpha/WinZapp-macOS-x86_64.zip" length="383398230" type="application/octet-stream" sparkle:edSignature="zx00Lg9970iOhJPOXggRBRXoYU6hpoowmxXc1wowaGjF0kqvpywBIhQWRifkUX6jNjy4+51W+TTuFD4uUeAhDQ=="></enclosure>
     </item>
     <item>
@@ -609,15 +638,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6015alpha/WinZapp-macOS-x86_64.zip" length="382301226" type="application/octet-stream" sparkle:edSignature="+phRviAzRcVAXzHvx/lYlPFBfDKnSNQ5c5JsRgAGIGJArIyaK/yMPvLYy+NIYsT5JmFExgVzKpgSTPMHMCl9Dw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6014alpha</title>
-      <pubDate>Fri, 27 Nov 2026 15:34:57 +0000</pubDate>
-      <sparkle:version>3.1.0.60141</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6014alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6014alpha/WinZapp-macOS-x86_64.zip" length="382269664" type="application/octet-stream" sparkle:edSignature="HcI3Ab5fvFuSje4n2RfGzsz2Gt0+40Kj2IH4YaaL8otkn0+yAfQqx7ItaqkTPfx3+REEShzdO7+OfPugOYiPBQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -1735,6 +1755,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FP4uPscqZ8X53RX/aSodLbSrucgBLxXTlHqrTupyxFmFTMADojqeO/M2la5gODLNHjBYOzpQ04UvvwNvokELAw==
-length: 417367
+edSignature: 6m2655MSsZ2Pmr7SiucJzOkF8Nd3LF6FQSf7va0Ope6oQ51EqPpUnQOiMLSZL3Cfp6vFuFeHr1+rhgwxtbD6AQ==
+length: 420777
 -->
