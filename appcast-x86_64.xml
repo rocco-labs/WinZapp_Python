@@ -5,18 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6024alpha</title>
-      <pubDate>Sat, 28 Nov 2026 18:31:52 +0000</pubDate>
-      <sparkle:version>3.1.0.60241</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6024alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6032alpha</title>
+      <pubDate>Sun, 29 Nov 2026 02:38:07 +0000</pubDate>
+      <sparkle:version>3.1.0.60321</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6032alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
+      <description xml:lang="en" sparkle:format="plain-text">- feat(settings): away mode options move to Settings &gt; General (#975)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- In Chat info &gt; Media, search by sender, file name or website and press Enter. Press Enter on a result to go to the original message. Ctrl+Shift+F9 moves bookmark 0 to the current message. Ctrl+0 returns to it from another chat. In the chat list, the context menu can announce one contact’s visible online and offline changes until you turn it off or disconnect.
 - AI descriptions: opening Ctrl+Shift+I on a photo, sticker or video that already has a description saved with its message now shows that saved text at once, without a new request and without using your quota. "Run again (new request)" and follow-up questions are still there.
 
 - AI chat summaries: the text sent for a summary now includes the AI description already saved with photos, stickers and videos, the options of polls (and their votes, when known) and a short excerpt of the message each reply quotes. When something asks you a question, a request, a date or a link, the summary ends with a short list of those items.
@@ -65,17 +66,24 @@ WHAT'S NEW
 
 - Live captions in calls: during a call, "Live captions" (Ctrl+Shift+X, or its button in the call window) opens a window, without taking the focus from the call controls, that lists what the other person says as whole phrases, transcribed on this computer by the local Whisper model; pressing the command again moves to the window. "Copy" and "Save..." act only when you press them, nothing is saved by itself, and "Speak the captions aloud" is off by default. Live captions are refused while a message transcription or a dictation is using the model, and they turn themselves off if the call audio starts to suffer.
 
+- Calls, neural noise reduction: a new box in the call settings, "Enable neural microphone noise reduction during the call", cleans your microphone with the same neural model as voice messages, after the echo canceller. It is separate from the existing noise reduction box, which needs no download; with both on, the neural one does the work. It needs the noise reduction model downloaded (Settings, Audio, "Noise reducer settings..."), runs on the processor only and adds about 60 ms of delay to your voice. If the model is missing, or the computer cannot keep up, the call uses the standard noise reduction instead.
+
+- Away mode: its two options, "Consider me away after a period without using WinZapp" and the minutes without using WinZapp, are now directly in Settings &gt; General, no longer inside the Notifications window.
+
 FIXES
 
 - Opening WinZapp: on a slow disk, WinZapp could stop at startup with "Database call timed out after 20s" while it saved the address book, and open normally on the next try. Saving a large number of contacts now waits as long as the other bulk saves, and a contact that cannot be saved at startup no longer stops WinZapp from opening.
 
-- Settings, online AI, "Tasks...": changing the task with the arrow keys in the combo box, or clearing the counters in "AI usage and failures...", showed an error instead of speaking the summary; WinZapp announces it again. The same error was fixed in the notice that the usage guide is unavailable.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
+- Settings, online AI, "Tasks...": changing the task with the arrow keys in the combo box, or clearing the counters in "AI usage and failures...", showed an error instead of speaking the summary; WinZapp announces it again. The same error was fixed in the notice that the usage guide is unavailable.
+
+- Live call translation (experimental): in one-to-one calls, the interpretation no longer restarts its initial buffering after a short gap between translated parts, and the interpretation the other person is hearing finishes before your microphone returns, without stopping your speech from reaching the translator.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- feat(settings): away mode options move to Settings &gt; General (#975)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Nos dados da conversa, abra Mídia, pesquise pelo remetente, nome do arquivo ou site e pressione Enter. Pressione Enter no resultado para ir à mensagem original. Ctrl+Shift+F9 move o marcador 0 para a mensagem atual. Ctrl+0 volta a ela de outra conversa. O menu de contexto da lista de conversas permite anunciar as mudanças visíveis de conexão de um contato até desativar a opção ou perder a conexão.
 - Descrições com IA: ao abrir Ctrl+Shift+I numa foto, figurinha ou vídeo que já tem uma descrição salva com a mensagem, o WinZapp mostra esse texto na hora, sem fazer um novo pedido e sem gastar a sua cota. "Executar novamente (nova solicitação)" e as perguntas de acompanhamento continuam disponíveis.
 
 - Resumo de mensagens com IA: o texto enviado para o resumo agora inclui a descrição por IA já salva de fotos, figurinhas e vídeos, as opções das enquetes (e os votos, quando conhecidos) e um trecho da mensagem que cada resposta cita. Quando algo pede de você uma resposta, um pedido, uma data ou um link, o resumo termina com uma lista curta desses itens.
@@ -124,17 +132,24 @@ NOVIDADES
 
 - Legendas ao vivo nas ligações: durante uma ligação, "Legendas ao vivo" (Ctrl+Shift+X, ou o botão na janela da ligação) abre uma janela, sem tirar o foco dos controles da ligação, que lista o que a outra pessoa diz em frases completas, transcritas neste computador pelo modelo Whisper local; pressionar o comando de novo leva até a janela. "Copiar" e "Salvar..." agem só quando você os aciona, nada é salvo sozinho, e "Falar as legendas em voz alta" vem desligada. As legendas ao vivo são recusadas enquanto uma transcrição de mensagem ou um ditado usa o modelo, e se desligam sozinhas se o áudio da ligação começar a sofrer.
 
+- Chamadas, redução de ruído neural: uma nova caixa nas configurações da chamada, "Ativar redução de ruído neural do microfone na chamada", limpa o seu microfone com o mesmo modelo neural das mensagens de voz, depois do cancelamento de eco. Ela é separada da caixa de redução de ruído que já existia, e que não precisa de download; com as duas ativas, a neural faz o trabalho. Precisa do modelo de redução de ruído baixado (Configurações, Áudio, "Configurações avançadas do redutor de ruído..."), roda só no processador e acrescenta cerca de 60 ms de atraso à sua voz. Se o modelo não estiver instalado, ou se o computador não der conta, a chamada usa a redução de ruído comum.
+
+- Modo ausente: as duas opções, "Considerar-me ausente depois de um tempo sem usar o WinZapp" e os minutos sem usar o WinZapp, agora ficam direto em Configurações &gt; Geral, e não mais dentro da janela Notificações.
+
 CORREÇÕES
 
 - Abertura do WinZapp: em um disco lento, o WinZapp podia parar ao iniciar com "Database call timed out after 20s" enquanto salvava a lista de contatos, e abrir normalmente na tentativa seguinte. Salvar muitos contatos agora espera tanto quanto os outros salvamentos em lote, e um contato que não puder ser salvo na inicialização não impede mais o WinZapp de abrir.
 
-- Configurações, IA online, "Tarefas...": trocar de tarefa com as setas na caixa de combinação, ou zerar os contadores em "Uso e falhas da IA...", mostrava um erro em vez de falar o resumo; o WinZapp volta a anunciar. O mesmo erro foi corrigido no aviso de que o guia de uso não está disponível.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
+- Configurações, IA online, "Tarefas...": trocar de tarefa com as setas na caixa de combinação, ou zerar os contadores em "Uso e falhas da IA...", mostrava um erro em vez de falar o resumo; o WinZapp volta a anunciar. O mesmo erro foi corrigido no aviso de que o guia de uso não está disponível.
+
+- Tradução ao vivo de ligações (experimental): em ligações individuais, a interpretação não recomeça a espera inicial numa pequena pausa entre trechos traduzidos, e a interpretação que o outro lado está ouvindo termina antes de o seu microfone voltar, sem interromper o envio da sua fala ao tradutor.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- feat(settings): away mode options move to Settings &gt; General (#975)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Nos dados da conversa, abra Multimédia, pesquise pelo remetente, nome do ficheiro ou site e prima Enter. Prima Enter no resultado para ir para a mensagem original. Ctrl+Shift+F9 move o marcador 0 para a mensagem atual. Ctrl+0 regressa a ela a partir de outra conversa. O menu de contexto da lista de conversas permite anunciar as alterações visíveis do estado de um contacto até desativar a opção ou perder a ligação.
 - Descrições com IA: ao abrir Ctrl+Shift+I numa foto, autocolante ou vídeo que já tem uma descrição guardada com a mensagem, o WinZapp mostra esse texto de imediato, sem fazer um novo pedido e sem gastar a sua quota. "Executar novamente (novo pedido)" e as perguntas de acompanhamento continuam disponíveis.
 
 - Resumo de mensagens com IA: o texto enviado para o resumo passa a incluir a descrição por IA já guardada de fotos, autocolantes e vídeos, as opções das sondagens (e os votos, quando conhecidos) e um excerto da mensagem que cada resposta cita. Quando algo lhe pede uma resposta, um pedido, uma data ou uma ligação, o resumo termina com uma lista curta desses itens.
@@ -183,17 +198,24 @@ NOVIDADES
 
 - Legendas em direto nas chamadas: durante uma chamada, "Legendas em direto" (Ctrl+Shift+X, ou o botão na janela da chamada) abre uma janela, sem tirar o foco dos controlos da chamada, que lista o que a outra pessoa diz em frases completas, transcritas neste computador pelo modelo Whisper local; premir o comando de novo leva até à janela. "Copiar" e "Guardar..." atuam só quando os aciona, nada é guardado sozinho, e "Ler as legendas em voz alta" vem desligada. As legendas em direto são recusadas enquanto uma transcrição de mensagem ou um ditado usa o modelo, e desligam-se sozinhas se o áudio da chamada começar a sofrer.
 
+- Chamadas, redução de ruído neuronal: uma nova caixa nas definições da chamada, "Ativar redução de ruído neuronal do microfone na chamada", limpa o seu microfone com o mesmo modelo neuronal das mensagens de voz, depois do cancelamento de eco. É independente da caixa de redução de ruído que já existia, que não precisa de transferência; com as duas ativas, a neuronal faz o trabalho. Precisa do modelo de redução de ruído transferido (Definições, Áudio, "Definições do redutor de ruído..."), corre só no processador e acrescenta cerca de 60 ms de atraso à sua voz. Se o modelo não estiver instalado, ou se o computador não aguentar, a chamada usa a redução de ruído comum.
+
+- Modo ausente: as duas opções, "Considerar-me ausente após algum tempo sem utilizar o WinZapp" e os minutos sem utilizar o WinZapp, passam a estar diretamente em Definições &gt; Geral, e já não dentro da janela Notificações.
+
 CORREÇÕES
 
 - Abertura do WinZapp: num disco lento, o WinZapp podia parar ao iniciar com "Database call timed out after 20s" enquanto guardava a lista de contactos, e abrir normalmente na tentativa seguinte. Guardar muitos contactos passa a esperar tanto quanto as outras gravações em lote, e um contacto que não possa ser guardado no arranque já não impede o WinZapp de abrir.
 
-- Definições, IA online, "Tarefas...": mudar de tarefa com as setas na caixa de combinação, ou repor os contadores em "Utilização e falhas da IA...", mostrava um erro em vez de falar o resumo; o WinZapp volta a anunciar. O mesmo erro foi corrigido no aviso de que o guia de utilização não está disponível.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
+- Definições, IA online, "Tarefas...": mudar de tarefa com as setas na caixa de combinação, ou repor os contadores em "Utilização e falhas da IA...", mostrava um erro em vez de falar o resumo; o WinZapp volta a anunciar. O mesmo erro foi corrigido no aviso de que o guia de utilização não está disponível.
+
+- Tradução em direto de chamadas (experimental): em chamadas individuais, a interpretação não recomeça a espera inicial numa pequena pausa entre trechos traduzidos, e a interpretação que o outro lado está a ouvir termina antes de o seu microfone voltar, sem interromper o envio da sua fala ao tradutor.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- feat(settings): away mode options move to Settings &gt; General (#975)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
 NOVEDADES
 
+- En la información del chat, abre Multimedia, busca por remitente, nombre de archivo o sitio web y pulsa Intro. Pulsa Intro en el resultado para ir al mensaje original. Ctrl+Mayús+F9 mueve el marcador 0 al mensaje actual. Ctrl+0 vuelve a él desde otro chat. El menú contextual de la lista de chats permite anunciar los cambios visibles de conexión de un contacto hasta desactivar la opción o desconectarse.
 - Descripciones con IA: al abrir Ctrl+Shift+I en una foto, un sticker o un vídeo que ya tiene una descripción guardada con el mensaje, WinZapp muestra ese texto al instante, sin hacer una nueva solicitud y sin gastar tu cuota. "Ejecutar de nuevo (nueva petición)" y las preguntas de seguimiento siguen disponibles.
 
 - Resumen de mensajes con IA: el texto que se envía para el resumen ahora incluye la descripción por IA ya guardada de fotos, stickers y vídeos, las opciones de las encuestas (y sus votos, cuando se conocen) y un extracto del mensaje que cita cada respuesta. Cuando algo te pide una respuesta, una petición, una fecha o un enlace, el resumen termina con una lista breve de esos elementos.
@@ -242,17 +264,24 @@ NOVEDADES
 
 - Subtítulos en directo en las llamadas: durante una llamada, "Subtítulos en directo" (Ctrl+Shift+X, o su botón en la ventana de la llamada) abre una ventana, sin quitar el foco a los controles de la llamada, que enumera lo que dice la otra persona en frases completas, transcritas en este equipo por el modelo Whisper local; al pulsar el comando de nuevo se pasa a la ventana. "Copiar" y "Guardar..." actúan solo cuando los pulsas, nada se guarda solo, y "Leer los subtítulos en voz alta" viene desactivada. Los subtítulos en directo se rechazan mientras una transcripción de mensaje o un dictado usa el modelo, y se desactivan solos si el audio de la llamada empieza a resentirse.
 
+- Llamadas, reducción de ruido neuronal: una nueva casilla en los ajustes de la llamada, "Activar reducción de ruido neuronal del micrófono en la llamada", limpia tu micrófono con el mismo modelo neuronal de los mensajes de voz, después de la cancelación de eco. Es independiente de la casilla de reducción de ruido que ya existía, que no necesita descarga; con las dos activadas, trabaja la neuronal. Necesita el modelo de reducción de ruido descargado (Configuración, Audio, "Ajustes del reductor de ruido..."), funciona solo en el procesador y añade unos 60 ms de retraso a tu voz. Si falta el modelo, o el equipo no da abasto, la llamada usa la reducción de ruido normal.
+
+- Modo ausente: sus dos opciones, "Considerarme ausente tras un tiempo sin usar WinZapp" y los minutos sin usar WinZapp, ahora están directamente en Configuración &gt; General, y ya no dentro de la ventana Notificaciones.
+
 CORRECCIONES
 
 - Apertura de WinZapp: en un disco lento, WinZapp podía detenerse al iniciar con "Database call timed out after 20s" mientras guardaba la lista de contactos, y abrirse con normalidad al intentarlo de nuevo. Guardar muchos contactos ahora espera tanto como los demás guardados en lote, y un contacto que no se pueda guardar al iniciar ya no impide que WinZapp se abra.
 
-- Configuración, IA en línea, "Proveedores por tarea...": cambiar de tarea con las flechas en el cuadro combinado, o restablecer los contadores en la ventana de uso y fallos de la IA, mostraba un error en lugar de leer el resumen; WinZapp vuelve a anunciarlo. El mismo error se corrigió en el aviso de que no se pudo abrir la guía de uso.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
+- Configuración, IA en línea, "Proveedores por tarea...": cambiar de tarea con las flechas en el cuadro combinado, o restablecer los contadores en la ventana de uso y fallos de la IA, mostraba un error en lugar de leer el resumen; WinZapp vuelve a anunciarlo. El mismo error se corrigió en el aviso de que no se pudo abrir la guía de uso.
+
+- Traducción en directo de llamadas (experimental): en llamadas individuales, la interpretación ya no reinicia la espera inicial tras una pequeña pausa entre fragmentos traducidos, y la interpretación que escucha la otra persona termina antes de que vuelva su micrófono, sin dejar de enviar su voz al traductor.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- feat(settings): away mode options move to Settings &gt; General (#975)
 
 To wydanie przynosi poprawki do wersji 3.0.0.0.
 
 NOWOŚCI
 
+- W informacjach o czacie otwórz kartę multimediów, wpisz nadawcę, nazwę pliku lub adres strony i naciśnij Enter. Naciśnij Enter na wyniku, aby przejść do oryginalnej wiadomości. Ctrl+Shift+F9 przenosi zakładkę 0 do bieżącej wiadomości. Ctrl+0 wraca do niej z innego czatu. Menu kontekstowe listy czatów pozwala włączyć ogłaszanie widocznych zmian dostępności jednego kontaktu do chwili wyłączenia opcji lub rozłączenia.
 - Opisy SI: po otwarciu Ctrl+Shift+I na zdjęciu, naklejce lub filmie, które mają już opis zapisany przy wiadomości, WinZapp od razu pokazuje ten tekst, bez nowego żądania i bez zużywania limitu. "Wykonaj ponownie (nowe żądanie)" oraz pytania uzupełniające nadal są dostępne.
 
 - Podsumowanie wiadomości przez SI: tekst wysyłany do podsumowania zawiera teraz zapisany wcześniej opis SI zdjęć, naklejek i filmów, opcje ankiet (oraz głosy, gdy są znane) i krótki fragment wiadomości, którą cytuje każda odpowiedź. Gdy coś wymaga od ciebie odpowiedzi, prośby, daty lub linku, podsumowanie kończy się krótką listą takich pozycji.
@@ -301,17 +330,24 @@ NOWOŚCI
 
 - Napisy na żywo w połączeniach: podczas połączenia "Napisy na żywo" (Ctrl+Shift+X lub przycisk w oknie połączenia) otwierają okno, bez zabierania fokusu elementom sterującym połączenia, które wypisuje to, co mówi druga osoba, w całych zdaniach, transkrybowanych na tym komputerze przez lokalny model Whisper; ponowne naciśnięcie polecenia przenosi do okna. "Kopiuj" i "Zapisz..." działają tylko po naciśnięciu, nic nie zapisuje się samo, a "Czytaj napisy na głos" jest domyślnie wyłączone. Napisy na żywo są odrzucane, gdy model jest używany do transkrypcji wiadomości lub dyktowania, i wyłączają się same, jeśli dźwięk połączenia zaczyna na tym cierpieć.
 
+- Połączenia, neuronowa redukcja szumów: nowe pole w ustawieniach połączenia, „Włącz neuronową redukcję szumów mikrofonu podczas połączenia”, czyści mikrofon tym samym modelem neuronowym co wiadomości głosowe, po kasowaniu echa. Jest niezależne od dotychczasowego pola redukcji szumów, które nie wymaga pobierania; gdy włączone są oba, pracuje neuronowa. Wymaga pobranego modelu redukcji szumów (Ustawienia, Dźwięk, „Ustawienia redukcji szumów...”), działa tylko na procesorze i dodaje około 60 ms opóźnienia do Twojego głosu. Jeśli modelu brakuje albo komputer nie nadąża, połączenie używa zwykłej redukcji szumów.
+
+- Tryb nieobecności: jego dwie opcje, „Uznaj mnie za nieobecnego po okresie nieużywania WinZapp” i liczba minut bez używania WinZapp, są teraz bezpośrednio w Ustawienia &gt; Ogólne, a nie w oknie Powiadomienia.
+
 POPRAWKI
 
 - Uruchamianie WinZapp: na wolnym dysku WinZapp mógł zatrzymać się przy starcie z komunikatem „Database call timed out after 20s” podczas zapisywania listy kontaktów, a przy kolejnej próbie otwierał się normalnie. Zapis dużej liczby kontaktów czeka teraz tak długo jak inne zapisy zbiorcze, a kontakt, którego nie da się zapisać przy starcie, nie uniemożliwia już otwarcia WinZapp.
 
-- Ustawienia, internetowa AI, „Dostawcy według zadań...”: zmiana zadania strzałkami w polu kombi lub zerowanie liczników w oknie użycia i błędów AI pokazywały błąd zamiast odczytać podsumowanie; WinZapp znów je ogłasza. Ten sam błąd naprawiono w komunikacie, że nie udało się otworzyć przewodnika użytkownika.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
+- Ustawienia, internetowa AI, „Dostawcy według zadań...”: zmiana zadania strzałkami w polu kombi lub zerowanie liczników w oknie użycia i błędów AI pokazywały błąd zamiast odczytać podsumowanie; WinZapp znów je ogłasza. Ten sam błąd naprawiono w komunikacie, że nie udało się otworzyć przewodnika użytkownika.
+
+- Tłumaczenie połączeń na żywo (eksperymentalne): w rozmowach jeden na jeden tłumaczenie nie rozpoczyna już od nowa początkowego buforowania po krótkiej przerwie między przetłumaczonymi fragmentami, a tłumaczenie słyszane przez rozmówcę kończy się, zanim wróci Twój mikrofon, bez wstrzymywania przesyłania Twojej mowy do tłumacza.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- feat(settings): away mode options move to Settings &gt; General (#975)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
 YENİLİKLER
 
+- Sohbet bilgilerinde Medya sekmesini açın, göndereni, dosya adını veya siteyi aratıp Enter tuşuna basın. Özgün mesaja gitmek için sonuç üzerinde Enter tuşuna basın. Ctrl+Shift+F9, 0 numaralı yer imini geçerli mesaja taşır. Ctrl+0 başka bir sohbetten bu mesaja döner. Sohbet listesinin bağlam menüsünden bir kişinin görünür çevrimiçi durum değişikliklerini duyurabilirsiniz. Duyurular kapattığınızda veya bağlantı kesildiğinde sona erer.
 - Yapay zeka açıklamaları: iletiyle birlikte kaydedilmiş bir açıklaması olan bir fotoğraf, çıkartma veya videoda Ctrl+Shift+I açıldığında WinZapp bu kayıtlı metni hemen gösterir; yeni bir istek yapmaz ve kotanızı harcamaz. "Yeniden çalıştır (yeni istek)" ve ek sorular kullanılabilir kalır.
 
 - Yapay zeka ile ileti özeti: özet için gönderilen metin artık fotoğraf, çıkartma ve videolar için önceden kaydedilmiş yapay zeka açıklamasını, anketlerin seçeneklerini (biliniyorsa oylarını) ve her yanıtın alıntıladığı iletiden kısa bir bölümü içerir. Bir şey sizden yanıt, rica, tarih veya bağlantı istiyorsa özet bu öğelerin kısa bir listesiyle biter.
@@ -360,17 +396,24 @@ YENİLİKLER
 
 - Aramalarda canlı altyazı: arama sırasında "Canlı altyazı" (Ctrl+Shift+X veya arama penceresindeki düğmesi), arama denetimlerinin odağını almadan, karşı tarafın söylediklerini bu bilgisayarda yerel Whisper modeliyle metne dönüştürülmüş tam cümleler olarak listeleyen bir pencere açar; komuta tekrar basmak pencereye geçirir. "Kopyala" ve "Kaydet..." yalnızca bastığınızda çalışır, hiçbir şey kendiliğinden kaydedilmez ve "Altyazıları sesli oku" varsayılan olarak kapalıdır. Model bir mesajın yazıya dökümü veya dikte için kullanılırken canlı altyazı reddedilir ve arama sesi bozulmaya başlarsa kendiliğinden kapanır.
 
+- Aramalar, sinirsel gürültü azaltma: arama ayarlarındaki yeni "Aramada mikrofon için sinirsel gürültü azaltmayı etkinleştir" kutusu, yankı giderici çalıştıktan sonra mikrofonunuzu sesli mesajlardaki sinirsel modelle temizler. Önceden var olan ve indirme gerektirmeyen gürültü azaltma kutusundan bağımsızdır; ikisi de açıksa işi sinirsel olan yapar. Gürültü azaltma modelinin indirilmiş olması gerekir (Ayarlar, Ses, "Gürültü azaltıcı ayarları..."), yalnızca işlemcide çalışır ve sesinize yaklaşık 60 ms gecikme ekler. Model yoksa veya bilgisayar yetişemezse arama normal gürültü azaltmayı kullanır.
+
+- Uzakta kipi: iki seçeneği, "WinZapp kullanılmadan belirli bir süre geçtikten sonra beni uzakta say" ve WinZapp kullanılmayan dakika, artık Bildirimler penceresinde değil, doğrudan Ayarlar &gt; Genel içinde.
+
 DÜZELTMELER
 
 - WinZapp'ı açma: yavaş bir diskte WinZapp, kişi listesini kaydederken başlangıçta "Database call timed out after 20s" hatasıyla durabiliyor, bir sonraki denemede normal açılıyordu. Çok sayıda kişiyi kaydetmek artık diğer toplu kayıtlar kadar bekliyor ve başlangıçta kaydedilemeyen bir kişi WinZapp'ın açılmasını artık engellemiyor.
 
-- Ayarlar, çevrimiçi yapay zekâ, "Görev başına sağlayıcılar...": açılır kutuda oku tuşlarıyla görev değiştirmek veya yapay zekâ kullanımı ve hataları penceresinde sayaçları sıfırlamak, özeti okumak yerine bir hata gösteriyordu; WinZapp özeti yeniden duyuruyor. Aynı hata, kullanım kılavuzunun açılamadığını bildiren iletide de düzeltildi.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
+- Ayarlar, çevrimiçi yapay zekâ, "Görev başına sağlayıcılar...": açılır kutuda oku tuşlarıyla görev değiştirmek veya yapay zekâ kullanımı ve hataları penceresinde sayaçları sıfırlamak, özeti okumak yerine bir hata gösteriyordu; WinZapp özeti yeniden duyuruyor. Aynı hata, kullanım kılavuzunun açılamadığını bildiren iletide de düzeltildi.
+
+- Canlı arama çevirisi (deneysel): birebir aramalarda, çevrilen bölümler arasındaki kısa bir boşluktan sonra yorumlama artık baştaki beklemeyi yeniden başlatmaz; karşı tarafın duyduğu yorumlama, mikrofonunuz geri geldiğinde önce biter ve konuşmanız çevirmene gönderilmeye devam eder.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- feat(settings): away mode options move to Settings &gt; General (#975)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
 NOUTĂȚI
 
+- În informațiile conversației, deschide fila Media, caută după expeditor, numele fișierului sau site și apasă Enter. Apasă Enter pe un rezultat pentru a ajunge la mesajul original. Ctrl+Shift+F9 mută marcajul 0 la mesajul curent. Ctrl+0 revine la el din altă conversație. Meniul contextual al listei de conversații poate anunța schimbările vizibile ale stării unui contact până la dezactivare sau deconectare.
 - Descrieri cu IA: la deschiderea Ctrl+Shift+I pe o fotografie, un sticker sau un videoclip care are deja o descriere salvată împreună cu mesajul, WinZapp afișează imediat acel text, fără o nouă cerere și fără să consume cota ta. "Rulează din nou (cerere nouă)" și întrebările suplimentare rămân disponibile.
 
 - Rezumatul mesajelor cu IA: textul trimis pentru rezumat include acum descrierea IA deja salvată a fotografiilor, stickerelor și videoclipurilor, opțiunile sondajelor (și voturile, când sunt cunoscute) și un fragment din mesajul citat de fiecare răspuns. Când ceva îți cere un răspuns, o solicitare, o dată sau un link, rezumatul se încheie cu o listă scurtă a acestor elemente.
@@ -419,17 +462,24 @@ NOUTĂȚI
 
 - Subtitrări în timp real în apeluri: în timpul unui apel, "Subtitrări în timp real" (Ctrl+Shift+X sau butonul din fereastra apelului) deschide o fereastră, fără a lua focalizarea de la comenzile apelului, care enumeră ce spune cealaltă persoană în fraze complete, transcrise pe acest computer de modelul Whisper local; apăsarea din nou a comenzii duce la fereastră. "Copiați" și "Salvați..." acționează doar când le apăsați, nimic nu se salvează singur, iar "Citiți subtitrările cu voce tare" este dezactivată implicit. Subtitrările în timp real sunt refuzate cât timp o transcriere de mesaj sau o dictare folosește modelul și se opresc singure dacă sunetul apelului începe să sufere.
 
+- Apeluri, reducerea neuronală a zgomotului: o casetă nouă în setările apelului, "Activează reducerea neuronală a zgomotului microfonului în apel", curăță microfonul cu același model neuronal ca mesajele vocale, după anularea ecoului. Este separată de caseta de reducere a zgomotului care exista deja și nu necesită descărcare; cu ambele active, lucrează cea neuronală. Necesită modelul de reducere a zgomotului descărcat (Setări, Audio, "Setările reducerii zgomotului..."), rulează doar pe procesor și adaugă aproximativ 60 ms de întârziere vocii dumneavoastră. Dacă modelul lipsește sau computerul nu face față, apelul folosește reducerea obișnuită a zgomotului.
+
+- Modul absent: cele două opțiuni ale sale, „Consideră-mă absent după o perioadă fără să folosesc WinZapp” și minutele fără să folosesc WinZapp, sunt acum direct în Setări &gt; Generale, nu în fereastra Notificări.
+
 CORECTĂRI
 
 - Deschiderea WinZapp: pe un disc lent, WinZapp se putea opri la pornire cu „Database call timed out after 20s” în timp ce salva lista de contacte, și se deschidea normal la următoarea încercare. Salvarea unui număr mare de contacte așteaptă acum la fel de mult ca celelalte salvări în bloc, iar un contact care nu poate fi salvat la pornire nu mai împiedică deschiderea WinZapp.
 
-- Setări, IA online, „Furnizori pe sarcini...”: schimbarea sarcinii cu săgețile în caseta combinată sau resetarea contoarelor în fereastra de utilizare și erori IA afișa o eroare în loc să citească rezumatul; WinZapp îl anunță din nou. Aceeași eroare a fost corectată în mesajul că ghidul de utilizare nu a putut fi deschis.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
+- Setări, IA online, „Furnizori pe sarcini...”: schimbarea sarcinii cu săgețile în caseta combinată sau resetarea contoarelor în fereastra de utilizare și erori IA afișa o eroare în loc să citească rezumatul; WinZapp îl anunță din nou. Aceeași eroare a fost corectată în mesajul că ghidul de utilizare nu a putut fi deschis.
+
+- Traducerea apelurilor în timp real (experimental): în apelurile unu-la-unu, interpretarea nu mai reia așteptarea inițială după o scurtă pauză între părțile traduse, iar interpretarea pe care o aude cealaltă persoană se termină înainte să revină microfonul tău, fără a opri trimiterea vocii tale către traducător.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- feat(settings): away mode options move to Settings &gt; General (#975)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
 WHAT'S NEW
 
+- في معلومات المحادثة، افتح تبويب الوسائط وابحث باسم المرسل أو الملف أو الموقع ثم اضغط Enter. اضغط Enter على النتيجة للانتقال إلى الرسالة الأصلية. ينقل Ctrl+Shift+F9 العلامة 0 إلى الرسالة الحالية، ويعيدك Ctrl+0 إليها من محادثة أخرى. من قائمة سياق المحادثة يمكنك تفعيل إعلان تغيّر حالة اتصال شخص واحد عندما يتيح واتساب حالته. ينتهي الإعلان عند إيقافه أو انقطاع اتصالك.
 - أوصاف الذكاء الاصطناعي: عند فتح Ctrl+Shift+I على صورة أو ملصق أو فيديو لديه وصف محفوظ مع رسالته، يعرض WinZapp هذا النص المحفوظ فورًا، دون طلب جديد ودون استهلاك حصتك. يبقى "تشغيل مرة أخرى (طلب جديد)" والأسئلة الإضافية متاحين.
 
 - تلخيص الرسائل بالذكاء الاصطناعي: يتضمن النص المرسل للتلخيص الآن وصف الذكاء الاصطناعي المحفوظ مسبقًا للصور والملصقات ومقاطع الفيديو، وخيارات الاستطلاعات (وأصواتها عند معرفتها)، ومقتطفًا قصيرًا من الرسالة التي يقتبسها كل رد. وعندما يطلب منك شيء ما إجابة أو طلبًا أو تاريخًا أو رابطًا، ينتهي الملخص بقائمة قصيرة بهذه العناصر.
@@ -478,17 +528,24 @@ WHAT'S NEW
 
 - التفريغ النصي الحي في المكالمات: أثناء المكالمة، يفتح «التفريغ النصي الحي» (Ctrl+Shift+X أو زره في نافذة المكالمة) نافذة، دون أخذ التركيز من عناصر التحكم في المكالمة، تسرد ما يقوله الطرف الآخر في جمل كاملة يفرغها نموذج Whisper المحلي على هذا الكمبيوتر؛ والضغط على الأمر مرة أخرى ينقلك إلى النافذة. لا يعمل «نسخ» و«احفظ…» إلا عند الضغط عليهما، ولا يُحفظ شيء من تلقاء نفسه، و«قراءة التفريغ النصي بصوت عالٍ» متوقفة افتراضيًا. يُرفض التفريغ النصي الحي ما دام نموذج ما يُستخدم في تفريغ رسالة أو في إملاء، ويتوقف من تلقاء نفسه إذا بدأ صوت المكالمة يتأثر.
 
+- المكالمات، تقليل الضوضاء العصبي: خانة جديدة في إعدادات المكالمة، "تمكين تقليل الضوضاء العصبي للميكروفون أثناء المكالمة"، تنقّي الميكروفون بالنموذج العصبي نفسه المستخدم في الرسائل الصوتية، بعد إلغاء الصدى. وهي منفصلة عن خانة تقليل الضوضاء الموجودة سابقًا، التي لا تحتاج إلى تنزيل؛ وعند تفعيل الاثنتين تتولى العصبية العمل. تتطلب تنزيل نموذج تقليل الضوضاء (الإعدادات، الصوت، "إعدادات مخفض الضوضاء...")، وتعمل على المعالج فقط، وتضيف نحو 60 ملي ثانية من التأخير إلى صوتك. إذا كان النموذج غير موجود، أو لم يستطع الحاسوب مواكبة العمل، تستخدم المكالمة تقليل الضوضاء العادي.
+
+- Away mode: its two options, "Consider me away after a period without using WinZapp" and the minutes without using WinZapp, are now directly in Settings &gt; General, no longer inside the Notifications window.
+
 FIXES
 
 - فتح WinZapp: على قرص بطيء، كان WinZapp قد يتوقف عند بدء التشغيل مع الرسالة "Database call timed out after 20s" أثناء حفظ قائمة جهات الاتصال، ثم يفتح بشكل طبيعي في المحاولة التالية. أصبح حفظ عدد كبير من جهات الاتصال ينتظر مثل عمليات الحفظ المجمّعة الأخرى، ولم تعد جهة اتصال يتعذر حفظها عند بدء التشغيل تمنع WinZapp من الفتح.
 
-- الإعدادات، الذكاء الاصطناعي عبر الإنترنت، "الموفّرون حسب نوع المهمة…": كان تغيير المهمة بمفاتيح الأسهم في القائمة المنسدلة، أو إعادة تعيين العدّادات في نافذة استخدام الذكاء الاصطناعي وإخفاقاته، يعرض خطأً بدل نطق الملخص؛ يعلن WinZapp الآن الملخص من جديد. وأُصلح الخطأ نفسه في إشعار تعذّر فتح دليل الاستخدام.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
+- الإعدادات، الذكاء الاصطناعي عبر الإنترنت، "الموفّرون حسب نوع المهمة…": كان تغيير المهمة بمفاتيح الأسهم في القائمة المنسدلة، أو إعادة تعيين العدّادات في نافذة استخدام الذكاء الاصطناعي وإخفاقاته، يعرض خطأً بدل نطق الملخص؛ يعلن WinZapp الآن الملخص من جديد. وأُصلح الخطأ نفسه في إشعار تعذّر فتح دليل الاستخدام.
+
+- الترجمة الحية للمكالمات (تجريبية): في المكالمات الفردية، لم تعد الترجمة الفورية تعيد الانتظار الأولي بعد فجوة قصيرة بين الأجزاء المترجمة، وتنتهي الترجمة التي يسمعها الطرف الآخر قبل عودة الميكروفون الخاص بك، دون إيقاف وصول كلامك إلى المترجم.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- feat(settings): away mode options move to Settings &gt; General (#975)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Nelle informazioni della chat, apri Media, cerca il mittente, il nome del file o il sito e premi Invio. Premi Invio sul risultato per andare al messaggio originale. Ctrl+Maiusc+F9 sposta il segnalibro 0 sul messaggio corrente. Ctrl+0 vi ritorna da un’altra chat. Dal menu contestuale delle chat puoi attivare gli annunci dei cambiamenti di stato visibili di un contatto fino alla disattivazione o alla disconnessione.
 - Descrizioni con IA: aprendo Ctrl+Shift+I su una foto, un adesivo o un video che ha già una descrizione salvata con il messaggio, WinZapp mostra subito quel testo, senza fare una nuova richiesta e senza consumare la tua quota. "Esegui di nuovo (nuova richiesta)" e le domande di approfondimento restano disponibili.
 
 - Riassunto dei messaggi con IA: il testo inviato per il riassunto ora include la descrizione IA già salvata di foto, adesivi e video, le opzioni dei sondaggi (e i voti, quando noti) e un estratto del messaggio che ogni risposta cita. Quando qualcosa ti chiede una risposta, una richiesta, una data o un link, il riassunto termina con un breve elenco di questi elementi.
@@ -537,17 +594,24 @@ WHAT'S NEW
 
 - Sottotitoli dal vivo nelle chiamate: durante una chiamata, "Sottotitoli dal vivo" (Ctrl+Shift+X, o il suo pulsante nella finestra della chiamata) apre una finestra, senza togliere il focus ai controlli della chiamata, che elenca ciò che dice l'altra persona in frasi complete, trascritte su questo computer dal modello Whisper locale; premendo di nuovo il comando si passa alla finestra. "Copia" e "Salva..." agiscono solo quando li premi, nulla viene salvato da solo, e "Leggi i sottotitoli a voce alta" è disattivata di default. I sottotitoli dal vivo vengono rifiutati mentre una trascrizione di messaggio o un dettato usa il modello, e si disattivano da soli se l'audio della chiamata comincia a risentirne.
 
+- Chiamate, riduzione neurale del rumore: una nuova casella nelle impostazioni della chiamata, "Attiva la riduzione neurale del rumore del microfono durante la chiamata", pulisce il microfono con lo stesso modello neurale dei messaggi vocali, dopo la cancellazione dell'eco. È separata dalla casella di riduzione del rumore già esistente, che non richiede download; con entrambe attive, lavora quella neurale. Richiede il modello di riduzione del rumore scaricato (Impostazioni, Audio, "Configura il riduttore di rumore..."), funziona solo sul processore e aggiunge circa 60 ms di ritardo alla tua voce. Se il modello manca, o il computer non regge il carico, la chiamata usa la riduzione del rumore normale.
+
+- Away mode: its two options, "Consider me away after a period without using WinZapp" and the minutes without using WinZapp, are now directly in Settings &gt; General, no longer inside the Notifications window.
+
 FIXES
 
 - Opening WinZapp: on a slow disk, WinZapp could stop at startup with "Database call timed out after 20s" while it saved the address book, and open normally on the next try. Saving a large number of contacts now waits as long as the other bulk saves, and a contact that cannot be saved at startup no longer stops WinZapp from opening.
 
-- Impostazioni, IA online, "Provider per compito...": cambiare compito con le frecce nella casella combinata, o azzerare i contatori nella finestra di uso e errori dell'IA, mostrava un errore invece di leggere il riepilogo; WinZapp torna ad annunciarlo. Lo stesso errore è stato corretto nell'avviso che la guida all'uso non si può aprire.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- fix(ai): speak through speak_output.output in AI routes and usage dialogs (#967)
+- Impostazioni, IA online, "Provider per compito...": cambiare compito con le frecce nella casella combinata, o azzerare i contatori nella finestra di uso e errori dell'IA, mostrava un errore invece di leggere il riepilogo; WinZapp torna ad annunciarlo. Lo stesso errore è stato corretto nell'avviso che la guida all'uso non si può aprire.
+
+- Traduzione dal vivo delle chiamate (sperimentale): nelle chiamate singole, l'interpretazione non riavvia più l'attesa iniziale dopo una breve pausa tra parti tradotte, e l'interpretazione che l'altra persona sta ascoltando termina prima che torni il tuo microfono, senza smettere di inviare la tua voce al traduttore.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- feat(settings): away mode options move to Settings &gt; General (#975)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
 NOVINKY
 
+- V informacích o chatu na kartě Média zadejte odesílatele, název souboru nebo web a stiskněte Enter. Klávesou Enter přejdete z výsledku na původní zprávu. Ctrl+Shift+F9 přesune záložku 0 na aktuální zprávu. Ctrl+0 se na ni vrátí z jiného chatu. V kontextové nabídce seznamu chatů můžete zapnout hlášení dostupného stavu jednoho kontaktu až do vypnutí nebo odpojení.
 - Popisy pomocí AI: stisknutím Ctrl+Shift+I u fotky, nálepky nebo videa, které už má popis uložený u zprávy, se tento uložený text zobrazí okamžitě, bez nového požadavku a bez čerpání vašeho limitu. Tlačítko „Spustit znovu (nový požadavek)“ i doplňující otázky zůstávají k dispozici.
 
 - Souhrn chatu pomocí AI: text odesílaný k souhrnu nyní zahrnuje popis AI už uložený u fotek, nálepek a videí, možnosti anket (a jejich hlasy, pokud jsou známé) a krátký úryvek zprávy, kterou každá odpověď cituje. Pokud něco vyžaduje odpověď, požadavek, datum nebo odkaz, souhrn končí krátkým seznamem těchto položek.
@@ -596,11 +660,26 @@ NOVINKY
 
 - Živé titulky při hovorech: během hovoru „Živé titulky“ (Ctrl+Shift+X nebo tlačítko v okně hovoru) otevřou okno, aniž by vzaly fokus ovládacím prvkům hovoru, které vypisuje v celých větách, co říká druhá osoba, přepsané v tomto počítači místním modelem Whisper; opakovaným stisknutím příkazu do okna přejdete. „Kopírovat“ a „Uložit...“ jednají jen při stisknutí, nic se neukládá samo a „Číst titulky nahlas“ je ve výchozím stavu vypnuté. Živé titulky jsou odmítnuty, dokud model používá přepis zprávy nebo diktování, a samy se vypnou, pokud začne trpět zvuk hovoru.
 
+- Hovory, neurální potlačení šumu: nové políčko v nastavení hovoru, „Během hovoru zapnout neurální potlačení šumu mikrofonu“, čistí mikrofon stejným neurálním modelem jako hlasové zprávy, až po potlačení ozvěny. Je nezávislé na dosavadním políčku pro potlačení šumu, které nevyžaduje stažení; když jsou zapnutá obě, pracuje to neurální. Vyžaduje stažený model pro potlačení šumu (Nastavení, Zvuk, „Nastavení potlačení šumu...“), běží jen na procesoru a přidává vašemu hlasu zpoždění asi 60 ms. Pokud model chybí nebo ho počítač nestíhá, hovor použije běžné potlačení šumu.
+
+- Režim nepřítomnosti: jeho dvě volby, „Považovat mě za nepřítomného po určité době bez používání WinZapp“ a počet minut bez používání WinZapp, jsou nyní přímo v Nastavení &gt; Obecné, už ne v okně Oznámení.
+
 OPRAVY
 
 - Spuštění WinZapp: na pomalém disku se WinZapp mohl při spuštění zastavit s chybou „Database call timed out after 20s“, když ukládal seznam kontaktů, a při dalším pokusu se normálně otevřel. Uložení velkého počtu kontaktů nyní čeká stejně dlouho jako ostatní hromadná ukládání a kontakt, který se při spuštění nepodaří uložit, už WinZapp neznemožní otevřít.
 
-- Nastavení, online AI, „Poskytovatelé pro jednotlivé úkoly...“: změna úkolu šipkami v rozbalovacím seznamu nebo vynulování počítadel v okně využití a selhání AI zobrazila chybu místo přečtení shrnutí; WinZapp ho opět oznámí. Stejná chyba byla opravena i v oznámení, že se návod k použití nepodařilo otevřít.</description>
+- Nastavení, online AI, „Poskytovatelé pro jednotlivé úkoly...“: změna úkolu šipkami v rozbalovacím seznamu nebo vynulování počítadel v okně využití a selhání AI zobrazila chybu místo přečtení shrnutí; WinZapp ho opět oznámí. Stejná chyba byla opravena i v oznámení, že se návod k použití nepodařilo otevřít.
+
+- Živý překlad hovorů (experimentální): v hovorech jeden na jednoho tlumočení po krátké pauze mezi přeloženými úseky už znovu nezačíná počáteční čekání a tlumočení, které druhá strana slyší, skončí dříve, než se vrátí váš mikrofon, aniž by se přestala posílat vaše řeč překladači.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6032alpha/WinZapp-macOS-x86_64.zip" length="396299791" type="application/octet-stream" sparkle:edSignature="ZYFgxQud/30cPK2j0+hxOKwE3LN53gr/uYFwPC8NYSl34vuLUJkEjFW97uklPZIQOaDy3Bn+esXtMwuCscJDDg=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6024alpha</title>
+      <pubDate>Sat, 28 Nov 2026 18:31:52 +0000</pubDate>
+      <sparkle:version>3.1.0.60241</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6024alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6024alpha/WinZapp-macOS-x86_64.zip" length="383464256" type="application/octet-stream" sparkle:edSignature="M4mGn7cT1LbHh7kCJ2VC7xCSu4/+zABrYTP/ycJFx7UKctS+f3L3tdHsh2ajTAMuBpV/8/eA2Z7bNmbT2sbYAQ=="></enclosure>
     </item>
     <item>
@@ -629,15 +708,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6016alpha/WinZapp-macOS-x86_64.zip" length="382334207" type="application/octet-stream" sparkle:edSignature="8cZSotBScgVgyNUSBFvJ1P4G+ZTgid5QoMaMGny/AqUe21DN0IgDgRpzwcb8p9Bozs+cUgxHc/v2f2Aypm2pAw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6015alpha</title>
-      <pubDate>Fri, 27 Nov 2026 17:49:46 +0000</pubDate>
-      <sparkle:version>3.1.0.60151</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6015alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6015alpha/WinZapp-macOS-x86_64.zip" length="382301226" type="application/octet-stream" sparkle:edSignature="+phRviAzRcVAXzHvx/lYlPFBfDKnSNQ5c5JsRgAGIGJArIyaK/yMPvLYy+NIYsT5JmFExgVzKpgSTPMHMCl9Dw=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -1755,6 +1825,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 6m2655MSsZ2Pmr7SiucJzOkF8Nd3LF6FQSf7va0Ope6oQ51EqPpUnQOiMLSZL3Cfp6vFuFeHr1+rhgwxtbD6AQ==
-length: 420777
+edSignature: DdZbAO0Lh9pkAxsRmnqch5c5T/gm46uZzpGXOd+Z+saOmil2T63X3O1aSbl+swXfTFBeU1o3GRT/OBYUd0ONBg==
+length: 437860
 -->
