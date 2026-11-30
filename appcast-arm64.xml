@@ -5,18 +5,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6035alpha</title>
-      <pubDate>Sun, 29 Nov 2026 16:01:01 +0000</pubDate>
-      <sparkle:version>3.1.0.60351</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6035alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6038alpha</title>
+      <pubDate>Mon, 30 Nov 2026 00:02:12 +0000</pubDate>
+      <sparkle:version>3.1.0.60381</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6038alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- feat(updates): replace a waiting downloaded update and choose what happens after a background download (#979)
+      <description xml:lang="en" sparkle:format="plain-text">- Pause voice message playback when starting a microphone recording (#981)
+- feat(translation): translate foreign voice messages (continues #980) (#982)
+- docs: changelog and user guide for voice message translation (#983)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Voice messages: press Shift+Enter on a received voice message or audio file, or choose "Translate message" in its context menu, to translate it. WinZapp uses the transcription already saved with the message; without one it transcribes it with your online AI providers (with the usual consent window) or with Whisper on this computer, then translates the text with the translation provider you set up. With automatic translation on, incoming voice messages that are transcribed automatically are translated too, within the automatic translation age limit.
+- In Settings &gt; Audio &gt; Audio playback, you can choose whether starting a microphone recording pauses the voice message you are listening to. It is on by default. Resume the message manually from where you left off.
 - In Chat info &gt; Media, search by sender, file name or website and press Enter. Press Enter on a result to go to the original message. Ctrl+Shift+F9 moves bookmark 0 to the current message. Ctrl+0 returns to it from another chat. In the chat list, the context menu can announce one contact’s visible online and offline changes until you turn it off or disconnect.
 - AI descriptions: opening Ctrl+Shift+I on a photo, sticker or video that already has a description saved with its message now shows that saved text at once, without a new request and without using your quota. "Run again (new request)" and follow-up questions are still there.
 
@@ -83,12 +87,16 @@ FIXES
 - Live call translation (experimental): in one-to-one calls, the interpretation no longer restarts its initial buffering after a short gap between translated parts, and the interpretation the other person is hearing finishes before your microphone returns, without stopping your speech from reaching the translator.
 
 - Notifications: when two messages arrive a few seconds apart, the newer one now replaces the banner of the previous one at once, instead of waiting for the previous one to disappear. When you return to the WinZapp window with a conversation already open, that conversation's notification is also removed from the Windows Notification Center, without marking anything as read.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- feat(updates): replace a waiting downloaded update and choose what happens after a background download (#979)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Pause voice message playback when starting a microphone recording (#981)
+- feat(translation): translate foreign voice messages (continues #980) (#982)
+- docs: changelog and user guide for voice message translation (#983)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Mensagens de voz: pressione Shift+Enter numa mensagem de voz ou arquivo de áudio recebido, ou escolha "Traduzir mensagem" no menu de contexto, para traduzi-lo. O WinZapp usa a transcrição já salva na mensagem; sem ela, transcreve com os seus provedores de IA online (com a janela de consentimento de sempre) ou com o Whisper neste computador e traduz o texto com o provedor de tradução que você configurou. Com a tradução automática ligada, as mensagens de voz recebidas e transcritas automaticamente também são traduzidas, dentro do limite de idade da tradução automática.
+- Em Configurações &gt; Áudio &gt; Reprodução de áudio, você pode escolher se iniciar uma gravação pelo microfone pausa a mensagem de voz que está ouvindo. A opção vem ativada. Você pode retomar a reprodução do ponto em que parou.
 - Nos dados da conversa, abra Mídia, pesquise pelo remetente, nome do arquivo ou site e pressione Enter. Pressione Enter no resultado para ir à mensagem original. Ctrl+Shift+F9 move o marcador 0 para a mensagem atual. Ctrl+0 volta a ela de outra conversa. O menu de contexto da lista de conversas permite anunciar as mudanças visíveis de conexão de um contato até desativar a opção ou perder a conexão.
 - Descrições com IA: ao abrir Ctrl+Shift+I numa foto, figurinha ou vídeo que já tem uma descrição salva com a mensagem, o WinZapp mostra esse texto na hora, sem fazer um novo pedido e sem gastar a sua cota. "Executar novamente (nova solicitação)" e as perguntas de acompanhamento continuam disponíveis.
 
@@ -155,12 +163,16 @@ CORREÇÕES
 - Tradução ao vivo de ligações (experimental): em ligações individuais, a interpretação não recomeça a espera inicial numa pequena pausa entre trechos traduzidos, e a interpretação que o outro lado está ouvindo termina antes de o seu microfone voltar, sem interromper o envio da sua fala ao tradutor.
 
 - Notificações: quando duas mensagens chegam com poucos segundos de diferença, a mais nova agora substitui na hora o banner da anterior, em vez de esperar a anterior sumir. Ao voltar para a janela do WinZapp com uma conversa já aberta, a notificação dessa conversa também sai da Central de Notificações do Windows, sem marcar nada como lido.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- feat(updates): replace a waiting downloaded update and choose what happens after a background download (#979)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Pause voice message playback when starting a microphone recording (#981)
+- feat(translation): translate foreign voice messages (continues #980) (#982)
+- docs: changelog and user guide for voice message translation (#983)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Mensagens de voz: prima Shift+Enter numa mensagem de voz ou ficheiro de áudio recebido, ou escolha "Traduzir mensagem" no menu de contexto, para o traduzir. O WinZapp usa a transcrição já guardada na mensagem; sem ela, transcreve com os seus fornecedores de IA online (com a janela de consentimento habitual) ou com o Whisper neste computador e traduz o texto com o fornecedor de tradução que configurou. Com a tradução automática ligada, as mensagens de voz recebidas e transcritas automaticamente também são traduzidas, dentro do limite de idade da tradução automática.
+- Em Definições &gt; Áudio &gt; Reprodução de áudio, pode escolher se a mensagem de voz que está a ouvir fica em pausa ao iniciar uma gravação pelo microfone. A opção está ativa por predefinição. Pode retomar a reprodução no mesmo ponto.
 - Nos dados da conversa, abra Multimédia, pesquise pelo remetente, nome do ficheiro ou site e prima Enter. Prima Enter no resultado para ir para a mensagem original. Ctrl+Shift+F9 move o marcador 0 para a mensagem atual. Ctrl+0 regressa a ela a partir de outra conversa. O menu de contexto da lista de conversas permite anunciar as alterações visíveis do estado de um contacto até desativar a opção ou perder a ligação.
 - Descrições com IA: ao abrir Ctrl+Shift+I numa foto, autocolante ou vídeo que já tem uma descrição guardada com a mensagem, o WinZapp mostra esse texto de imediato, sem fazer um novo pedido e sem gastar a sua quota. "Executar novamente (novo pedido)" e as perguntas de acompanhamento continuam disponíveis.
 
@@ -227,12 +239,16 @@ CORREÇÕES
 - Tradução em direto de chamadas (experimental): em chamadas individuais, a interpretação não recomeça a espera inicial numa pequena pausa entre trechos traduzidos, e a interpretação que o outro lado está a ouvir termina antes de o seu microfone voltar, sem interromper o envio da sua fala ao tradutor.
 
 - Notificações: quando duas mensagens chegam com poucos segundos de diferença, a mais recente passa a substituir logo o banner da anterior, em vez de esperar que a anterior desapareça. Ao voltar à janela do WinZapp com uma conversa já aberta, a notificação dessa conversa também sai do Centro de Notificações do Windows, sem marcar nada como lido.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- feat(updates): replace a waiting downloaded update and choose what happens after a background download (#979)
+      <description xml:lang="es" sparkle:format="plain-text">- Pause voice message playback when starting a microphone recording (#981)
+- feat(translation): translate foreign voice messages (continues #980) (#982)
+- docs: changelog and user guide for voice message translation (#983)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
 NOVEDADES
 
+- Mensajes de voz: pulsa Shift+Enter en un mensaje de voz o archivo de audio recibido, o elige "Traducir mensaje" en su menú contextual, para traducirlo. WinZapp usa la transcripción ya guardada con el mensaje; si no la hay, lo transcribe con tus proveedores de IA en línea (con la ventana de consentimiento de siempre) o con Whisper en este equipo y traduce el texto con el proveedor de traducción que configuraste. Con la traducción automática activada, los mensajes de voz recibidos y transcritos automáticamente también se traducen, dentro del límite de antigüedad de la traducción automática.
+- En Ajustes &gt; Audio &gt; Reproducción de audio puedes elegir si al empezar a grabar con el micrófono se pausa el mensaje de voz que estás escuchando. La opción está activada por defecto. Puedes reanudarlo desde el mismo punto.
 - En la información del chat, abre Multimedia, busca por remitente, nombre de archivo o sitio web y pulsa Intro. Pulsa Intro en el resultado para ir al mensaje original. Ctrl+Mayús+F9 mueve el marcador 0 al mensaje actual. Ctrl+0 vuelve a él desde otro chat. El menú contextual de la lista de chats permite anunciar los cambios visibles de conexión de un contacto hasta desactivar la opción o desconectarse.
 - Descripciones con IA: al abrir Ctrl+Shift+I en una foto, un sticker o un vídeo que ya tiene una descripción guardada con el mensaje, WinZapp muestra ese texto al instante, sin hacer una nueva solicitud y sin gastar tu cuota. "Ejecutar de nuevo (nueva petición)" y las preguntas de seguimiento siguen disponibles.
 
@@ -299,12 +315,16 @@ CORRECCIONES
 - Traducción en directo de llamadas (experimental): en llamadas individuales, la interpretación ya no reinicia la espera inicial tras una pequeña pausa entre fragmentos traducidos, y la interpretación que escucha la otra persona termina antes de que vuelva su micrófono, sin dejar de enviar su voz al traductor.
 
 - Notificaciones: cuando llegan dos mensajes con pocos segundos de diferencia, el más nuevo ahora sustituye al instante el aviso del anterior, en lugar de esperar a que el anterior desaparezca. Al volver a la ventana de WinZapp con una conversación ya abierta, la notificación de esa conversación también se quita del Centro de notificaciones de Windows, sin marcar nada como leído.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- feat(updates): replace a waiting downloaded update and choose what happens after a background download (#979)
+      <description xml:lang="pl" sparkle:format="plain-text">- Pause voice message playback when starting a microphone recording (#981)
+- feat(translation): translate foreign voice messages (continues #980) (#982)
+- docs: changelog and user guide for voice message translation (#983)
 
 To wydanie przynosi poprawki do wersji 3.0.0.0.
 
 NOWOŚCI
 
+- Wiadomości głosowe: naciśnij Shift+Enter na otrzymanej wiadomości głosowej lub pliku audio albo wybierz "Przetłumacz wiadomość" w menu kontekstowym, aby ją przetłumaczyć. WinZapp używa transkrypcji zapisanej już przy wiadomości; jeśli jej nie ma, transkrybuje ją przez Twoich dostawców AI online (z zwykłym oknem zgody) albo przez Whisper na tym komputerze, a następnie tłumaczy tekst skonfigurowanym dostawcą tłumaczeń. Gdy tłumaczenie automatyczne jest włączone, przychodzące wiadomości głosowe transkrybowane automatycznie są także tłumaczone, w granicach limitu wieku tłumaczenia automatycznego.
+- W ustawieniach dźwięku, w opcjach odtwarzania, możesz wybrać, czy rozpoczęcie nagrywania mikrofonem wstrzyma odtwarzaną wiadomość głosową. Opcja jest domyślnie włączona. Odtwarzanie możesz wznowić od miejsca zatrzymania.
 - W informacjach o czacie otwórz kartę multimediów, wpisz nadawcę, nazwę pliku lub adres strony i naciśnij Enter. Naciśnij Enter na wyniku, aby przejść do oryginalnej wiadomości. Ctrl+Shift+F9 przenosi zakładkę 0 do bieżącej wiadomości. Ctrl+0 wraca do niej z innego czatu. Menu kontekstowe listy czatów pozwala włączyć ogłaszanie widocznych zmian dostępności jednego kontaktu do chwili wyłączenia opcji lub rozłączenia.
 - Opisy SI: po otwarciu Ctrl+Shift+I na zdjęciu, naklejce lub filmie, które mają już opis zapisany przy wiadomości, WinZapp od razu pokazuje ten tekst, bez nowego żądania i bez zużywania limitu. "Wykonaj ponownie (nowe żądanie)" oraz pytania uzupełniające nadal są dostępne.
 
@@ -371,12 +391,16 @@ POPRAWKI
 - Tłumaczenie połączeń na żywo (eksperymentalne): w rozmowach jeden na jeden tłumaczenie nie rozpoczyna już od nowa początkowego buforowania po krótkiej przerwie między przetłumaczonymi fragmentami, a tłumaczenie słyszane przez rozmówcę kończy się, zanim wróci Twój mikrofon, bez wstrzymywania przesyłania Twojej mowy do tłumacza.
 
 - Powiadomienia: gdy dwie wiadomości przychodzą w odstępie kilku sekund, nowsza od razu zastępuje baner poprzedniej, zamiast czekać, aż poprzednia zniknie. Po powrocie do okna WinZapp z już otwartą rozmową powiadomienie tej rozmowy jest też usuwane z Centrum powiadomień systemu Windows, bez oznaczania czegokolwiek jako przeczytane.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- feat(updates): replace a waiting downloaded update and choose what happens after a background download (#979)
+      <description xml:lang="tr" sparkle:format="plain-text">- Pause voice message playback when starting a microphone recording (#981)
+- feat(translation): translate foreign voice messages (continues #980) (#982)
+- docs: changelog and user guide for voice message translation (#983)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
 YENİLİKLER
 
+- Sesli mesajlar: aldığınız bir sesli mesajda veya ses dosyasında Shift+Enter tuşuna basın ya da bağlam menüsünden "Mesajı çevir" seçeneğini seçin. WinZapp mesajla birlikte kayıtlı olan yazıya dökümü kullanır; yoksa mesajı çevrimiçi yapay zeka sağlayıcılarınızla (her zamanki onay penceresiyle) veya bu bilgisayardaki Whisper ile yazıya döker ve metni ayarladığınız çeviri sağlayıcısıyla çevirir. Otomatik çeviri açıkken, otomatik olarak yazıya dökülen gelen sesli mesajlar da otomatik çeviri yaş sınırı içinde çevrilir.
+- Ayarlar &gt; Ses &gt; Ses çalma bölümünde, mikrofonla kayda başladığınızda dinlediğiniz sesli mesajın duraklatılmasını seçebilirsiniz. Bu seçenek varsayılan olarak açıktır. Mesajı kaldığınız yerden elle sürdürebilirsiniz.
 - Sohbet bilgilerinde Medya sekmesini açın, göndereni, dosya adını veya siteyi aratıp Enter tuşuna basın. Özgün mesaja gitmek için sonuç üzerinde Enter tuşuna basın. Ctrl+Shift+F9, 0 numaralı yer imini geçerli mesaja taşır. Ctrl+0 başka bir sohbetten bu mesaja döner. Sohbet listesinin bağlam menüsünden bir kişinin görünür çevrimiçi durum değişikliklerini duyurabilirsiniz. Duyurular kapattığınızda veya bağlantı kesildiğinde sona erer.
 - Yapay zeka açıklamaları: iletiyle birlikte kaydedilmiş bir açıklaması olan bir fotoğraf, çıkartma veya videoda Ctrl+Shift+I açıldığında WinZapp bu kayıtlı metni hemen gösterir; yeni bir istek yapmaz ve kotanızı harcamaz. "Yeniden çalıştır (yeni istek)" ve ek sorular kullanılabilir kalır.
 
@@ -443,12 +467,16 @@ DÜZELTMELER
 - Canlı arama çevirisi (deneysel): birebir aramalarda, çevrilen bölümler arasındaki kısa bir boşluktan sonra yorumlama artık baştaki beklemeyi yeniden başlatmaz; karşı tarafın duyduğu yorumlama, mikrofonunuz geri geldiğinde önce biter ve konuşmanız çevirmene gönderilmeye devam eder.
 
 - Bildirimler: iki ileti birkaç saniye arayla geldiğinde, yeni olan artık öncekinin kaybolmasını beklemeden önceki bildirimin yerini hemen alıyor. Zaten açık bir sohbetle WinZapp penceresine döndüğünüzde, o sohbetin bildirimi de hiçbir şeyi okundu olarak işaretlemeden Windows Bildirim Merkezi'nden kaldırılır.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- feat(updates): replace a waiting downloaded update and choose what happens after a background download (#979)
+      <description xml:lang="ro" sparkle:format="plain-text">- Pause voice message playback when starting a microphone recording (#981)
+- feat(translation): translate foreign voice messages (continues #980) (#982)
+- docs: changelog and user guide for voice message translation (#983)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
 NOUTĂȚI
 
+- Mesaje vocale: apasă Shift+Enter pe un mesaj vocal sau un fișier audio primit, ori alege "Tradu mesajul" din meniul contextual, pentru a-l traduce. WinZapp folosește transcrierea deja salvată cu mesajul; dacă nu există, îl transcrie cu furnizorii tăi de IA online (cu fereastra obișnuită de consimțământ) sau cu Whisper pe acest computer și traduce textul cu furnizorul de traducere configurat. Cu traducerea automată pornită, mesajele vocale primite și transcrise automat sunt traduse și ele, în limita de vechime a traducerii automate.
+- În setările audio, la redare, poți alege dacă începerea unei înregistrări la microfon pune pe pauză mesajul vocal pe care îl asculți. Opțiunea este activată implicit. Poți relua manual redarea din același loc.
 - În informațiile conversației, deschide fila Media, caută după expeditor, numele fișierului sau site și apasă Enter. Apasă Enter pe un rezultat pentru a ajunge la mesajul original. Ctrl+Shift+F9 mută marcajul 0 la mesajul curent. Ctrl+0 revine la el din altă conversație. Meniul contextual al listei de conversații poate anunța schimbările vizibile ale stării unui contact până la dezactivare sau deconectare.
 - Descrieri cu IA: la deschiderea Ctrl+Shift+I pe o fotografie, un sticker sau un videoclip care are deja o descriere salvată împreună cu mesajul, WinZapp afișează imediat acel text, fără o nouă cerere și fără să consume cota ta. "Rulează din nou (cerere nouă)" și întrebările suplimentare rămân disponibile.
 
@@ -515,12 +543,16 @@ CORECTĂRI
 - Traducerea apelurilor în timp real (experimental): în apelurile unu-la-unu, interpretarea nu mai reia așteptarea inițială după o scurtă pauză între părțile traduse, iar interpretarea pe care o aude cealaltă persoană se termină înainte să revină microfonul tău, fără a opri trimiterea vocii tale către traducător.
 
 - Notificări: când două mesaje sosesc la câteva secunde distanță, cel mai nou înlocuiește acum imediat bannerul celui anterior, în loc să aștepte ca cel anterior să dispară. La revenirea în fereastra WinZapp cu o conversație deja deschisă, notificarea acelei conversații este scoasă și din Centrul de notificări Windows, fără a marca nimic ca citit.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- feat(updates): replace a waiting downloaded update and choose what happens after a background download (#979)
+      <description xml:lang="ar" sparkle:format="plain-text">- Pause voice message playback when starting a microphone recording (#981)
+- feat(translation): translate foreign voice messages (continues #980) (#982)
+- docs: changelog and user guide for voice message translation (#983)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
 WHAT'S NEW
 
+- الرسائل الصوتية: اضغط Shift+Enter على رسالة صوتية أو ملف صوتي مستلم، أو اختر "ترجمة الرسالة" من قائمة السياق، لترجمته. يستخدم WinZapp التفريغ النصي المحفوظ مع الرسالة؛ وإن لم يوجد فإنه يفرّغها عبر مزوّدي الذكاء الاصطناعي عبر الإنترنت لديك (مع نافذة الموافقة المعتادة) أو عبر Whisper على هذا الكمبيوتر، ثم يترجم النص بمزوّد الترجمة الذي أعددته. وعند تشغيل الترجمة التلقائية تُترجم أيضًا الرسائل الصوتية الواردة التي تُفرَّغ تلقائيًا، ضمن حد عمر الترجمة التلقائية.
+- في الإعدادات، ضمن الصوت ثم تشغيل الصوت، يمكنك اختيار إيقاف الرسالة الصوتية التي تستمع إليها مؤقتًا عند بدء تسجيل رسالة بالميكروفون. الخيار مفعّل افتراضيًا، ويمكنك استئناف الاستماع من الموضع نفسه.
 - في معلومات المحادثة، افتح تبويب الوسائط وابحث باسم المرسل أو الملف أو الموقع ثم اضغط Enter. اضغط Enter على النتيجة للانتقال إلى الرسالة الأصلية. ينقل Ctrl+Shift+F9 العلامة 0 إلى الرسالة الحالية، ويعيدك Ctrl+0 إليها من محادثة أخرى. من قائمة سياق المحادثة يمكنك تفعيل إعلان تغيّر حالة اتصال شخص واحد عندما يتيح واتساب حالته. ينتهي الإعلان عند إيقافه أو انقطاع اتصالك.
 - أوصاف الذكاء الاصطناعي: عند فتح Ctrl+Shift+I على صورة أو ملصق أو فيديو لديه وصف محفوظ مع رسالته، يعرض WinZapp هذا النص المحفوظ فورًا، دون طلب جديد ودون استهلاك حصتك. يبقى "تشغيل مرة أخرى (طلب جديد)" والأسئلة الإضافية متاحين.
 
@@ -587,12 +619,16 @@ FIXES
 - الترجمة الحية للمكالمات (تجريبية): في المكالمات الفردية، لم تعد الترجمة الفورية تعيد الانتظار الأولي بعد فجوة قصيرة بين الأجزاء المترجمة، وتنتهي الترجمة التي يسمعها الطرف الآخر قبل عودة الميكروفون الخاص بك، دون إيقاف وصول كلامك إلى المترجم.
 
 - الإشعارات: عندما تصل رسالتان بفارق ثوانٍ قليلة، تحلّ الأحدث الآن فورًا محل شعار السابقة بدل انتظار اختفاء السابقة. وعند العودة إلى نافذة WinZapp مع محادثة مفتوحة أصلًا، يُزال إشعار تلك المحادثة أيضًا من مركز الإشعارات في Windows، دون وضع علامة مقروء على أي شيء.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- feat(updates): replace a waiting downloaded update and choose what happens after a background download (#979)
+      <description xml:lang="it" sparkle:format="plain-text">- Pause voice message playback when starting a microphone recording (#981)
+- feat(translation): translate foreign voice messages (continues #980) (#982)
+- docs: changelog and user guide for voice message translation (#983)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Messaggi vocali: premi Shift+Invio su un messaggio vocale o un file audio ricevuto, oppure scegli "Traduci messaggio" nel menu contestuale, per tradurlo. WinZapp usa la trascrizione già salvata con il messaggio; senza, lo trascrive con i tuoi provider di IA online (con la solita finestra di consenso) o con Whisper su questo computer e traduce il testo con il provider di traduzione che hai configurato. Con la traduzione automatica attiva, anche i messaggi vocali in arrivo trascritti automaticamente vengono tradotti, entro il limite di età della traduzione automatica.
+- Nelle impostazioni audio, alla voce Riproduzione audio, puoi scegliere se mettere in pausa il messaggio vocale che stai ascoltando quando inizi a registrare con il microfono. L’opzione è attiva per impostazione predefinita. Puoi riprendere l’ascolto dallo stesso punto.
 - Nelle informazioni della chat, apri Media, cerca il mittente, il nome del file o il sito e premi Invio. Premi Invio sul risultato per andare al messaggio originale. Ctrl+Maiusc+F9 sposta il segnalibro 0 sul messaggio corrente. Ctrl+0 vi ritorna da un’altra chat. Dal menu contestuale delle chat puoi attivare gli annunci dei cambiamenti di stato visibili di un contatto fino alla disattivazione o alla disconnessione.
 - Descrizioni con IA: aprendo Ctrl+Shift+I su una foto, un adesivo o un video che ha già una descrizione salvata con il messaggio, WinZapp mostra subito quel testo, senza fare una nuova richiesta e senza consumare la tua quota. "Esegui di nuovo (nuova richiesta)" e le domande di approfondimento restano disponibili.
 
@@ -659,12 +695,16 @@ FIXES
 - Traduzione dal vivo delle chiamate (sperimentale): nelle chiamate singole, l'interpretazione non riavvia più l'attesa iniziale dopo una breve pausa tra parti tradotte, e l'interpretazione che l'altra persona sta ascoltando termina prima che torni il tuo microfono, senza smettere di inviare la tua voce al traduttore.
 
 - Notifiche: quando due messaggi arrivano a pochi secondi di distanza, il più recente ora sostituisce subito il banner del precedente, invece di aspettare che il precedente scompaia. Tornando alla finestra di WinZapp con una conversazione già aperta, anche la notifica di quella conversazione viene rimossa dal Centro notifiche di Windows, senza segnare nulla come letto.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- feat(updates): replace a waiting downloaded update and choose what happens after a background download (#979)
+      <description xml:lang="cs" sparkle:format="plain-text">- Pause voice message playback when starting a microphone recording (#981)
+- feat(translation): translate foreign voice messages (continues #980) (#982)
+- docs: changelog and user guide for voice message translation (#983)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
 NOVINKY
 
+- Hlasové zprávy: stiskněte Shift+Enter na přijaté hlasové zprávě nebo zvukovém souboru, nebo zvolte "Přeložit zprávu" v místní nabídce, a přeložíte ji. WinZapp použije přepis již uložený u zprávy; pokud žádný není, přepíše ji vašimi online poskytovateli AI (s obvyklým oknem souhlasu) nebo pomocí Whisperu v tomto počítači a text přeloží nastaveným poskytovatelem překladu. Je-li zapnutý automatický překlad, přeloží se i příchozí hlasové zprávy přepsané automaticky, v rámci věkového limitu automatického překladu.
+- V nastavení zvuku v části přehrávání můžete zvolit, zda se při zahájení nahrávání mikrofonem pozastaví přehrávaná hlasová zpráva. Volba je ve výchozím nastavení zapnutá. V přehrávání pokračujte ručně od místa pozastavení.
 - V informacích o chatu na kartě Média zadejte odesílatele, název souboru nebo web a stiskněte Enter. Klávesou Enter přejdete z výsledku na původní zprávu. Ctrl+Shift+F9 přesune záložku 0 na aktuální zprávu. Ctrl+0 se na ni vrátí z jiného chatu. V kontextové nabídce seznamu chatů můžete zapnout hlášení dostupného stavu jednoho kontaktu až do vypnutí nebo odpojení.
 - Popisy pomocí AI: stisknutím Ctrl+Shift+I u fotky, nálepky nebo videa, které už má popis uložený u zprávy, se tento uložený text zobrazí okamžitě, bez nového požadavku a bez čerpání vašeho limitu. Tlačítko „Spustit znovu (nový požadavek)“ i doplňující otázky zůstávají k dispozici.
 
@@ -731,6 +771,15 @@ OPRAVY
 - Živý překlad hovorů (experimentální): v hovorech jeden na jednoho tlumočení po krátké pauze mezi přeloženými úseky už znovu nezačíná počáteční čekání a tlumočení, které druhá strana slyší, skončí dříve, než se vrátí váš mikrofon, aniž by se přestala posílat vaše řeč překladači.
 
 - Oznámení: když dvě zprávy přijdou během několika sekund po sobě, novější teď okamžitě nahradí banner té předchozí, místo aby čekala, až předchozí zmizí. Po návratu do okna WinZapp s již otevřenou konverzací se oznámení této konverzace také odstraní z Centra oznámení Windows, aniž by se cokoli označilo jako přečtené.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6038alpha/WinZapp-macOS-arm64.zip" length="360506315" type="application/octet-stream" sparkle:edSignature="eZ2mvLsK0sNT+WbA4ovH4/My4a5CTDlrOPhupEnKyfQZMWgzVkR9LgTYJ4uLeLuFQuEwBvRjgVvzf3CANTj9Bg=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6035alpha</title>
+      <pubDate>Sun, 29 Nov 2026 16:01:01 +0000</pubDate>
+      <sparkle:version>3.1.0.60351</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6035alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6035alpha/WinZapp-macOS-arm64.zip" length="360552980" type="application/octet-stream" sparkle:edSignature="RahgGxeuwJiJDAENOve6Hxa8UkCaNUt6tAdxqm+1M+e/jexEbviHbQv9r6aUf6MjUxnOy+EUFli2pu/LBXDhAQ=="></enclosure>
     </item>
     <item>
@@ -759,15 +808,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6022alpha/WinZapp-macOS-arm64.zip" length="348700055" type="application/octet-stream" sparkle:edSignature="3w+nNCd1vQroiH9QbtfmuNWUdqhet4eEad2vreReeHV6/E3elBOz3HHl8x/qiwvMhYdEXH9Ktx7s9nLe0rGUDg=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6021alpha</title>
-      <pubDate>Sat, 28 Nov 2026 03:49:01 +0000</pubDate>
-      <sparkle:version>3.1.0.60211</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6021alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6021alpha/WinZapp-macOS-arm64.zip" length="343231207" type="application/octet-stream" sparkle:edSignature="zVcWWmy1lpifvz9e6YxtSwO9xaDLqCvJ8hJj0+Y/8x4LSslwW0Uw4IqlcAX5/kVdjwG64KGoo+I+fPifnw73Aw=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -1885,6 +1925,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: /dFibp1TgyDWhjXTlXQVLWQW85jo2BsxUbyPaAHcQd9706N1B/XE7gxth8s5qw7y1CINl4mjnlEn7uidh91HBA==
-length: 451820
+edSignature: QL6knT4TyZkECBaugVxloh3XAACHhUnNMn4ft+swVs8xwq2E+vFy/jSJwEidAJEja6zGaLjb2gFfqxPDL1sxAg==
+length: 461593
 -->
