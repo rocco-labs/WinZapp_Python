@@ -5,13 +5,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6044alpha</title>
-      <pubDate>Tue, 01 Dec 2026 13:58:42 +0000</pubDate>
-      <sparkle:version>3.1.0.60441</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6044alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6046alpha</title>
+      <pubDate>Tue, 01 Dec 2026 15:33:44 +0000</pubDate>
+      <sparkle:version>3.1.0.60461</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6046alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Approve WPPConnect-Server 2.10.103 in the approved-versions manifest (#993)
+      <description xml:lang="en" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
+- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -88,8 +89,11 @@ FIXES
 
 - Portable copy of the installed accounts: the first-start question now says that the two copies keep separate message histories. The new File &gt; Merge messages from another copy... adds to this copy, the next time this account starts, the messages that only the other copy has, with their downloaded files. A portable copied from the installed one also offers the merge by itself when the installed copy has messages it lacks. Close the other WinZapp first; nothing in it is changed.
 
-- Calls, call settings: choosing the default (or the saved) microphone or speaker again in the settings inside a call now takes effect even after a quick switch (Ctrl+Alt+Shift+H/G) in the same call: the boxes show the device in use, and the call used to stay on the old device. Choosing "Default" makes WinZapp read Windows' device list again, so a microphone that became the default after WinZapp opened is used.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Approve WPPConnect-Server 2.10.103 in the approved-versions manifest (#993)
+- Calls, call settings: choosing the default (or the saved) microphone or speaker again in the settings inside a call now takes effect even after a quick switch (Ctrl+Alt+Shift+H/G) in the same call: the boxes show the device in use, and the call used to stay on the old device. Choosing "Default" makes WinZapp read Windows' device list again, so a microphone that became the default after WinZapp opened is used.
+
+- Neonize, forwarding: a text message that WinZapp shows but the Neonize engine never stored (for example one that arrived while the account was on the other engine) is now forwarded too. Before, forwarding a selection of several messages could deliver only some of them, because the ones the engine did not hold were refused.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
+- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -166,8 +170,11 @@ CORREÇÕES
 
 - Cópia das contas instaladas na versão portátil: a pergunta do primeiro início agora avisa que as duas cópias têm históricos de mensagens separados. O novo Arquivo &gt; Mesclar mensagens de outra cópia... acrescenta a esta cópia, na próxima vez que a conta iniciar, as mensagens que só a outra cópia tem, com os arquivos já baixados. A portátil copiada da instalada também oferece a mesclagem sozinha quando a instalada tem mensagens que ela não tem. Feche antes o outro WinZapp; nada nele é alterado.
 
-- Ligações, configurações da ligação: escolher de novo, nas configurações de dentro da ligação, o microfone ou o alto-falante padrão (ou o salvo) agora vale mesmo depois de uma troca rápida (Ctrl+Alt+Shift+H/G) na mesma ligação: as caixas mostram o dispositivo em uso, e a ligação deixava de trocar e continuava no dispositivo antigo. Quando você escolhe "Padrão", o WinZapp lê a lista de dispositivos do Windows de novo, e um microfone que virou o padrão depois que o WinZapp abriu passa a ser usado.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Approve WPPConnect-Server 2.10.103 in the approved-versions manifest (#993)
+- Ligações, configurações da ligação: escolher de novo, nas configurações de dentro da ligação, o microfone ou o alto-falante padrão (ou o salvo) agora vale mesmo depois de uma troca rápida (Ctrl+Alt+Shift+H/G) na mesma ligação: as caixas mostram o dispositivo em uso, e a ligação deixava de trocar e continuava no dispositivo antigo. Quando você escolhe "Padrão", o WinZapp lê a lista de dispositivos do Windows de novo, e um microfone que virou o padrão depois que o WinZapp abriu passa a ser usado.
+
+- Neonize, encaminhar: uma mensagem de texto que o WinZapp mostra mas que o motor Neonize nunca guardou (por exemplo, uma que chegou quando a conta estava no outro motor) agora também é encaminhada. Antes, encaminhar várias mensagens selecionadas podia entregar só algumas, porque as que o motor não tinha eram recusadas.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
+- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -244,8 +251,11 @@ CORREÇÕES
 
 - Cópia das contas instaladas na versão portátil: a pergunta do primeiro arranque passa a avisar que as duas cópias têm históricos de mensagens separados. O novo Ficheiro &gt; Unir mensagens de outra cópia... acrescenta a esta cópia, na próxima vez que a conta arrancar, as mensagens que só a outra cópia tem, com os ficheiros já descarregados. A portátil copiada da instalada também oferece a união sozinha quando a instalada tem mensagens que ela não tem. Feche antes o outro WinZapp; nada nele é alterado.
 
-- Chamadas, definições da chamada: voltar a escolher, nas definições dentro da chamada, o microfone ou o altifalante predefinido (ou o guardado) passa a valer mesmo depois de uma troca rápida (Ctrl+Alt+Shift+H/G) na mesma chamada: as caixas mostram o dispositivo em uso, e a chamada deixava de mudar e continuava no dispositivo antigo. Ao escolher "Predefinido", o WinZapp lê de novo a lista de dispositivos do Windows, e um microfone que passou a predefinido depois de o WinZapp abrir passa a ser usado.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Approve WPPConnect-Server 2.10.103 in the approved-versions manifest (#993)
+- Chamadas, definições da chamada: voltar a escolher, nas definições dentro da chamada, o microfone ou o altifalante predefinido (ou o guardado) passa a valer mesmo depois de uma troca rápida (Ctrl+Alt+Shift+H/G) na mesma chamada: as caixas mostram o dispositivo em uso, e a chamada deixava de mudar e continuava no dispositivo antigo. Ao escolher "Predefinido", o WinZapp lê de novo a lista de dispositivos do Windows, e um microfone que passou a predefinido depois de o WinZapp abrir passa a ser usado.
+
+- Neonize, reencaminhar: uma mensagem de texto que o WinZapp mostra mas que o motor Neonize nunca guardou (por exemplo, uma que chegou quando a conta estava no outro motor) passa a ser também reencaminhada. Antes, reencaminhar várias mensagens selecionadas podia entregar só algumas, porque as que o motor não tinha eram recusadas.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
+- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -322,8 +332,11 @@ CORRECCIONES
 
 - Copia de las cuentas instaladas en la versión portátil: la pregunta del primer inicio ahora avisa de que las dos copias tienen historiales de mensajes separados. El nuevo Archivo &gt; Combinar mensajes de otra copia... añade a esta copia, la próxima vez que inicie la cuenta, los mensajes que solo tiene la otra copia, con sus archivos descargados. La portátil copiada de la instalada también ofrece la combinación por sí sola cuando la instalada tiene mensajes que ella no tiene. Cierra antes el otro WinZapp; no se cambia nada en él.
 
-- Llamadas, ajustes de la llamada: volver a elegir, en los ajustes dentro de la llamada, el micrófono o el altavoz predeterminado (o el guardado) ahora surte efecto incluso después de un cambio rápido (Ctrl+Alt+Shift+H/G) en la misma llamada: los cuadros muestran el dispositivo en uso, y la llamada se quedaba en el dispositivo anterior. Al elegir "Predeterminado", WinZapp lee de nuevo la lista de dispositivos de Windows, y se usa un micrófono que pasó a ser el predeterminado después de abrir WinZapp.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Approve WPPConnect-Server 2.10.103 in the approved-versions manifest (#993)
+- Llamadas, ajustes de la llamada: volver a elegir, en los ajustes dentro de la llamada, el micrófono o el altavoz predeterminado (o el guardado) ahora surte efecto incluso después de un cambio rápido (Ctrl+Alt+Shift+H/G) en la misma llamada: los cuadros muestran el dispositivo en uso, y la llamada se quedaba en el dispositivo anterior. Al elegir "Predeterminado", WinZapp lee de nuevo la lista de dispositivos de Windows, y se usa un micrófono que pasó a ser el predeterminado después de abrir WinZapp.
+
+- Neonize, reenviar: un mensaje de texto que WinZapp muestra pero que el motor Neonize nunca guardó (por ejemplo, uno que llegó cuando la cuenta estaba en el otro motor) ahora también se reenvía. Antes, reenviar varios mensajes seleccionados podía entregar solo algunos, porque los que el motor no tenía se rechazaban.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
+- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -400,8 +413,11 @@ POPRAWKI
 
 - Kopia zainstalowanych kont w wersji przenośnej: pytanie przy pierwszym uruchomieniu informuje teraz, że obie kopie mają osobne historie wiadomości. Nowe Plik &gt; Scal wiadomości z innej kopii... dodaje do tej kopii, przy następnym uruchomieniu konta, wiadomości, które ma tylko druga kopia, razem z pobranymi plikami. Wersja przenośna skopiowana z zainstalowanej sama proponuje scalenie, gdy zainstalowana ma wiadomości, których jej brakuje. Najpierw zamknij drugiego WinZappa; nic się w nim nie zmieni.
 
-- Połączenia, ustawienia połączenia: ponowny wybór domyślnego (lub zapisanego) mikrofonu albo głośnika w ustawieniach wewnątrz połączenia działa teraz także po szybkiej zmianie (Ctrl+Alt+Shift+H/G) w tym samym połączeniu: pola pokazują używane urządzenie, a połączenie zostawało przy starym urządzeniu. Po wybraniu "Domyślne" WinZapp ponownie odczytuje listę urządzeń systemu Windows, więc używany jest mikrofon, który stał się domyślny po otwarciu WinZapp.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Approve WPPConnect-Server 2.10.103 in the approved-versions manifest (#993)
+- Połączenia, ustawienia połączenia: ponowny wybór domyślnego (lub zapisanego) mikrofonu albo głośnika w ustawieniach wewnątrz połączenia działa teraz także po szybkiej zmianie (Ctrl+Alt+Shift+H/G) w tym samym połączeniu: pola pokazują używane urządzenie, a połączenie zostawało przy starym urządzeniu. Po wybraniu "Domyślne" WinZapp ponownie odczytuje listę urządzeń systemu Windows, więc używany jest mikrofon, który stał się domyślny po otwarciu WinZapp.
+
+- Neonize, przekazywanie dalej: wiadomość tekstowa, którą WinZapp pokazuje, ale silnik Neonize nigdy jej nie zapisał (na przykład taka, która przyszła, gdy konto było na drugim silniku), jest teraz również przekazywana. Wcześniej przekazanie kilku zaznaczonych wiadomości mogło dostarczyć tylko niektóre, bo te, których silnik nie miał, były odrzucane.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
+- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -478,8 +494,11 @@ DÜZELTMELER
 
 - Kurulu hesapların taşınabilir sürüme kopyalanması: ilk açılıştaki soru artık iki kopyanın ayrı ileti geçmişleri tuttuğunu belirtiyor. Yeni Dosya &gt; Başka bir kopyadaki iletileri birleştir... komutu, hesap bir sonraki açılışında yalnızca diğer kopyada olan iletileri, indirilmiş dosyalarıyla birlikte bu kopyaya ekler. Kurulu sürümden kopyalanan taşınabilir sürüm, kurulu sürümde kendisinde olmayan iletiler varsa birleştirmeyi kendisi de önerir. Önce diğer WinZapp'ı kapatın; onda hiçbir şey değişmez.
 
-- Aramalar, arama ayarları: arama içindeki ayarlarda varsayılan (veya kayıtlı) mikrofonu ya da hoparlörü yeniden seçmek, aynı aramada yapılan hızlı değişiklikten (Ctrl+Alt+Shift+H/G) sonra bile artık geçerli olur: kutular kullanılan cihazı gösterir, arama ise eski cihazda kalıyordu. "Varsayılan" seçildiğinde WinZapp Windows'un cihaz listesini yeniden okur; WinZapp açıldıktan sonra varsayılan olan bir mikrofon kullanılır.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Approve WPPConnect-Server 2.10.103 in the approved-versions manifest (#993)
+- Aramalar, arama ayarları: arama içindeki ayarlarda varsayılan (veya kayıtlı) mikrofonu ya da hoparlörü yeniden seçmek, aynı aramada yapılan hızlı değişiklikten (Ctrl+Alt+Shift+H/G) sonra bile artık geçerli olur: kutular kullanılan cihazı gösterir, arama ise eski cihazda kalıyordu. "Varsayılan" seçildiğinde WinZapp Windows'un cihaz listesini yeniden okur; WinZapp açıldıktan sonra varsayılan olan bir mikrofon kullanılır.
+
+- Neonize, iletme: WinZapp'ın gösterdiği ancak Neonize motorunun hiç saklamadığı bir metin mesajı (örneğin hesap diğer motordayken gelen) artık o da iletiliyor. Önceden seçilen birkaç mesajı iletmek yalnızca bazılarını ulaştırabiliyordu, çünkü motorun elinde olmayanlar reddediliyordu.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
+- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -556,8 +575,11 @@ CORECTĂRI
 
 - Copia conturilor instalate în versiunea portabilă: întrebarea de la prima pornire avertizează acum că cele două copii au istorice de mesaje separate. Noul Fișier &gt; Îmbinați mesajele dintr-o altă copie... adaugă în această copie, la următoarea pornire a contului, mesajele pe care le are doar cealaltă copie, cu fișierele descărcate. Versiunea portabilă copiată din cea instalată oferă singură îmbinarea când cea instalată are mesaje care îi lipsesc. Închideți mai întâi celălalt WinZapp; nu se modifică nimic în el.
 
-- Apeluri, setările apelului: alegerea din nou, în setările din timpul apelului, a microfonului sau difuzorului implicit (sau a celui salvat) are acum efect chiar și după o schimbare rapidă (Ctrl+Alt+Shift+H/G) în același apel: casetele arată dispozitivul folosit, iar apelul rămânea pe dispozitivul vechi. Când alegeți "Implicit", WinZapp citește din nou lista de dispozitive din Windows, iar un microfon devenit implicit după deschiderea WinZapp este folosit.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Approve WPPConnect-Server 2.10.103 in the approved-versions manifest (#993)
+- Apeluri, setările apelului: alegerea din nou, în setările din timpul apelului, a microfonului sau difuzorului implicit (sau a celui salvat) are acum efect chiar și după o schimbare rapidă (Ctrl+Alt+Shift+H/G) în același apel: casetele arată dispozitivul folosit, iar apelul rămânea pe dispozitivul vechi. Când alegeți "Implicit", WinZapp citește din nou lista de dispozitive din Windows, iar un microfon devenit implicit după deschiderea WinZapp este folosit.
+
+- Neonize, redirecționare: un mesaj text pe care WinZapp îl afișează, dar pe care motorul Neonize nu l-a salvat niciodată (de exemplu unul sosit când contul era pe celălalt motor), este acum redirecționat și el. Înainte, redirecționarea mai multor mesaje selectate putea livra doar o parte, pentru că cele pe care motorul nu le avea erau refuzate.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
+- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -634,8 +656,11 @@ FIXES
 
 - نسخ الحسابات المثبتة إلى النسخة المحمولة: يوضح السؤال عند أول تشغيل الآن أن النسختين تحتفظان بسجلّي رسائل منفصلين. يضيف الأمر الجديد ملف &gt; دمج الرسائل من نسخة أخرى... إلى هذه النسخة، عند بدء الحساب في المرة التالية، الرسائل التي توجد في النسخة الأخرى فقط مع ملفاتها المنزّلة. وتعرض النسخة المحمولة المنسوخة من المثبتة الدمج بنفسها عندما تحتوي المثبتة على رسائل ليست لديها. أغلق WinZapp الآخر أولًا؛ لن يتغير فيه شيء.
 
-- المكالمات، إعدادات المكالمة: اختيار الميكروفون أو مكبّر الصوت الافتراضي (أو المحفوظ) مرة أخرى من الإعدادات داخل المكالمة صار يسري الآن حتى بعد تبديل سريع (Ctrl+Alt+Shift+H/G) في المكالمة نفسها: تعرض الخانات الجهاز المستخدم، وكانت المكالمة تبقى على الجهاز القديم. عند اختيار "الافتراضي" يقرأ WinZapp قائمة أجهزة Windows من جديد، فيُستخدم ميكروفون أصبح افتراضيًا بعد فتح WinZapp.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Approve WPPConnect-Server 2.10.103 in the approved-versions manifest (#993)
+- المكالمات، إعدادات المكالمة: اختيار الميكروفون أو مكبّر الصوت الافتراضي (أو المحفوظ) مرة أخرى من الإعدادات داخل المكالمة صار يسري الآن حتى بعد تبديل سريع (Ctrl+Alt+Shift+H/G) في المكالمة نفسها: تعرض الخانات الجهاز المستخدم، وكانت المكالمة تبقى على الجهاز القديم. عند اختيار "الافتراضي" يقرأ WinZapp قائمة أجهزة Windows من جديد، فيُستخدم ميكروفون أصبح افتراضيًا بعد فتح WinZapp.
+
+- Neonize، إعادة التوجيه: رسالة نصية يعرضها WinZapp لكن محرك Neonize لم يحفظها أبدًا (مثل رسالة وصلت عندما كان الحساب على المحرك الآخر) تتم إعادة توجيهها الآن أيضًا. سابقًا، كانت إعادة توجيه عدة رسائل محددة قد تسلّم بعضها فقط، لأن الرسائل التي لا يملكها المحرك كانت تُرفض.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
+- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -712,8 +737,11 @@ FIXES
 
 - Portable copy of the installed accounts: the first-start question now says that the two copies keep separate message histories. The new File &gt; Merge messages from another copy... adds to this copy, the next time this account starts, the messages that only the other copy has, with their downloaded files. A portable copied from the installed one also offers the merge by itself when the installed copy has messages it lacks. Close the other WinZapp first; nothing in it is changed.
 
-- Chiamate, impostazioni della chiamata: scegliere di nuovo, nelle impostazioni dentro la chiamata, il microfono o l'altoparlante predefinito (o quello salvato) ora ha effetto anche dopo un cambio rapido (Ctrl+Alt+Shift+H/G) nella stessa chiamata: le caselle mostrano il dispositivo in uso, e la chiamata restava sul dispositivo precedente. Scegliendo "Predefinito", WinZapp rilegge l'elenco dei dispositivi di Windows, e viene usato un microfono diventato predefinito dopo l'apertura di WinZapp.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Approve WPPConnect-Server 2.10.103 in the approved-versions manifest (#993)
+- Chiamate, impostazioni della chiamata: scegliere di nuovo, nelle impostazioni dentro la chiamata, il microfono o l'altoparlante predefinito (o quello salvato) ora ha effetto anche dopo un cambio rapido (Ctrl+Alt+Shift+H/G) nella stessa chiamata: le caselle mostrano il dispositivo in uso, e la chiamata restava sul dispositivo precedente. Scegliendo "Predefinito", WinZapp rilegge l'elenco dei dispositivi di Windows, e viene usato un microfono diventato predefinito dopo l'apertura di WinZapp.
+
+- Neonize, inoltro: un messaggio di testo che WinZapp mostra ma che il motore Neonize non ha mai salvato (per esempio uno arrivato quando l'account era sull'altro motore) ora viene inoltrato anch'esso. Prima, inoltrare più messaggi selezionati poteva consegnarne solo alcuni, perché quelli che il motore non aveva venivano rifiutati.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
+- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -790,7 +818,18 @@ OPRAVY
 
 - Kopie nainstalovaných účtů v přenosné verzi: otázka při prvním spuštění nyní upozorňuje, že obě kopie mají oddělené historie zpráv. Nový příkaz Soubor &gt; Sloučit zprávy z jiné kopie... přidá do této kopie při příštím spuštění účtu zprávy, které má jen druhá kopie, včetně stažených souborů. Přenosná verze zkopírovaná z nainstalované také sama nabídne sloučení, když nainstalovaná má zprávy, které jí chybí. Nejprve zavřete druhý WinZapp; nic se v něm nezmění.
 
-- Hovory, nastavení hovoru: opětovný výběr výchozího (nebo uloženého) mikrofonu či reproduktoru v nastavení uvnitř hovoru nyní platí i po rychlé změně (Ctrl+Alt+Shift+H/G) ve stejném hovoru: pole ukazují používané zařízení, zatímco hovor dříve zůstával na starém zařízení. Při výběru "Výchozí" WinZapp znovu načte seznam zařízení Windows, takže se použije mikrofon, který se stal výchozím po spuštění WinZapp.</description>
+- Hovory, nastavení hovoru: opětovný výběr výchozího (nebo uloženého) mikrofonu či reproduktoru v nastavení uvnitř hovoru nyní platí i po rychlé změně (Ctrl+Alt+Shift+H/G) ve stejném hovoru: pole ukazují používané zařízení, zatímco hovor dříve zůstával na starém zařízení. Při výběru "Výchozí" WinZapp znovu načte seznam zařízení Windows, takže se použije mikrofon, který se stal výchozím po spuštění WinZapp.
+
+- Neonize, přeposlání: textová zpráva, kterou WinZapp zobrazuje, ale motor Neonize ji nikdy neuložil (například přišla, když byl účet na druhém motoru), se nyní také přepošle. Dříve mohlo přeposlání více vybraných zpráv doručit jen některé, protože zprávy, které motor neměl, byly odmítnuty.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6046alpha/WinZapp-macOS-arm64.zip" length="354892176" type="application/octet-stream" sparkle:edSignature="GLdVGClGgWQ1T8Y4WY1Ng1Ir0Br/KHuIgCtcZ7QORq9hVmrnmlZAF0SOsgzDbSIM/VEP0aVch87sKE4vy3zWAQ=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6044alpha</title>
+      <pubDate>Tue, 01 Dec 2026 13:58:42 +0000</pubDate>
+      <sparkle:version>3.1.0.60441</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6044alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6044alpha/WinZapp-macOS-arm64.zip" length="354885082" type="application/octet-stream" sparkle:edSignature="bfqOrBKUMJXWlfdr5may7Vud8MsR5jMQ3cMzyKzwwLCw4tpOirWAnOhuWvpdLLB4SmD26CoCxc3xhdb+4gEaDA=="></enclosure>
     </item>
     <item>
@@ -819,15 +858,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6038alpha/WinZapp-macOS-arm64.zip" length="360506315" type="application/octet-stream" sparkle:edSignature="eZ2mvLsK0sNT+WbA4ovH4/My4a5CTDlrOPhupEnKyfQZMWgzVkR9LgTYJ4uLeLuFQuEwBvRjgVvzf3CANTj9Bg=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6035alpha</title>
-      <pubDate>Sun, 29 Nov 2026 16:01:01 +0000</pubDate>
-      <sparkle:version>3.1.0.60351</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6035alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6035alpha/WinZapp-macOS-arm64.zip" length="360552980" type="application/octet-stream" sparkle:edSignature="RahgGxeuwJiJDAENOve6Hxa8UkCaNUt6tAdxqm+1M+e/jexEbviHbQv9r6aUf6MjUxnOy+EUFli2pu/LBXDhAQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -1945,6 +1975,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: BvVXP+JRkl9bVB+8j7MwdDKKScEZ7G2a6RkO6YWHxxVxBF2QHdSwM7TqNIq4qu5e9v+wvgzd5/dLFTy53/8fDQ==
-length: 470938
+edSignature: ECtlktLlJs9J8Kj9eVfmWtRDDhR/RYRRSD5rgbJS8MZLpACIeMzp9i/mRMGPf/25fYmi5Q+KuKPrMbt4ewEiBw==
+length: 475180
 -->
