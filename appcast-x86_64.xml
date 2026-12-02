@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6063alpha</title>
-      <pubDate>Wed, 02 Dec 2026 03:41:38 +0000</pubDate>
-      <sparkle:version>3.1.0.60631</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6063alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6066alpha</title>
+      <pubDate>Wed, 02 Dec 2026 22:18:59 +0000</pubDate>
+      <sparkle:version>3.1.0.60661</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6066alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
+      <description xml:lang="en" sparkle:format="plain-text">- Accept a wa-version package whose currentAlpha is ahead of its html (#1021)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -119,8 +119,12 @@ FIXES
 
 - Calls on the Neonize engine: when the call's relay server answers but does not pass on the other person's audio, the call stayed open and mute on both sides, looking connected. WinZapp now tries the next relay of the call after 6 seconds without receiving audio and, if none passes it on, ends the call instead of leaving it mute.
 
-- Group calls on the Neonize engine: a group call that arrived without its group identified, for example one that rang while WinZapp was closed and was only delivered later, was recorded as a missed call in the caller's private chat, looking like a private call. Without knowing which group the call was in, WinZapp no longer records it in the caller's chat.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
+- Group calls on the Neonize engine: a group call that arrived without its group identified, for example one that rang while WinZapp was closed and was only delivered later, was recorded as a missed call in the caller's private chat, looking like a private call. Without knowing which group the call was in, WinZapp no longer records it in the caller's chat.
+
+- Installing or reinstalling WPPConnect no longer fails with "no usable WhatsApp catalogue" when the list of WhatsApp Web versions published with it points at a version that does not have its page yet; WinZapp uses the newest version that actually came in the package.
+
+- Audio: when Windows offers no valid playback device as WinZapp opens, for example after audio cables or ports were swapped, WinZapp no longer closes with a "critical startup error": it tries the other devices and, if none works, opens without sound and says so through the screen reader; reconnect a device and restart WinZapp, or choose one in Settings &gt; Audio.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Accept a wa-version package whose currentAlpha is ahead of its html (#1021)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -228,8 +232,12 @@ CORREÇÕES
 
 - Ligações pelo motor Neonize: quando o servidor da chamada responde mas não repassa o áudio da outra pessoa, a ligação ficava muda nos dois lados e aberta, parecendo conectada. Agora o WinZapp tenta o próximo servidor da chamada depois de 6 segundos sem receber áudio e, se nenhum repassar, encerra a ligação em vez de deixá-la muda.
 
-- Chamadas de grupo pelo motor Neonize: uma chamada de grupo que chegava sem o grupo identificado, por exemplo uma que tocou enquanto o WinZapp estava fechado e só foi entregue depois, era gravada como chamada perdida na conversa privada de quem ligou, parecendo uma chamada particular. Agora, sem saber de qual grupo foi a chamada, o WinZapp não grava registro dela na conversa de quem ligou.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
+- Chamadas de grupo pelo motor Neonize: uma chamada de grupo que chegava sem o grupo identificado, por exemplo uma que tocou enquanto o WinZapp estava fechado e só foi entregue depois, era gravada como chamada perdida na conversa privada de quem ligou, parecendo uma chamada particular. Agora, sem saber de qual grupo foi a chamada, o WinZapp não grava registro dela na conversa de quem ligou.
+
+- Instalar ou reinstalar o WPPConnect não falha mais com "sem catálogo do WhatsApp utilizável" quando a lista de versões do WhatsApp Web publicada junto indica uma versão que ainda não tem a página correspondente; o WinZapp usa a versão mais recente que realmente veio no pacote.
+
+- Áudio: se o Windows não oferece nenhum dispositivo de reprodução válido ao abrir o WinZapp, por exemplo depois de trocar cabos ou portas de áudio, o WinZapp não fecha mais com "erro crítico ao iniciar": ele tenta os outros dispositivos e, se nenhum funcionar, abre sem som e avisa pelo leitor de tela; reconecte um dispositivo e reinicie o WinZapp, ou escolha um em Configurações &gt; Áudio.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Accept a wa-version package whose currentAlpha is ahead of its html (#1021)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -337,8 +345,12 @@ CORREÇÕES
 
 - Chamadas pelo motor Neonize: quando o servidor da chamada responde mas não reencaminha o áudio da outra pessoa, a chamada ficava muda dos dois lados e aberta, parecendo ligada. Agora o WinZapp tenta o servidor seguinte da chamada ao fim de 6 segundos sem receber áudio e, se nenhum reencaminhar, termina a chamada em vez de a deixar muda.
 
-- Chamadas de grupo pelo motor Neonize: uma chamada de grupo que chegava sem o grupo identificado, por exemplo uma que tocou enquanto o WinZapp estava fechado e só foi entregue depois, era registada como chamada perdida na conversa privada de quem ligou, parecendo uma chamada particular. Agora, sem saber de que grupo foi a chamada, o WinZapp não regista a chamada na conversa de quem ligou.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
+- Chamadas de grupo pelo motor Neonize: uma chamada de grupo que chegava sem o grupo identificado, por exemplo uma que tocou enquanto o WinZapp estava fechado e só foi entregue depois, era registada como chamada perdida na conversa privada de quem ligou, parecendo uma chamada particular. Agora, sem saber de que grupo foi a chamada, o WinZapp não regista a chamada na conversa de quem ligou.
+
+- Instalar ou reinstalar o WPPConnect já não falha com "sem catálogo do WhatsApp utilizável" quando a lista de versões do WhatsApp Web publicada junto indica uma versão que ainda não tem a página correspondente; o WinZapp usa a versão mais recente que realmente veio no pacote.
+
+- Áudio: se o Windows não oferecer nenhum dispositivo de reprodução válido ao abrir o WinZapp, por exemplo depois de trocar cabos ou portas de áudio, o WinZapp já não fecha com "erro crítico ao iniciar": tenta os outros dispositivos e, se nenhum funcionar, abre sem som e avisa através do leitor de ecrã; volte a ligar um dispositivo e reinicie o WinZapp, ou escolha um em Definições &gt; Áudio.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Accept a wa-version package whose currentAlpha is ahead of its html (#1021)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -446,8 +458,12 @@ CORRECCIONES
 
 - Llamadas con el motor Neonize: cuando el servidor de la llamada responde pero no reenvía el audio de la otra persona, la llamada quedaba muda en los dos lados y abierta, como si estuviera conectada. Ahora WinZapp prueba el siguiente servidor de la llamada tras 6 segundos sin recibir audio y, si ninguno lo reenvía, termina la llamada en lugar de dejarla muda.
 
-- Llamadas de grupo con el motor Neonize: una llamada de grupo que llegaba sin el grupo identificado, por ejemplo una que sonó mientras WinZapp estaba cerrado y solo se entregó después, se registraba como llamada perdida en el chat privado de quien llamó, pareciendo una llamada privada. Ahora, sin saber de qué grupo era la llamada, WinZapp no la registra en el chat de quien llamó.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
+- Llamadas de grupo con el motor Neonize: una llamada de grupo que llegaba sin el grupo identificado, por ejemplo una que sonó mientras WinZapp estaba cerrado y solo se entregó después, se registraba como llamada perdida en el chat privado de quien llamó, pareciendo una llamada privada. Ahora, sin saber de qué grupo era la llamada, WinZapp no la registra en el chat de quien llamó.
+
+- Instalar o reinstalar WPPConnect ya no falla con "sin catálogo de WhatsApp utilizable" cuando la lista de versiones de WhatsApp Web publicada con él señala una versión que todavía no tiene su página; WinZapp usa la versión más reciente que realmente venía en el paquete.
+
+- Audio: si Windows no ofrece ningún dispositivo de reproducción válido al abrir WinZapp, por ejemplo tras cambiar cables o puertos de audio, WinZapp ya no se cierra con un «error crítico al iniciar»: prueba los demás dispositivos y, si ninguno funciona, se abre sin sonido y lo avisa mediante el lector de pantalla; vuelve a conectar un dispositivo y reinicia WinZapp, o elige uno en Configuración &gt; Audio.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Accept a wa-version package whose currentAlpha is ahead of its html (#1021)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -555,8 +571,12 @@ POPRAWKI
 
 - Połączenia w silniku Neonize: gdy serwer połączenia odpowiada, ale nie przekazuje dźwięku drugiej osoby, połączenie pozostawało ciche po obu stronach i otwarte, wyglądając na nawiązane. Teraz WinZapp po 6 sekundach bez odbieranego dźwięku próbuje kolejnego serwera połączenia, a jeśli żaden nie przekaże dźwięku, kończy połączenie zamiast zostawiać je ciche.
 
-- Połączenia grupowe w silniku Neonize: połączenie grupowe, które przychodziło bez wskazanej grupy, na przykład takie, które zadzwoniło, gdy WinZapp był zamknięty, i zostało dostarczone dopiero później, było zapisywane jako nieodebrane w prywatnej rozmowie z dzwoniącym i wyglądało na połączenie prywatne. Teraz, gdy nie wiadomo, z jakiej grupy było połączenie, WinZapp nie zapisuje go w rozmowie dzwoniącego.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
+- Połączenia grupowe w silniku Neonize: połączenie grupowe, które przychodziło bez wskazanej grupy, na przykład takie, które zadzwoniło, gdy WinZapp był zamknięty, i zostało dostarczone dopiero później, było zapisywane jako nieodebrane w prywatnej rozmowie z dzwoniącym i wyglądało na połączenie prywatne. Teraz, gdy nie wiadomo, z jakiej grupy było połączenie, WinZapp nie zapisuje go w rozmowie dzwoniącego.
+
+- Instalacja lub ponowna instalacja WPPConnect nie kończy się już błędem „brak używalnego katalogu WhatsApp”, gdy opublikowana razem z nim lista wersji WhatsApp Web wskazuje wersję, która nie ma jeszcze swojej strony; WinZapp używa najnowszej wersji, która faktycznie była w pakiecie.
+
+- Dźwięk: gdy przy uruchamianiu WinZapp system Windows nie udostępnia żadnego prawidłowego urządzenia odtwarzającego, na przykład po zamianie kabli lub portów audio, WinZapp nie zamyka się już z „krytycznym błędem uruchamiania”: próbuje pozostałych urządzeń, a jeśli żadne nie działa, uruchamia się bez dźwięku i informuje o tym przez czytnik ekranu; podłącz urządzenie i uruchom WinZapp ponownie albo wybierz je w Ustawieniach &gt; Dźwięk.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Accept a wa-version package whose currentAlpha is ahead of its html (#1021)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -664,8 +684,12 @@ DÜZELTMELER
 
 - Neonize motoruyla aramalar: aramanın aktarma sunucusu yanıt verip karşı tarafın sesini iletmediğinde arama iki tarafta da sessiz ve açık kalıyor, bağlanmış gibi görünüyordu. WinZapp artık 6 saniye ses alınmazsa aramanın sonraki sunucusunu dener ve hiçbiri iletmezse aramayı sessiz bırakmak yerine sonlandırır.
 
-- Neonize motoruyla grup aramaları: grubu belirlenmemiş olarak gelen bir grup araması, örneğin WinZapp kapalıyken çalıp sonradan iletilen bir arama, arayanın özel sohbetinde cevapsız arama olarak kaydediliyor ve özel bir aramaymış gibi görünüyordu. WinZapp artık aramanın hangi gruba ait olduğunu bilmiyorsa onu arayanın sohbetine kaydetmez.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
+- Neonize motoruyla grup aramaları: grubu belirlenmemiş olarak gelen bir grup araması, örneğin WinZapp kapalıyken çalıp sonradan iletilen bir arama, arayanın özel sohbetinde cevapsız arama olarak kaydediliyor ve özel bir aramaymış gibi görünüyordu. WinZapp artık aramanın hangi gruba ait olduğunu bilmiyorsa onu arayanın sohbetine kaydetmez.
+
+- WPPConnect kurulumu veya yeniden kurulumu, birlikte yayımlanan WhatsApp Web sürüm listesi henüz sayfası olmayan bir sürümü gösterdiğinde artık "kullanılabilir WhatsApp kataloğu yok" hatasıyla başarısız olmuyor; WinZapp pakette gerçekten bulunan en yeni sürümü kullanıyor.
+
+- Ses: WinZapp açılırken Windows geçerli bir oynatma cihazı sunmuyorsa, örneğin ses kabloları veya portları değiştirildikten sonra, WinZapp artık "başlangıçta kritik hata" ile kapanmaz: diğer cihazları dener, hiçbiri çalışmazsa sessiz açılır ve bunu ekran okuyucuyla bildirir; bir cihazı yeniden bağlayıp WinZapp'ı yeniden başlatın veya Ayarlar &gt; Ses bölümünden seçin.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Accept a wa-version package whose currentAlpha is ahead of its html (#1021)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -773,8 +797,12 @@ CORECTĂRI
 
 - Apeluri cu motorul Neonize: când serverul apelului răspunde, dar nu transmite sunetul celeilalte persoane, apelul rămânea mut pe ambele părți și deschis, părând conectat. Acum WinZapp încearcă următorul server al apelului după 6 secunde fără sunet primit și, dacă niciunul nu îl transmite, încheie apelul în loc să îl lase mut.
 
-- Apeluri de grup cu motorul Neonize: un apel de grup care ajungea fără grupul identificat, de exemplu unul care a sunat cât WinZapp era închis și a fost livrat abia mai târziu, era înregistrat ca apel pierdut în conversația privată a celui care a sunat, părând un apel privat. Acum, fără să știe din ce grup era apelul, WinZapp nu îl mai înregistrează în conversația celui care a sunat.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
+- Apeluri de grup cu motorul Neonize: un apel de grup care ajungea fără grupul identificat, de exemplu unul care a sunat cât WinZapp era închis și a fost livrat abia mai târziu, era înregistrat ca apel pierdut în conversația privată a celui care a sunat, părând un apel privat. Acum, fără să știe din ce grup era apelul, WinZapp nu îl mai înregistrează în conversația celui care a sunat.
+
+- Instalarea sau reinstalarea WPPConnect nu mai eșuează cu „niciun catalog WhatsApp utilizabil” când lista de versiuni WhatsApp Web publicată împreună cu el indică o versiune care nu are încă pagina ei; WinZapp folosește cea mai nouă versiune care chiar a venit în pachet.
+
+- Audio: dacă Windows nu oferă niciun dispozitiv de redare valid când se deschide WinZapp, de exemplu după schimbarea cablurilor sau a porturilor audio, WinZapp nu se mai închide cu o „eroare critică la pornire”: încearcă celelalte dispozitive și, dacă niciunul nu funcționează, se deschide fără sunet și anunță prin cititorul de ecran; reconectați un dispozitiv și reporniți WinZapp sau alegeți unul în Setări &gt; Audio.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Accept a wa-version package whose currentAlpha is ahead of its html (#1021)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -882,8 +910,12 @@ FIXES
 
 - المكالمات بمحرك Neonize: عندما يردّ خادم المكالمة لكنه لا ينقل صوت الطرف الآخر، كانت المكالمة تبقى صامتة ومفتوحة عند الطرفين وكأنها متصلة. الآن يجرّب WinZapp خادم المكالمة التالي بعد 6 ثوانٍ دون وصول صوت، وإن لم ينقل أيٌّ منها الصوت أنهى المكالمة بدل تركها صامتة.
 
-- المكالمات الجماعية بمحرك Neonize: المكالمة الجماعية التي تصل دون تحديد مجموعتها، مثل مكالمة رنّت أثناء إغلاق WinZapp وسُلّمت لاحقًا، كانت تُسجَّل مكالمةً فائتة في المحادثة الخاصة بالمتصل وتبدو كأنها مكالمة خاصة. الآن، إن لم يعرف WinZapp من أي مجموعة كانت المكالمة فلا يسجّلها في محادثة المتصل.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
+- المكالمات الجماعية بمحرك Neonize: المكالمة الجماعية التي تصل دون تحديد مجموعتها، مثل مكالمة رنّت أثناء إغلاق WinZapp وسُلّمت لاحقًا، كانت تُسجَّل مكالمةً فائتة في المحادثة الخاصة بالمتصل وتبدو كأنها مكالمة خاصة. الآن، إن لم يعرف WinZapp من أي مجموعة كانت المكالمة فلا يسجّلها في محادثة المتصل.
+
+- لم يعد تثبيت WPPConnect أو إعادة تثبيته يفشل برسالة "لا يوجد كتالوج واتساب صالح للاستخدام" عندما تشير قائمة إصدارات WhatsApp Web المنشورة معه إلى إصدار لا توجد له صفحته بعد؛ ويستخدم WinZapp أحدث إصدار موجود فعلًا في الحزمة.
+
+- الصوت: إذا لم يوفّر ويندوز أي جهاز تشغيل صالح عند فتح WinZapp، مثلًا بعد تبديل كابلات أو منافذ الصوت، فلن يُغلق WinZapp بعد الآن بسبب «خطأ فادح عند البدء»: يجرّب الأجهزة الأخرى، وإن لم يعمل أي منها يُفتح بلا صوت ويُعلن ذلك عبر قارئ الشاشة؛ أعد توصيل جهاز ثم أعد تشغيل WinZapp، أو اختر جهازًا من الإعدادات &gt; الصوت.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Accept a wa-version package whose currentAlpha is ahead of its html (#1021)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -991,8 +1023,12 @@ FIXES
 
 - Chiamate con il motore Neonize: quando il server della chiamata risponde ma non inoltra l'audio dell'altra persona, la chiamata restava muta da entrambe le parti e aperta, come se fosse connessa. Ora WinZapp prova il server successivo della chiamata dopo 6 secondi senza ricevere audio e, se nessuno lo inoltra, termina la chiamata invece di lasciarla muta.
 
-- Chiamate di gruppo con il motore Neonize: una chiamata di gruppo che arrivava senza il gruppo identificato, ad esempio una squillata mentre WinZapp era chiuso e consegnata solo dopo, veniva registrata come chiamata persa nella chat privata di chi aveva chiamato, sembrando una chiamata privata. Ora, senza sapere di quale gruppo fosse la chiamata, WinZapp non la registra nella chat di chi ha chiamato.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
+- Chiamate di gruppo con il motore Neonize: una chiamata di gruppo che arrivava senza il gruppo identificato, ad esempio una squillata mentre WinZapp era chiuso e consegnata solo dopo, veniva registrata come chiamata persa nella chat privata di chi aveva chiamato, sembrando una chiamata privata. Ora, senza sapere di quale gruppo fosse la chiamata, WinZapp non la registra nella chat di chi ha chiamato.
+
+- Installare o reinstallare WPPConnect non fallisce più con "nessun catalogo WhatsApp utilizzabile" quando l'elenco delle versioni di WhatsApp Web pubblicato insieme indica una versione che non ha ancora la sua pagina; WinZapp usa la versione più recente che era davvero nel pacchetto.
+
+- Audio: se all'apertura di WinZapp Windows non offre alcun dispositivo di riproduzione valido, per esempio dopo aver scambiato cavi o porte audio, WinZapp non si chiude più con un «errore critico all'avvio»: prova gli altri dispositivi e, se nessuno funziona, si apre senza audio e lo comunica tramite lo screen reader; ricollega un dispositivo e riavvia WinZapp, oppure sceglilo in Impostazioni &gt; Audio.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Accept a wa-version package whose currentAlpha is ahead of its html (#1021)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1100,7 +1136,20 @@ OPRAVY
 
 - Hovory s enginem Neonize: když server hovoru odpovídá, ale nepředává zvuk druhé osoby, hovor zůstával na obou stranách němý a otevřený, jako by byl spojený. WinZapp nyní po 6 sekundách bez přijatého zvuku zkusí další server hovoru a pokud žádný zvuk nepředá, hovor ukončí místo toho, aby ho nechal němý.
 
-- Skupinové hovory s enginem Neonize: skupinový hovor, který přišel bez určené skupiny, například takový, který zvonil, když byl WinZapp zavřený, a byl doručen až později, se zapsal jako zmeškaný hovor do soukromého chatu volajícího a vypadal jako soukromý hovor. Pokud WinZapp neví, z jaké skupiny hovor byl, už ho do chatu volajícího nezapisuje.</description>
+- Skupinové hovory s enginem Neonize: skupinový hovor, který přišel bez určené skupiny, například takový, který zvonil, když byl WinZapp zavřený, a byl doručen až později, se zapsal jako zmeškaný hovor do soukromého chatu volajícího a vypadal jako soukromý hovor. Pokud WinZapp neví, z jaké skupiny hovor byl, už ho do chatu volajícího nezapisuje.
+
+- Instalace nebo přeinstalace WPPConnect už nekončí chybou „žádný použitelný katalog WhatsAppu“, když seznam verzí WhatsApp Web zveřejněný spolu s ním ukazuje na verzi, která ještě nemá svou stránku; WinZapp použije nejnovější verzi, která v balíčku opravdu byla.
+
+- Zvuk: pokud Windows při spuštění WinZappu nenabídne žádné platné přehrávací zařízení, například po přehození zvukových kabelů nebo portů, WinZapp se už nezavře s „kritickou chybou při spuštění“: vyzkouší ostatní zařízení a pokud žádné nefunguje, spustí se bez zvuku a oznámí to čtečkou obrazovky; připojte zařízení a restartujte WinZapp, nebo ho vyberte v Nastavení &gt; Zvuk.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6066alpha/WinZapp-macOS-x86_64.zip" length="395640993" type="application/octet-stream" sparkle:edSignature="hU61+WQ2yJiyMkKRpW5CrSJBDkEzytGSteoelsOchg1O520dW6Pj3C/q1ZbKmzYPJmomNk5P2sDbBvhhlkXmDw=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6063alpha</title>
+      <pubDate>Wed, 02 Dec 2026 03:41:38 +0000</pubDate>
+      <sparkle:version>3.1.0.60631</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6063alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6063alpha/WinZapp-macOS-x86_64.zip" length="396125957" type="application/octet-stream" sparkle:edSignature="5ya9pfXiOiqJ3ouBuy2RjtwqGrPThLvuL8u3TOpJuPHSIxtBdJPiA/hMenwNxANGWID+m+KFEdvmUikV4T7QCg=="></enclosure>
     </item>
     <item>
@@ -1129,15 +1178,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6044alpha/WinZapp-macOS-x86_64.zip" length="396060994" type="application/octet-stream" sparkle:edSignature="k7qwKVjNXAZBAv7ZOI+Ha1BV+Uiy/10WmqWpb/2RP082uFupJhAR7DGO+wZv23pHn7fmLY+1lFkrra4yK12bCg=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6043alpha</title>
-      <pubDate>Mon, 30 Nov 2026 16:55:20 +0000</pubDate>
-      <sparkle:version>3.1.0.60431</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6043alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6043alpha/WinZapp-macOS-x86_64.zip" length="396160795" type="application/octet-stream" sparkle:edSignature="A2TKj8nKvgA1NgyDrH4/p5L0L0N3tykCq+rCnGp6dGLOLpMsz81gcpslAHSNmgsD7+bVeXqNUa6PKc1wqQujDA=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -2255,6 +2295,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: UtDnjT+E0FyHSMRn/hDbtZ1lEe2qYFNBQemG9dTLDy7XeNqiBjamOZxMPpiCz4+6b+Ml6Gu8h8x+OEU+iVYQBw==
-length: 541591
+edSignature: LE4QUjtoG8ot/zHEyxKsLyCQug5QA4RPXvT8F1+NbtbqihJH2Ntewj5cPQGYig7vCE8jVhNUYuBhw/ndr+CFAg==
+length: 548958
 -->
