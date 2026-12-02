@@ -5,14 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6046alpha</title>
-      <pubDate>Tue, 01 Dec 2026 15:33:45 +0000</pubDate>
-      <sparkle:version>3.1.0.60461</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6046alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6049alpha</title>
+      <pubDate>Wed, 02 Dec 2026 00:57:16 +0000</pubDate>
+      <sparkle:version>3.1.0.60491</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6049alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
-- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
+      <description xml:lang="en" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
+- fix(ui): name the AI provider, not its id, in the writing help status (#997)
+- fix(ui): keep the starred count true after removing a star (#998)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -92,8 +93,9 @@ FIXES
 - Calls, call settings: choosing the default (or the saved) microphone or speaker again in the settings inside a call now takes effect even after a quick switch (Ctrl+Alt+Shift+H/G) in the same call: the boxes show the device in use, and the call used to stay on the old device. Choosing "Default" makes WinZapp read Windows' device list again, so a microphone that became the default after WinZapp opened is used.
 
 - Neonize, forwarding: a text message that WinZapp shows but the Neonize engine never stored (for example one that arrived while the account was on the other engine) is now forwarded too. Before, forwarding a selection of several messages could deliver only some of them, because the ones the engine did not hold were refused.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
-- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
+- fix(ui): name the AI provider, not its id, in the writing help status (#997)
+- fix(ui): keep the starred count true after removing a star (#998)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -173,8 +175,9 @@ CORREÇÕES
 - Ligações, configurações da ligação: escolher de novo, nas configurações de dentro da ligação, o microfone ou o alto-falante padrão (ou o salvo) agora vale mesmo depois de uma troca rápida (Ctrl+Alt+Shift+H/G) na mesma ligação: as caixas mostram o dispositivo em uso, e a ligação deixava de trocar e continuava no dispositivo antigo. Quando você escolhe "Padrão", o WinZapp lê a lista de dispositivos do Windows de novo, e um microfone que virou o padrão depois que o WinZapp abriu passa a ser usado.
 
 - Neonize, encaminhar: uma mensagem de texto que o WinZapp mostra mas que o motor Neonize nunca guardou (por exemplo, uma que chegou quando a conta estava no outro motor) agora também é encaminhada. Antes, encaminhar várias mensagens selecionadas podia entregar só algumas, porque as que o motor não tinha eram recusadas.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
-- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
+- fix(ui): name the AI provider, not its id, in the writing help status (#997)
+- fix(ui): keep the starred count true after removing a star (#998)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -254,8 +257,9 @@ CORREÇÕES
 - Chamadas, definições da chamada: voltar a escolher, nas definições dentro da chamada, o microfone ou o altifalante predefinido (ou o guardado) passa a valer mesmo depois de uma troca rápida (Ctrl+Alt+Shift+H/G) na mesma chamada: as caixas mostram o dispositivo em uso, e a chamada deixava de mudar e continuava no dispositivo antigo. Ao escolher "Predefinido", o WinZapp lê de novo a lista de dispositivos do Windows, e um microfone que passou a predefinido depois de o WinZapp abrir passa a ser usado.
 
 - Neonize, reencaminhar: uma mensagem de texto que o WinZapp mostra mas que o motor Neonize nunca guardou (por exemplo, uma que chegou quando a conta estava no outro motor) passa a ser também reencaminhada. Antes, reencaminhar várias mensagens selecionadas podia entregar só algumas, porque as que o motor não tinha eram recusadas.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
-- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
+      <description xml:lang="es" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
+- fix(ui): name the AI provider, not its id, in the writing help status (#997)
+- fix(ui): keep the starred count true after removing a star (#998)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -335,8 +339,9 @@ CORRECCIONES
 - Llamadas, ajustes de la llamada: volver a elegir, en los ajustes dentro de la llamada, el micrófono o el altavoz predeterminado (o el guardado) ahora surte efecto incluso después de un cambio rápido (Ctrl+Alt+Shift+H/G) en la misma llamada: los cuadros muestran el dispositivo en uso, y la llamada se quedaba en el dispositivo anterior. Al elegir "Predeterminado", WinZapp lee de nuevo la lista de dispositivos de Windows, y se usa un micrófono que pasó a ser el predeterminado después de abrir WinZapp.
 
 - Neonize, reenviar: un mensaje de texto que WinZapp muestra pero que el motor Neonize nunca guardó (por ejemplo, uno que llegó cuando la cuenta estaba en el otro motor) ahora también se reenvía. Antes, reenviar varios mensajes seleccionados podía entregar solo algunos, porque los que el motor no tenía se rechazaban.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
-- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
+      <description xml:lang="pl" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
+- fix(ui): name the AI provider, not its id, in the writing help status (#997)
+- fix(ui): keep the starred count true after removing a star (#998)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -416,8 +421,9 @@ POPRAWKI
 - Połączenia, ustawienia połączenia: ponowny wybór domyślnego (lub zapisanego) mikrofonu albo głośnika w ustawieniach wewnątrz połączenia działa teraz także po szybkiej zmianie (Ctrl+Alt+Shift+H/G) w tym samym połączeniu: pola pokazują używane urządzenie, a połączenie zostawało przy starym urządzeniu. Po wybraniu "Domyślne" WinZapp ponownie odczytuje listę urządzeń systemu Windows, więc używany jest mikrofon, który stał się domyślny po otwarciu WinZapp.
 
 - Neonize, przekazywanie dalej: wiadomość tekstowa, którą WinZapp pokazuje, ale silnik Neonize nigdy jej nie zapisał (na przykład taka, która przyszła, gdy konto było na drugim silniku), jest teraz również przekazywana. Wcześniej przekazanie kilku zaznaczonych wiadomości mogło dostarczyć tylko niektóre, bo te, których silnik nie miał, były odrzucane.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
-- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
+      <description xml:lang="tr" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
+- fix(ui): name the AI provider, not its id, in the writing help status (#997)
+- fix(ui): keep the starred count true after removing a star (#998)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -497,8 +503,9 @@ DÜZELTMELER
 - Aramalar, arama ayarları: arama içindeki ayarlarda varsayılan (veya kayıtlı) mikrofonu ya da hoparlörü yeniden seçmek, aynı aramada yapılan hızlı değişiklikten (Ctrl+Alt+Shift+H/G) sonra bile artık geçerli olur: kutular kullanılan cihazı gösterir, arama ise eski cihazda kalıyordu. "Varsayılan" seçildiğinde WinZapp Windows'un cihaz listesini yeniden okur; WinZapp açıldıktan sonra varsayılan olan bir mikrofon kullanılır.
 
 - Neonize, iletme: WinZapp'ın gösterdiği ancak Neonize motorunun hiç saklamadığı bir metin mesajı (örneğin hesap diğer motordayken gelen) artık o da iletiliyor. Önceden seçilen birkaç mesajı iletmek yalnızca bazılarını ulaştırabiliyordu, çünkü motorun elinde olmayanlar reddediliyordu.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
-- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
+      <description xml:lang="ro" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
+- fix(ui): name the AI provider, not its id, in the writing help status (#997)
+- fix(ui): keep the starred count true after removing a star (#998)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -578,8 +585,9 @@ CORECTĂRI
 - Apeluri, setările apelului: alegerea din nou, în setările din timpul apelului, a microfonului sau difuzorului implicit (sau a celui salvat) are acum efect chiar și după o schimbare rapidă (Ctrl+Alt+Shift+H/G) în același apel: casetele arată dispozitivul folosit, iar apelul rămânea pe dispozitivul vechi. Când alegeți "Implicit", WinZapp citește din nou lista de dispozitive din Windows, iar un microfon devenit implicit după deschiderea WinZapp este folosit.
 
 - Neonize, redirecționare: un mesaj text pe care WinZapp îl afișează, dar pe care motorul Neonize nu l-a salvat niciodată (de exemplu unul sosit când contul era pe celălalt motor), este acum redirecționat și el. Înainte, redirecționarea mai multor mesaje selectate putea livra doar o parte, pentru că cele pe care motorul nu le avea erau refuzate.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
-- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
+      <description xml:lang="ar" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
+- fix(ui): name the AI provider, not its id, in the writing help status (#997)
+- fix(ui): keep the starred count true after removing a star (#998)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -659,8 +667,9 @@ FIXES
 - المكالمات، إعدادات المكالمة: اختيار الميكروفون أو مكبّر الصوت الافتراضي (أو المحفوظ) مرة أخرى من الإعدادات داخل المكالمة صار يسري الآن حتى بعد تبديل سريع (Ctrl+Alt+Shift+H/G) في المكالمة نفسها: تعرض الخانات الجهاز المستخدم، وكانت المكالمة تبقى على الجهاز القديم. عند اختيار "الافتراضي" يقرأ WinZapp قائمة أجهزة Windows من جديد، فيُستخدم ميكروفون أصبح افتراضيًا بعد فتح WinZapp.
 
 - Neonize، إعادة التوجيه: رسالة نصية يعرضها WinZapp لكن محرك Neonize لم يحفظها أبدًا (مثل رسالة وصلت عندما كان الحساب على المحرك الآخر) تتم إعادة توجيهها الآن أيضًا. سابقًا، كانت إعادة توجيه عدة رسائل محددة قد تسلّم بعضها فقط، لأن الرسائل التي لا يملكها المحرك كانت تُرفض.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
-- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
+      <description xml:lang="it" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
+- fix(ui): name the AI provider, not its id, in the writing help status (#997)
+- fix(ui): keep the starred count true after removing a star (#998)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -740,8 +749,9 @@ FIXES
 - Chiamate, impostazioni della chiamata: scegliere di nuovo, nelle impostazioni dentro la chiamata, il microfono o l'altoparlante predefinito (o quello salvato) ora ha effetto anche dopo un cambio rapido (Ctrl+Alt+Shift+H/G) nella stessa chiamata: le caselle mostrano il dispositivo in uso, e la chiamata restava sul dispositivo precedente. Scegliendo "Predefinito", WinZapp rilegge l'elenco dei dispositivi di Windows, e viene usato un microfono diventato predefinito dopo l'apertura di WinZapp.
 
 - Neonize, inoltro: un messaggio di testo che WinZapp mostra ma che il motore Neonize non ha mai salvato (per esempio uno arrivato quando l'account era sull'altro motore) ora viene inoltrato anch'esso. Prima, inoltrare più messaggi selezionati poteva consegnarne solo alcuni, perché quelli che il motore non aveva venivano rifiutati.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Forward the client's text when the Neonize store misses the message (#994)
-- Log slow main-loop answers and slow message-focus handlers (#992) (#995)
+      <description xml:lang="cs" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
+- fix(ui): name the AI provider, not its id, in the writing help status (#997)
+- fix(ui): keep the starred count true after removing a star (#998)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -821,6 +831,15 @@ OPRAVY
 - Hovory, nastavení hovoru: opětovný výběr výchozího (nebo uloženého) mikrofonu či reproduktoru v nastavení uvnitř hovoru nyní platí i po rychlé změně (Ctrl+Alt+Shift+H/G) ve stejném hovoru: pole ukazují používané zařízení, zatímco hovor dříve zůstával na starém zařízení. Při výběru "Výchozí" WinZapp znovu načte seznam zařízení Windows, takže se použije mikrofon, který se stal výchozím po spuštění WinZapp.
 
 - Neonize, přeposlání: textová zpráva, kterou WinZapp zobrazuje, ale motor Neonize ji nikdy neuložil (například přišla, když byl účet na druhém motoru), se nyní také přepošle. Dříve mohlo přeposlání více vybraných zpráv doručit jen některé, protože zprávy, které motor neměl, byly odmítnuty.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6049alpha/WinZapp-macOS-x86_64.zip" length="396067625" type="application/octet-stream" sparkle:edSignature="Ntv8qinLapA9oxOHofMSxbmqV5KwMQF4pLu4npsAayslfywtSTLTMHTXYv097srY8410Zt9qc0cHdh/86oF0BA=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6046alpha</title>
+      <pubDate>Tue, 01 Dec 2026 15:33:45 +0000</pubDate>
+      <sparkle:version>3.1.0.60461</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6046alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6046alpha/WinZapp-macOS-x86_64.zip" length="396068470" type="application/octet-stream" sparkle:edSignature="sfDshb725NIY9IrEUvgB/f98kRgFivwkhxXiOvnIvBICLrXwKqFRXlwSHztqBjnhw9SXTYL1fklW/NcVLt/ZAA=="></enclosure>
     </item>
     <item>
@@ -849,15 +868,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6041alpha/WinZapp-macOS-x86_64.zip" length="396189014" type="application/octet-stream" sparkle:edSignature="FYkvo610SJirxec3BuZuniZTQqESB7I3hyld2dHGDX9UORybg3icoQq6b1BD+Q9gfTLbuzVRU/HsCDveLScxAQ=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6038alpha</title>
-      <pubDate>Mon, 30 Nov 2026 00:02:12 +0000</pubDate>
-      <sparkle:version>3.1.0.60381</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6038alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6038alpha/WinZapp-macOS-x86_64.zip" length="396118881" type="application/octet-stream" sparkle:edSignature="OVGVtUYd2fyJBzok1OHtIOT72sGdgjhYIi+fyzdYQ/sKEQQQ5ZqHOL+437Y5Jn4J2Ni5+ggXNygy9XEg+DtVAg=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -1975,6 +1985,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: MUnAVSvP6QfyIQmBv53A294lkIjb6F5r8N6RL3zeQsdZd0jqSSYqhvOpp+sGSn1YYJ8oN/d3ggbmLvZii13vBQ==
-length: 475189
+edSignature: fSJXQDdPbh5ZFK92W2eE+v+940XRfOaxBDEXB2H/+KIspqXInrwteN5p7sbD+BXlo2f7ToqjVVKU74DdZl0pDw==
+length: 476039
 -->
