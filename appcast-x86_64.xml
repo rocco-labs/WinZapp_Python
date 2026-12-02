@@ -5,21 +5,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6049alpha</title>
-      <pubDate>Wed, 02 Dec 2026 00:57:16 +0000</pubDate>
-      <sparkle:version>3.1.0.60491</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6049alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6063alpha</title>
+      <pubDate>Wed, 02 Dec 2026 03:41:38 +0000</pubDate>
+      <sparkle:version>3.1.0.60631</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6063alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
-- fix(ui): name the AI provider, not its id, in the writing help status (#997)
-- fix(ui): keep the starred count true after removing a star (#998)
+      <description xml:lang="en" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
 - Voice messages: press Shift+Enter on a received voice message or audio file, or choose "Translate message" in its context menu, to translate it. WinZapp uses the transcription already saved with the message; without one it transcribes it with your online AI providers (with the usual consent window) or with Whisper on this computer, then translates the text with the translation provider you set up. With automatic translation on, incoming voice messages that are transcribed automatically are translated too, within the automatic translation age limit.
+- Voice message translation: "Translate message" (Shift+Enter or the context menu) on a voice message now opens the read-only "Translate message" window with the translation and leaves the message row as it is, also when the speech is already in the target language (the window says so and shows the text). The new "Translate in the message row" item, only in the context menu of voice messages, puts the translation in the row itself, following "Translation display" (if that is a separate window, after the original). Shift+Enter now translates a voice message too. Automatic translation of incoming voice messages is unchanged.
+- Message translation: when the AI provider chosen for translation refuses the request (key, quota, billing, removed model, server or network), WinZapp tries another of your AI providers that has a key and that you already agreed to send text to, in the online AI order. In a manual translation, if none has that consent, a window asks whether the message text may go to another provider, and the answer is remembered outside locked chats; in a locked chat the provider is never changed without that question, asked every time. The offline model, a translation service and a custom address are never replaced.
+- AI chat summaries: a summary now describes on its own the pictures and videos that have no saved description (stickers are left out), instead of carrying only the marker "[Image]" or "[Video]". The 10 newest of each summary are described; older ones stay markers and the result window says how many. It uses the providers you already set up for that kind of media, with the same order and the same fallback as the AI window, and describes a video from its frames only, without sending its sound. The AI window's consent is asked once per kind (pictures, then videos), remembered the same way, and asked every time in a locked chat; saying no never cancels the summary: the pictures or videos stay markers and the window says how many were not described. The progress window says "Describing picture or video 2 of 10..." and has a Cancel button, which drops the summary, as with voice messages. The descriptions are kept in memory while WinZapp is open, so a second summary of the same stretch does not ask again; nothing is written to the message, and nothing is kept for a locked chat.
 - In Settings &gt; Audio &gt; Audio playback, you can choose whether starting a microphone recording pauses the voice message you are listening to. It is on by default. Resume the message manually from where you left off.
 - In Chat info &gt; Media, search by sender, file name or website and press Enter. Press Enter on a result to go to the original message. Ctrl+Shift+F9 moves bookmark 0 to the current message. Ctrl+0 returns to it from another chat. In the chat list, the context menu can announce one contact’s visible online and offline changes until you turn it off or disconnect.
 - AI descriptions: opening Ctrl+Shift+I on a photo, sticker or video that already has a description saved with its message now shows that saved text at once, without a new request and without using your quota. "Run again (new request)" and follow-up questions are still there.
@@ -78,7 +79,11 @@ WHAT'S NEW
 
 - Settings &gt; General, "When a WinZapp update finishes downloading in the background": "Ask whether to install it now" opens the install question as soon as the download finishes; "Only tell me it is ready, and I install it from the Help menu" only tells you, and you install whenever you want from Help &gt; Install downloaded update. Neither choice requires turning on installation on exit.
 
+- Context menu with marked messages: the bulk actions (forward selected, delete selected and the rest) now come first in the menu, instead of in the "Bulk actions" submenu. The focused message's own actions move to the "Apply action to the focused message" submenu at the end of the menu. Before, the top-level "Forward" sent only the focused message even with others marked. With nothing marked, the menu is unchanged.
+
 FIXES
+
+- Received contacts: the "Chat" button (and Enter, or "Chat" in the context menu) did nothing when you had no chat with the contact yet, or when their chat was stored under another form of the number. WinZapp now opens the existing chat or starts a new one with the contact.
 
 - Opening WinZapp: on a slow disk, WinZapp could stop at startup with "Database call timed out after 20s" while it saved the address book, and open normally on the next try. Saving a large number of contacts now waits as long as the other bulk saves, and a contact that cannot be saved at startup no longer stops WinZapp from opening.
 
@@ -92,16 +97,39 @@ FIXES
 
 - Calls, call settings: choosing the default (or the saved) microphone or speaker again in the settings inside a call now takes effect even after a quick switch (Ctrl+Alt+Shift+H/G) in the same call: the boxes show the device in use, and the call used to stay on the old device. Choosing "Default" makes WinZapp read Windows' device list again, so a microphone that became the default after WinZapp opened is used.
 
-- Neonize, forwarding: a text message that WinZapp shows but the Neonize engine never stored (for example one that arrived while the account was on the other engine) is now forwarded too. Before, forwarding a selection of several messages could deliver only some of them, because the ones the engine did not hold were refused.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
-- fix(ui): name the AI provider, not its id, in the writing help status (#997)
-- fix(ui): keep the starred count true after removing a star (#998)
+- Neonize, forwarding: a text message that WinZapp shows but the Neonize engine never stored (for example one that arrived while the account was on the other engine) is now forwarded too. Before, forwarding a selection of several messages could deliver only some of them, because the ones the engine did not hold were refused.
+
+- Consent for writing help and message translation: the confirm button now says "Send text", not "Send media", because only text is sent.
+
+- Writing help: after an answer, the status says "Answered by Ollama." with the provider's name, such as "Ollama", not its internal identifier ("local_ollama").
+
+- "Starred messages" window (Alt+0) and the starred messages tab of the chat data: after "Remove star", the count line follows the removal and says there are none after the last one, instead of keeping the old number.
+
+- Chat list: the preview of a video whose length is unknown (for example one sent from WinZapp) no longer says "0:00"; it shows the length when known and otherwise just "video", as the message list already did.
+
+- AI providers: when a provider refuses a request with a generic error (400, 404 or 422), WinZapp reads the reason (invalid key, a model that no longer exists or an overdue payment, as with Groq) and says what to fix, instead of the same "request rejected" for everything; the model list is never treated as "the selected model is gone". In these cases the request moves on to the next provider, and AI usage shows the reason per provider. Nothing the provider answered is kept or shown.
+
+- Writing help: opening it straight from the "Translate" action no longer makes the request at once (or spends quota): the window waits for you to choose the language and use "Run selected action".
+
+- AI windows for media: when no AI provider can take the request, the message now says why: no provider is switched on with a saved key (turn one on and add its key), or none of the ready ones can look at pictures and videos, listen to audio or read PDF files (turn on another that can), instead of one sentence for everything.
+
+- AI message summary: when the summary does not open, the notice now says why: the AI features are switched off, or no provider with a saved key takes text, instead of one sentence that also mentioned having no messages.
+
+- Conversations: opening a context menu (message, conversation, link, attachment) left a small residue on the window each time, and over hours that made Tab navigation in the conversation panel slower and slower for the screen reader. Menus now leave nothing behind.
+
+- Calls on the Neonize engine: when the call's relay server answers but does not pass on the other person's audio, the call stayed open and mute on both sides, looking connected. WinZapp now tries the next relay of the call after 6 seconds without receiving audio and, if none passes it on, ends the call instead of leaving it mute.
+
+- Group calls on the Neonize engine: a group call that arrived without its group identified, for example one that rang while WinZapp was closed and was only delivered later, was recorded as a missed call in the caller's private chat, looking like a private call. Without knowing which group the call was in, WinZapp no longer records it in the caller's chat.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
 - Mensagens de voz: pressione Shift+Enter numa mensagem de voz ou arquivo de áudio recebido, ou escolha "Traduzir mensagem" no menu de contexto, para traduzi-lo. O WinZapp usa a transcrição já salva na mensagem; sem ela, transcreve com os seus provedores de IA online (com a janela de consentimento de sempre) ou com o Whisper neste computador e traduz o texto com o provedor de tradução que você configurou. Com a tradução automática ligada, as mensagens de voz recebidas e transcritas automaticamente também são traduzidas, dentro do limite de idade da tradução automática.
+- Tradução de mensagens de voz: "Traduzir mensagem" (Shift+Enter ou o menu de contexto) numa mensagem de voz agora abre a janela somente leitura "Traduzir mensagem" com a tradução, sem mudar a linha da mensagem, também quando a fala já está no idioma de destino (a janela avisa e mostra o texto). O novo item "Traduzir na linha da mensagem", só no menu de contexto de mensagens de voz, põe a tradução na própria linha, conforme "Exibição da tradução" (se for em janela separada, depois do original). Shift+Enter agora também traduz uma mensagem de voz. A tradução automática das mensagens de voz recebidas não muda.
+- Tradução de mensagens: quando o provedor de IA escolhido para a tradução recusa o pedido (chave, cota, cobrança, modelo removido, servidor ou rede), o WinZapp tenta outro provedor de IA seu que tenha chave e que já tenha o seu consentimento para texto, na ordem da IA online. Na tradução manual, se nenhum tem esse consentimento, uma janela pergunta se o texto da mensagem pode ir a outro provedor, e a resposta fica lembrada fora das conversas trancadas; numa conversa trancada nunca se troca de provedor sem essa pergunta, feita toda vez. O modelo offline, um serviço de tradução e um endereço personalizado nunca são trocados.
+- Resumo de mensagens com IA: o resumo agora descreve sozinho as fotos e os vídeos que ainda não têm descrição salva (figurinhas ficam de fora), em vez de levar só o marcador "[Image]" ou "[Video]". Vão as 10 mais recentes de cada resumo; as mais antigas ficam como marcador e a janela do resultado diz quantas. Usa os provedores que você já configurou para esse tipo de mídia, com a mesma ordem e a mesma troca de provedor da janela de IA, e descreve um vídeo só pelos quadros, sem enviar o som. O consentimento da janela de IA é pedido uma vez por tipo (fotos, depois vídeos), lembrado do mesmo jeito e pedido toda vez numa conversa trancada; dizer não nunca cancela o resumo: as fotos ou os vídeos ficam como marcador e a janela diz quantos não foram descritos. A janela de andamento diz "Descrevendo a foto ou o vídeo 2 de 10..." e tem o botão Cancelar, que descarta o resumo, como nas mensagens de voz. As descrições ficam na memória enquanto o WinZapp está aberto, para um segundo resumo do mesmo trecho não perguntar de novo; nada é gravado na mensagem, e nada é guardado de uma conversa trancada.
 - Em Configurações &gt; Áudio &gt; Reprodução de áudio, você pode escolher se iniciar uma gravação pelo microfone pausa a mensagem de voz que está ouvindo. A opção vem ativada. Você pode retomar a reprodução do ponto em que parou.
 - Nos dados da conversa, abra Mídia, pesquise pelo remetente, nome do arquivo ou site e pressione Enter. Pressione Enter no resultado para ir à mensagem original. Ctrl+Shift+F9 move o marcador 0 para a mensagem atual. Ctrl+0 volta a ela de outra conversa. O menu de contexto da lista de conversas permite anunciar as mudanças visíveis de conexão de um contato até desativar a opção ou perder a conexão.
 - Descrições com IA: ao abrir Ctrl+Shift+I numa foto, figurinha ou vídeo que já tem uma descrição salva com a mensagem, o WinZapp mostra esse texto na hora, sem fazer um novo pedido e sem gastar a sua cota. "Executar novamente (nova solicitação)" e as perguntas de acompanhamento continuam disponíveis.
@@ -160,7 +188,11 @@ NOVIDADES
 
 - Configurações &gt; Geral, "Quando uma atualização do WinZapp terminar de baixar em segundo plano": "Perguntar se quero instalar agora" abre a pergunta de instalar assim que o download termina; "Só avisar que está pronta, e eu instalo pelo menu Ajuda" só avisa, e você instala quando quiser em Ajuda &gt; Instalar atualização baixada. Nenhuma das duas escolhas exige ligar a instalação ao sair.
 
+- Menu de contexto com mensagens marcadas: as ações em massa (encaminhar selecionadas, apagar selecionadas e as demais) agora ficam logo no início do menu, em vez do submenu "Ações em massa". As ações da mensagem em foco passam para o submenu "Aplicar ação à mensagem focada", no fim do menu. Antes, o "Encaminhar" solto no menu encaminhava só a mensagem em foco, mesmo com outras marcadas. Sem mensagens marcadas, o menu continua igual.
+
 CORREÇÕES
+
+- Contatos recebidos: o botão "Conversar" (e Enter ou "Conversar" no menu de contexto) não fazia nada quando você ainda não tinha uma conversa com o contato, ou quando a conversa dele estava guardada sob outro formato do número. Agora o WinZapp abre a conversa existente ou começa uma nova com o contato.
 
 - Abertura do WinZapp: em um disco lento, o WinZapp podia parar ao iniciar com "Database call timed out after 20s" enquanto salvava a lista de contatos, e abrir normalmente na tentativa seguinte. Salvar muitos contatos agora espera tanto quanto os outros salvamentos em lote, e um contato que não puder ser salvo na inicialização não impede mais o WinZapp de abrir.
 
@@ -174,16 +206,39 @@ CORREÇÕES
 
 - Ligações, configurações da ligação: escolher de novo, nas configurações de dentro da ligação, o microfone ou o alto-falante padrão (ou o salvo) agora vale mesmo depois de uma troca rápida (Ctrl+Alt+Shift+H/G) na mesma ligação: as caixas mostram o dispositivo em uso, e a ligação deixava de trocar e continuava no dispositivo antigo. Quando você escolhe "Padrão", o WinZapp lê a lista de dispositivos do Windows de novo, e um microfone que virou o padrão depois que o WinZapp abriu passa a ser usado.
 
-- Neonize, encaminhar: uma mensagem de texto que o WinZapp mostra mas que o motor Neonize nunca guardou (por exemplo, uma que chegou quando a conta estava no outro motor) agora também é encaminhada. Antes, encaminhar várias mensagens selecionadas podia entregar só algumas, porque as que o motor não tinha eram recusadas.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
-- fix(ui): name the AI provider, not its id, in the writing help status (#997)
-- fix(ui): keep the starred count true after removing a star (#998)
+- Neonize, encaminhar: uma mensagem de texto que o WinZapp mostra mas que o motor Neonize nunca guardou (por exemplo, uma que chegou quando a conta estava no outro motor) agora também é encaminhada. Antes, encaminhar várias mensagens selecionadas podia entregar só algumas, porque as que o motor não tinha eram recusadas.
+
+- Consentimento da ajuda de escrita e da tradução de mensagens: o botão de confirmar agora diz "Enviar texto", e não "Enviar mídia", porque só texto é enviado.
+
+- Ajuda de escrita: depois de uma resposta, o estado diz "Respondido por Ollama." com o nome do provedor, como "Ollama", e não o identificador interno dele ("local_ollama").
+
+- Janela "Mensagens favoritas" (Alt+0) e aba de mensagens favoritas dos dados da conversa: depois de "Remover dos favoritos", a linha da contagem acompanha a remoção e diz que não há nenhuma depois da última, em vez de manter o número antigo.
+
+- Lista de conversas: a prévia de um vídeo de duração desconhecida (por exemplo, um enviado pelo WinZapp) não diz mais "0:00"; mostra a duração quando ela é conhecida e, senão, só "vídeo", como a lista de mensagens já fazia.
+
+- Provedores de IA: quando um provedor recusa um pedido com um erro genérico (400, 404 ou 422), o WinZapp lê o motivo (chave inválida, modelo que não existe mais ou pagamento em atraso, como no Groq) e diz o que corrigir, em vez de um "pedido recusado" igual para tudo; a lista de modelos nunca é tratada como "o modelo escolhido sumiu". Nesses casos o pedido segue para o próximo provedor, e o uso da IA mostra o motivo por provedor. Nada do que o provedor respondeu é guardado nem mostrado.
+
+- Ajuda de escrita: abrir a ajuda direto pela ação "Traduzir" não faz mais o pedido na hora (nem gasta cota): a janela espera você escolher o idioma e usar "Executar ação escolhida".
+
+- Janelas de IA para mídia: quando nenhum provedor de IA pode atender o pedido, a mensagem agora diz o motivo: nenhum provedor está ativado com chave salva (ative um e informe a chave), ou nenhum dos prontos entende fotos e vídeos, áudio ou PDF (ative outro que entenda), em vez de uma frase única para tudo.
+
+- Resumo de mensagens com IA: quando o resumo não abre, o aviso agora diz por quê: os recursos de IA estão desativados, ou nenhum provedor com chave salva aceita texto, em vez de uma frase única que também falava de não haver mensagens.
+
+- Conversas: abrir menus de contexto (mensagem, conversa, link, anexo) deixava um pequeno resíduo na janela a cada uso, e com as horas isso tornava a navegação com Tab no painel da conversa cada vez mais lenta para o leitor de tela. Os menus agora não deixam nada para trás.
+
+- Ligações pelo motor Neonize: quando o servidor da chamada responde mas não repassa o áudio da outra pessoa, a ligação ficava muda nos dois lados e aberta, parecendo conectada. Agora o WinZapp tenta o próximo servidor da chamada depois de 6 segundos sem receber áudio e, se nenhum repassar, encerra a ligação em vez de deixá-la muda.
+
+- Chamadas de grupo pelo motor Neonize: uma chamada de grupo que chegava sem o grupo identificado, por exemplo uma que tocou enquanto o WinZapp estava fechado e só foi entregue depois, era gravada como chamada perdida na conversa privada de quem ligou, parecendo uma chamada particular. Agora, sem saber de qual grupo foi a chamada, o WinZapp não grava registro dela na conversa de quem ligou.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
 - Mensagens de voz: prima Shift+Enter numa mensagem de voz ou ficheiro de áudio recebido, ou escolha "Traduzir mensagem" no menu de contexto, para o traduzir. O WinZapp usa a transcrição já guardada na mensagem; sem ela, transcreve com os seus fornecedores de IA online (com a janela de consentimento habitual) ou com o Whisper neste computador e traduz o texto com o fornecedor de tradução que configurou. Com a tradução automática ligada, as mensagens de voz recebidas e transcritas automaticamente também são traduzidas, dentro do limite de idade da tradução automática.
+- Tradução de mensagens de voz: "Traduzir mensagem" (Shift+Enter ou o menu de contexto) numa mensagem de voz abre agora a janela só de leitura "Traduzir mensagem" com a tradução, sem alterar a linha da mensagem, mesmo quando a fala já está no idioma de destino (a janela avisa e mostra o texto). O novo item "Traduzir na linha da mensagem", só no menu de contexto das mensagens de voz, coloca a tradução na própria linha, conforme "Apresentação da tradução" (se for numa janela separada, depois do original). Shift+Enter também traduz agora uma mensagem de voz. A tradução automática das mensagens de voz recebidas não muda.
+- Tradução de mensagens: quando o fornecedor de IA escolhido para a tradução recusa o pedido (chave, quota, cobrança, modelo removido, servidor ou rede), o WinZapp tenta outro fornecedor de IA seu que tenha chave e que já tenha o seu consentimento para texto, pela ordem da IA online. Na tradução manual, se nenhum o tiver, uma janela pergunta se o texto da mensagem pode ir para outro fornecedor, e a resposta fica lembrada fora das conversas trancadas; numa conversa trancada nunca se muda de fornecedor sem essa pergunta, feita sempre. O modelo offline, um serviço de tradução e um endereço personalizado nunca são trocados.
+- Resumo de mensagens com IA: o resumo descreve agora sozinho as fotos e os vídeos que ainda não têm descrição guardada (os autocolantes ficam de fora), em vez de levar só o marcador "[Image]" ou "[Video]". Seguem os 10 mais recentes de cada resumo; os mais antigos ficam como marcador e a janela do resultado diz quantos. Usa os fornecedores que já configurou para esse tipo de conteúdo, com a mesma ordem e a mesma troca de fornecedor da janela de IA, e descreve um vídeo só pelos fotogramas, sem enviar o som. O consentimento da janela de IA é pedido uma vez por tipo (fotos e depois vídeos), é lembrado da mesma forma e é pedido sempre numa conversa trancada; dizer não nunca cancela o resumo: as fotos ou os vídeos ficam como marcador e a janela diz quantos não foram descritos. A janela de progresso diz "A descrever a fotografia ou o vídeo 2 de 10..." e tem o botão Cancelar, que descarta o resumo, como nas mensagens de voz. As descrições ficam na memória enquanto o WinZapp está aberto, para um segundo resumo do mesmo troço não voltar a perguntar; nada é gravado na mensagem e nada é guardado de uma conversa trancada.
 - Em Definições &gt; Áudio &gt; Reprodução de áudio, pode escolher se a mensagem de voz que está a ouvir fica em pausa ao iniciar uma gravação pelo microfone. A opção está ativa por predefinição. Pode retomar a reprodução no mesmo ponto.
 - Nos dados da conversa, abra Multimédia, pesquise pelo remetente, nome do ficheiro ou site e prima Enter. Prima Enter no resultado para ir para a mensagem original. Ctrl+Shift+F9 move o marcador 0 para a mensagem atual. Ctrl+0 regressa a ela a partir de outra conversa. O menu de contexto da lista de conversas permite anunciar as alterações visíveis do estado de um contacto até desativar a opção ou perder a ligação.
 - Descrições com IA: ao abrir Ctrl+Shift+I numa foto, autocolante ou vídeo que já tem uma descrição guardada com a mensagem, o WinZapp mostra esse texto de imediato, sem fazer um novo pedido e sem gastar a sua quota. "Executar novamente (novo pedido)" e as perguntas de acompanhamento continuam disponíveis.
@@ -242,7 +297,11 @@ NOVIDADES
 
 - Configurações &gt; Geral, "Quando uma atualização do WinZapp terminar de ser descarregada em segundo plano": "Perguntar se quero instalar agora" abre a pergunta de instalação assim que a transferência termina; "Apenas avisar que está pronta; instalo-a a partir do menu Ajuda" apenas avisa, e instala quando quiser em Ajuda &gt; Instalar atualização transferida. Nenhuma das duas escolhas exige ativar a instalação ao sair.
 
+- Menu de contexto com mensagens marcadas: as ações em massa (reencaminhar selecionadas, eliminar selecionadas e as restantes) passam a ficar logo no início do menu, em vez do submenu "Ações em massa". As ações da mensagem em foco passam para o submenu "Aplicar ação à mensagem focada", no fim do menu. Antes, o "Reencaminhar" solto no menu reencaminhava só a mensagem em foco, mesmo com outras marcadas. Sem mensagens marcadas, o menu fica igual.
+
 CORREÇÕES
+
+- Contactos recebidos: o botão "Conversar" (e Enter ou "Conversar" no menu de contexto) não fazia nada quando ainda não tinha uma conversa com o contacto, ou quando a conversa dele estava guardada noutro formato do número. Agora o WinZapp abre a conversa existente ou começa uma nova com o contacto.
 
 - Abertura do WinZapp: num disco lento, o WinZapp podia parar ao iniciar com "Database call timed out after 20s" enquanto guardava a lista de contactos, e abrir normalmente na tentativa seguinte. Guardar muitos contactos passa a esperar tanto quanto as outras gravações em lote, e um contacto que não possa ser guardado no arranque já não impede o WinZapp de abrir.
 
@@ -256,16 +315,39 @@ CORREÇÕES
 
 - Chamadas, definições da chamada: voltar a escolher, nas definições dentro da chamada, o microfone ou o altifalante predefinido (ou o guardado) passa a valer mesmo depois de uma troca rápida (Ctrl+Alt+Shift+H/G) na mesma chamada: as caixas mostram o dispositivo em uso, e a chamada deixava de mudar e continuava no dispositivo antigo. Ao escolher "Predefinido", o WinZapp lê de novo a lista de dispositivos do Windows, e um microfone que passou a predefinido depois de o WinZapp abrir passa a ser usado.
 
-- Neonize, reencaminhar: uma mensagem de texto que o WinZapp mostra mas que o motor Neonize nunca guardou (por exemplo, uma que chegou quando a conta estava no outro motor) passa a ser também reencaminhada. Antes, reencaminhar várias mensagens selecionadas podia entregar só algumas, porque as que o motor não tinha eram recusadas.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
-- fix(ui): name the AI provider, not its id, in the writing help status (#997)
-- fix(ui): keep the starred count true after removing a star (#998)
+- Neonize, reencaminhar: uma mensagem de texto que o WinZapp mostra mas que o motor Neonize nunca guardou (por exemplo, uma que chegou quando a conta estava no outro motor) passa a ser também reencaminhada. Antes, reencaminhar várias mensagens selecionadas podia entregar só algumas, porque as que o motor não tinha eram recusadas.
+
+- Consentimento da ajuda de escrita e da tradução de mensagens: o botão de confirmar diz agora "Enviar texto", e não "Enviar conteúdo", porque só é enviado texto.
+
+- Ajuda de escrita: depois de uma resposta, o estado diz "Respondido por Ollama." com o nome do fornecedor, como "Ollama", e não o identificador interno dele ("local_ollama").
+
+- Janela "Mensagens marcadas com estrela" (Alt+0) e separador de mensagens com estrela dos dados da conversa: depois de "Desmarcar estrela", a linha da contagem acompanha a remoção e diz que não há nenhuma depois da última, em vez de manter o número antigo.
+
+- Lista de conversas: a pré-visualização de um vídeo de duração desconhecida (por exemplo, um enviado pelo WinZapp) já não diz "0:00"; mostra a duração quando é conhecida e, caso contrário, apenas "vídeo", como a lista de mensagens já fazia.
+
+- Fornecedores de IA: quando um fornecedor recusa um pedido com um erro genérico (400, 404 ou 422), o WinZapp lê o motivo (chave inválida, modelo que já não existe ou pagamento em atraso, como no Groq) e diz o que corrigir, em vez de um "pedido recusado" igual para tudo; a lista de modelos nunca é tratada como "o modelo escolhido desapareceu". Nesses casos o pedido segue para o fornecedor seguinte e o uso da IA mostra o motivo por fornecedor. Nada do que o fornecedor respondeu é guardado nem mostrado.
+
+- Ajuda de escrita: abrir a ajuda diretamente pela ação "Traduzir" já não faz o pedido de imediato (nem gasta quota): a janela espera que escolha o idioma e use "Executar ação escolhida".
+
+- Janelas de IA para multimédia: quando nenhum fornecedor de IA pode tratar o pedido, a mensagem passa a dizer o motivo: nenhum fornecedor está ativado com chave guardada (ative um e indique a chave), ou nenhum dos prontos compreende fotos e vídeos, áudio ou PDF (ative outro que compreenda), em vez de uma única frase para tudo.
+
+- Resumo de mensagens com IA: quando o resumo não abre, o aviso passa a dizer porquê: as funcionalidades de IA estão desativadas, ou nenhum fornecedor com chave guardada aceita texto, em vez de uma única frase que também falava de não haver mensagens.
+
+- Conversas: abrir menus de contexto (mensagem, conversa, ligação, anexo) deixava um pequeno resíduo na janela a cada utilização, e com as horas isso tornava a navegação com Tab no painel da conversa cada vez mais lenta para o leitor de ecrã. Os menus passam a não deixar nada para trás.
+
+- Chamadas pelo motor Neonize: quando o servidor da chamada responde mas não reencaminha o áudio da outra pessoa, a chamada ficava muda dos dois lados e aberta, parecendo ligada. Agora o WinZapp tenta o servidor seguinte da chamada ao fim de 6 segundos sem receber áudio e, se nenhum reencaminhar, termina a chamada em vez de a deixar muda.
+
+- Chamadas de grupo pelo motor Neonize: uma chamada de grupo que chegava sem o grupo identificado, por exemplo uma que tocou enquanto o WinZapp estava fechado e só foi entregue depois, era registada como chamada perdida na conversa privada de quem ligou, parecendo uma chamada particular. Agora, sem saber de que grupo foi a chamada, o WinZapp não regista a chamada na conversa de quem ligou.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
 NOVEDADES
 
 - Mensajes de voz: pulsa Shift+Enter en un mensaje de voz o archivo de audio recibido, o elige "Traducir mensaje" en su menú contextual, para traducirlo. WinZapp usa la transcripción ya guardada con el mensaje; si no la hay, lo transcribe con tus proveedores de IA en línea (con la ventana de consentimiento de siempre) o con Whisper en este equipo y traduce el texto con el proveedor de traducción que configuraste. Con la traducción automática activada, los mensajes de voz recibidos y transcritos automáticamente también se traducen, dentro del límite de antigüedad de la traducción automática.
+- Traducción de mensajes de voz: "Traducir mensaje" (Shift+Enter o el menú contextual) en un mensaje de voz abre ahora la ventana de solo lectura "Traducir mensaje" con la traducción y deja intacta la línea del mensaje, también cuando el habla ya está en el idioma de destino (la ventana lo dice y muestra el texto). El nuevo elemento "Traducir en la línea del mensaje", solo en el menú contextual de los mensajes de voz, pone la traducción en la propia línea, según "Presentación de la traducción" (si es una ventana aparte, después del original). Shift+Enter también traduce ahora un mensaje de voz. La traducción automática de los mensajes de voz recibidos no cambia.
+- Traducción de mensajes: cuando el proveedor de IA elegido para la traducción rechaza la petición (clave, cuota, facturación, modelo retirado, servidor o red), WinZapp prueba con otro de tus proveedores de IA que tenga clave y al que ya hayas dado tu consentimiento para texto, en el orden de la IA en línea. En una traducción manual, si ninguno tiene ese consentimiento, una ventana pregunta si el texto del mensaje puede ir a otro proveedor, y la respuesta se recuerda fuera de los chats bloqueados; en un chat bloqueado nunca se cambia de proveedor sin esa pregunta, que se hace siempre. El modelo sin conexión, un servicio de traducción y una dirección personalizada nunca se sustituyen.
+- Resumen de mensajes con IA: el resumen describe ahora por sí solo las fotos y los vídeos que aún no tienen descripción guardada (los stickers se dejan fuera), en lugar de llevar solo la marca "[Image]" o "[Video]". Se describen los 10 más recientes de cada resumen; los más antiguos quedan como marca y la ventana del resultado dice cuántos. Usa los proveedores que ya configuraste para ese tipo de contenido, con el mismo orden y el mismo cambio de proveedor que la ventana de IA, y describe un vídeo solo por sus fotogramas, sin enviar el sonido. El consentimiento de la ventana de IA se pide una vez por tipo (fotos y luego vídeos), se recuerda igual y se pide siempre en un chat bloqueado; decir que no nunca cancela el resumen: las fotos o los vídeos quedan como marca y la ventana dice cuántos no se describieron. La ventana de progreso dice "Describiendo la imagen o el vídeo 2 de 10..." y tiene el botón Cancelar, que descarta el resumen, como con los mensajes de voz. Las descripciones se guardan en memoria mientras WinZapp está abierto, para que un segundo resumen del mismo tramo no vuelva a preguntar; no se escribe nada en el mensaje y no se guarda nada de un chat bloqueado.
 - En Ajustes &gt; Audio &gt; Reproducción de audio puedes elegir si al empezar a grabar con el micrófono se pausa el mensaje de voz que estás escuchando. La opción está activada por defecto. Puedes reanudarlo desde el mismo punto.
 - En la información del chat, abre Multimedia, busca por remitente, nombre de archivo o sitio web y pulsa Intro. Pulsa Intro en el resultado para ir al mensaje original. Ctrl+Mayús+F9 mueve el marcador 0 al mensaje actual. Ctrl+0 vuelve a él desde otro chat. El menú contextual de la lista de chats permite anunciar los cambios visibles de conexión de un contacto hasta desactivar la opción o desconectarse.
 - Descripciones con IA: al abrir Ctrl+Shift+I en una foto, un sticker o un vídeo que ya tiene una descripción guardada con el mensaje, WinZapp muestra ese texto al instante, sin hacer una nueva solicitud y sin gastar tu cuota. "Ejecutar de nuevo (nueva petición)" y las preguntas de seguimiento siguen disponibles.
@@ -324,7 +406,11 @@ NOVEDADES
 
 - Configuración &gt; General, "Cuando se haya descargado en segundo plano una actualización de WinZapp": "Preguntar si quiero instalarla ahora" abre la pregunta de instalación en cuanto termina la descarga; "Solo avisar de que está lista, y la instalo desde el menú Ayuda" solo avisa, y la instalas cuando quieras desde Ayuda &gt; Instalar actualización descargada. Ninguna de las dos opciones exige activar la instalación al salir.
 
+- Menú contextual con mensajes marcados: las acciones en masa (reenviar seleccionados, eliminar seleccionados y las demás) aparecen ahora al principio del menú, en lugar del submenú "Acciones en masa". Las acciones del mensaje enfocado pasan al submenú "Aplicar acción al mensaje enfocado", al final del menú. Antes, el "Reenviar" del menú reenviaba solo el mensaje enfocado aunque hubiera otros marcados. Sin mensajes marcados, el menú no cambia.
+
 CORRECCIONES
+
+- Contactos recibidos: el botón "Chatear" (y Intro o "Chatear" en el menú contextual) no hacía nada cuando aún no tenías una conversación con el contacto, o cuando su conversación estaba guardada con otro formato del número. Ahora WinZapp abre la conversación existente o inicia una nueva con el contacto.
 
 - Apertura de WinZapp: en un disco lento, WinZapp podía detenerse al iniciar con "Database call timed out after 20s" mientras guardaba la lista de contactos, y abrirse con normalidad al intentarlo de nuevo. Guardar muchos contactos ahora espera tanto como los demás guardados en lote, y un contacto que no se pueda guardar al iniciar ya no impide que WinZapp se abra.
 
@@ -338,16 +424,39 @@ CORRECCIONES
 
 - Llamadas, ajustes de la llamada: volver a elegir, en los ajustes dentro de la llamada, el micrófono o el altavoz predeterminado (o el guardado) ahora surte efecto incluso después de un cambio rápido (Ctrl+Alt+Shift+H/G) en la misma llamada: los cuadros muestran el dispositivo en uso, y la llamada se quedaba en el dispositivo anterior. Al elegir "Predeterminado", WinZapp lee de nuevo la lista de dispositivos de Windows, y se usa un micrófono que pasó a ser el predeterminado después de abrir WinZapp.
 
-- Neonize, reenviar: un mensaje de texto que WinZapp muestra pero que el motor Neonize nunca guardó (por ejemplo, uno que llegó cuando la cuenta estaba en el otro motor) ahora también se reenvía. Antes, reenviar varios mensajes seleccionados podía entregar solo algunos, porque los que el motor no tenía se rechazaban.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
-- fix(ui): name the AI provider, not its id, in the writing help status (#997)
-- fix(ui): keep the starred count true after removing a star (#998)
+- Neonize, reenviar: un mensaje de texto que WinZapp muestra pero que el motor Neonize nunca guardó (por ejemplo, uno que llegó cuando la cuenta estaba en el otro motor) ahora también se reenvía. Antes, reenviar varios mensajes seleccionados podía entregar solo algunos, porque los que el motor no tenía se rechazaban.
+
+- Consentimiento de la ayuda para escribir y de la traducción de mensajes: el botón de confirmar dice ahora "Enviar texto" y no "Enviar contenido", porque solo se envía texto.
+
+- Ayuda para escribir: después de una respuesta, el estado dice "Respondido por Ollama." con el nombre del proveedor, como "Ollama", y no su identificador interno ("local_ollama").
+
+- Ventana "Mensajes destacados" (Alt+0) y pestaña de mensajes destacados de los datos del chat: después de "Quitar destacado", la línea del recuento sigue la eliminación y dice que no hay ninguno tras el último, en lugar de mantener el número anterior.
+
+- Lista de chats: la vista previa de un vídeo de duración desconocida (por ejemplo, uno enviado desde WinZapp) ya no dice "0:00"; muestra la duración cuando se conoce y, si no, solo "vídeo", como ya hacía la lista de mensajes.
+
+- Proveedores de IA: cuando un proveedor rechaza una petición con un error genérico (400, 404 o 422), WinZapp lee el motivo (clave no válida, un modelo que ya no existe o un pago atrasado, como en Groq) y dice qué corregir, en lugar del mismo "petición rechazada" para todo; la lista de modelos nunca se toma como "el modelo elegido ha desaparecido". En esos casos la petición pasa al siguiente proveedor y el uso de la IA muestra el motivo por proveedor. Nada de lo que respondió el proveedor se guarda ni se muestra.
+
+- Ayuda para escribir: abrirla directamente desde la acción "Traducir" ya no hace la petición al instante (ni gasta cuota): la ventana espera a que elijas el idioma y uses "Ejecutar acción elegida".
+
+- Ventanas de IA para multimedia: cuando ningún proveedor de IA puede atender la petición, el mensaje ahora dice el motivo: ningún proveedor está activado con clave guardada (activa uno e indica su clave), o ninguno de los listos entiende fotos y vídeos, audio o PDF (activa otro que sí), en vez de una sola frase para todo.
+
+- Resumen de mensajes con IA: cuando el resumen no se abre, el aviso ahora dice por qué: las funciones de IA están desactivadas, o ningún proveedor con clave guardada admite texto, en vez de una sola frase que también hablaba de no haber mensajes.
+
+- Conversaciones: abrir los menús contextuales (mensaje, conversación, enlace, adjunto) dejaba un pequeño residuo en la ventana cada vez, y con las horas eso hacía la navegación con Tab en el panel de la conversación cada vez más lenta para el lector de pantalla. Ahora los menús no dejan nada atrás.
+
+- Llamadas con el motor Neonize: cuando el servidor de la llamada responde pero no reenvía el audio de la otra persona, la llamada quedaba muda en los dos lados y abierta, como si estuviera conectada. Ahora WinZapp prueba el siguiente servidor de la llamada tras 6 segundos sin recibir audio y, si ninguno lo reenvía, termina la llamada en lugar de dejarla muda.
+
+- Llamadas de grupo con el motor Neonize: una llamada de grupo que llegaba sin el grupo identificado, por ejemplo una que sonó mientras WinZapp estaba cerrado y solo se entregó después, se registraba como llamada perdida en el chat privado de quien llamó, pareciendo una llamada privada. Ahora, sin saber de qué grupo era la llamada, WinZapp no la registra en el chat de quien llamó.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
 NOWOŚCI
 
 - Tłumaczenie wiadomości głosowych: na otrzymanej wiadomości głosowej lub pliku audio naciśnij Shift+Enter albo wybierz „Przetłumacz wiadomość” z menu kontekstowego. WinZapp użyje zapisanej transkrypcji. Gdy jej brakuje, skorzysta z dostępnego dostawcy AI online po uzyskaniu wymaganej zgody albo z Whispera na tym komputerze. Tekst przetłumaczy skonfigurowany dostawca tłumaczeń. Jeśli włączysz automatyczne tłumaczenie, WinZapp będzie także tłumaczyć automatycznie transkrybowane przychodzące wiadomości głosowe, o ile mieszczą się w limicie wieku wiadomości.
+- Tłumaczenie wiadomości głosowych: „Przetłumacz wiadomość” (Shift+Enter albo menu kontekstowe) na wiadomości głosowej otwiera teraz okno tylko do odczytu „Przetłumacz wiadomość” z tłumaczeniem i nie zmienia wiersza wiadomości, także gdy mowa jest już w języku docelowym (okno to mówi i pokazuje tekst). Nowa pozycja „Przetłumacz w wierszu wiadomości”, dostępna tylko w menu kontekstowym wiadomości głosowych, umieszcza tłumaczenie w samym wierszu, zgodnie z ustawieniem „Sposób wyświetlania tłumaczenia” (jeśli jest to osobne okno, po oryginale). Shift+Enter tłumaczy teraz także wiadomość głosową. Automatyczne tłumaczenie przychodzących wiadomości głosowych się nie zmienia.
+- Tłumaczenie wiadomości: gdy dostawca AI wybrany do tłumaczenia odrzuci żądanie (klucz, limit, rozliczenia, usunięty model, serwer lub sieć), WinZapp próbuje innego dostawcy AI, który ma klucz i na którego wysyłanie tekstu została już udzielona zgoda, w kolejności AI online. Przy tłumaczeniu ręcznym, jeśli żaden nie ma takiej zgody, okno pyta, czy tekst wiadomości może trafić do innego dostawcy, a odpowiedź jest zapamiętywana poza zabezpieczonymi czatami; w zabezpieczonym czacie dostawca nigdy nie jest zmieniany bez tego pytania, zadawanego za każdym razem. Model lokalny, usługa tłumaczeniowa i adres niestandardowy nigdy nie są zastępowane.
+- Podsumowania czatów przez AI: podsumowanie samo opisuje teraz zdjęcia i filmy, które nie mają zapisanego opisu (naklejki są pomijane), zamiast zawierać tylko znacznik „[Image]” lub „[Video]”. Opisywanych jest 10 najnowszych w jednym podsumowaniu; starsze pozostają znacznikami, a okno wyniku podaje ich liczbę. Używani są dostawcy skonfigurowani dla tego rodzaju plików, w tej samej kolejności i z tą samą zmianą dostawcy co w oknie AI, a film jest opisywany tylko na podstawie klatek, bez wysyłania dźwięku. WinZapp pyta o zgodę z okna AI raz dla każdego rodzaju (najpierw zdjęcia, potem filmy), zapamiętuje ją tak samo, a w zabezpieczonym czacie pyta za każdym razem; odmowa nigdy nie anuluje podsumowania: zdjęcia lub filmy zostają znacznikami, a okno podaje, ile nie opisano. Okno postępu mówi „Opisywanie obrazu lub filmu 2 z 10...” i ma przycisk „Anuluj”, który odrzuca podsumowanie, tak jak przy wiadomościach głosowych. Opisy są trzymane w pamięci, dopóki WinZapp jest otwarty, więc drugie podsumowanie tego samego fragmentu nie pyta ponownie; nic nie jest zapisywane w wiadomości i nic nie jest zachowywane z zabezpieczonego czatu.
 - W oknie „Odtwarzanie audio” (Ustawienia &gt; Dźwięk) można wybrać, czy rozpoczęcie nagrania z mikrofonu wstrzymuje odtwarzanie wiadomości głosowej. Opcja jest domyślnie włączona. Odtwarzanie można ręcznie wznowić od miejsca wstrzymania.
 - W informacjach o czacie otwórz kartę Media. Wpisz nazwę nadawcy, nazwę pliku lub link i naciśnij Enter. Naciśnij Enter na wyniku, aby przejść do wiadomości zawierającej plik. Ctrl+Shift+F9 przenosi zakładkę 0 do bieżącej wiadomości. Ctrl+0 pozwala wrócić do tej wiadomości z innego czatu. W menu kontekstowym listy czatów można też włączyć ogłaszanie zmian statusu online jednego kontaktu. Ogłaszanie działa do wyłączenia tej opcji lub rozłączenia z WhatsAppem.
 - Opisy AI: gdy zdjęcie, naklejka lub film mają zapisany opis, Ctrl+Shift+I od razu go wyświetla. WinZapp nie wysyła wtedy kolejnego żądania i nie zużywa limitu. Nadal można wybrać „Wykonaj ponownie (nowe żądanie)” lub zadać pytanie uzupełniające.
@@ -406,7 +515,11 @@ NOWOŚCI
 
 - W kategorii „Ogólne” w ustawieniach opcja „Gdy pobieranie aktualizacji WinZappa w tle dobiegnie końca” pozwala wybrać „Pytaj, czy zainstalować ją od razu” albo „Tylko powiadamiaj o gotowej aktualizacji. Zainstaluję ją z menu Pomoc”. W drugim przypadku samodzielnie wybierasz Pomoc &gt; Zainstaluj pobraną aktualizację. Oba ustawienia działają także przy wyłączonej instalacji przy zakończeniu pracy.
 
+- Menu kontekstowe z zaznaczonymi wiadomościami: akcje masowe (przekaż zaznaczone, usuń zaznaczone i pozostałe) są teraz na początku menu, zamiast w podmenu „Akcje masowe”. Akcje wiadomości z fokusem trafiają do podmenu „Zastosuj akcję do wiadomości z fokusem” na końcu menu. Wcześniej pozycja „Przekaż” w menu przekazywała tylko wiadomość z fokusem, nawet gdy zaznaczono inne. Bez zaznaczonych wiadomości menu się nie zmienia.
+
 POPRAWKI
+
+- Odebrane kontakty: przycisk „Rozpocznij czat” (oraz Enter lub „Rozpocznij czat” w menu kontekstowym) nic nie robił, gdy nie miałeś jeszcze rozmowy z kontaktem albo gdy jego rozmowa była zapisana pod inną postacią numeru. WinZapp otwiera teraz istniejącą rozmowę albo zakłada nową z kontaktem.
 
 - Uruchamianie WinZappa: na wolnym dysku zapis listy kontaktów mógł zatrzymać uruchamianie z komunikatem „Database call timed out after 20s”. Przy ponownej próbie program mógł otworzyć się prawidłowo. Zbiorczy zapis kontaktów ma teraz taki sam limit czasu jak inne zapisy zbiorcze. Błąd zapisu kontaktu nie blokuje już uruchomienia WinZappa.
 
@@ -420,16 +533,39 @@ POPRAWKI
 
 - Połączenia, ustawienia połączenia: ponowny wybór domyślnego (lub zapisanego) mikrofonu albo głośnika w ustawieniach wewnątrz połączenia działa teraz także po szybkiej zmianie (Ctrl+Alt+Shift+H/G) w tym samym połączeniu: pola pokazują używane urządzenie, a połączenie zostawało przy starym urządzeniu. Po wybraniu "Domyślne" WinZapp ponownie odczytuje listę urządzeń systemu Windows, więc używany jest mikrofon, który stał się domyślny po otwarciu WinZapp.
 
-- Neonize, przekazywanie dalej: wiadomość tekstowa, którą WinZapp pokazuje, ale silnik Neonize nigdy jej nie zapisał (na przykład taka, która przyszła, gdy konto było na drugim silniku), jest teraz również przekazywana. Wcześniej przekazanie kilku zaznaczonych wiadomości mogło dostarczyć tylko niektóre, bo te, których silnik nie miał, były odrzucane.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
-- fix(ui): name the AI provider, not its id, in the writing help status (#997)
-- fix(ui): keep the starred count true after removing a star (#998)
+- Neonize, przekazywanie dalej: wiadomość tekstowa, którą WinZapp pokazuje, ale silnik Neonize nigdy jej nie zapisał (na przykład taka, która przyszła, gdy konto było na drugim silniku), jest teraz również przekazywana. Wcześniej przekazanie kilku zaznaczonych wiadomości mogło dostarczyć tylko niektóre, bo te, których silnik nie miał, były odrzucane.
+
+- Zgoda w pomocy w pisaniu i w tłumaczeniu wiadomości: przycisk potwierdzenia nazywa się teraz „Wyślij tekst”, a nie „Wyślij plik”, bo wysyłany jest tylko tekst.
+
+- Pomoc w pisaniu: po odpowiedzi stan podaje „Dostawca: Ollama.” z nazwą dostawcy, na przykład „Ollama”, a nie jego wewnętrzny identyfikator („local_ollama”).
+
+- Okno „Wiadomości oznaczone gwiazdką” (Alt+0) i karta wiadomości oznaczonych gwiazdką w danych czatu: po „Usuń gwiazdkę” wiersz z liczbą wiadomości śledzi usunięcie i po ostatniej mówi, że nie ma żadnej, zamiast zachowywać starą liczbę.
+
+- Lista czatów: podgląd filmu o nieznanej długości (na przykład wysłanego z WinZapp) nie mówi już „0:00”; pokazuje długość, gdy jest znana, a w przeciwnym razie tylko „wideo”, tak jak robiła to już lista wiadomości.
+
+- Dostawcy AI: gdy dostawca odrzuci żądanie ogólnym błędem (400, 404 lub 422), WinZapp odczytuje powód (nieprawidłowy klucz, model, który już nie istnieje, albo zaległa płatność, jak w Groq) i mówi, co poprawić, zamiast tego samego „żądanie odrzucone” dla wszystkiego; lista modeli nigdy nie jest traktowana jako „wybrany model zniknął”. W takich przypadkach żądanie przechodzi do następnego dostawcy, a zużycie AI pokazuje powód dla każdego dostawcy. Nic z odpowiedzi dostawcy nie jest zapisywane ani pokazywane.
+
+- Pomoc w pisaniu: otwarcie jej bezpośrednio z czynności „Przetłumacz” nie wysyła już żądania od razu (ani nie zużywa limitu): okno czeka, aż wybierzesz język i użyjesz „Wykonaj wybraną czynność”.
+
+- Okna AI dla multimediów: gdy żaden dostawca AI nie może obsłużyć prośby, komunikat podaje teraz powód: żaden dostawca nie jest włączony z zapisanym kluczem (włącz jednego i podaj klucz) albo żaden z gotowych nie rozumie zdjęć i filmów, dźwięku ani plików PDF (włącz innego, który rozumie), zamiast jednego zdania na wszystko.
+
+- Podsumowanie wiadomości z AI: gdy podsumowanie się nie otwiera, komunikat podaje teraz powód: funkcje AI są wyłączone albo żaden dostawca z zapisanym kluczem nie przyjmuje tekstu, zamiast jednego zdania, które mówiło też o braku wiadomości.
+
+- Rozmowy: otwieranie menu kontekstowych (wiadomość, rozmowa, link, załącznik) za każdym razem zostawiało w oknie drobny ślad, a po kilku godzinach nawigacja klawiszem Tab w panelu rozmowy była coraz wolniejsza dla czytnika ekranu. Menu nie zostawiają już niczego po sobie.
+
+- Połączenia w silniku Neonize: gdy serwer połączenia odpowiada, ale nie przekazuje dźwięku drugiej osoby, połączenie pozostawało ciche po obu stronach i otwarte, wyglądając na nawiązane. Teraz WinZapp po 6 sekundach bez odbieranego dźwięku próbuje kolejnego serwera połączenia, a jeśli żaden nie przekaże dźwięku, kończy połączenie zamiast zostawiać je ciche.
+
+- Połączenia grupowe w silniku Neonize: połączenie grupowe, które przychodziło bez wskazanej grupy, na przykład takie, które zadzwoniło, gdy WinZapp był zamknięty, i zostało dostarczone dopiero później, było zapisywane jako nieodebrane w prywatnej rozmowie z dzwoniącym i wyglądało na połączenie prywatne. Teraz, gdy nie wiadomo, z jakiej grupy było połączenie, WinZapp nie zapisuje go w rozmowie dzwoniącego.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
 YENİLİKLER
 
 - Sesli mesajlar: aldığınız bir sesli mesajda veya ses dosyasında Shift+Enter tuşuna basın ya da bağlam menüsünden "Mesajı çevir" seçeneğini seçin. WinZapp mesajla birlikte kayıtlı olan yazıya dökümü kullanır; yoksa mesajı çevrimiçi yapay zeka sağlayıcılarınızla (her zamanki onay penceresiyle) veya bu bilgisayardaki Whisper ile yazıya döker ve metni ayarladığınız çeviri sağlayıcısıyla çevirir. Otomatik çeviri açıkken, otomatik olarak yazıya dökülen gelen sesli mesajlar da otomatik çeviri yaş sınırı içinde çevrilir.
+- Sesli mesaj çevirisi: bir sesli mesajda "Mesajı çevir" (Shift+Enter veya bağlam menüsü) artık çeviriyi içeren salt okunur "Mesajı çevir" penceresini açar ve mesaj satırını değiştirmez; konuşma zaten hedef dildeyse de böyledir (pencere bunu söyler ve metni gösterir). Yalnızca sesli mesajların bağlam menüsündeki yeni "Mesaj satırında çevir" öğesi çeviriyi satırın kendisine koyar; bunu "Çeviri görünümü" ayarı belirler (ayrı pencere ise orijinalden sonra). Shift+Enter artık sesli mesajı da çevirir. Gelen sesli mesajların otomatik çevirisi değişmez.
+- Mesaj çevirisi: çeviri için seçilen yapay zekâ sağlayıcısı isteği reddettiğinde (anahtar, kota, faturalandırma, kaldırılmış model, sunucu veya ağ), WinZapp anahtarı olan ve metin göndermek için daha önce onay verdiğiniz başka bir yapay zekâ sağlayıcınızı çevrimiçi yapay zekâ sırasına göre dener. Elle çeviride hiçbirinde bu onay yoksa bir pencere mesaj metninin başka bir sağlayıcıya gidip gidemeyeceğini sorar ve yanıt kilitli olmayan sohbetlerde hatırlanır; kilitli bir sohbette sağlayıcı bu soru olmadan hiçbir zaman değiştirilmez ve soru her seferinde sorulur. Çevrimdışı model, bir çeviri hizmeti ve özel adres hiçbir zaman değiştirilmez.
+- Yapay zekâ ile mesaj özeti: özet artık kayıtlı açıklaması olmayan fotoğrafları ve videoları kendisi açıklar (çıkartmalar dışarıda kalır), "[Image]" veya "[Video]" işaretiyle yetinmez. Her özette en yeni 10 tanesi açıklanır; daha eskileri işaret olarak kalır ve sonuç penceresi kaç tane olduğunu söyler. Bu tür içerik için zaten ayarladığınız sağlayıcıları, yapay zekâ penceresiyle aynı sırada ve aynı sağlayıcı değişimiyle kullanır; bir videoyu yalnızca karelerinden açıklar, sesi göndermez. Yapay zekâ penceresindeki onay her tür için bir kez (önce fotoğraflar, sonra videolar) istenir, aynı şekilde hatırlanır ve kilitli bir sohbette her seferinde istenir; hayır demek özeti hiçbir zaman iptal etmez: fotoğraflar veya videolar işaret olarak kalır ve pencere kaç tanesinin açıklanmadığını söyler. İlerleme penceresi "Resim veya video açıklanıyor: 2 / 10..." der ve sesli mesajlardaki gibi özeti bırakan İptal düğmesi vardır. Açıklamalar WinZapp açıkken bellekte tutulur; böylece aynı bölümün ikinci özeti yeniden sormaz; mesaja hiçbir şey yazılmaz ve kilitli bir sohbetten hiçbir şey saklanmaz.
 - Ayarlar &gt; Ses &gt; Ses çalma bölümünde, mikrofonla kayda başladığınızda dinlediğiniz sesli mesajın duraklatılmasını seçebilirsiniz. Bu seçenek varsayılan olarak açıktır. Mesajı kaldığınız yerden elle sürdürebilirsiniz.
 - Sohbet bilgilerinde Medya sekmesini açın, göndereni, dosya adını veya siteyi aratıp Enter tuşuna basın. Özgün mesaja gitmek için sonuç üzerinde Enter tuşuna basın. Ctrl+Shift+F9, 0 numaralı yer imini geçerli mesaja taşır. Ctrl+0 başka bir sohbetten bu mesaja döner. Sohbet listesinin bağlam menüsünden bir kişinin görünür çevrimiçi durum değişikliklerini duyurabilirsiniz. Duyurular kapattığınızda veya bağlantı kesildiğinde sona erer.
 - Yapay zeka açıklamaları: iletiyle birlikte kaydedilmiş bir açıklaması olan bir fotoğraf, çıkartma veya videoda Ctrl+Shift+I açıldığında WinZapp bu kayıtlı metni hemen gösterir; yeni bir istek yapmaz ve kotanızı harcamaz. "Yeniden çalıştır (yeni istek)" ve ek sorular kullanılabilir kalır.
@@ -488,7 +624,11 @@ YENİLİKLER
 
 - Ayarlar &gt; Genel, "Bir WinZapp güncellemesinin indirilmesi arka planda bittiğinde": "Şimdi yüklemek isteyip istemediğimi sor" indirme biter bitmez yükleme sorusunu açar; "Yalnızca hazır olduğunu söyle, Yardım menüsünden ben yüklerim" yalnızca haber verir, siz istediğiniz zaman Yardım &gt; İndirilen güncellemeyi yükle ile yüklersiniz. Hiçbir seçim çıkışta yüklemenin açılmasını gerektirmez.
 
+- Mesajlar işaretliyken bağlam menüsü: toplu işlemler (seçilenleri ilet, seçilenleri sil ve diğerleri) artık "Toplu işlemler" alt menüsü yerine menünün en başında. Odaklanılan mesajın kendi eylemleri menünün sonundaki "Eylemi odaklanılan mesaja uygula" alt menüsüne taşındı. Önceden menüdeki "İlet", başka mesajlar işaretli olsa bile yalnızca odaklanılan mesajı iletiyordu. Hiçbir mesaj işaretli değilken menü aynı kalır.
+
 DÜZELTMELER
+
+- Alınan kişiler: "Sohbet et" düğmesi (ve Enter ya da bağlam menüsündeki "Sohbet et"), kişiyle henüz bir sohbetiniz olmadığında veya sohbeti numaranın başka bir biçimiyle kaydedildiğinde hiçbir şey yapmıyordu. WinZapp artık mevcut sohbeti açıyor ya da kişiyle yeni bir sohbet başlatıyor.
 
 - WinZapp'ı açma: yavaş bir diskte WinZapp, kişi listesini kaydederken başlangıçta "Database call timed out after 20s" hatasıyla durabiliyor, bir sonraki denemede normal açılıyordu. Çok sayıda kişiyi kaydetmek artık diğer toplu kayıtlar kadar bekliyor ve başlangıçta kaydedilemeyen bir kişi WinZapp'ın açılmasını artık engellemiyor.
 
@@ -502,16 +642,39 @@ DÜZELTMELER
 
 - Aramalar, arama ayarları: arama içindeki ayarlarda varsayılan (veya kayıtlı) mikrofonu ya da hoparlörü yeniden seçmek, aynı aramada yapılan hızlı değişiklikten (Ctrl+Alt+Shift+H/G) sonra bile artık geçerli olur: kutular kullanılan cihazı gösterir, arama ise eski cihazda kalıyordu. "Varsayılan" seçildiğinde WinZapp Windows'un cihaz listesini yeniden okur; WinZapp açıldıktan sonra varsayılan olan bir mikrofon kullanılır.
 
-- Neonize, iletme: WinZapp'ın gösterdiği ancak Neonize motorunun hiç saklamadığı bir metin mesajı (örneğin hesap diğer motordayken gelen) artık o da iletiliyor. Önceden seçilen birkaç mesajı iletmek yalnızca bazılarını ulaştırabiliyordu, çünkü motorun elinde olmayanlar reddediliyordu.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
-- fix(ui): name the AI provider, not its id, in the writing help status (#997)
-- fix(ui): keep the starred count true after removing a star (#998)
+- Neonize, iletme: WinZapp'ın gösterdiği ancak Neonize motorunun hiç saklamadığı bir metin mesajı (örneğin hesap diğer motordayken gelen) artık o da iletiliyor. Önceden seçilen birkaç mesajı iletmek yalnızca bazılarını ulaştırabiliyordu, çünkü motorun elinde olmayanlar reddediliyordu.
+
+- Yazma yardımı ve mesaj çevirisi onayı: onay düğmesi artık "Dosyayı gönder" değil "Metni gönder" der, çünkü yalnızca metin gönderilir.
+
+- Yazma yardımı: bir yanıttan sonra durum, sağlayıcının iç tanımlayıcısını ("local_ollama") değil adını, örneğin "Ollama", içeren "Yanıtlayan: Ollama." der.
+
+- "Yıldızlı mesajlar" penceresi (Alt+0) ve sohbet verilerindeki yıldızlı mesajlar sekmesi: "Yıldızı kaldır" sonrasında sayı satırı kaldırmayı izler ve sonuncudan sonra hiç kalmadığını söyler; eski sayıyı korumaz.
+
+- Sohbet listesi: uzunluğu bilinmeyen bir videonun (örneğin WinZapp'tan gönderilen) önizlemesi artık "0:00" demez; uzunluk biliniyorsa onu, değilse yalnızca "video" gösterir; mesaj listesi zaten böyle yapıyordu.
+
+- Yapay zekâ sağlayıcıları: bir sağlayıcı isteği genel bir hatayla (400, 404 veya 422) reddettiğinde WinZapp nedeni okur (geçersiz anahtar, artık var olmayan bir model veya Groq'taki gibi gecikmiş ödeme) ve her şey için aynı "istek reddedildi" yerine neyi düzeltmeniz gerektiğini söyler; model listesi hiçbir zaman "seçilen model kayboldu" diye ele alınmaz. Bu durumlarda istek sonraki sağlayıcıya geçer ve yapay zekâ kullanımı nedeni sağlayıcı başına gösterir. Sağlayıcının yanıtından hiçbir şey saklanmaz veya gösterilmez.
+
+- Yazma yardımı: doğrudan "Çevir" işleminden açmak artık isteği hemen yapmaz (kota da harcamaz): pencere, dili seçmenizi ve "Seçilen işlemi çalıştır" kullanmanızı bekler.
+
+- Medya için YZ pencereleri: hiçbir YZ sağlayıcısı isteği karşılayamadığında ileti artık nedenini söyler: hiçbir sağlayıcı kayıtlı anahtarla açık değildir (birini açın ve anahtarını girin) veya hazır olanların hiçbiri fotoğrafları ve videoları, sesi ya da PDF dosyalarını anlayamaz (anlayabilen başkasını açın); her şey için tek bir cümle yoktur.
+
+- YZ ile ileti özeti: özet açılmadığında bildirim artık nedenini söyler: YZ özellikleri kapalıdır veya kayıtlı anahtarı olan hiçbir sağlayıcı metin kabul etmez; ileti olmadığından da söz eden tek bir cümle yoktur.
+
+- Konuşmalar: bağlam menülerini (ileti, konuşma, bağlantı, ek) açmak her seferinde pencerede küçük bir artık bırakıyordu ve saatler içinde konuşma panelinde Tab ile gezinme ekran okuyucu için giderek yavaşlıyordu. Menüler artık geride bir şey bırakmıyor.
+
+- Neonize motoruyla aramalar: aramanın aktarma sunucusu yanıt verip karşı tarafın sesini iletmediğinde arama iki tarafta da sessiz ve açık kalıyor, bağlanmış gibi görünüyordu. WinZapp artık 6 saniye ses alınmazsa aramanın sonraki sunucusunu dener ve hiçbiri iletmezse aramayı sessiz bırakmak yerine sonlandırır.
+
+- Neonize motoruyla grup aramaları: grubu belirlenmemiş olarak gelen bir grup araması, örneğin WinZapp kapalıyken çalıp sonradan iletilen bir arama, arayanın özel sohbetinde cevapsız arama olarak kaydediliyor ve özel bir aramaymış gibi görünüyordu. WinZapp artık aramanın hangi gruba ait olduğunu bilmiyorsa onu arayanın sohbetine kaydetmez.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
 NOUTĂȚI
 
 - Mesaje vocale: apasă Shift+Enter pe un mesaj vocal sau un fișier audio primit, ori alege "Tradu mesajul" din meniul contextual, pentru a-l traduce. WinZapp folosește transcrierea deja salvată cu mesajul; dacă nu există, îl transcrie cu furnizorii tăi de IA online (cu fereastra obișnuită de consimțământ) sau cu Whisper pe acest computer și traduce textul cu furnizorul de traducere configurat. Cu traducerea automată pornită, mesajele vocale primite și transcrise automat sunt traduse și ele, în limita de vechime a traducerii automate.
+- Traducerea mesajelor vocale: "Tradu mesajul" (Shift+Enter sau meniul contextual) pe un mesaj vocal deschide acum fereastra doar pentru citire "Tradu mesajul" cu traducerea și lasă rândul mesajului neschimbat, chiar și când vorbirea este deja în limba țintă (fereastra spune asta și arată textul). Noul element "Traduce în rândul mesajului", doar în meniul contextual al mesajelor vocale, pune traducerea chiar în rând, după "Afișarea traducerii" (dacă este o fereastră separată, după original). Shift+Enter traduce acum și un mesaj vocal. Traducerea automată a mesajelor vocale primite nu se schimbă.
+- Traducerea mesajelor: când furnizorul de IA ales pentru traducere refuză cererea (cheie, cotă, facturare, model eliminat, server sau rețea), WinZapp încearcă un alt furnizor de IA al tău care are cheie și pentru care ți-ai dat deja consimțământul pentru text, în ordinea IA online. La traducerea manuală, dacă niciunul nu are acest consimțământ, o fereastră întreabă dacă textul mesajului poate merge la alt furnizor, iar răspunsul este reținut în afara conversațiilor blocate; într-o conversație blocată furnizorul nu se schimbă niciodată fără această întrebare, pusă de fiecare dată. Modelul offline, un serviciu de traducere și o adresă personalizată nu sunt înlocuite niciodată.
+- Rezumatul mesajelor cu IA: rezumatul descrie acum singur fotografiile și videoclipurile care nu au o descriere salvată (stickerele sunt lăsate deoparte), în loc să poarte doar marcajul "[Image]" sau "[Video]". Sunt descrise cele mai recente 10 din fiecare rezumat; cele mai vechi rămân marcaje, iar fereastra rezultatului spune câte sunt. Folosește furnizorii pe care i-ai configurat deja pentru acest tip de conținut, în aceeași ordine și cu aceeași trecere la alt furnizor ca fereastra IA, și descrie un videoclip doar după cadre, fără să trimită sunetul. Consimțământul ferestrei IA se cere o dată pentru fiecare tip (întâi fotografii, apoi videoclipuri), este reținut la fel și se cere de fiecare dată într-o conversație blocată; un refuz nu anulează niciodată rezumatul: fotografiile sau videoclipurile rămân marcaje, iar fereastra spune câte nu au fost descrise. Fereastra de progres spune "Se descrie imaginea sau videoclipul 2 din 10..." și are butonul Anulează, care renunță la rezumat, ca la mesajele vocale. Descrierile sunt păstrate în memorie cât timp WinZapp este deschis, ca un al doilea rezumat al aceluiași fragment să nu mai întrebe; nu se scrie nimic în mesaj și nu se păstrează nimic dintr-o conversație blocată.
 - În setările audio, la redare, poți alege dacă începerea unei înregistrări la microfon pune pe pauză mesajul vocal pe care îl asculți. Opțiunea este activată implicit. Poți relua manual redarea din același loc.
 - În informațiile conversației, deschide fila Media, caută după expeditor, numele fișierului sau site și apasă Enter. Apasă Enter pe un rezultat pentru a ajunge la mesajul original. Ctrl+Shift+F9 mută marcajul 0 la mesajul curent. Ctrl+0 revine la el din altă conversație. Meniul contextual al listei de conversații poate anunța schimbările vizibile ale stării unui contact până la dezactivare sau deconectare.
 - Descrieri cu IA: la deschiderea Ctrl+Shift+I pe o fotografie, un sticker sau un videoclip care are deja o descriere salvată împreună cu mesajul, WinZapp afișează imediat acel text, fără o nouă cerere și fără să consume cota ta. "Rulează din nou (cerere nouă)" și întrebările suplimentare rămân disponibile.
@@ -570,7 +733,11 @@ NOUTĂȚI
 
 - Setări &gt; Generale, "Când o actualizare WinZapp termină de descărcat în fundal": "Întrebați-mă dacă doresc să o instalez acum" deschide întrebarea de instalare imediat ce se termină descărcarea; "Anunțați-mă doar că este gata; o instalez din meniul Ajutor" doar vă anunță, iar instalați când doriți din Ajutor &gt; Instalează actualizarea descărcată. Niciuna dintre alegeri nu cere activarea instalării la ieșire.
 
+- Meniul contextual cu mesaje marcate: acțiunile în bloc (Redirecționează selecția, Șterge selecția și celelalte) apar acum la începutul meniului, în loc de submeniul „Acțiuni în bloc”. Acțiunile mesajului focalizat trec în submeniul „Aplică o acțiune mesajului focalizat”, la sfârșitul meniului. Înainte, „Redirecționați” din meniu trimitea doar mesajul focalizat, chiar dacă erau marcate și altele. Fără mesaje marcate, meniul rămâne la fel.
+
 CORECTĂRI
+
+- Contacte primite: butonul „Conversații” (și Enter sau „Conversații” din meniul contextual) nu făcea nimic când nu aveai încă o conversație cu contactul sau când conversația lui era salvată cu altă formă a numărului. Acum WinZapp deschide conversația existentă sau începe una nouă cu contactul.
 
 - Deschiderea WinZapp: pe un disc lent, WinZapp se putea opri la pornire cu „Database call timed out after 20s” în timp ce salva lista de contacte, și se deschidea normal la următoarea încercare. Salvarea unui număr mare de contacte așteaptă acum la fel de mult ca celelalte salvări în bloc, iar un contact care nu poate fi salvat la pornire nu mai împiedică deschiderea WinZapp.
 
@@ -584,16 +751,39 @@ CORECTĂRI
 
 - Apeluri, setările apelului: alegerea din nou, în setările din timpul apelului, a microfonului sau difuzorului implicit (sau a celui salvat) are acum efect chiar și după o schimbare rapidă (Ctrl+Alt+Shift+H/G) în același apel: casetele arată dispozitivul folosit, iar apelul rămânea pe dispozitivul vechi. Când alegeți "Implicit", WinZapp citește din nou lista de dispozitive din Windows, iar un microfon devenit implicit după deschiderea WinZapp este folosit.
 
-- Neonize, redirecționare: un mesaj text pe care WinZapp îl afișează, dar pe care motorul Neonize nu l-a salvat niciodată (de exemplu unul sosit când contul era pe celălalt motor), este acum redirecționat și el. Înainte, redirecționarea mai multor mesaje selectate putea livra doar o parte, pentru că cele pe care motorul nu le avea erau refuzate.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
-- fix(ui): name the AI provider, not its id, in the writing help status (#997)
-- fix(ui): keep the starred count true after removing a star (#998)
+- Neonize, redirecționare: un mesaj text pe care WinZapp îl afișează, dar pe care motorul Neonize nu l-a salvat niciodată (de exemplu unul sosit când contul era pe celălalt motor), este acum redirecționat și el. Înainte, redirecționarea mai multor mesaje selectate putea livra doar o parte, pentru că cele pe care motorul nu le avea erau refuzate.
+
+- Consimțământul pentru ajutorul la scriere și traducerea mesajelor: butonul de confirmare spune acum "Trimite textul", nu "Trimite conținutul", pentru că se trimite doar text.
+
+- Ajutor la scriere: după un răspuns, starea spune "A răspuns Ollama." cu numele furnizorului, de exemplu "Ollama", nu identificatorul lui intern ("local_ollama").
+
+- Fereastra "Mesaje marcate cu stea" (Alt+0) și fila mesajelor marcate cu stea din datele conversației: după "Eliminați marcajul cu stea", linia cu numărul urmărește eliminarea și spune că nu mai există niciunul după ultimul, în loc să păstreze numărul vechi.
+
+- Lista de conversații: previzualizarea unui videoclip cu durată necunoscută (de exemplu unul trimis din WinZapp) nu mai spune "0:00"; arată durata când este cunoscută și, altfel, doar "video", cum făcea deja lista de mesaje.
+
+- Furnizorii de IA: când un furnizor respinge o cerere cu o eroare generică (400, 404 sau 422), WinZapp citește motivul (cheie nevalidă, un model care nu mai există sau o plată restantă, ca la Groq) și spune ce trebuie corectat, în loc de același "cerere respinsă" pentru orice; lista de modele nu este niciodată tratată drept "modelul ales a dispărut". În aceste cazuri cererea trece la următorul furnizor, iar utilizarea IA arată motivul pentru fiecare furnizor. Nimic din răspunsul furnizorului nu este păstrat sau afișat.
+
+- Ajutor la scriere: deschiderea ei direct din acțiunea "Traduce" nu mai trimite cererea imediat (și nu consumă cota): fereastra așteaptă să alegi limba și să folosești "Execută acțiunea aleasă".
+
+- Ferestrele AI pentru media: când niciun furnizor de AI nu poate prelua cererea, mesajul spune acum motivul: niciun furnizor nu este pornit cu o cheie salvată (pornește unul și adaugă cheia) sau niciunul dintre cei pregătiți nu înțelege fotografii și videoclipuri, sunet sau PDF (pornește altul care înțelege), în loc de o singură propoziție pentru toate.
+
+- Rezumatul mesajelor cu AI: când rezumatul nu se deschide, anunțul spune acum de ce: funcțiile AI sunt oprite sau niciun furnizor cu o cheie salvată nu acceptă text, în loc de o singură propoziție care vorbea și despre lipsa mesajelor.
+
+- Conversații: deschiderea meniurilor contextuale (mesaj, conversație, link, atașament) lăsa de fiecare dată un mic rest în fereastră, iar după câteva ore navigarea cu Tab în panoul conversației devenea tot mai lentă pentru cititorul de ecran. Meniurile nu mai lasă nimic în urmă.
+
+- Apeluri cu motorul Neonize: când serverul apelului răspunde, dar nu transmite sunetul celeilalte persoane, apelul rămânea mut pe ambele părți și deschis, părând conectat. Acum WinZapp încearcă următorul server al apelului după 6 secunde fără sunet primit și, dacă niciunul nu îl transmite, încheie apelul în loc să îl lase mut.
+
+- Apeluri de grup cu motorul Neonize: un apel de grup care ajungea fără grupul identificat, de exemplu unul care a sunat cât WinZapp era închis și a fost livrat abia mai târziu, era înregistrat ca apel pierdut în conversația privată a celui care a sunat, părând un apel privat. Acum, fără să știe din ce grup era apelul, WinZapp nu îl mai înregistrează în conversația celui care a sunat.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
 WHAT'S NEW
 
 - الرسائل الصوتية: اضغط Shift+Enter على رسالة صوتية أو ملف صوتي مستلم، أو اختر "ترجمة الرسالة" من قائمة السياق، لترجمته. يستخدم WinZapp التفريغ النصي المحفوظ مع الرسالة؛ وإن لم يوجد فإنه يفرّغها عبر مزوّدي الذكاء الاصطناعي عبر الإنترنت لديك (مع نافذة الموافقة المعتادة) أو عبر Whisper على هذا الكمبيوتر، ثم يترجم النص بمزوّد الترجمة الذي أعددته. وعند تشغيل الترجمة التلقائية تُترجم أيضًا الرسائل الصوتية الواردة التي تُفرَّغ تلقائيًا، ضمن حد عمر الترجمة التلقائية.
+- ترجمة الرسائل الصوتية: "ترجمة الرسالة" (Shift+Enter أو قائمة السياق) على رسالة صوتية تفتح الآن نافذة "ترجمة الرسالة" للقراءة فقط وفيها الترجمة، وتترك سطر الرسالة كما هو، حتى عندما يكون الكلام بلغة الهدف أصلًا (تذكر النافذة ذلك وتعرض النص). العنصر الجديد "الترجمة في سطر الرسالة"، وهو في قائمة السياق للرسائل الصوتية فقط، يضع الترجمة في السطر نفسه بحسب "طريقة عرض الترجمة" (وإن كان نافذة منفصلة فبعد الأصل). كما يترجم Shift+Enter الآن الرسالة الصوتية. أما الترجمة التلقائية للرسائل الصوتية الواردة فلا تتغير.
+- ترجمة الرسائل: عندما يرفض مزوّد الذكاء الاصطناعي المختار للترجمة الطلب (المفتاح أو الحصة أو الفوترة أو نموذج أُزيل أو الخادم أو الشبكة)، يجرّب WinZapp مزوّدًا آخر من مزوّدي الذكاء الاصطناعي لديك له مفتاح وسبق أن وافقت على إرسال النص إليه، بترتيب الذكاء الاصطناعي عبر الإنترنت. في الترجمة اليدوية، إن لم تكن لأيٍّ منهم هذه الموافقة، تسأل نافذة هل يمكن إرسال نص الرسالة إلى مزوّد آخر، وتُتذكَّر الإجابة خارج الدردشات المقفلة؛ وفي الدردشة المقفلة لا يُغيَّر المزوّد أبدًا دون هذا السؤال الذي يُطرح في كل مرة. ولا يُستبدل أبدًا النموذج دون اتصال ولا خدمة الترجمة ولا العنوان المخصص.
+- تلخيص الرسائل بالذكاء الاصطناعي: صار الملخص يصف بنفسه الصور ومقاطع الفيديو التي ليس لها وصف محفوظ (تُستثنى الملصقات) بدل أن يحمل علامة "[Image]" أو "[Video]" فقط. يُوصف الأحدث 10 في كل ملخص؛ وتبقى الأقدم علامات، وتذكر نافذة النتيجة عددها. يستخدم المزوّدين الذين أعددتهم لهذا النوع من الوسائط، بالترتيب نفسه والتحويل نفسه بين المزوّدين كما في نافذة الذكاء الاصطناعي، ويصف الفيديو من إطاراته فقط دون إرسال صوته. تُطلب موافقة نافذة الذكاء الاصطناعي مرة لكل نوع (الصور ثم الفيديو) وتُتذكَّر بالطريقة نفسها وتُطلب في كل مرة في الدردشة المقفلة؛ والرفض لا يلغي الملخص أبدًا: تبقى الصور أو مقاطع الفيديو علامات وتذكر النافذة عدد ما لم يُوصف. تقول نافذة التقدم "جارٍ وصف الصورة أو الفيديو 2 من 10..." وفيها زر "إلغاء" الذي يتجاهل الملخص كما في الرسائل الصوتية. تُحفظ الأوصاف في الذاكرة ما دام WinZapp مفتوحًا حتى لا يسأل ملخص ثانٍ للمقطع نفسه من جديد؛ ولا يُكتب شيء في الرسالة، ولا يُحفظ شيء من دردشة مقفلة.
 - في الإعدادات، ضمن الصوت ثم تشغيل الصوت، يمكنك اختيار إيقاف الرسالة الصوتية التي تستمع إليها مؤقتًا عند بدء تسجيل رسالة بالميكروفون. الخيار مفعّل افتراضيًا، ويمكنك استئناف الاستماع من الموضع نفسه.
 - في معلومات المحادثة، افتح تبويب الوسائط وابحث باسم المرسل أو الملف أو الموقع ثم اضغط Enter. اضغط Enter على النتيجة للانتقال إلى الرسالة الأصلية. ينقل Ctrl+Shift+F9 العلامة 0 إلى الرسالة الحالية، ويعيدك Ctrl+0 إليها من محادثة أخرى. من قائمة سياق المحادثة يمكنك تفعيل إعلان تغيّر حالة اتصال شخص واحد عندما يتيح واتساب حالته. ينتهي الإعلان عند إيقافه أو انقطاع اتصالك.
 - أوصاف الذكاء الاصطناعي: عند فتح Ctrl+Shift+I على صورة أو ملصق أو فيديو لديه وصف محفوظ مع رسالته، يعرض WinZapp هذا النص المحفوظ فورًا، دون طلب جديد ودون استهلاك حصتك. يبقى "تشغيل مرة أخرى (طلب جديد)" والأسئلة الإضافية متاحين.
@@ -652,7 +842,11 @@ WHAT'S NEW
 
 - الإعدادات &gt; عام، «عند انتهاء تنزيل تحديث WinZapp في الخلفية»: «اسألني إن كنت أريد تثبيته الآن» يفتح سؤال التثبيت فور انتهاء التنزيل؛ و«أخبرني فقط أنه جاهز، وسأثبّته من قائمة المساعدة» يخبرك فقط، وتثبّت متى شئت من مساعدة &gt; تثبيت التحديث المنزَّل. لا يتطلب أي من الخيارين تفعيل التثبيت عند الإنهاء.
 
+- قائمة السياق مع رسائل محددة: أصبحت الإجراءات الجماعية (إعادة توجيه المحدد، حذف المحدد وغيرها) في بداية القائمة بدلًا من القائمة الفرعية «إجراءات جماعية». وانتقلت إجراءات الرسالة المركزة إلى القائمة الفرعية «تطبيق إجراء على الرسالة المركزة» في نهاية القائمة. سابقًا كان عنصر «إعادة توجيه» في القائمة يعيد توجيه الرسالة المركزة فقط حتى مع تحديد رسائل أخرى. بدون رسائل محددة، تبقى القائمة كما هي.
+
 FIXES
+
+- جهات الاتصال المستلمة: كان زر "دردشة" (والضغط على Enter أو "دردشة" في قائمة السياق) لا يفعل شيئًا عندما لا تكون لديك محادثة مع جهة الاتصال بعد، أو عندما تكون محادثتها محفوظة بصيغة أخرى للرقم. الآن يفتح WinZapp المحادثة الموجودة أو يبدأ محادثة جديدة مع جهة الاتصال.
 
 - فتح WinZapp: على قرص بطيء، كان WinZapp قد يتوقف عند بدء التشغيل مع الرسالة "Database call timed out after 20s" أثناء حفظ قائمة جهات الاتصال، ثم يفتح بشكل طبيعي في المحاولة التالية. أصبح حفظ عدد كبير من جهات الاتصال ينتظر مثل عمليات الحفظ المجمّعة الأخرى، ولم تعد جهة اتصال يتعذر حفظها عند بدء التشغيل تمنع WinZapp من الفتح.
 
@@ -666,16 +860,39 @@ FIXES
 
 - المكالمات، إعدادات المكالمة: اختيار الميكروفون أو مكبّر الصوت الافتراضي (أو المحفوظ) مرة أخرى من الإعدادات داخل المكالمة صار يسري الآن حتى بعد تبديل سريع (Ctrl+Alt+Shift+H/G) في المكالمة نفسها: تعرض الخانات الجهاز المستخدم، وكانت المكالمة تبقى على الجهاز القديم. عند اختيار "الافتراضي" يقرأ WinZapp قائمة أجهزة Windows من جديد، فيُستخدم ميكروفون أصبح افتراضيًا بعد فتح WinZapp.
 
-- Neonize، إعادة التوجيه: رسالة نصية يعرضها WinZapp لكن محرك Neonize لم يحفظها أبدًا (مثل رسالة وصلت عندما كان الحساب على المحرك الآخر) تتم إعادة توجيهها الآن أيضًا. سابقًا، كانت إعادة توجيه عدة رسائل محددة قد تسلّم بعضها فقط، لأن الرسائل التي لا يملكها المحرك كانت تُرفض.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
-- fix(ui): name the AI provider, not its id, in the writing help status (#997)
-- fix(ui): keep the starred count true after removing a star (#998)
+- Neonize، إعادة التوجيه: رسالة نصية يعرضها WinZapp لكن محرك Neonize لم يحفظها أبدًا (مثل رسالة وصلت عندما كان الحساب على المحرك الآخر) تتم إعادة توجيهها الآن أيضًا. سابقًا، كانت إعادة توجيه عدة رسائل محددة قد تسلّم بعضها فقط، لأن الرسائل التي لا يملكها المحرك كانت تُرفض.
+
+- موافقة مساعدة الكتابة وترجمة الرسائل: يقول زر التأكيد الآن "إرسال النص" بدل "إرسال الوسائط"، لأن النص وحده هو ما يُرسل.
+
+- مساعدة الكتابة: بعد الإجابة تقول حالة النافذة "أجاب بـ Ollama." مع اسم المزوّد مثل "Ollama"، لا معرّفه الداخلي ("local_ollama").
+
+- نافذة "الرسائل المميزة" (Alt+0) وتبويب الرسائل المميزة في بيانات المحادثة: بعد "إزالة النجمة" يتبع سطر العدد الإزالة ويقول إنه لا توجد رسائل بعد الأخيرة، بدل أن يبقى العدد القديم.
+
+- قائمة المحادثات: لم تعد معاينة فيديو مدته غير معروفة (مثل فيديو أُرسل من WinZapp) تقول "0:00"؛ تعرض المدة إذا عُرفت، وإلا تعرض "فيديو" فقط، كما كانت قائمة الرسائل تفعل.
+
+- مزوّدو الذكاء الاصطناعي: عندما يرفض مزوّد طلبًا بخطأ عام (400 أو 404 أو 422) يقرأ WinZapp السبب (مفتاح غير صالح أو نموذج لم يعد موجودًا أو دفعة متأخرة كما في Groq) ويقول ما يجب إصلاحه، بدل "الطلب مرفوض" نفسها لكل شيء؛ ولا تُعامل قائمة النماذج أبدًا على أنها "النموذج المختار اختفى". في هذه الحالات ينتقل الطلب إلى المزوّد التالي، ويعرض استخدام الذكاء الاصطناعي السبب لكل مزوّد. ولا يُحفظ أو يُعرض شيء مما أجاب به المزوّد.
+
+- مساعدة الكتابة: لم يعد فتحها مباشرة من الإجراء "ترجم" يرسل الطلب فورًا (ولا يستهلك الحصة): تنتظر النافذة أن تختار اللغة وتستخدم "تنفيذ الإجراء المحدد".
+
+- نوافذ الذكاء الاصطناعي للوسائط: عندما لا يستطيع أي مزوّد ذكاء اصطناعي تلبية الطلب، تذكر الرسالة الآن السبب: لا يوجد مزوّد مفعّل بمفتاح محفوظ (فعّل واحدًا وأدخل مفتاحه)، أو لا يفهم أيٌّ من الجاهزين الصور والفيديو أو الصوت أو ملفات PDF (فعّل مزوّدًا آخر يفهمها)، بدلًا من جملة واحدة لكل شيء.
+
+- ملخص الرسائل بالذكاء الاصطناعي: عندما لا يُفتح الملخص، يذكر الإشعار الآن السبب: ميزات الذكاء الاصطناعي معطّلة، أو لا يوجد مزوّد بمفتاح محفوظ يقبل النص، بدلًا من جملة واحدة كانت تذكر أيضًا عدم وجود رسائل.
+
+- المحادثات: كان فتح قوائم السياق (الرسالة أو المحادثة أو الرابط أو المرفق) يترك أثرًا صغيرًا في النافذة في كل مرة، وبمرور الساعات كان التنقل بمفتاح Tab في لوحة المحادثة يصبح أبطأ فأبطأ بالنسبة لقارئ الشاشة. لم تعد القوائم تترك شيئًا خلفها.
+
+- المكالمات بمحرك Neonize: عندما يردّ خادم المكالمة لكنه لا ينقل صوت الطرف الآخر، كانت المكالمة تبقى صامتة ومفتوحة عند الطرفين وكأنها متصلة. الآن يجرّب WinZapp خادم المكالمة التالي بعد 6 ثوانٍ دون وصول صوت، وإن لم ينقل أيٌّ منها الصوت أنهى المكالمة بدل تركها صامتة.
+
+- المكالمات الجماعية بمحرك Neonize: المكالمة الجماعية التي تصل دون تحديد مجموعتها، مثل مكالمة رنّت أثناء إغلاق WinZapp وسُلّمت لاحقًا، كانت تُسجَّل مكالمةً فائتة في المحادثة الخاصة بالمتصل وتبدو كأنها مكالمة خاصة. الآن، إن لم يعرف WinZapp من أي مجموعة كانت المكالمة فلا يسجّلها في محادثة المتصل.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
 - Messaggi vocali: premi Shift+Invio su un messaggio vocale o un file audio ricevuto, oppure scegli "Traduci messaggio" nel menu contestuale, per tradurlo. WinZapp usa la trascrizione già salvata con il messaggio; senza, lo trascrive con i tuoi provider di IA online (con la solita finestra di consenso) o con Whisper su questo computer e traduce il testo con il provider di traduzione che hai configurato. Con la traduzione automatica attiva, anche i messaggi vocali in arrivo trascritti automaticamente vengono tradotti, entro il limite di età della traduzione automatica.
+- Traduzione dei messaggi vocali: "Traduci messaggio" (Shift+Invio o il menu contestuale) su un messaggio vocale ora apre la finestra di sola lettura "Traduci messaggio" con la traduzione e lascia invariata la riga del messaggio, anche quando il parlato è già nella lingua di destinazione (la finestra lo dice e mostra il testo). La nuova voce "Traduci nella riga del messaggio", solo nel menu contestuale dei messaggi vocali, mette la traduzione nella riga stessa, secondo "Visualizzazione della traduzione" (se è una finestra separata, dopo l'originale). Shift+Invio ora traduce anche un messaggio vocale. La traduzione automatica dei messaggi vocali in arrivo non cambia.
+- Traduzione dei messaggi: quando il provider di IA scelto per la traduzione rifiuta la richiesta (chiave, quota, fatturazione, modello rimosso, server o rete), WinZapp prova un altro dei tuoi provider di IA che ha una chiave e a cui hai già dato il consenso per il testo, nell'ordine dell'IA online. Nella traduzione manuale, se nessuno ha questo consenso, una finestra chiede se il testo del messaggio può andare a un altro provider, e la risposta viene ricordata fuori dalle chat bloccate; in una chat bloccata il provider non viene mai cambiato senza questa domanda, posta ogni volta. Il modello offline, un servizio di traduzione e un indirizzo personalizzato non vengono mai sostituiti.
+- Riassunto dei messaggi con IA: il riassunto ora descrive da solo le foto e i video che non hanno ancora una descrizione salvata (gli adesivi restano fuori), invece di portare solo il segnaposto "[Image]" o "[Video]". Vengono descritti i 10 più recenti di ogni riassunto; i più vecchi restano segnaposto e la finestra del risultato dice quanti. Usa i provider che hai già configurato per questo tipo di contenuto, con lo stesso ordine e lo stesso passaggio a un altro provider della finestra IA, e descrive un video solo dai fotogrammi, senza inviare l'audio. Il consenso della finestra IA viene chiesto una volta per tipo (prima le foto, poi i video), ricordato allo stesso modo e chiesto ogni volta in una chat bloccata; dire no non annulla mai il riassunto: le foto o i video restano segnaposto e la finestra dice quanti non sono stati descritti. La finestra di avanzamento dice "Descrizione dell'immagine o del video 2 di 10..." e ha il pulsante Annulla, che scarta il riassunto, come per i messaggi vocali. Le descrizioni restano in memoria finché WinZapp è aperto, così un secondo riassunto dello stesso tratto non chiede di nuovo; non viene scritto nulla nel messaggio e non viene conservato nulla di una chat bloccata.
 - Nelle impostazioni audio, alla voce Riproduzione audio, puoi scegliere se mettere in pausa il messaggio vocale che stai ascoltando quando inizi a registrare con il microfono. L’opzione è attiva per impostazione predefinita. Puoi riprendere l’ascolto dallo stesso punto.
 - Nelle informazioni della chat, apri Media, cerca il mittente, il nome del file o il sito e premi Invio. Premi Invio sul risultato per andare al messaggio originale. Ctrl+Maiusc+F9 sposta il segnalibro 0 sul messaggio corrente. Ctrl+0 vi ritorna da un’altra chat. Dal menu contestuale delle chat puoi attivare gli annunci dei cambiamenti di stato visibili di un contatto fino alla disattivazione o alla disconnessione.
 - Descrizioni con IA: aprendo Ctrl+Shift+I su una foto, un adesivo o un video che ha già una descrizione salvata con il messaggio, WinZapp mostra subito quel testo, senza fare una nuova richiesta e senza consumare la tua quota. "Esegui di nuovo (nuova richiesta)" e le domande di approfondimento restano disponibili.
@@ -734,7 +951,11 @@ WHAT'S NEW
 
 - Impostazioni &gt; Generale, "Quando un aggiornamento di WinZapp finisce di scaricarsi in background": "Chiedi se installarlo adesso" apre la domanda di installazione appena il download termina; "Avvisami soltanto che è pronto, lo installo dal menu Guida" avvisa soltanto, e lo installi quando vuoi da Guida &gt; Installa l'aggiornamento scaricato. Nessuna delle due scelte richiede di attivare l'installazione all'uscita.
 
+- Menu contestuale con messaggi selezionati: le azioni in blocco (inoltra selezionati, elimina selezionati e le altre) ora sono all'inizio del menu, invece che nel sottomenu "Azioni in blocco". Le azioni del messaggio con il focus passano al sottomenu "Applica l'azione al messaggio con il focus", alla fine del menu. Prima, "Inoltra" nel menu inoltrava solo il messaggio con il focus anche con altri selezionati. Senza messaggi selezionati il menu non cambia.
+
 FIXES
+
+- Contatti ricevuti: il pulsante "Chat" (e Invio, o "Chat" nel menu contestuale) non faceva nulla quando non avevi ancora una conversazione con il contatto, o quando la sua conversazione era salvata con un altro formato del numero. Ora WinZapp apre la conversazione esistente o ne avvia una nuova con il contatto.
 
 - Opening WinZapp: on a slow disk, WinZapp could stop at startup with "Database call timed out after 20s" while it saved the address book, and open normally on the next try. Saving a large number of contacts now waits as long as the other bulk saves, and a contact that cannot be saved at startup no longer stops WinZapp from opening.
 
@@ -748,16 +969,39 @@ FIXES
 
 - Chiamate, impostazioni della chiamata: scegliere di nuovo, nelle impostazioni dentro la chiamata, il microfono o l'altoparlante predefinito (o quello salvato) ora ha effetto anche dopo un cambio rapido (Ctrl+Alt+Shift+H/G) nella stessa chiamata: le caselle mostrano il dispositivo in uso, e la chiamata restava sul dispositivo precedente. Scegliendo "Predefinito", WinZapp rilegge l'elenco dei dispositivi di Windows, e viene usato un microfono diventato predefinito dopo l'apertura di WinZapp.
 
-- Neonize, inoltro: un messaggio di testo che WinZapp mostra ma che il motore Neonize non ha mai salvato (per esempio uno arrivato quando l'account era sull'altro motore) ora viene inoltrato anch'esso. Prima, inoltrare più messaggi selezionati poteva consegnarne solo alcuni, perché quelli che il motore non aveva venivano rifiutati.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- fix(ui): do not show "0:00" for a video whose length is unknown in the chat list (#999)
-- fix(ui): name the AI provider, not its id, in the writing help status (#997)
-- fix(ui): keep the starred count true after removing a star (#998)
+- Neonize, inoltro: un messaggio di testo che WinZapp mostra ma che il motore Neonize non ha mai salvato (per esempio uno arrivato quando l'account era sull'altro motore) ora viene inoltrato anch'esso. Prima, inoltrare più messaggi selezionati poteva consegnarne solo alcuni, perché quelli che il motore non aveva venivano rifiutati.
+
+- Consenso dell'aiuto per la scrittura e della traduzione dei messaggi: il pulsante di conferma ora dice "Invia testo" e non "Invia contenuti multimediali", perché viene inviato solo testo.
+
+- Aiuto per la scrittura: dopo una risposta, lo stato dice "Risposta di Ollama." con il nome del provider, come "Ollama", e non il suo identificatore interno ("local_ollama").
+
+- Finestra "Messaggi con stella" (Alt+0) e scheda dei messaggi con stella nei dati della chat: dopo "Rimuovi stella", la riga del conteggio segue la rimozione e dice che non ce ne sono dopo l'ultimo, invece di tenere il numero vecchio.
+
+- Elenco delle chat: l'anteprima di un video di durata sconosciuta (per esempio uno inviato da WinZapp) non dice più "0:00"; mostra la durata quando è nota e, altrimenti, solo "video", come già faceva l'elenco dei messaggi.
+
+- Provider di IA: quando un provider rifiuta una richiesta con un errore generico (400, 404 o 422), WinZapp legge il motivo (chiave non valida, un modello che non esiste più o un pagamento in ritardo, come con Groq) e dice cosa correggere, invece dello stesso "richiesta rifiutata" per tutto; l'elenco dei modelli non viene mai trattato come "il modello scelto è sparito". In questi casi la richiesta passa al provider successivo e l'uso dell'IA mostra il motivo per ogni provider. Nulla di ciò che il provider ha risposto viene conservato o mostrato.
+
+- Aiuto per la scrittura: aprirlo direttamente dall'azione "Traduci" non fa più la richiesta subito (né consuma quota): la finestra aspetta che tu scelga la lingua e usi "Esegui l'azione scelta".
+
+- Finestre IA per i contenuti multimediali: quando nessun provider IA può gestire la richiesta, il messaggio ora dice il motivo: nessun provider è attivo con una chiave salvata (attivane uno e inserisci la chiave), oppure nessuno di quelli pronti capisce foto e video, audio o PDF (attiva un altro che li capisca), invece di un'unica frase per tutto.
+
+- Riassunto dei messaggi con IA: quando il riassunto non si apre, l'avviso ora dice perché: le funzioni IA sono disattivate, oppure nessun provider con una chiave salvata accetta testo, invece di un'unica frase che parlava anche dell'assenza di messaggi.
+
+- Conversazioni: aprire i menu contestuali (messaggio, conversazione, link, allegato) lasciava ogni volta un piccolo residuo nella finestra, e con le ore la navigazione con Tab nel pannello della conversazione diventava sempre più lenta per lo screen reader. Ora i menu non lasciano nulla.
+
+- Chiamate con il motore Neonize: quando il server della chiamata risponde ma non inoltra l'audio dell'altra persona, la chiamata restava muta da entrambe le parti e aperta, come se fosse connessa. Ora WinZapp prova il server successivo della chiamata dopo 6 secondi senza ricevere audio e, se nessuno lo inoltra, termina la chiamata invece di lasciarla muta.
+
+- Chiamate di gruppo con il motore Neonize: una chiamata di gruppo che arrivava senza il gruppo identificato, ad esempio una squillata mentre WinZapp era chiuso e consegnata solo dopo, veniva registrata come chiamata persa nella chat privata di chi aveva chiamato, sembrando una chiamata privata. Ora, senza sapere di quale gruppo fosse la chiamata, WinZapp non la registra nella chat di chi ha chiamato.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Do not file a group call of an unknown group as a private call (#1018)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
 NOVINKY
 
 - Hlasové zprávy: stiskněte Shift+Enter na přijaté hlasové zprávě nebo zvukovém souboru, nebo zvolte "Přeložit zprávu" v místní nabídce, a přeložíte ji. WinZapp použije přepis již uložený u zprávy; pokud žádný není, přepíše ji vašimi online poskytovateli AI (s obvyklým oknem souhlasu) nebo pomocí Whisperu v tomto počítači a text přeloží nastaveným poskytovatelem překladu. Je-li zapnutý automatický překlad, přeloží se i příchozí hlasové zprávy přepsané automaticky, v rámci věkového limitu automatického překladu.
+- Překlad hlasových zpráv: "Přeložit zprávu" (Shift+Enter nebo místní nabídka) na hlasové zprávě nyní otevře okno "Přeložit zprávu" jen pro čtení s překladem a řádek zprávy nechá beze změny, i když je řeč už v cílovém jazyce (okno to oznámí a ukáže text). Nová položka "Přeložit v řádku zprávy", jen v místní nabídce hlasových zpráv, vloží překlad přímo do řádku podle nastavení "Zobrazení překladu" (je-li to samostatné okno, za originál). Shift+Enter nyní přeloží i hlasovou zprávu. Automatický překlad příchozích hlasových zpráv se nemění.
+- Překlad zpráv: když poskytovatel AI zvolený pro překlad žádost odmítne (klíč, kvóta, fakturace, odstraněný model, server nebo síť), WinZapp zkusí jiného z vašich poskytovatelů AI, který má klíč a pro nějž jste už dali souhlas s textem, v pořadí online AI. Při ručním překladu, pokud žádný takový souhlas nemá, se okno zeptá, zda smí text zprávy jít jinému poskytovateli, a odpověď se pamatuje mimo zamčené chaty; v zamčeném chatu se poskytovatel nikdy nezmění bez této otázky, která se klade pokaždé. Offline model, překladatelská služba a vlastní adresa se nikdy nenahrazují.
+- Souhrn chatu pomocí AI: souhrn nyní sám popíše fotky a videa, která nemají uložený popis (nálepky se vynechávají), místo aby nesl jen značku "[Image]" nebo "[Video]". Popíše se 10 nejnovějších v jednom souhrnu; starší zůstanou značkami a okno výsledku řekne, kolik jich je. Používá poskytovatele, které jste už nastavili pro tento druh médií, ve stejném pořadí a se stejným přechodem na dalšího poskytovatele jako okno AI, a video popisuje jen podle snímků, bez odeslání zvuku. Souhlas z okna AI se žádá jednou pro každý druh (nejdřív fotky, pak videa), pamatuje se stejným způsobem a v zamčeném chatu se žádá pokaždé; odmítnutí souhrn nikdy nezruší: fotky nebo videa zůstanou značkami a okno řekne, kolik jich nebylo popsáno. Okno průběhu říká "Popisuji obrázek nebo video 2 z 10..." a má tlačítko Zrušit, které souhrn zahodí, stejně jako u hlasových zpráv. Popisy se drží v paměti, dokud je WinZapp otevřený, takže druhý souhrn téhož úseku se neptá znovu; do zprávy se nic nezapisuje a ze zamčeného chatu se nic neuchovává.
 - V nastavení zvuku v části přehrávání můžete zvolit, zda se při zahájení nahrávání mikrofonem pozastaví přehrávaná hlasová zpráva. Volba je ve výchozím nastavení zapnutá. V přehrávání pokračujte ručně od místa pozastavení.
 - V informacích o chatu na kartě Média zadejte odesílatele, název souboru nebo web a stiskněte Enter. Klávesou Enter přejdete z výsledku na původní zprávu. Ctrl+Shift+F9 přesune záložku 0 na aktuální zprávu. Ctrl+0 se na ni vrátí z jiného chatu. V kontextové nabídce seznamu chatů můžete zapnout hlášení dostupného stavu jednoho kontaktu až do vypnutí nebo odpojení.
 - Popisy pomocí AI: stisknutím Ctrl+Shift+I u fotky, nálepky nebo videa, které už má popis uložený u zprávy, se tento uložený text zobrazí okamžitě, bez nového požadavku a bez čerpání vašeho limitu. Tlačítko „Spustit znovu (nový požadavek)“ i doplňující otázky zůstávají k dispozici.
@@ -816,7 +1060,11 @@ NOVINKY
 
 - Nastavení &gt; Obecné, "Když se aktualizace WinZappu dokončí stahování na pozadí": "Zeptat se, zda ji nainstalovat hned" otevře otázku na instalaci hned po dokončení stahování; "Jen mi oznámit, že je připravená, a nainstaluji ji z nabídky Nápověda" jen oznámí, a nainstalujete, kdy chcete, v Nápověda &gt; Nainstalovat staženou aktualizaci. Žádná z voleb nevyžaduje zapnout instalaci při ukončení.
 
+- Kontextová nabídka s označenými zprávami: hromadné akce (přeposlat vybrané, smazat vybrané a další) jsou nyní hned na začátku nabídky místo podnabídky „Hromadné akce“. Akce zprávy s fokusem se přesunuly do podnabídky „Použít akci na zprávu s fokusem“ na konci nabídky. Dříve položka „Přeposlat“ v nabídce přeposlala jen zprávu s fokusem, i když byly označené další. Bez označených zpráv zůstává nabídka stejná.
+
 OPRAVY
+
+- Přijaté kontakty: tlačítko „Chatovat“ (a Enter nebo „Chatovat“ v místní nabídce) nic nedělalo, když jste s kontaktem ještě neměli konverzaci nebo když byla jeho konverzace uložena pod jiným tvarem čísla. WinZapp teď otevře existující konverzaci nebo s kontaktem založí novou.
 
 - Spuštění WinZapp: na pomalém disku se WinZapp mohl při spuštění zastavit s chybou „Database call timed out after 20s“, když ukládal seznam kontaktů, a při dalším pokusu se normálně otevřel. Uložení velkého počtu kontaktů nyní čeká stejně dlouho jako ostatní hromadná ukládání a kontakt, který se při spuštění nepodaří uložit, už WinZapp neznemožní otevřít.
 
@@ -830,7 +1078,38 @@ OPRAVY
 
 - Hovory, nastavení hovoru: opětovný výběr výchozího (nebo uloženého) mikrofonu či reproduktoru v nastavení uvnitř hovoru nyní platí i po rychlé změně (Ctrl+Alt+Shift+H/G) ve stejném hovoru: pole ukazují používané zařízení, zatímco hovor dříve zůstával na starém zařízení. Při výběru "Výchozí" WinZapp znovu načte seznam zařízení Windows, takže se použije mikrofon, který se stal výchozím po spuštění WinZapp.
 
-- Neonize, přeposlání: textová zpráva, kterou WinZapp zobrazuje, ale motor Neonize ji nikdy neuložil (například přišla, když byl účet na druhém motoru), se nyní také přepošle. Dříve mohlo přeposlání více vybraných zpráv doručit jen některé, protože zprávy, které motor neměl, byly odmítnuty.</description>
+- Neonize, přeposlání: textová zpráva, kterou WinZapp zobrazuje, ale motor Neonize ji nikdy neuložil (například přišla, když byl účet na druhém motoru), se nyní také přepošle. Dříve mohlo přeposlání více vybraných zpráv doručit jen některé, protože zprávy, které motor neměl, byly odmítnuty.
+
+- Souhlas u pomoci s psaním a u překladu zpráv: potvrzovací tlačítko nyní říká "Odeslat text", ne "Odeslat médium", protože se odesílá jen text.
+
+- Pomoc s psaním: po odpovědi stav říká "Odpověděl: Ollama." s názvem poskytovatele, například "Ollama", ne s jeho vnitřním identifikátorem ("local_ollama").
+
+- Okno "Zprávy s hvězdičkou" (Alt+0) a karta zpráv s hvězdičkou v datech chatu: po "Odebrat hvězdičku" řádek s počtem sleduje odebrání a po poslední řekne, že žádná není, místo aby si ponechal starý počet.
+
+- Seznam chatů: náhled videa s neznámou délkou (například odeslaného z WinZapp) už neříká "0:00"; ukáže délku, je-li známa, a jinak jen "video", jak to už dělal seznam zpráv.
+
+- Poskytovatelé AI: když poskytovatel odmítne žádost obecnou chybou (400, 404 nebo 422), WinZapp přečte důvod (neplatný klíč, model, který už neexistuje, nebo zpožděná platba, jako u Groq) a řekne, co opravit, místo stejného "žádost odmítnuta" pro všechno; seznam modelů se nikdy nebere jako "zvolený model zmizel". V těchto případech žádost přejde k dalšímu poskytovateli a využití AI ukáže důvod u každého poskytovatele. Nic z odpovědi poskytovatele se neukládá ani nezobrazuje.
+
+- Pomoc s psaním: otevření přímo z akce "Přeložit" už žádost neodešle hned (ani nespotřebuje kvótu): okno počká, až zvolíte jazyk a použijete "Spustit vybranou akci".
+
+- Okna AI pro média: když žádost nemůže vyřídit žádný poskytovatel AI, zpráva nyní říká proč: žádný poskytovatel není zapnutý s uloženým klíčem (zapněte jednoho a zadejte klíč), nebo žádný z připravených nerozumí fotografiím a videím, zvuku ani souborům PDF (zapněte jiného, který rozumí), místo jedné věty pro všechno.
+
+- Shrnutí zpráv pomocí AI: když se shrnutí neotevře, oznámení nyní říká proč: funkce AI jsou vypnuté, nebo žádný poskytovatel s uloženým klíčem nepřijímá text, místo jedné věty, která zmiňovala i to, že nejsou žádné zprávy.
+
+- Konverzace: otevření kontextové nabídky (zpráva, konverzace, odkaz, příloha) pokaždé zanechalo v okně drobný zbytek a po hodinách se tím navigace klávesou Tab v panelu konverzace stávala pro odečítač obrazovky stále pomalejší. Nabídky už nic nezanechávají.
+
+- Hovory s enginem Neonize: když server hovoru odpovídá, ale nepředává zvuk druhé osoby, hovor zůstával na obou stranách němý a otevřený, jako by byl spojený. WinZapp nyní po 6 sekundách bez přijatého zvuku zkusí další server hovoru a pokud žádný zvuk nepředá, hovor ukončí místo toho, aby ho nechal němý.
+
+- Skupinové hovory s enginem Neonize: skupinový hovor, který přišel bez určené skupiny, například takový, který zvonil, když byl WinZapp zavřený, a byl doručen až později, se zapsal jako zmeškaný hovor do soukromého chatu volajícího a vypadal jako soukromý hovor. Pokud WinZapp neví, z jaké skupiny hovor byl, už ho do chatu volajícího nezapisuje.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6063alpha/WinZapp-macOS-x86_64.zip" length="396125957" type="application/octet-stream" sparkle:edSignature="5ya9pfXiOiqJ3ouBuy2RjtwqGrPThLvuL8u3TOpJuPHSIxtBdJPiA/hMenwNxANGWID+m+KFEdvmUikV4T7QCg=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6049alpha</title>
+      <pubDate>Wed, 02 Dec 2026 00:57:16 +0000</pubDate>
+      <sparkle:version>3.1.0.60491</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6049alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6049alpha/WinZapp-macOS-x86_64.zip" length="396067625" type="application/octet-stream" sparkle:edSignature="Ntv8qinLapA9oxOHofMSxbmqV5KwMQF4pLu4npsAayslfywtSTLTMHTXYv097srY8410Zt9qc0cHdh/86oF0BA=="></enclosure>
     </item>
     <item>
@@ -859,15 +1138,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6043alpha/WinZapp-macOS-x86_64.zip" length="396160795" type="application/octet-stream" sparkle:edSignature="A2TKj8nKvgA1NgyDrH4/p5L0L0N3tykCq+rCnGp6dGLOLpMsz81gcpslAHSNmgsD7+bVeXqNUa6PKc1wqQujDA=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6041alpha</title>
-      <pubDate>Mon, 30 Nov 2026 14:48:35 +0000</pubDate>
-      <sparkle:version>3.1.0.60411</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6041alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6041alpha/WinZapp-macOS-x86_64.zip" length="396189014" type="application/octet-stream" sparkle:edSignature="FYkvo610SJirxec3BuZuniZTQqESB7I3hyld2dHGDX9UORybg3icoQq6b1BD+Q9gfTLbuzVRU/HsCDveLScxAQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -1985,6 +2255,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: fSJXQDdPbh5ZFK92W2eE+v+940XRfOaxBDEXB2H/+KIspqXInrwteN5p7sbD+BXlo2f7ToqjVVKU74DdZl0pDw==
-length: 476039
+edSignature: UtDnjT+E0FyHSMRn/hDbtZ1lEe2qYFNBQemG9dTLDy7XeNqiBjamOZxMPpiCz4+6b+Ml6Gu8h8x+OEU+iVYQBw==
+length: 541591
 -->
