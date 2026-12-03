@@ -5,13 +5,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6070alpha</title>
-      <pubDate>Thu, 03 Dec 2026 03:05:52 +0000</pubDate>
-      <sparkle:version>3.1.0.60701</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6070alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6075alpha</title>
+      <pubDate>Thu, 03 Dec 2026 05:11:31 +0000</pubDate>
+      <sparkle:version>3.1.0.60751</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6075alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
+      <description xml:lang="en" sparkle:format="plain-text">- Meta AI: send even when the terms acceptance cannot be confirmed (#1033)
+- Add setting to stay online while using the computer (#1032)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -83,6 +84,10 @@ WHAT'S NEW
 
 - Stickers with sound in the lists: a sticker with sound now reads as "sticker with sound" instead of just "sticker" in the message list, the conversation list and notifications, on both engines.
 
+- Playing a sticker's sound: Enter or Space on a sticker with sound plays its sound, like a voice message, with the same pause and speed controls.
+
+- In Settings &gt; General, the new "Stay online even when WinZapp is closed (prevents phone notifications while WinZapp runs in the background)" option keeps the account online while you are using the computer, even with the WinZapp window in the background, minimized or hidden in the tray. It is off by default. When you leave the computer untouched for the time set in the away option, the account goes offline, unless a call, a recording or audio is playing.
+
 FIXES
 
 - Received contacts: the "Chat" button (and Enter, or "Chat" in the context menu) did nothing when you had no chat with the contact yet, or when their chat was stored under another form of the number. WinZapp now opens the existing chat or starts a new one with the contact.
@@ -127,8 +132,13 @@ FIXES
 
 - Audio: when Windows offers no valid playback device as WinZapp opens, for example after audio cables or ports were swapped, WinZapp no longer closes with a "critical startup error": it tries the other devices and, if none works, opens without sound and says so through the screen reader; reconnect a device and restart WinZapp, or choose one in Settings &gt; Audio.
 
-- Stickers with sound: a sticker with sound sent in a chat or group on the Neonize engine did not appear in WinZapp, only on the phone. It now arrives in WinZapp.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
+- Stickers with sound: a sticker with sound sent in a chat or group on the Neonize engine did not appear in WinZapp, only on the phone. It now arrives in WinZapp.
+
+- Copy of the installed accounts in the portable version: a copied account is the same linked device as the copy it came from, and opening both at the same time made WhatsApp drop one of the connections and messages received in that window were lost. Now the copy does not open while the other WinZapp is open and tells you to close it first. The copy also no longer starts with Windows or touches the autostart entry of the copy it came from.
+
+- Meta AI: when the terms were already accepted on the phone but WhatsApp still does not confirm the acceptance WinZapp records, the message is now sent anyway, instead of WinZapp stopping with "could not record the acceptance of the terms". If WhatsApp really refuses it, the notice that the terms were probably not accepted still appears. The question is not repeated in the same session.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Meta AI: send even when the terms acceptance cannot be confirmed (#1033)
+- Add setting to stay online while using the computer (#1032)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -200,6 +210,10 @@ NOVIDADES
 
 - Figurinhas com som nas listas: uma figurinha com som agora aparece como "figurinha com som", em vez de só "figurinha", na lista de mensagens, na lista de conversas e nas notificações, nos dois motores.
 
+- Som da figurinha: Enter ou Espaço numa figurinha com som toca o som dela, como numa mensagem de voz, com os mesmos controles de pausa e velocidade.
+
+- Em Configurações &gt; Geral, a nova opção "Permanecer online mesmo com o WinZapp fechado (evita notificações do celular enquanto o WinZapp está rodando em segundo plano)" mantém a conta online enquanto você está usando o computador, mesmo com a janela do WinZapp em segundo plano, minimizada ou escondida na bandeja. Ela vem desativada. Quando você fica sem usar o computador pelo tempo da opção de ausência, a conta fica offline, a menos que haja uma ligação, uma gravação ou um áudio tocando.
+
 CORREÇÕES
 
 - Contatos recebidos: o botão "Conversar" (e Enter ou "Conversar" no menu de contexto) não fazia nada quando você ainda não tinha uma conversa com o contato, ou quando a conversa dele estava guardada sob outro formato do número. Agora o WinZapp abre a conversa existente ou começa uma nova com o contato.
@@ -244,8 +258,13 @@ CORREÇÕES
 
 - Áudio: se o Windows não oferece nenhum dispositivo de reprodução válido ao abrir o WinZapp, por exemplo depois de trocar cabos ou portas de áudio, o WinZapp não fecha mais com "erro crítico ao iniciar": ele tenta os outros dispositivos e, se nenhum funcionar, abre sem som e avisa pelo leitor de tela; reconecte um dispositivo e reinicie o WinZapp, ou escolha um em Configurações &gt; Áudio.
 
-- Figurinhas com som: uma figurinha com som enviada numa conversa ou grupo pelo motor Neonize não aparecia no WinZapp, só no celular. Agora ela chega ao WinZapp.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
+- Figurinhas com som: uma figurinha com som enviada numa conversa ou grupo pelo motor Neonize não aparecia no WinZapp, só no celular. Agora ela chega ao WinZapp.
+
+- Cópia das contas instaladas na versão portátil: a conta copiada é o mesmo dispositivo vinculado da cópia de origem, e abrir as duas ao mesmo tempo fazia o WhatsApp derrubar uma das conexões e mensagens recebidas nesse intervalo se perderem. Agora a cópia não abre enquanto o outro WinZapp está aberto e avisa para fechá-lo antes. A cópia também deixa de iniciar com o Windows e de mexer na entrada de início automático da cópia de origem.
+
+- Meta AI: se os termos já foram aceitos no celular, mas o WhatsApp continua não confirmando o aceite pelo WinZapp, a mensagem agora é enviada mesmo assim, em vez de o WinZapp parar com "não conseguiu registrar o aceite dos termos". Se o WhatsApp realmente recusar, o aviso de que os termos provavelmente não foram aceitos continua aparecendo. A pergunta não é repetida na mesma sessão.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Meta AI: send even when the terms acceptance cannot be confirmed (#1033)
+- Add setting to stay online while using the computer (#1032)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -317,6 +336,10 @@ NOVIDADES
 
 - Autocolantes com som nas listas: um autocolante com som aparece agora como "sticker com som", em vez de apenas "sticker", na lista de mensagens, na lista de conversas e nas notificações, nos dois motores.
 
+- Som do sticker: Enter ou Espaço num sticker com som toca o seu som, como numa mensagem de voz, com os mesmos controlos de pausa e velocidade.
+
+- Em Definições &gt; Geral, a nova opção "Permanecer online mesmo com o WinZapp fechado (evita notificações do telemóvel enquanto o WinZapp está a funcionar em segundo plano)" mantém a conta online enquanto está a utilizar o computador, mesmo com a janela do WinZapp em segundo plano, minimizada ou escondida no tabuleiro. Vem desativada. Quando fica sem utilizar o computador durante o tempo da opção de ausência, a conta fica offline, a menos que haja uma chamada, uma gravação ou um áudio a tocar.
+
 CORREÇÕES
 
 - Contactos recebidos: o botão "Conversar" (e Enter ou "Conversar" no menu de contexto) não fazia nada quando ainda não tinha uma conversa com o contacto, ou quando a conversa dele estava guardada noutro formato do número. Agora o WinZapp abre a conversa existente ou começa uma nova com o contacto.
@@ -361,8 +384,13 @@ CORREÇÕES
 
 - Áudio: se o Windows não oferecer nenhum dispositivo de reprodução válido ao abrir o WinZapp, por exemplo depois de trocar cabos ou portas de áudio, o WinZapp já não fecha com "erro crítico ao iniciar": tenta os outros dispositivos e, se nenhum funcionar, abre sem som e avisa através do leitor de ecrã; volte a ligar um dispositivo e reinicie o WinZapp, ou escolha um em Definições &gt; Áudio.
 
-- Autocolantes com som: um autocolante com som enviado numa conversa ou grupo pelo motor Neonize não aparecia no WinZapp, só no telemóvel. Agora chega ao WinZapp.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
+- Autocolantes com som: um autocolante com som enviado numa conversa ou grupo pelo motor Neonize não aparecia no WinZapp, só no telemóvel. Agora chega ao WinZapp.
+
+- Cópia das contas instaladas na versão portátil: uma conta copiada é o mesmo dispositivo associado da cópia de origem, e abrir as duas ao mesmo tempo fazia o WhatsApp derrubar uma das ligações e as mensagens recebidas nesse intervalo perdiam-se. Agora a cópia não abre enquanto o outro WinZapp está aberto e avisa para o fechar antes. A cópia também deixa de arrancar com o Windows e de mexer na entrada de arranque automático da cópia de origem.
+
+- Meta AI: se os termos já foram aceites no telemóvel, mas o WhatsApp continua a não confirmar o aceite pelo WinZapp, a mensagem passa a ser enviada na mesma, em vez de o WinZapp parar com «não conseguiu registar o aceite dos termos». Se o WhatsApp recusar mesmo, o aviso de que os termos provavelmente não foram aceites continua a aparecer. A pergunta não é repetida na mesma sessão.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Meta AI: send even when the terms acceptance cannot be confirmed (#1033)
+- Add setting to stay online while using the computer (#1032)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -434,6 +462,10 @@ NOVEDADES
 
 - Stickers con sonido en las listas: un sticker con sonido ahora aparece como "sticker con sonido" en lugar de solo "sticker" en la lista de mensajes, en la lista de conversaciones y en las notificaciones, con los dos motores.
 
+- Sonido del sticker: Enter o Espacio en un sticker con sonido reproduce su sonido, como en un mensaje de voz, con los mismos controles de pausa y velocidad.
+
+- En Ajustes &gt; General, la nueva opción "Permanecer en línea aunque WinZapp esté cerrado (evita las notificaciones del móvil mientras WinZapp se ejecuta en segundo plano)" mantiene la cuenta en línea mientras usas el ordenador, aunque la ventana de WinZapp esté en segundo plano, minimizada u oculta en la bandeja. Viene desactivada. Cuando dejas el ordenador sin usar durante el tiempo de la opción de ausencia, la cuenta pasa a desconectada, salvo que haya una llamada, una grabación o un audio en reproducción.
+
 CORRECCIONES
 
 - Contactos recibidos: el botón "Chatear" (y Intro o "Chatear" en el menú contextual) no hacía nada cuando aún no tenías una conversación con el contacto, o cuando su conversación estaba guardada con otro formato del número. Ahora WinZapp abre la conversación existente o inicia una nueva con el contacto.
@@ -478,8 +510,13 @@ CORRECCIONES
 
 - Audio: si Windows no ofrece ningún dispositivo de reproducción válido al abrir WinZapp, por ejemplo tras cambiar cables o puertos de audio, WinZapp ya no se cierra con un «error crítico al iniciar»: prueba los demás dispositivos y, si ninguno funciona, se abre sin sonido y lo avisa mediante el lector de pantalla; vuelve a conectar un dispositivo y reinicia WinZapp, o elige uno en Configuración &gt; Audio.
 
-- Stickers con sonido: un sticker con sonido enviado en un chat o grupo con el motor Neonize no aparecía en WinZapp, solo en el teléfono. Ahora llega a WinZapp.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
+- Stickers con sonido: un sticker con sonido enviado en un chat o grupo con el motor Neonize no aparecía en WinZapp, solo en el teléfono. Ahora llega a WinZapp.
+
+- Copia de las cuentas instaladas en la versión portátil: una cuenta copiada es el mismo dispositivo vinculado que la copia de origen, y abrir las dos a la vez hacía que WhatsApp cerrara una de las conexiones y se perdieran los mensajes recibidos en ese intervalo. Ahora la copia no se abre mientras el otro WinZapp está abierto y te avisa de que lo cierres antes. La copia tampoco se inicia ya con Windows ni toca la entrada de inicio automático de la copia de origen.
+
+- Meta AI: si los términos ya se aceptaron en el teléfono pero WhatsApp sigue sin confirmar la aceptación que registra WinZapp, el mensaje se envía igualmente, en lugar de que WinZapp se detenga con «no pudo registrar la aceptación de los términos». Si WhatsApp lo rechaza de verdad, sigue apareciendo el aviso de que probablemente no se aceptaron los términos. La pregunta no se repite en la misma sesión.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Meta AI: send even when the terms acceptance cannot be confirmed (#1033)
+- Add setting to stay online while using the computer (#1032)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -551,6 +588,10 @@ NOWOŚCI
 
 - Naklejki z dźwiękiem na listach: naklejka z dźwiękiem jest teraz opisywana jako „naklejka z dźwiękiem” zamiast samej „naklejka” na liście wiadomości, na liście czatów i w powiadomieniach, przy obu silnikach.
 
+- Dźwięk naklejki: Enter lub Spacja na naklejce z dźwiękiem odtwarza jej dźwięk, tak jak wiadomość głosową, z tymi samymi sterowaniami pauzą i prędkością.
+
+- W Ustawieniach &gt; Ogólne nowa opcja "Pozostań online, nawet gdy WinZapp jest zamknięty (zapobiega powiadomieniom na telefonie, gdy WinZapp działa w tle)" utrzymuje konto online, gdy korzystasz z komputera, nawet gdy okno WinZappa jest w tle, zminimalizowane lub ukryte w zasobniku. Domyślnie jest wyłączona. Gdy nie używasz komputera przez czas ustawiony w opcji nieobecności, konto przechodzi w tryb offline, chyba że trwa połączenie, nagrywanie lub odtwarzanie dźwięku.
+
 POPRAWKI
 
 - Odebrane kontakty: przycisk „Rozpocznij czat” (oraz Enter lub „Rozpocznij czat” w menu kontekstowym) nic nie robił, gdy nie miałeś jeszcze rozmowy z kontaktem albo gdy jego rozmowa była zapisana pod inną postacią numeru. WinZapp otwiera teraz istniejącą rozmowę albo zakłada nową z kontaktem.
@@ -595,8 +636,13 @@ POPRAWKI
 
 - Dźwięk: gdy przy uruchamianiu WinZapp system Windows nie udostępnia żadnego prawidłowego urządzenia odtwarzającego, na przykład po zamianie kabli lub portów audio, WinZapp nie zamyka się już z „krytycznym błędem uruchamiania”: próbuje pozostałych urządzeń, a jeśli żadne nie działa, uruchamia się bez dźwięku i informuje o tym przez czytnik ekranu; podłącz urządzenie i uruchom WinZapp ponownie albo wybierz je w Ustawieniach &gt; Dźwięk.
 
-- Naklejki z dźwiękiem: naklejka z dźwiękiem wysłana na czacie lub w grupie przy silniku Neonize nie pojawiała się w WinZapp, tylko na telefonie. Teraz dociera do WinZapp.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
+- Naklejki z dźwiękiem: naklejka z dźwiękiem wysłana na czacie lub w grupie przy silniku Neonize nie pojawiała się w WinZapp, tylko na telefonie. Teraz dociera do WinZapp.
+
+- Kopia zainstalowanych kont w wersji przenośnej: skopiowane konto jest tym samym połączonym urządzeniem co kopia, z której pochodzi, a otwarcie obu naraz powodowało, że WhatsApp zrywał jedno z połączeń, a wiadomości odebrane w tym czasie ginęły. Teraz kopia nie otwiera się, dopóki drugi WinZapp jest otwarty, i prosi o jego zamknięcie. Kopia nie uruchamia się też już z Windows i nie zmienia wpisu autostartu kopii, z której pochodzi.
+
+- Meta AI: jeśli warunki zostały już zaakceptowane na telefonie, ale WhatsApp nadal nie potwierdza akceptacji zapisanej przez WinZapp, wiadomość jest teraz wysyłana mimo to, zamiast zatrzymywać się z komunikatem „nie udało się zapisać akceptacji warunków”. Jeśli WhatsApp naprawdę ją odrzuci, nadal pojawia się komunikat, że warunki prawdopodobnie nie zostały zaakceptowane. Pytanie nie powtarza się w tej samej sesji.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Meta AI: send even when the terms acceptance cannot be confirmed (#1033)
+- Add setting to stay online while using the computer (#1032)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -668,6 +714,10 @@ YENİLİKLER
 
 - Listelerde sesli çıkartmalar: sesli bir çıkartma artık mesaj listesinde, sohbet listesinde ve bildirimlerde yalnızca "çıkartma" yerine "sesli çıkartma" olarak görünüyor, iki motorda da.
 
+- Çıkartma sesi: Sesli bir çıkartmada Enter veya Boşluk tuşu, sesli mesajdaki gibi, aynı duraklatma ve hız denetimleriyle sesini çalar.
+
+- Ayarlar &gt; Genel bölümündeki yeni "WinZapp kapalıyken bile çevrimiçi kal (WinZapp arka planda çalışırken telefon bildirimlerini önler)" seçeneği, WinZapp penceresi arka planda, simge durumunda ya da tepsiye gizlenmiş olsa bile bilgisayarı kullandığınız sürece hesabı çevrimiçi tutar. Varsayılan olarak kapalıdır. Bilgisayarı uzaklık seçeneğinde ayarlanan süre boyunca kullanmazsanız, bir arama, kayıt ya da çalan ses yoksa hesap çevrimdışı olur.
+
 DÜZELTMELER
 
 - Alınan kişiler: "Sohbet et" düğmesi (ve Enter ya da bağlam menüsündeki "Sohbet et"), kişiyle henüz bir sohbetiniz olmadığında veya sohbeti numaranın başka bir biçimiyle kaydedildiğinde hiçbir şey yapmıyordu. WinZapp artık mevcut sohbeti açıyor ya da kişiyle yeni bir sohbet başlatıyor.
@@ -712,8 +762,13 @@ DÜZELTMELER
 
 - Ses: WinZapp açılırken Windows geçerli bir oynatma cihazı sunmuyorsa, örneğin ses kabloları veya portları değiştirildikten sonra, WinZapp artık "başlangıçta kritik hata" ile kapanmaz: diğer cihazları dener, hiçbiri çalışmazsa sessiz açılır ve bunu ekran okuyucuyla bildirir; bir cihazı yeniden bağlayıp WinZapp'ı yeniden başlatın veya Ayarlar &gt; Ses bölümünden seçin.
 
-- Sesli çıkartmalar: Neonize motorunda bir sohbette veya grupta gönderilen sesli bir çıkartma WinZapp'ta görünmüyor, yalnızca telefonda görünüyordu. Artık WinZapp'a ulaşıyor.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
+- Sesli çıkartmalar: Neonize motorunda bir sohbette veya grupta gönderilen sesli bir çıkartma WinZapp'ta görünmüyor, yalnızca telefonda görünüyordu. Artık WinZapp'a ulaşıyor.
+
+- Taşınabilir sürümde yüklü hesapların kopyası: kopyalanan hesap, geldiği kopyayla aynı bağlı cihazdır; ikisini aynı anda açmak WhatsApp'ın bağlantılardan birini düşürmesine ve o sırada gelen iletilerin kaybolmasına yol açıyordu. Artık diğer WinZapp açıkken kopya açılmaz ve önce onu kapatmanızı söyler. Kopya ayrıca Windows ile başlamaz ve geldiği kopyanın otomatik başlatma girdisine dokunmaz.
+
+- Meta AI: şartlar telefonda zaten kabul edilmişse ancak WhatsApp, WinZapp'in kaydettiği kabulü hâlâ onaylamıyorsa, ileti artık WinZapp "şartların kabulü kaydedilemedi" diyerek durmak yerine yine de gönderilir. WhatsApp gerçekten reddederse, şartların büyük olasılıkla kabul edilmediğini bildiren uyarı yine görünür. Soru aynı oturumda tekrarlanmaz.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Meta AI: send even when the terms acceptance cannot be confirmed (#1033)
+- Add setting to stay online while using the computer (#1032)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -785,6 +840,10 @@ NOUTĂȚI
 
 - Abțibilduri cu sunet în liste: un abțibild cu sunet apare acum ca „autocolant cu sunet” în loc de doar „autocolant” în lista de mesaje, în lista de conversații și în notificări, cu ambele motoare.
 
+- Sunetul autocolantului: Enter sau Spațiu pe un autocolant cu sunet îi redă sunetul, ca pe un mesaj vocal, cu aceleași comenzi de pauză și viteză.
+
+- În Setări &gt; General, noua opțiune "Rămâi online chiar și cu WinZapp închis (evită notificările de pe telefon cât timp WinZapp rulează în fundal)" ține contul online cât timp folosești calculatorul, chiar dacă fereastra WinZapp este în fundal, minimizată sau ascunsă în bara de sistem. Este dezactivată implicit. Când nu folosești calculatorul timpul stabilit în opțiunea de absență, contul trece offline, cu excepția cazului în care are loc un apel, o înregistrare sau se redă un sunet.
+
 CORECTĂRI
 
 - Contacte primite: butonul „Conversații” (și Enter sau „Conversații” din meniul contextual) nu făcea nimic când nu aveai încă o conversație cu contactul sau când conversația lui era salvată cu altă formă a numărului. Acum WinZapp deschide conversația existentă sau începe una nouă cu contactul.
@@ -829,8 +888,13 @@ CORECTĂRI
 
 - Audio: dacă Windows nu oferă niciun dispozitiv de redare valid când se deschide WinZapp, de exemplu după schimbarea cablurilor sau a porturilor audio, WinZapp nu se mai închide cu o „eroare critică la pornire”: încearcă celelalte dispozitive și, dacă niciunul nu funcționează, se deschide fără sunet și anunță prin cititorul de ecran; reconectați un dispozitiv și reporniți WinZapp sau alegeți unul în Setări &gt; Audio.
 
-- Abțibilduri cu sunet: un abțibild cu sunet trimis într-o conversație sau într-un grup cu motorul Neonize nu apărea în WinZapp, doar pe telefon. Acum ajunge în WinZapp.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
+- Abțibilduri cu sunet: un abțibild cu sunet trimis într-o conversație sau într-un grup cu motorul Neonize nu apărea în WinZapp, doar pe telefon. Acum ajunge în WinZapp.
+
+- Copia conturilor instalate în versiunea portabilă: un cont copiat este același dispozitiv conectat ca și copia de la care provine, iar deschiderea ambelor în același timp făcea ca WhatsApp să închidă una dintre conexiuni și mesajele primite în acel interval se pierdeau. Acum copia nu se deschide cât timp celălalt WinZapp este deschis și vă cere să îl închideți mai întâi. Copia nu mai pornește nici odată cu Windows și nu mai modifică intrarea de pornire automată a copiei de la care provine.
+
+- Meta AI: dacă termenii au fost deja acceptați pe telefon, dar WhatsApp tot nu confirmă acceptarea înregistrată de WinZapp, mesajul este trimis oricum, în loc ca WinZapp să se oprească cu „nu a putut înregistra acceptarea termenilor”. Dacă WhatsApp îl refuză cu adevărat, apare în continuare avertismentul că termenii probabil nu au fost acceptați. Întrebarea nu se repetă în aceeași sesiune.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Meta AI: send even when the terms acceptance cannot be confirmed (#1033)
+- Add setting to stay online while using the computer (#1032)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -902,6 +966,10 @@ WHAT'S NEW
 
 - الملصقات الصوتية في القوائم: يظهر الملصق الذي يحمل صوتًا الآن باسم «ملصق بصوت» بدل «ملصق» في قائمة الرسائل وقائمة المحادثات والإشعارات، مع المحركين.
 
+- تشغيل صوت الملصق: يؤدي الضغط على Enter أو المسافة على ملصق بصوت إلى تشغيل صوته، مثل الرسالة الصوتية، بنفس أدوات الإيقاف المؤقت والسرعة.
+
+- في الإعدادات &gt; عام، يُبقي الخيار الجديد «البقاء متصلًا بالإنترنت حتى عند إغلاق WinZapp (يمنع إشعارات الهاتف أثناء تشغيل WinZapp في الخلفية)» الحساب متصلًا ما دمت تستخدم الحاسوب، حتى لو كانت نافذة WinZapp في الخلفية أو مصغّرة أو مخفية في الصينية. وهو معطّل افتراضيًا. وعندما لا تستخدم الحاسوب طوال المدة المحددة في خيار الغياب، يصبح الحساب غير متصل، ما لم تكن هناك مكالمة أو تسجيل أو صوت قيد التشغيل.
+
 FIXES
 
 - جهات الاتصال المستلمة: كان زر "دردشة" (والضغط على Enter أو "دردشة" في قائمة السياق) لا يفعل شيئًا عندما لا تكون لديك محادثة مع جهة الاتصال بعد، أو عندما تكون محادثتها محفوظة بصيغة أخرى للرقم. الآن يفتح WinZapp المحادثة الموجودة أو يبدأ محادثة جديدة مع جهة الاتصال.
@@ -946,8 +1014,13 @@ FIXES
 
 - الصوت: إذا لم يوفّر ويندوز أي جهاز تشغيل صالح عند فتح WinZapp، مثلًا بعد تبديل كابلات أو منافذ الصوت، فلن يُغلق WinZapp بعد الآن بسبب «خطأ فادح عند البدء»: يجرّب الأجهزة الأخرى، وإن لم يعمل أي منها يُفتح بلا صوت ويُعلن ذلك عبر قارئ الشاشة؛ أعد توصيل جهاز ثم أعد تشغيل WinZapp، أو اختر جهازًا من الإعدادات &gt; الصوت.
 
-- الملصقات الصوتية: كان الملصق الصوتي المرسل في محادثة أو مجموعة مع محرك Neonize لا يظهر في WinZapp ويظهر على الهاتف فقط. أصبح يصل الآن إلى WinZapp.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
+- الملصقات الصوتية: كان الملصق الصوتي المرسل في محادثة أو مجموعة مع محرك Neonize لا يظهر في WinZapp ويظهر على الهاتف فقط. أصبح يصل الآن إلى WinZapp.
+
+- نسخ الحسابات المثبّتة في النسخة المحمولة: الحساب المنسوخ هو نفس الجهاز المرتبط للنسخة التي جاء منها، وكان فتح النسختين معًا يجعل واتساب يقطع أحد الاتصالين فتضيع الرسائل التي وصلت في تلك الفترة. الآن لا تُفتح النسخة ما دام WinZapp الآخر مفتوحًا، وتطلب منك إغلاقه أولًا. كما لم تعد النسخة تبدأ مع Windows ولا تغيّر إدخال البدء التلقائي للنسخة التي جاءت منها.
+
+- Meta AI: إذا كانت الشروط قد قُبلت بالفعل على الهاتف لكن واتساب ما زال لا يؤكد القبول الذي يسجّله WinZapp، فتُرسل الرسالة الآن على أي حال بدل أن يتوقف WinZapp برسالة «تعذّر تسجيل قبول الشروط». وإذا رفضها واتساب فعلًا، يظهر التنبيه بأن الشروط على الأرجح لم تُقبل. ولا يتكرر السؤال في الجلسة نفسها.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Meta AI: send even when the terms acceptance cannot be confirmed (#1033)
+- Add setting to stay online while using the computer (#1032)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1019,6 +1092,10 @@ WHAT'S NEW
 
 - Adesivi con suono negli elenchi: un adesivo con suono ora compare come "adesivo con suono" invece che solo "adesivo" nell'elenco dei messaggi, nell'elenco delle conversazioni e nelle notifiche, con entrambi i motori.
 
+- Suono dell'adesivo: Invio o Spazio su un adesivo con suono ne riproduce il suono, come in un messaggio vocale, con gli stessi controlli di pausa e velocità.
+
+- In Impostazioni &gt; Generale, la nuova opzione "Rimani online anche con WinZapp chiuso (evita le notifiche sul telefono mentre WinZapp è in esecuzione in background)" mantiene l'account online mentre usi il computer, anche con la finestra di WinZapp in background, ridotta a icona o nascosta nell'area di notifica. È disattivata per impostazione predefinita. Quando non usi il computer per il tempo indicato nell'opzione di assenza, l'account passa offline, a meno che non ci sia una chiamata, una registrazione o un audio in riproduzione.
+
 FIXES
 
 - Contatti ricevuti: il pulsante "Chat" (e Invio, o "Chat" nel menu contestuale) non faceva nulla quando non avevi ancora una conversazione con il contatto, o quando la sua conversazione era salvata con un altro formato del numero. Ora WinZapp apre la conversazione esistente o ne avvia una nuova con il contatto.
@@ -1063,8 +1140,13 @@ FIXES
 
 - Audio: se all'apertura di WinZapp Windows non offre alcun dispositivo di riproduzione valido, per esempio dopo aver scambiato cavi o porte audio, WinZapp non si chiude più con un «errore critico all'avvio»: prova gli altri dispositivi e, se nessuno funziona, si apre senza audio e lo comunica tramite lo screen reader; ricollega un dispositivo e riavvia WinZapp, oppure sceglilo in Impostazioni &gt; Audio.
 
-- Sticker con suono: uno sticker con suono inviato in una chat o in un gruppo con il motore Neonize non compariva in WinZapp, solo sul telefono. Ora arriva in WinZapp.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
+- Sticker con suono: uno sticker con suono inviato in una chat o in un gruppo con il motore Neonize non compariva in WinZapp, solo sul telefono. Ora arriva in WinZapp.
+
+- Copia degli account installati nella versione portatile: un account copiato è lo stesso dispositivo collegato della copia di origine, e aprire entrambe insieme faceva sì che WhatsApp chiudesse una delle connessioni e i messaggi ricevuti in quell'intervallo andassero persi. Ora la copia non si apre finché l'altro WinZapp è aperto e ti dice di chiuderlo prima. La copia inoltre non si avvia più con Windows e non tocca la voce di avvio automatico della copia di origine.
+
+- Meta AI: se i termini sono già stati accettati sul telefono ma WhatsApp continua a non confermare l'accettazione registrata da WinZapp, il messaggio viene inviato comunque, invece di fermarsi con «impossibile registrare l'accettazione dei termini». Se WhatsApp lo rifiuta davvero, compare ancora l'avviso che i termini probabilmente non sono stati accettati. La domanda non viene ripetuta nella stessa sessione.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Meta AI: send even when the terms acceptance cannot be confirmed (#1033)
+- Add setting to stay online while using the computer (#1032)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1136,6 +1218,10 @@ NOVINKY
 
 - Samolepky se zvukem v seznamech: samolepka se zvukem se nyní v seznamu zpráv, v seznamu konverzací a v oznámeních ukazuje jako „samolepka se zvukem“ místo jen „samolepka“, s oběma enginy.
 
+- Zvuk samolepky: Enter nebo mezerník na samolepce se zvukem přehraje její zvuk jako hlasovou zprávu, se stejným ovládáním pauzy a rychlosti.
+
+- V Nastavení &gt; Obecné nová volba "Zůstat online, i když je WinZapp zavřený (zabrání upozorněním v telefonu, zatímco WinZapp běží na pozadí)" udržuje účet online, dokud používáte počítač, i když je okno WinZappu na pozadí, minimalizované nebo skryté v oznamovací oblasti. Ve výchozím stavu je vypnutá. Když počítač nepoužíváte po dobu nastavenou ve volbě nepřítomnosti, účet přejde do offline, pokud neprobíhá hovor, nahrávání nebo přehrávání zvuku.
+
 OPRAVY
 
 - Přijaté kontakty: tlačítko „Chatovat“ (a Enter nebo „Chatovat“ v místní nabídce) nic nedělalo, když jste s kontaktem ještě neměli konverzaci nebo když byla jeho konverzace uložena pod jiným tvarem čísla. WinZapp teď otevře existující konverzaci nebo s kontaktem založí novou.
@@ -1180,7 +1266,20 @@ OPRAVY
 
 - Zvuk: pokud Windows při spuštění WinZappu nenabídne žádné platné přehrávací zařízení, například po přehození zvukových kabelů nebo portů, WinZapp se už nezavře s „kritickou chybou při spuštění“: vyzkouší ostatní zařízení a pokud žádné nefunguje, spustí se bez zvuku a oznámí to čtečkou obrazovky; připojte zařízení a restartujte WinZapp, nebo ho vyberte v Nastavení &gt; Zvuk.
 
-- Nálepky se zvukem: nálepka se zvukem odeslaná v konverzaci nebo skupině s enginem Neonize se nezobrazila ve WinZappu, jen v telefonu. Nyní dorazí do WinZappu.</description>
+- Nálepky se zvukem: nálepka se zvukem odeslaná v konverzaci nebo skupině s enginem Neonize se nezobrazila ve WinZappu, jen v telefonu. Nyní dorazí do WinZappu.
+
+- Kopie nainstalovaných účtů v přenosné verzi: zkopírovaný účet je stejné propojené zařízení jako kopie, ze které pochází, a otevření obou najednou způsobilo, že WhatsApp zrušil jedno z připojení a zprávy přijaté v té době se ztratily. Kopie se nyní neotevře, dokud je otevřený druhý WinZapp, a řekne vám, abyste jej nejdřív zavřeli. Kopie se také už nespouští s Windows a nemění položku automatického spuštění kopie, ze které pochází.
+
+- Meta AI: pokud byly podmínky už přijaty v telefonu, ale WhatsApp stále nepotvrzuje přijetí zaznamenané WinZappem, zpráva se nyní přesto odešle, místo aby se WinZapp zastavil s hláškou „nepodařilo se zaznamenat přijetí podmínek“. Pokud ji WhatsApp skutečně odmítne, nadále se zobrazí upozornění, že podmínky pravděpodobně nebyly přijaty. Otázka se v téže relaci neopakuje.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6075alpha/WinZapp-macOS-x86_64.zip" length="395664074" type="application/octet-stream" sparkle:edSignature="QySnnp4r5whrg0kbnNkaOAJzkWFDbd0aIWvHoj+cmg+8R6z7/8Q1qnNRDSi77LcCpSAhbKMaB9xjHMaEnALSCg=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6070alpha</title>
+      <pubDate>Thu, 03 Dec 2026 03:05:52 +0000</pubDate>
+      <sparkle:version>3.1.0.60701</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6070alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6070alpha/WinZapp-macOS-x86_64.zip" length="395646119" type="application/octet-stream" sparkle:edSignature="I8B6+ymL4dq9F0tHNr3cJ9Pm/t7EJ60hdFdGfw3v4wIEe3UCgK4Vl5esWMx2e/DbNQfl2DLDJ5mRPOaIlpTGBg=="></enclosure>
     </item>
     <item>
@@ -1209,15 +1308,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6066alpha/WinZapp-macOS-x86_64.zip" length="395640993" type="application/octet-stream" sparkle:edSignature="hU61+WQ2yJiyMkKRpW5CrSJBDkEzytGSteoelsOchg1O520dW6Pj3C/q1ZbKmzYPJmomNk5P2sDbBvhhlkXmDw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6063alpha</title>
-      <pubDate>Wed, 02 Dec 2026 03:41:38 +0000</pubDate>
-      <sparkle:version>3.1.0.60631</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6063alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6063alpha/WinZapp-macOS-x86_64.zip" length="396125957" type="application/octet-stream" sparkle:edSignature="5ya9pfXiOiqJ3ouBuy2RjtwqGrPThLvuL8u3TOpJuPHSIxtBdJPiA/hMenwNxANGWID+m+KFEdvmUikV4T7QCg=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -2335,6 +2425,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: /2qyhDq7x9Yl9hk2ud1hpHe2u23C+3KpgcKzrUkdV54ZfZbZMv1bN09aTT5JYBkf4deSr9VHbyRMHZHNtLh4Bg==
-length: 552946
+edSignature: Wqk5uFDtuoPmbBwkM8zBHNK5v9j+j+ISQ3R1RzdKjlKzHJCp0dcfsYEyVifeEGJT0cO0flr/edoJU9hwU8RiBg==
+length: 569524
 -->
