@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6068alpha</title>
-      <pubDate>Thu, 03 Dec 2026 02:12:35 +0000</pubDate>
-      <sparkle:version>3.1.0.60681</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6068alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6070alpha</title>
+      <pubDate>Thu, 03 Dec 2026 03:05:52 +0000</pubDate>
+      <sparkle:version>3.1.0.60701</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6070alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Show stickers with sound received through Neonize (#1026)
+      <description xml:lang="en" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -81,6 +81,8 @@ WHAT'S NEW
 
 - Context menu with marked messages: the bulk actions (forward selected, delete selected and the rest) now come first in the menu, instead of in the "Bulk actions" submenu. The focused message's own actions move to the "Apply action to the focused message" submenu at the end of the menu. Before, the top-level "Forward" sent only the focused message even with others marked. With nothing marked, the menu is unchanged.
 
+- Stickers with sound in the lists: a sticker with sound now reads as "sticker with sound" instead of just "sticker" in the message list, the conversation list and notifications, on both engines.
+
 FIXES
 
 - Received contacts: the "Chat" button (and Enter, or "Chat" in the context menu) did nothing when you had no chat with the contact yet, or when their chat was stored under another form of the number. WinZapp now opens the existing chat or starts a new one with the contact.
@@ -125,8 +127,8 @@ FIXES
 
 - Audio: when Windows offers no valid playback device as WinZapp opens, for example after audio cables or ports were swapped, WinZapp no longer closes with a "critical startup error": it tries the other devices and, if none works, opens without sound and says so through the screen reader; reconnect a device and restart WinZapp, or choose one in Settings &gt; Audio.
 
-- Stickers with sound: a sticker with sound sent in a chat or group on the Neonize engine did not appear in WinZapp, only on the phone. It now arrives as a sticker like any other.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Show stickers with sound received through Neonize (#1026)
+- Stickers with sound: a sticker with sound sent in a chat or group on the Neonize engine did not appear in WinZapp, only on the phone. It now arrives in WinZapp.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -196,6 +198,8 @@ NOVIDADES
 
 - Menu de contexto com mensagens marcadas: as ações em massa (encaminhar selecionadas, apagar selecionadas e as demais) agora ficam logo no início do menu, em vez do submenu "Ações em massa". As ações da mensagem em foco passam para o submenu "Aplicar ação à mensagem focada", no fim do menu. Antes, o "Encaminhar" solto no menu encaminhava só a mensagem em foco, mesmo com outras marcadas. Sem mensagens marcadas, o menu continua igual.
 
+- Figurinhas com som nas listas: uma figurinha com som agora aparece como "figurinha com som", em vez de só "figurinha", na lista de mensagens, na lista de conversas e nas notificações, nos dois motores.
+
 CORREÇÕES
 
 - Contatos recebidos: o botão "Conversar" (e Enter ou "Conversar" no menu de contexto) não fazia nada quando você ainda não tinha uma conversa com o contato, ou quando a conversa dele estava guardada sob outro formato do número. Agora o WinZapp abre a conversa existente ou começa uma nova com o contato.
@@ -240,8 +244,8 @@ CORREÇÕES
 
 - Áudio: se o Windows não oferece nenhum dispositivo de reprodução válido ao abrir o WinZapp, por exemplo depois de trocar cabos ou portas de áudio, o WinZapp não fecha mais com "erro crítico ao iniciar": ele tenta os outros dispositivos e, se nenhum funcionar, abre sem som e avisa pelo leitor de tela; reconecte um dispositivo e reinicie o WinZapp, ou escolha um em Configurações &gt; Áudio.
 
-- Figurinhas com som: uma figurinha com som enviada numa conversa ou grupo pelo motor Neonize não aparecia no WinZapp, só no celular. Agora ela chega como uma figurinha comum.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Show stickers with sound received through Neonize (#1026)
+- Figurinhas com som: uma figurinha com som enviada numa conversa ou grupo pelo motor Neonize não aparecia no WinZapp, só no celular. Agora ela chega ao WinZapp.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -311,6 +315,8 @@ NOVIDADES
 
 - Menu de contexto com mensagens marcadas: as ações em massa (reencaminhar selecionadas, eliminar selecionadas e as restantes) passam a ficar logo no início do menu, em vez do submenu "Ações em massa". As ações da mensagem em foco passam para o submenu "Aplicar ação à mensagem focada", no fim do menu. Antes, o "Reencaminhar" solto no menu reencaminhava só a mensagem em foco, mesmo com outras marcadas. Sem mensagens marcadas, o menu fica igual.
 
+- Autocolantes com som nas listas: um autocolante com som aparece agora como "sticker com som", em vez de apenas "sticker", na lista de mensagens, na lista de conversas e nas notificações, nos dois motores.
+
 CORREÇÕES
 
 - Contactos recebidos: o botão "Conversar" (e Enter ou "Conversar" no menu de contexto) não fazia nada quando ainda não tinha uma conversa com o contacto, ou quando a conversa dele estava guardada noutro formato do número. Agora o WinZapp abre a conversa existente ou começa uma nova com o contacto.
@@ -355,8 +361,8 @@ CORREÇÕES
 
 - Áudio: se o Windows não oferecer nenhum dispositivo de reprodução válido ao abrir o WinZapp, por exemplo depois de trocar cabos ou portas de áudio, o WinZapp já não fecha com "erro crítico ao iniciar": tenta os outros dispositivos e, se nenhum funcionar, abre sem som e avisa através do leitor de ecrã; volte a ligar um dispositivo e reinicie o WinZapp, ou escolha um em Definições &gt; Áudio.
 
-- Autocolantes com som: um autocolante com som enviado numa conversa ou grupo pelo motor Neonize não aparecia no WinZapp, só no telemóvel. Agora chega como um autocolante normal.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Show stickers with sound received through Neonize (#1026)
+- Autocolantes com som: um autocolante com som enviado numa conversa ou grupo pelo motor Neonize não aparecia no WinZapp, só no telemóvel. Agora chega ao WinZapp.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -426,6 +432,8 @@ NOVEDADES
 
 - Menú contextual con mensajes marcados: las acciones en masa (reenviar seleccionados, eliminar seleccionados y las demás) aparecen ahora al principio del menú, en lugar del submenú "Acciones en masa". Las acciones del mensaje enfocado pasan al submenú "Aplicar acción al mensaje enfocado", al final del menú. Antes, el "Reenviar" del menú reenviaba solo el mensaje enfocado aunque hubiera otros marcados. Sin mensajes marcados, el menú no cambia.
 
+- Stickers con sonido en las listas: un sticker con sonido ahora aparece como "sticker con sonido" en lugar de solo "sticker" en la lista de mensajes, en la lista de conversaciones y en las notificaciones, con los dos motores.
+
 CORRECCIONES
 
 - Contactos recibidos: el botón "Chatear" (y Intro o "Chatear" en el menú contextual) no hacía nada cuando aún no tenías una conversación con el contacto, o cuando su conversación estaba guardada con otro formato del número. Ahora WinZapp abre la conversación existente o inicia una nueva con el contacto.
@@ -470,8 +478,8 @@ CORRECCIONES
 
 - Audio: si Windows no ofrece ningún dispositivo de reproducción válido al abrir WinZapp, por ejemplo tras cambiar cables o puertos de audio, WinZapp ya no se cierra con un «error crítico al iniciar»: prueba los demás dispositivos y, si ninguno funciona, se abre sin sonido y lo avisa mediante el lector de pantalla; vuelve a conectar un dispositivo y reinicia WinZapp, o elige uno en Configuración &gt; Audio.
 
-- Stickers con sonido: un sticker con sonido enviado en un chat o grupo con el motor Neonize no aparecía en WinZapp, solo en el teléfono. Ahora llega como un sticker normal.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Show stickers with sound received through Neonize (#1026)
+- Stickers con sonido: un sticker con sonido enviado en un chat o grupo con el motor Neonize no aparecía en WinZapp, solo en el teléfono. Ahora llega a WinZapp.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -541,6 +549,8 @@ NOWOŚCI
 
 - Menu kontekstowe z zaznaczonymi wiadomościami: akcje masowe (przekaż zaznaczone, usuń zaznaczone i pozostałe) są teraz na początku menu, zamiast w podmenu „Akcje masowe”. Akcje wiadomości z fokusem trafiają do podmenu „Zastosuj akcję do wiadomości z fokusem” na końcu menu. Wcześniej pozycja „Przekaż” w menu przekazywała tylko wiadomość z fokusem, nawet gdy zaznaczono inne. Bez zaznaczonych wiadomości menu się nie zmienia.
 
+- Naklejki z dźwiękiem na listach: naklejka z dźwiękiem jest teraz opisywana jako „naklejka z dźwiękiem” zamiast samej „naklejka” na liście wiadomości, na liście czatów i w powiadomieniach, przy obu silnikach.
+
 POPRAWKI
 
 - Odebrane kontakty: przycisk „Rozpocznij czat” (oraz Enter lub „Rozpocznij czat” w menu kontekstowym) nic nie robił, gdy nie miałeś jeszcze rozmowy z kontaktem albo gdy jego rozmowa była zapisana pod inną postacią numeru. WinZapp otwiera teraz istniejącą rozmowę albo zakłada nową z kontaktem.
@@ -585,8 +595,8 @@ POPRAWKI
 
 - Dźwięk: gdy przy uruchamianiu WinZapp system Windows nie udostępnia żadnego prawidłowego urządzenia odtwarzającego, na przykład po zamianie kabli lub portów audio, WinZapp nie zamyka się już z „krytycznym błędem uruchamiania”: próbuje pozostałych urządzeń, a jeśli żadne nie działa, uruchamia się bez dźwięku i informuje o tym przez czytnik ekranu; podłącz urządzenie i uruchom WinZapp ponownie albo wybierz je w Ustawieniach &gt; Dźwięk.
 
-- Naklejki z dźwiękiem: naklejka z dźwiękiem wysłana na czacie lub w grupie przy silniku Neonize nie pojawiała się w WinZapp, tylko na telefonie. Teraz przychodzi jak zwykła naklejka.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Show stickers with sound received through Neonize (#1026)
+- Naklejki z dźwiękiem: naklejka z dźwiękiem wysłana na czacie lub w grupie przy silniku Neonize nie pojawiała się w WinZapp, tylko na telefonie. Teraz dociera do WinZapp.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -656,6 +666,8 @@ YENİLİKLER
 
 - Mesajlar işaretliyken bağlam menüsü: toplu işlemler (seçilenleri ilet, seçilenleri sil ve diğerleri) artık "Toplu işlemler" alt menüsü yerine menünün en başında. Odaklanılan mesajın kendi eylemleri menünün sonundaki "Eylemi odaklanılan mesaja uygula" alt menüsüne taşındı. Önceden menüdeki "İlet", başka mesajlar işaretli olsa bile yalnızca odaklanılan mesajı iletiyordu. Hiçbir mesaj işaretli değilken menü aynı kalır.
 
+- Listelerde sesli çıkartmalar: sesli bir çıkartma artık mesaj listesinde, sohbet listesinde ve bildirimlerde yalnızca "çıkartma" yerine "sesli çıkartma" olarak görünüyor, iki motorda da.
+
 DÜZELTMELER
 
 - Alınan kişiler: "Sohbet et" düğmesi (ve Enter ya da bağlam menüsündeki "Sohbet et"), kişiyle henüz bir sohbetiniz olmadığında veya sohbeti numaranın başka bir biçimiyle kaydedildiğinde hiçbir şey yapmıyordu. WinZapp artık mevcut sohbeti açıyor ya da kişiyle yeni bir sohbet başlatıyor.
@@ -700,8 +712,8 @@ DÜZELTMELER
 
 - Ses: WinZapp açılırken Windows geçerli bir oynatma cihazı sunmuyorsa, örneğin ses kabloları veya portları değiştirildikten sonra, WinZapp artık "başlangıçta kritik hata" ile kapanmaz: diğer cihazları dener, hiçbiri çalışmazsa sessiz açılır ve bunu ekran okuyucuyla bildirir; bir cihazı yeniden bağlayıp WinZapp'ı yeniden başlatın veya Ayarlar &gt; Ses bölümünden seçin.
 
-- Sesli çıkartmalar: Neonize motorunda bir sohbette veya grupta gönderilen sesli bir çıkartma WinZapp'ta görünmüyor, yalnızca telefonda görünüyordu. Artık sıradan bir çıkartma gibi geliyor.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Show stickers with sound received through Neonize (#1026)
+- Sesli çıkartmalar: Neonize motorunda bir sohbette veya grupta gönderilen sesli bir çıkartma WinZapp'ta görünmüyor, yalnızca telefonda görünüyordu. Artık WinZapp'a ulaşıyor.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -771,6 +783,8 @@ NOUTĂȚI
 
 - Meniul contextual cu mesaje marcate: acțiunile în bloc (Redirecționează selecția, Șterge selecția și celelalte) apar acum la începutul meniului, în loc de submeniul „Acțiuni în bloc”. Acțiunile mesajului focalizat trec în submeniul „Aplică o acțiune mesajului focalizat”, la sfârșitul meniului. Înainte, „Redirecționați” din meniu trimitea doar mesajul focalizat, chiar dacă erau marcate și altele. Fără mesaje marcate, meniul rămâne la fel.
 
+- Abțibilduri cu sunet în liste: un abțibild cu sunet apare acum ca „autocolant cu sunet” în loc de doar „autocolant” în lista de mesaje, în lista de conversații și în notificări, cu ambele motoare.
+
 CORECTĂRI
 
 - Contacte primite: butonul „Conversații” (și Enter sau „Conversații” din meniul contextual) nu făcea nimic când nu aveai încă o conversație cu contactul sau când conversația lui era salvată cu altă formă a numărului. Acum WinZapp deschide conversația existentă sau începe una nouă cu contactul.
@@ -815,8 +829,8 @@ CORECTĂRI
 
 - Audio: dacă Windows nu oferă niciun dispozitiv de redare valid când se deschide WinZapp, de exemplu după schimbarea cablurilor sau a porturilor audio, WinZapp nu se mai închide cu o „eroare critică la pornire”: încearcă celelalte dispozitive și, dacă niciunul nu funcționează, se deschide fără sunet și anunță prin cititorul de ecran; reconectați un dispozitiv și reporniți WinZapp sau alegeți unul în Setări &gt; Audio.
 
-- Abțibilduri cu sunet: un abțibild cu sunet trimis într-o conversație sau într-un grup cu motorul Neonize nu apărea în WinZapp, doar pe telefon. Acum ajunge ca un abțibild obișnuit.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Show stickers with sound received through Neonize (#1026)
+- Abțibilduri cu sunet: un abțibild cu sunet trimis într-o conversație sau într-un grup cu motorul Neonize nu apărea în WinZapp, doar pe telefon. Acum ajunge în WinZapp.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -886,6 +900,8 @@ WHAT'S NEW
 
 - قائمة السياق مع رسائل محددة: أصبحت الإجراءات الجماعية (إعادة توجيه المحدد، حذف المحدد وغيرها) في بداية القائمة بدلًا من القائمة الفرعية «إجراءات جماعية». وانتقلت إجراءات الرسالة المركزة إلى القائمة الفرعية «تطبيق إجراء على الرسالة المركزة» في نهاية القائمة. سابقًا كان عنصر «إعادة توجيه» في القائمة يعيد توجيه الرسالة المركزة فقط حتى مع تحديد رسائل أخرى. بدون رسائل محددة، تبقى القائمة كما هي.
 
+- الملصقات الصوتية في القوائم: يظهر الملصق الذي يحمل صوتًا الآن باسم «ملصق بصوت» بدل «ملصق» في قائمة الرسائل وقائمة المحادثات والإشعارات، مع المحركين.
+
 FIXES
 
 - جهات الاتصال المستلمة: كان زر "دردشة" (والضغط على Enter أو "دردشة" في قائمة السياق) لا يفعل شيئًا عندما لا تكون لديك محادثة مع جهة الاتصال بعد، أو عندما تكون محادثتها محفوظة بصيغة أخرى للرقم. الآن يفتح WinZapp المحادثة الموجودة أو يبدأ محادثة جديدة مع جهة الاتصال.
@@ -930,8 +946,8 @@ FIXES
 
 - الصوت: إذا لم يوفّر ويندوز أي جهاز تشغيل صالح عند فتح WinZapp، مثلًا بعد تبديل كابلات أو منافذ الصوت، فلن يُغلق WinZapp بعد الآن بسبب «خطأ فادح عند البدء»: يجرّب الأجهزة الأخرى، وإن لم يعمل أي منها يُفتح بلا صوت ويُعلن ذلك عبر قارئ الشاشة؛ أعد توصيل جهاز ثم أعد تشغيل WinZapp، أو اختر جهازًا من الإعدادات &gt; الصوت.
 
-- الملصقات الصوتية: كان الملصق الصوتي المرسل في محادثة أو مجموعة مع محرك Neonize لا يظهر في WinZapp ويظهر على الهاتف فقط. أصبح يصل الآن كأي ملصق عادي.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Show stickers with sound received through Neonize (#1026)
+- الملصقات الصوتية: كان الملصق الصوتي المرسل في محادثة أو مجموعة مع محرك Neonize لا يظهر في WinZapp ويظهر على الهاتف فقط. أصبح يصل الآن إلى WinZapp.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1001,6 +1017,8 @@ WHAT'S NEW
 
 - Menu contestuale con messaggi selezionati: le azioni in blocco (inoltra selezionati, elimina selezionati e le altre) ora sono all'inizio del menu, invece che nel sottomenu "Azioni in blocco". Le azioni del messaggio con il focus passano al sottomenu "Applica l'azione al messaggio con il focus", alla fine del menu. Prima, "Inoltra" nel menu inoltrava solo il messaggio con il focus anche con altri selezionati. Senza messaggi selezionati il menu non cambia.
 
+- Adesivi con suono negli elenchi: un adesivo con suono ora compare come "adesivo con suono" invece che solo "adesivo" nell'elenco dei messaggi, nell'elenco delle conversazioni e nelle notifiche, con entrambi i motori.
+
 FIXES
 
 - Contatti ricevuti: il pulsante "Chat" (e Invio, o "Chat" nel menu contestuale) non faceva nulla quando non avevi ancora una conversazione con il contatto, o quando la sua conversazione era salvata con un altro formato del numero. Ora WinZapp apre la conversazione esistente o ne avvia una nuova con il contatto.
@@ -1045,8 +1063,8 @@ FIXES
 
 - Audio: se all'apertura di WinZapp Windows non offre alcun dispositivo di riproduzione valido, per esempio dopo aver scambiato cavi o porte audio, WinZapp non si chiude più con un «errore critico all'avvio»: prova gli altri dispositivi e, se nessuno funziona, si apre senza audio e lo comunica tramite lo screen reader; ricollega un dispositivo e riavvia WinZapp, oppure sceglilo in Impostazioni &gt; Audio.
 
-- Sticker con suono: uno sticker con suono inviato in una chat o in un gruppo con il motore Neonize non compariva in WinZapp, solo sul telefono. Ora arriva come un normale sticker.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Show stickers with sound received through Neonize (#1026)
+- Sticker con suono: uno sticker con suono inviato in una chat o in un gruppo con il motore Neonize non compariva in WinZapp, solo sul telefono. Ora arriva in WinZapp.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Name a sound sticker in the chat list preview and notifications too (#1028)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1116,6 +1134,8 @@ NOVINKY
 
 - Kontextová nabídka s označenými zprávami: hromadné akce (přeposlat vybrané, smazat vybrané a další) jsou nyní hned na začátku nabídky místo podnabídky „Hromadné akce“. Akce zprávy s fokusem se přesunuly do podnabídky „Použít akci na zprávu s fokusem“ na konci nabídky. Dříve položka „Přeposlat“ v nabídce přeposlala jen zprávu s fokusem, i když byly označené další. Bez označených zpráv zůstává nabídka stejná.
 
+- Samolepky se zvukem v seznamech: samolepka se zvukem se nyní v seznamu zpráv, v seznamu konverzací a v oznámeních ukazuje jako „samolepka se zvukem“ místo jen „samolepka“, s oběma enginy.
+
 OPRAVY
 
 - Přijaté kontakty: tlačítko „Chatovat“ (a Enter nebo „Chatovat“ v místní nabídce) nic nedělalo, když jste s kontaktem ještě neměli konverzaci nebo když byla jeho konverzace uložena pod jiným tvarem čísla. WinZapp teď otevře existující konverzaci nebo s kontaktem založí novou.
@@ -1160,7 +1180,16 @@ OPRAVY
 
 - Zvuk: pokud Windows při spuštění WinZappu nenabídne žádné platné přehrávací zařízení, například po přehození zvukových kabelů nebo portů, WinZapp se už nezavře s „kritickou chybou při spuštění“: vyzkouší ostatní zařízení a pokud žádné nefunguje, spustí se bez zvuku a oznámí to čtečkou obrazovky; připojte zařízení a restartujte WinZapp, nebo ho vyberte v Nastavení &gt; Zvuk.
 
-- Nálepky se zvukem: nálepka se zvukem odeslaná v konverzaci nebo skupině s enginem Neonize se nezobrazila ve WinZappu, jen v telefonu. Nyní dorazí jako běžná nálepka.</description>
+- Nálepky se zvukem: nálepka se zvukem odeslaná v konverzaci nebo skupině s enginem Neonize se nezobrazila ve WinZappu, jen v telefonu. Nyní dorazí do WinZappu.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6070alpha/WinZapp-macOS-x86_64.zip" length="395646119" type="application/octet-stream" sparkle:edSignature="I8B6+ymL4dq9F0tHNr3cJ9Pm/t7EJ60hdFdGfw3v4wIEe3UCgK4Vl5esWMx2e/DbNQfl2DLDJ5mRPOaIlpTGBg=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6068alpha</title>
+      <pubDate>Thu, 03 Dec 2026 02:12:35 +0000</pubDate>
+      <sparkle:version>3.1.0.60681</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6068alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6068alpha/WinZapp-macOS-x86_64.zip" length="395643247" type="application/octet-stream" sparkle:edSignature="8s9boP67pEKpZp71OhLFu5a0sy3+82GzV3X2p2Lx77m/LvXHJY0yT5864agx5MRu8dry50omISrteW3LpkRPCA=="></enclosure>
     </item>
     <item>
@@ -1189,15 +1218,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6063alpha/WinZapp-macOS-x86_64.zip" length="396125957" type="application/octet-stream" sparkle:edSignature="5ya9pfXiOiqJ3ouBuy2RjtwqGrPThLvuL8u3TOpJuPHSIxtBdJPiA/hMenwNxANGWID+m+KFEdvmUikV4T7QCg=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6049alpha</title>
-      <pubDate>Wed, 02 Dec 2026 00:57:16 +0000</pubDate>
-      <sparkle:version>3.1.0.60491</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6049alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6049alpha/WinZapp-macOS-x86_64.zip" length="396067625" type="application/octet-stream" sparkle:edSignature="Ntv8qinLapA9oxOHofMSxbmqV5KwMQF4pLu4npsAayslfywtSTLTMHTXYv097srY8410Zt9qc0cHdh/86oF0BA=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -2315,6 +2335,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: mU5q9K2pZmucPbLoQ8unSjOubLH6MxAmTToLlRDopuM4HAx+LMYsC3I1/Us7Mcjrqzzfxv5PEjR8UwvPj8mRCg==
-length: 550709
+edSignature: /2qyhDq7x9Yl9hk2ud1hpHe2u23C+3KpgcKzrUkdV54ZfZbZMv1bN09aTT5JYBkf4deSr9VHbyRMHZHNtLh4Bg==
+length: 552946
 -->
