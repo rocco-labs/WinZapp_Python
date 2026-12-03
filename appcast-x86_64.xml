@@ -5,13 +5,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6077alpha</title>
-      <pubDate>Thu, 03 Dec 2026 15:46:21 +0000</pubDate>
-      <sparkle:version>3.1.0.60771</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6077alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6079alpha</title>
+      <pubDate>Thu, 03 Dec 2026 20:44:28 +0000</pubDate>
+      <sparkle:version>3.1.0.60791</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6079alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
+      <description xml:lang="en" sparkle:format="plain-text">- Delete expired temporary messages of groups, with their media (#1036)
+- Stop tracking generated Python bytecode (#1038)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -87,6 +88,8 @@ WHAT'S NEW
 
 - In Settings &gt; General, the new "Stay online even when WinZapp is closed (prevents phone notifications while WinZapp runs in the background)" option keeps the account online while you are using the computer, even with the WinZapp window in the background, minimized or hidden in the tray. It is off by default. When you leave the computer untouched for the time set in the away option, the account goes offline, unless a call, a recording or audio is playing.
 
+- In Settings &gt; Storage, the new "Retain disappearing messages of groups (otherwise they are deleted, with their media files, when they expire)" option is off by default. While it is off, WinZapp automatically deletes the disappearing messages of groups, and their media files, once the time set in the group has run out, with both engines (WPPConnect and Neonize). Starred messages, and messages from before the timer was turned on, are kept. Only the copy on this computer is deleted; nothing is deleted from WhatsApp. Tick the option to keep them all, as before.
+
 FIXES
 
 - Neonize: after an account is paired again, opening a conversation with a hole between its old and new messages now makes WinZapp ask the phone for the missing stretch, without pressing Home at the top of the conversation.
@@ -139,7 +142,8 @@ FIXES
 - Meta AI: when the terms were already accepted on the phone but WhatsApp still does not confirm the acceptance WinZapp records, the message is now sent anyway, instead of WinZapp stopping with "could not record the acceptance of the terms". If WhatsApp really refuses it, the notice that the terms were probably not accepted still appears. The question is not repeated in the same session.
 
 - Chat info, Media: in groups with many messages, the tab showed only the oldest media and left out recent ones (for example, a document received yesterday). It now reads the whole chat history.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Delete expired temporary messages of groups, with their media (#1036)
+- Stop tracking generated Python bytecode (#1038)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -215,6 +219,8 @@ NOVIDADES
 
 - Em Configurações &gt; Geral, a nova opção "Permanecer online mesmo com o WinZapp fechado (evita notificações do celular enquanto o WinZapp está rodando em segundo plano)" mantém a conta online enquanto você está usando o computador, mesmo com a janela do WinZapp em segundo plano, minimizada ou escondida na bandeja. Ela vem desativada. Quando você fica sem usar o computador pelo tempo da opção de ausência, a conta fica offline, a menos que haja uma ligação, uma gravação ou um áudio tocando.
 
+- Em Configurações &gt; Armazenamento, a nova opção "Reter mensagens temporárias dos grupos (desmarcado, elas são apagadas com seus arquivos de mídia quando expiram)" vem desmarcada. Desmarcada, o WinZapp apaga sozinho as mensagens temporárias dos grupos, e os arquivos de mídia delas, quando passa o tempo definido no grupo, nos dois motores (WPPConnect e Neonize). Mensagens favoritas e mensagens de antes de o tempo ser ativado ficam. Só a cópia deste computador é apagada; nada é apagado do WhatsApp. Marque a opção para guardar tudo, como antes.
+
 CORREÇÕES
 
 - Neonize: depois de parear a conta de novo, ao abrir uma conversa com um buraco entre as mensagens antigas e as novas, o WinZapp agora pede ao celular o trecho que falta, sem precisar apertar Home no topo da conversa.
@@ -267,7 +273,8 @@ CORREÇÕES
 - Meta AI: se os termos já foram aceitos no celular, mas o WhatsApp continua não confirmando o aceite pelo WinZapp, a mensagem agora é enviada mesmo assim, em vez de o WinZapp parar com "não conseguiu registrar o aceite dos termos". Se o WhatsApp realmente recusar, o aviso de que os termos provavelmente não foram aceitos continua aparecendo. A pergunta não é repetida na mesma sessão.
 
 - Dados da conversa, Mídia: em grupos com muitas mensagens, a aba mostrava só as mídias mais antigas e omitia as recentes (por exemplo, um documento recebido ontem). Agora ela lê o histórico inteiro da conversa.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Delete expired temporary messages of groups, with their media (#1036)
+- Stop tracking generated Python bytecode (#1038)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -343,6 +350,8 @@ NOVIDADES
 
 - Em Definições &gt; Geral, a nova opção "Permanecer online mesmo com o WinZapp fechado (evita notificações do telemóvel enquanto o WinZapp está a funcionar em segundo plano)" mantém a conta online enquanto está a utilizar o computador, mesmo com a janela do WinZapp em segundo plano, minimizada ou escondida no tabuleiro. Vem desativada. Quando fica sem utilizar o computador durante o tempo da opção de ausência, a conta fica offline, a menos que haja uma chamada, uma gravação ou um áudio a tocar.
 
+- Em Definições &gt; Armazenamento, a nova opção "Reter as mensagens temporárias dos grupos (desmarcado, são apagadas com os respetivos ficheiros multimédia quando expiram)" vem desmarcada. Desmarcada, o WinZapp apaga automaticamente as mensagens temporárias dos grupos, e os ficheiros multimédia respetivos, quando passa o tempo definido no grupo, nos dois motores (WPPConnect e Neonize). As mensagens favoritas e as de antes de o tempo ser ativado ficam. Só a cópia deste computador é apagada; nada é apagado do WhatsApp. Marque a opção para guardar tudo, como antes.
+
 CORREÇÕES
 
 - Neonize: depois de emparelhar a conta de novo, ao abrir uma conversa com um buraco entre as mensagens antigas e as novas, o WinZapp pede agora ao telemóvel o troço que falta, sem ser preciso premir Home no topo da conversa.
@@ -395,7 +404,8 @@ CORREÇÕES
 - Meta AI: se os termos já foram aceites no telemóvel, mas o WhatsApp continua a não confirmar o aceite pelo WinZapp, a mensagem passa a ser enviada na mesma, em vez de o WinZapp parar com «não conseguiu registar o aceite dos termos». Se o WhatsApp recusar mesmo, o aviso de que os termos provavelmente não foram aceites continua a aparecer. A pergunta não é repetida na mesma sessão.
 
 - Dados da conversa, Multimédia: em grupos com muitas mensagens, o separador mostrava só os ficheiros multimédia mais antigos e omitia os recentes (por exemplo, um documento recebido ontem). Agora lê o histórico inteiro da conversa.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
+      <description xml:lang="es" sparkle:format="plain-text">- Delete expired temporary messages of groups, with their media (#1036)
+- Stop tracking generated Python bytecode (#1038)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -471,6 +481,8 @@ NOVEDADES
 
 - En Ajustes &gt; General, la nueva opción "Permanecer en línea aunque WinZapp esté cerrado (evita las notificaciones del móvil mientras WinZapp se ejecuta en segundo plano)" mantiene la cuenta en línea mientras usas el ordenador, aunque la ventana de WinZapp esté en segundo plano, minimizada u oculta en la bandeja. Viene desactivada. Cuando dejas el ordenador sin usar durante el tiempo de la opción de ausencia, la cuenta pasa a desconectada, salvo que haya una llamada, una grabación o un audio en reproducción.
 
+- En Ajustes &gt; Almacenamiento, la nueva opción "Conservar los mensajes temporales de los grupos (si no, se eliminan con sus archivos multimedia al caducar)" viene desmarcada. Mientras está desmarcada, WinZapp elimina automáticamente los mensajes temporales de los grupos, y sus archivos multimedia, cuando pasa el tiempo definido en el grupo, con los dos motores (WPPConnect y Neonize). Los mensajes destacados y los anteriores a la activación del temporizador se conservan. Solo se elimina la copia de este equipo; no se elimina nada de WhatsApp. Marca la opción para conservarlo todo, como antes.
+
 CORRECCIONES
 
 - Neonize: tras volver a vincular una cuenta, al abrir una conversación con un hueco entre los mensajes antiguos y los nuevos, WinZapp ahora pide al teléfono el tramo que falta, sin pulsar Inicio en lo alto de la conversación.
@@ -523,7 +535,8 @@ CORRECCIONES
 - Meta AI: si los términos ya se aceptaron en el teléfono pero WhatsApp sigue sin confirmar la aceptación que registra WinZapp, el mensaje se envía igualmente, en lugar de que WinZapp se detenga con «no pudo registrar la aceptación de los términos». Si WhatsApp lo rechaza de verdad, sigue apareciendo el aviso de que probablemente no se aceptaron los términos. La pregunta no se repite en la misma sesión.
 
 - Datos del chat, Multimedia: en grupos con muchos mensajes, la pestaña mostraba solo los archivos más antiguos y omitía los recientes (por ejemplo, un documento recibido ayer). Ahora lee todo el historial del chat.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
+      <description xml:lang="pl" sparkle:format="plain-text">- Delete expired temporary messages of groups, with their media (#1036)
+- Stop tracking generated Python bytecode (#1038)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -599,6 +612,8 @@ NOWOŚCI
 
 - W Ustawieniach &gt; Ogólne nowa opcja "Pozostań online, nawet gdy WinZapp jest zamknięty (zapobiega powiadomieniom na telefonie, gdy WinZapp działa w tle)" utrzymuje konto online, gdy korzystasz z komputera, nawet gdy okno WinZappa jest w tle, zminimalizowane lub ukryte w zasobniku. Domyślnie jest wyłączona. Gdy nie używasz komputera przez czas ustawiony w opcji nieobecności, konto przechodzi w tryb offline, chyba że trwa połączenie, nagrywanie lub odtwarzanie dźwięku.
 
+- W Ustawienia &gt; Pamięć nowa opcja "Zachowuj znikające wiadomości w grupach (w przeciwnym razie są usuwane razem z plikami multimedialnymi po wygaśnięciu)" jest domyślnie wyłączona. Gdy jest wyłączona, WinZapp automatycznie usuwa znikające wiadomości w grupach i ich pliki multimedialne, gdy minie czas ustawiony w grupie, w obu silnikach (WPPConnect i Neonize). Wiadomości z gwiazdką i wiadomości sprzed włączenia czasomierza zostają. Usuwana jest tylko kopia na tym komputerze; z WhatsApp nic nie jest usuwane. Zaznacz opcję, aby zachować wszystko, jak dawniej.
+
 POPRAWKI
 
 - Neonize: po ponownym sparowaniu konta otwarcie rozmowy z luką między starymi a nowymi wiadomościami powoduje teraz, że WinZapp prosi telefon o brakujący fragment, bez naciskania Home na początku rozmowy.
@@ -651,7 +666,8 @@ POPRAWKI
 - Meta AI: jeśli warunki zostały już zaakceptowane na telefonie, ale WhatsApp nadal nie potwierdza akceptacji zapisanej przez WinZapp, wiadomość jest teraz wysyłana mimo to, zamiast zatrzymywać się z komunikatem „nie udało się zapisać akceptacji warunków”. Jeśli WhatsApp naprawdę ją odrzuci, nadal pojawia się komunikat, że warunki prawdopodobnie nie zostały zaakceptowane. Pytanie nie powtarza się w tej samej sesji.
 
 - Informacje o czacie, Multimedia: w grupach z wieloma wiadomościami karta pokazywała tylko najstarsze pliki i pomijała najnowsze (na przykład dokument otrzymany wczoraj). Teraz odczytuje całą historię czatu.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
+      <description xml:lang="tr" sparkle:format="plain-text">- Delete expired temporary messages of groups, with their media (#1036)
+- Stop tracking generated Python bytecode (#1038)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -727,6 +743,8 @@ YENİLİKLER
 
 - Ayarlar &gt; Genel bölümündeki yeni "WinZapp kapalıyken bile çevrimiçi kal (WinZapp arka planda çalışırken telefon bildirimlerini önler)" seçeneği, WinZapp penceresi arka planda, simge durumunda ya da tepsiye gizlenmiş olsa bile bilgisayarı kullandığınız sürece hesabı çevrimiçi tutar. Varsayılan olarak kapalıdır. Bilgisayarı uzaklık seçeneğinde ayarlanan süre boyunca kullanmazsanız, bir arama, kayıt ya da çalan ses yoksa hesap çevrimdışı olur.
 
+- Ayarlar &gt; Depolama içindeki yeni "Gruplardaki kaybolan mesajları sakla (aksi halde süreleri dolunca medya dosyalarıyla birlikte silinir)" seçeneği varsayılan olarak kapalıdır. Kapalıyken WinZapp, grupta ayarlanan süre dolunca gruplardaki kaybolan mesajları ve medya dosyalarını iki motorda da (WPPConnect ve Neonize) kendiliğinden siler. Yıldızlı mesajlar ve zamanlayıcı açılmadan önceki mesajlar kalır. Yalnızca bu bilgisayardaki kopya silinir; WhatsApp'tan hiçbir şey silinmez. Her şeyi eskisi gibi saklamak için seçeneği işaretleyin.
+
 DÜZELTMELER
 
 - Neonize: hesap yeniden eşleştirildikten sonra, eski ve yeni mesajlar arasında boşluk olan bir sohbet açıldığında WinZapp artık eksik kısmı telefondan ister; sohbetin başında Home'a basmanız gerekmez.
@@ -779,7 +797,8 @@ DÜZELTMELER
 - Meta AI: şartlar telefonda zaten kabul edilmişse ancak WhatsApp, WinZapp'in kaydettiği kabulü hâlâ onaylamıyorsa, ileti artık WinZapp "şartların kabulü kaydedilemedi" diyerek durmak yerine yine de gönderilir. WhatsApp gerçekten reddederse, şartların büyük olasılıkla kabul edilmediğini bildiren uyarı yine görünür. Soru aynı oturumda tekrarlanmaz.
 
 - Sohbet bilgisi, Medya: çok mesajlı gruplarda sekme yalnızca en eski medyayı gösteriyor, yenileri (örneğin dün alınan bir belge) atlıyordu. Artık sohbetin tüm geçmişini okuyor.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
+      <description xml:lang="ro" sparkle:format="plain-text">- Delete expired temporary messages of groups, with their media (#1036)
+- Stop tracking generated Python bytecode (#1038)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -855,6 +874,8 @@ NOUTĂȚI
 
 - În Setări &gt; General, noua opțiune "Rămâi online chiar și cu WinZapp închis (evită notificările de pe telefon cât timp WinZapp rulează în fundal)" ține contul online cât timp folosești calculatorul, chiar dacă fereastra WinZapp este în fundal, minimizată sau ascunsă în bara de sistem. Este dezactivată implicit. Când nu folosești calculatorul timpul stabilit în opțiunea de absență, contul trece offline, cu excepția cazului în care are loc un apel, o înregistrare sau se redă un sunet.
 
+- În Setări &gt; Stocare, noua opțiune "Păstrează mesajele care dispar din grupuri (altfel sunt șterse, împreună cu fișierele media, când expiră)" este dezactivată implicit. Cât timp este dezactivată, WinZapp șterge automat mesajele care dispar din grupuri și fișierele lor media când trece timpul setat în grup, cu ambele motoare (WPPConnect și Neonize). Mesajele cu stea și cele de dinainte de pornirea temporizatorului rămân. Se șterge doar copia de pe acest computer; nimic nu se șterge din WhatsApp. Bifează opțiunea pentru a păstra tot, ca înainte.
+
 CORECTĂRI
 
 - Neonize: după ce contul este asociat din nou, la deschiderea unei conversații cu o gaură între mesajele vechi și cele noi, WinZapp cere acum telefonului porțiunea lipsă, fără să apeși Home în partea de sus a conversației.
@@ -907,7 +928,8 @@ CORECTĂRI
 - Meta AI: dacă termenii au fost deja acceptați pe telefon, dar WhatsApp tot nu confirmă acceptarea înregistrată de WinZapp, mesajul este trimis oricum, în loc ca WinZapp să se oprească cu „nu a putut înregistra acceptarea termenilor”. Dacă WhatsApp îl refuză cu adevărat, apare în continuare avertismentul că termenii probabil nu au fost acceptați. Întrebarea nu se repetă în aceeași sesiune.
 
 - Informații despre conversație, Media: în grupurile cu multe mesaje, fila arăta doar fișierele cele mai vechi și le omitea pe cele recente (de exemplu, un document primit ieri). Acum citește întregul istoric al conversației.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
+      <description xml:lang="ar" sparkle:format="plain-text">- Delete expired temporary messages of groups, with their media (#1036)
+- Stop tracking generated Python bytecode (#1038)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -983,6 +1005,8 @@ WHAT'S NEW
 
 - في الإعدادات &gt; عام، يُبقي الخيار الجديد «البقاء متصلًا بالإنترنت حتى عند إغلاق WinZapp (يمنع إشعارات الهاتف أثناء تشغيل WinZapp في الخلفية)» الحساب متصلًا ما دمت تستخدم الحاسوب، حتى لو كانت نافذة WinZapp في الخلفية أو مصغّرة أو مخفية في الصينية. وهو معطّل افتراضيًا. وعندما لا تستخدم الحاسوب طوال المدة المحددة في خيار الغياب، يصبح الحساب غير متصل، ما لم تكن هناك مكالمة أو تسجيل أو صوت قيد التشغيل.
 
+- في الإعدادات &gt; التخزين، خيار "الاحتفاظ برسائل الاختفاء في المجموعات (وإلا تُحذف مع ملفات الوسائط الخاصة بها عند انتهاء صلاحيتها)" الجديد غير مفعّل افتراضيًا. وما دام غير مفعّل، يحذف WinZapp تلقائيًا رسائل الاختفاء في المجموعات وملفات الوسائط الخاصة بها عند انتهاء المدة المحددة في المجموعة، مع المحركين (WPPConnect وNeonize). تبقى الرسائل المميزة بنجمة والرسائل السابقة لتفعيل المؤقت. يُحذف فقط النسخة الموجودة على هذا الكمبيوتر، ولا يُحذف شيء من واتساب. فعّل الخيار للاحتفاظ بكل شيء كما كان.
+
 FIXES
 
 - Neonize: بعد إعادة اقتران الحساب، عند فتح محادثة تنقصها رسائل بين القديم والجديد، يطلب WinZapp من الهاتف الجزء الناقص، ولا يحتاج الأمر إلى الضغط على Home في أعلى المحادثة.
@@ -1035,7 +1059,8 @@ FIXES
 - Meta AI: إذا كانت الشروط قد قُبلت بالفعل على الهاتف لكن واتساب ما زال لا يؤكد القبول الذي يسجّله WinZapp، فتُرسل الرسالة الآن على أي حال بدل أن يتوقف WinZapp برسالة «تعذّر تسجيل قبول الشروط». وإذا رفضها واتساب فعلًا، يظهر التنبيه بأن الشروط على الأرجح لم تُقبل. ولا يتكرر السؤال في الجلسة نفسها.
 
 - معلومات المحادثة، الوسائط: في المجموعات الكثيرة الرسائل كانت علامة التبويب تعرض أقدم الوسائط فقط وتتجاهل الحديثة (مثل مستند وصل أمس). أصبحت الآن تقرأ سجل المحادثة كله.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
+      <description xml:lang="it" sparkle:format="plain-text">- Delete expired temporary messages of groups, with their media (#1036)
+- Stop tracking generated Python bytecode (#1038)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1111,6 +1136,8 @@ WHAT'S NEW
 
 - In Impostazioni &gt; Generale, la nuova opzione "Rimani online anche con WinZapp chiuso (evita le notifiche sul telefono mentre WinZapp è in esecuzione in background)" mantiene l'account online mentre usi il computer, anche con la finestra di WinZapp in background, ridotta a icona o nascosta nell'area di notifica. È disattivata per impostazione predefinita. Quando non usi il computer per il tempo indicato nell'opzione di assenza, l'account passa offline, a meno che non ci sia una chiamata, una registrazione o un audio in riproduzione.
 
+- In Impostazioni &gt; Conservazione, la nuova opzione "Conserva i messaggi effimeri dei gruppi (altrimenti vengono eliminati, con i loro file multimediali, alla scadenza)" è disattivata di default. Finché è disattivata, WinZapp elimina automaticamente i messaggi effimeri dei gruppi, e i loro file multimediali, quando scade il tempo impostato nel gruppo, con entrambi i motori (WPPConnect e Neonize). I messaggi preferiti e quelli precedenti all'attivazione del timer restano. Viene eliminata solo la copia su questo computer; da WhatsApp non si elimina nulla. Attiva l'opzione per conservarli tutti, come prima.
+
 FIXES
 
 - Neonize: dopo un nuovo abbinamento dell'account, aprendo una conversazione con un buco tra i messaggi vecchi e quelli nuovi, WinZapp ora chiede al telefono il tratto mancante, senza premere Home in cima alla conversazione.
@@ -1163,7 +1190,8 @@ FIXES
 - Meta AI: se i termini sono già stati accettati sul telefono ma WhatsApp continua a non confermare l'accettazione registrata da WinZapp, il messaggio viene inviato comunque, invece di fermarsi con «impossibile registrare l'accettazione dei termini». Se WhatsApp lo rifiuta davvero, compare ancora l'avviso che i termini probabilmente non sono stati accettati. La domanda non viene ripetuta nella stessa sessione.
 
 - Info chat, Media: nei gruppi con molti messaggi la scheda mostrava solo i media più vecchi e ometteva quelli recenti (per esempio un documento ricevuto ieri). Ora legge l'intera cronologia della chat.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
+      <description xml:lang="cs" sparkle:format="plain-text">- Delete expired temporary messages of groups, with their media (#1036)
+- Stop tracking generated Python bytecode (#1038)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1239,6 +1267,8 @@ NOVINKY
 
 - V Nastavení &gt; Obecné nová volba "Zůstat online, i když je WinZapp zavřený (zabrání upozorněním v telefonu, zatímco WinZapp běží na pozadí)" udržuje účet online, dokud používáte počítač, i když je okno WinZappu na pozadí, minimalizované nebo skryté v oznamovací oblasti. Ve výchozím stavu je vypnutá. Když počítač nepoužíváte po dobu nastavenou ve volbě nepřítomnosti, účet přejde do offline, pokud neprobíhá hovor, nahrávání nebo přehrávání zvuku.
 
+- V Nastavení &gt; Úložiště je nová volba "Ponechat mizející zprávy ve skupinách (jinak se po vypršení smažou i s mediálními soubory)" ve výchozím stavu vypnutá. Dokud je vypnutá, WinZapp automaticky maže mizející zprávy ve skupinách a jejich mediální soubory, jakmile uplyne čas nastavený ve skupině, u obou motorů (WPPConnect i Neonize). Zprávy s hvězdičkou a zprávy z doby před zapnutím časovače zůstanou. Smaže se jen kopie v tomto počítači; z WhatsAppu se nesmaže nic. Zaškrtněte volbu, pokud chcete vše ponechat jako dřív.
+
 OPRAVY
 
 - Neonize: po novém spárování účtu teď WinZapp při otevření konverzace s mezerou mezi starými a novými zprávami požádá telefon o chybějící úsek, aniž byste museli stisknout Home na začátku konverzace.
@@ -1291,6 +1321,15 @@ OPRAVY
 - Meta AI: pokud byly podmínky už přijaty v telefonu, ale WhatsApp stále nepotvrzuje přijetí zaznamenané WinZappem, zpráva se nyní přesto odešle, místo aby se WinZapp zastavil s hláškou „nepodařilo se zaznamenat přijetí podmínek“. Pokud ji WhatsApp skutečně odmítne, nadále se zobrazí upozornění, že podmínky pravděpodobně nebyly přijaty. Otázka se v téže relaci neopakuje.
 
 - Informace o konverzaci, Média: ve skupinách s mnoha zprávami karta zobrazovala jen nejstarší média a vynechávala nedávná (například včera přijatý dokument). Nyní načítá celou historii konverzace.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6079alpha/WinZapp-macOS-x86_64.zip" length="395236064" type="application/octet-stream" sparkle:edSignature="BMWVQgZQtIlTaSy5JIZNVvfOPO1AbqqraeRAimMaiyMAzl3j2u2BokZunT7xdnn9S3uNMfafA6zTMg66Ax5tCQ=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6077alpha</title>
+      <pubDate>Thu, 03 Dec 2026 15:46:21 +0000</pubDate>
+      <sparkle:version>3.1.0.60771</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6077alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6077alpha/WinZapp-macOS-x86_64.zip" length="395670577" type="application/octet-stream" sparkle:edSignature="IbPngk+z+U0mG4QQCVWw8n6s228iL+2dXZ9l2LterwmzKdSaxZ1chycrTbQuwn/mWd8C824wYMU9GyF4PC00DQ=="></enclosure>
     </item>
     <item>
@@ -1319,15 +1358,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6070alpha/WinZapp-macOS-x86_64.zip" length="395646119" type="application/octet-stream" sparkle:edSignature="I8B6+ymL4dq9F0tHNr3cJ9Pm/t7EJ60hdFdGfw3v4wIEe3UCgK4Vl5esWMx2e/DbNQfl2DLDJ5mRPOaIlpTGBg=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6068alpha</title>
-      <pubDate>Thu, 03 Dec 2026 02:12:35 +0000</pubDate>
-      <sparkle:version>3.1.0.60681</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6068alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6068alpha/WinZapp-macOS-x86_64.zip" length="395643247" type="application/octet-stream" sparkle:edSignature="8s9boP67pEKpZp71OhLFu5a0sy3+82GzV3X2p2Lx77m/LvXHJY0yT5864agx5MRu8dry50omISrteW3LpkRPCA=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -2445,6 +2475,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 1QpFWy5i2ijXuV/b+hv0gp6YEjrOzDBMwTmzEUWpDmTDiChN5jNrQ1bhfCrLyz781yli4VQB7FAsyZyaam6zCQ==
-length: 573576
+edSignature: EgLmcPZeLSdP0CkrtoY/Mbp2+HH/anJ4FydLEOB8ZR+ZpyQTQlx6WT8wXybS5jQIKHm6yDi2niGm9txbgOKqBg==
+length: 580095
 -->
