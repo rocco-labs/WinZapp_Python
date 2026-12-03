@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6076alpha</title>
-      <pubDate>Thu, 03 Dec 2026 14:18:36 +0000</pubDate>
-      <sparkle:version>3.1.0.60761</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6076alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6077alpha</title>
+      <pubDate>Thu, 03 Dec 2026 15:46:20 +0000</pubDate>
+      <sparkle:version>3.1.0.60771</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6077alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Media tab: read the whole chat history, not only the oldest 20000 messages (#1034)
+      <description xml:lang="en" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -89,6 +89,7 @@ WHAT'S NEW
 
 FIXES
 
+- Neonize: after an account is paired again, opening a conversation with a hole between its old and new messages now makes WinZapp ask the phone for the missing stretch, without pressing Home at the top of the conversation.
 - Received contacts: the "Chat" button (and Enter, or "Chat" in the context menu) did nothing when you had no chat with the contact yet, or when their chat was stored under another form of the number. WinZapp now opens the existing chat or starts a new one with the contact.
 
 - Opening WinZapp: on a slow disk, WinZapp could stop at startup with "Database call timed out after 20s" while it saved the address book, and open normally on the next try. Saving a large number of contacts now waits as long as the other bulk saves, and a contact that cannot be saved at startup no longer stops WinZapp from opening.
@@ -138,7 +139,7 @@ FIXES
 - Meta AI: when the terms were already accepted on the phone but WhatsApp still does not confirm the acceptance WinZapp records, the message is now sent anyway, instead of WinZapp stopping with "could not record the acceptance of the terms". If WhatsApp really refuses it, the notice that the terms were probably not accepted still appears. The question is not repeated in the same session.
 
 - Chat info, Media: in groups with many messages, the tab showed only the oldest media and left out recent ones (for example, a document received yesterday). It now reads the whole chat history.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Media tab: read the whole chat history, not only the oldest 20000 messages (#1034)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -216,6 +217,7 @@ NOVIDADES
 
 CORREÇÕES
 
+- Neonize: depois de parear a conta de novo, ao abrir uma conversa com um buraco entre as mensagens antigas e as novas, o WinZapp agora pede ao celular o trecho que falta, sem precisar apertar Home no topo da conversa.
 - Contatos recebidos: o botão "Conversar" (e Enter ou "Conversar" no menu de contexto) não fazia nada quando você ainda não tinha uma conversa com o contato, ou quando a conversa dele estava guardada sob outro formato do número. Agora o WinZapp abre a conversa existente ou começa uma nova com o contato.
 
 - Abertura do WinZapp: em um disco lento, o WinZapp podia parar ao iniciar com "Database call timed out after 20s" enquanto salvava a lista de contatos, e abrir normalmente na tentativa seguinte. Salvar muitos contatos agora espera tanto quanto os outros salvamentos em lote, e um contato que não puder ser salvo na inicialização não impede mais o WinZapp de abrir.
@@ -265,7 +267,7 @@ CORREÇÕES
 - Meta AI: se os termos já foram aceitos no celular, mas o WhatsApp continua não confirmando o aceite pelo WinZapp, a mensagem agora é enviada mesmo assim, em vez de o WinZapp parar com "não conseguiu registrar o aceite dos termos". Se o WhatsApp realmente recusar, o aviso de que os termos provavelmente não foram aceitos continua aparecendo. A pergunta não é repetida na mesma sessão.
 
 - Dados da conversa, Mídia: em grupos com muitas mensagens, a aba mostrava só as mídias mais antigas e omitia as recentes (por exemplo, um documento recebido ontem). Agora ela lê o histórico inteiro da conversa.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Media tab: read the whole chat history, not only the oldest 20000 messages (#1034)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -343,6 +345,7 @@ NOVIDADES
 
 CORREÇÕES
 
+- Neonize: depois de emparelhar a conta de novo, ao abrir uma conversa com um buraco entre as mensagens antigas e as novas, o WinZapp pede agora ao telemóvel o troço que falta, sem ser preciso premir Home no topo da conversa.
 - Contactos recebidos: o botão "Conversar" (e Enter ou "Conversar" no menu de contexto) não fazia nada quando ainda não tinha uma conversa com o contacto, ou quando a conversa dele estava guardada noutro formato do número. Agora o WinZapp abre a conversa existente ou começa uma nova com o contacto.
 
 - Abertura do WinZapp: num disco lento, o WinZapp podia parar ao iniciar com "Database call timed out after 20s" enquanto guardava a lista de contactos, e abrir normalmente na tentativa seguinte. Guardar muitos contactos passa a esperar tanto quanto as outras gravações em lote, e um contacto que não possa ser guardado no arranque já não impede o WinZapp de abrir.
@@ -392,7 +395,7 @@ CORREÇÕES
 - Meta AI: se os termos já foram aceites no telemóvel, mas o WhatsApp continua a não confirmar o aceite pelo WinZapp, a mensagem passa a ser enviada na mesma, em vez de o WinZapp parar com «não conseguiu registar o aceite dos termos». Se o WhatsApp recusar mesmo, o aviso de que os termos provavelmente não foram aceites continua a aparecer. A pergunta não é repetida na mesma sessão.
 
 - Dados da conversa, Multimédia: em grupos com muitas mensagens, o separador mostrava só os ficheiros multimédia mais antigos e omitia os recentes (por exemplo, um documento recebido ontem). Agora lê o histórico inteiro da conversa.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Media tab: read the whole chat history, not only the oldest 20000 messages (#1034)
+      <description xml:lang="es" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -470,6 +473,7 @@ NOVEDADES
 
 CORRECCIONES
 
+- Neonize: tras volver a vincular una cuenta, al abrir una conversación con un hueco entre los mensajes antiguos y los nuevos, WinZapp ahora pide al teléfono el tramo que falta, sin pulsar Inicio en lo alto de la conversación.
 - Contactos recibidos: el botón "Chatear" (y Intro o "Chatear" en el menú contextual) no hacía nada cuando aún no tenías una conversación con el contacto, o cuando su conversación estaba guardada con otro formato del número. Ahora WinZapp abre la conversación existente o inicia una nueva con el contacto.
 
 - Apertura de WinZapp: en un disco lento, WinZapp podía detenerse al iniciar con "Database call timed out after 20s" mientras guardaba la lista de contactos, y abrirse con normalidad al intentarlo de nuevo. Guardar muchos contactos ahora espera tanto como los demás guardados en lote, y un contacto que no se pueda guardar al iniciar ya no impide que WinZapp se abra.
@@ -519,7 +523,7 @@ CORRECCIONES
 - Meta AI: si los términos ya se aceptaron en el teléfono pero WhatsApp sigue sin confirmar la aceptación que registra WinZapp, el mensaje se envía igualmente, en lugar de que WinZapp se detenga con «no pudo registrar la aceptación de los términos». Si WhatsApp lo rechaza de verdad, sigue apareciendo el aviso de que probablemente no se aceptaron los términos. La pregunta no se repite en la misma sesión.
 
 - Datos del chat, Multimedia: en grupos con muchos mensajes, la pestaña mostraba solo los archivos más antiguos y omitía los recientes (por ejemplo, un documento recibido ayer). Ahora lee todo el historial del chat.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Media tab: read the whole chat history, not only the oldest 20000 messages (#1034)
+      <description xml:lang="pl" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -597,6 +601,7 @@ NOWOŚCI
 
 POPRAWKI
 
+- Neonize: po ponownym sparowaniu konta otwarcie rozmowy z luką między starymi a nowymi wiadomościami powoduje teraz, że WinZapp prosi telefon o brakujący fragment, bez naciskania Home na początku rozmowy.
 - Odebrane kontakty: przycisk „Rozpocznij czat” (oraz Enter lub „Rozpocznij czat” w menu kontekstowym) nic nie robił, gdy nie miałeś jeszcze rozmowy z kontaktem albo gdy jego rozmowa była zapisana pod inną postacią numeru. WinZapp otwiera teraz istniejącą rozmowę albo zakłada nową z kontaktem.
 
 - Uruchamianie WinZappa: na wolnym dysku zapis listy kontaktów mógł zatrzymać uruchamianie z komunikatem „Database call timed out after 20s”. Przy ponownej próbie program mógł otworzyć się prawidłowo. Zbiorczy zapis kontaktów ma teraz taki sam limit czasu jak inne zapisy zbiorcze. Błąd zapisu kontaktu nie blokuje już uruchomienia WinZappa.
@@ -646,7 +651,7 @@ POPRAWKI
 - Meta AI: jeśli warunki zostały już zaakceptowane na telefonie, ale WhatsApp nadal nie potwierdza akceptacji zapisanej przez WinZapp, wiadomość jest teraz wysyłana mimo to, zamiast zatrzymywać się z komunikatem „nie udało się zapisać akceptacji warunków”. Jeśli WhatsApp naprawdę ją odrzuci, nadal pojawia się komunikat, że warunki prawdopodobnie nie zostały zaakceptowane. Pytanie nie powtarza się w tej samej sesji.
 
 - Informacje o czacie, Multimedia: w grupach z wieloma wiadomościami karta pokazywała tylko najstarsze pliki i pomijała najnowsze (na przykład dokument otrzymany wczoraj). Teraz odczytuje całą historię czatu.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Media tab: read the whole chat history, not only the oldest 20000 messages (#1034)
+      <description xml:lang="tr" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -724,6 +729,7 @@ YENİLİKLER
 
 DÜZELTMELER
 
+- Neonize: hesap yeniden eşleştirildikten sonra, eski ve yeni mesajlar arasında boşluk olan bir sohbet açıldığında WinZapp artık eksik kısmı telefondan ister; sohbetin başında Home'a basmanız gerekmez.
 - Alınan kişiler: "Sohbet et" düğmesi (ve Enter ya da bağlam menüsündeki "Sohbet et"), kişiyle henüz bir sohbetiniz olmadığında veya sohbeti numaranın başka bir biçimiyle kaydedildiğinde hiçbir şey yapmıyordu. WinZapp artık mevcut sohbeti açıyor ya da kişiyle yeni bir sohbet başlatıyor.
 
 - WinZapp'ı açma: yavaş bir diskte WinZapp, kişi listesini kaydederken başlangıçta "Database call timed out after 20s" hatasıyla durabiliyor, bir sonraki denemede normal açılıyordu. Çok sayıda kişiyi kaydetmek artık diğer toplu kayıtlar kadar bekliyor ve başlangıçta kaydedilemeyen bir kişi WinZapp'ın açılmasını artık engellemiyor.
@@ -773,7 +779,7 @@ DÜZELTMELER
 - Meta AI: şartlar telefonda zaten kabul edilmişse ancak WhatsApp, WinZapp'in kaydettiği kabulü hâlâ onaylamıyorsa, ileti artık WinZapp "şartların kabulü kaydedilemedi" diyerek durmak yerine yine de gönderilir. WhatsApp gerçekten reddederse, şartların büyük olasılıkla kabul edilmediğini bildiren uyarı yine görünür. Soru aynı oturumda tekrarlanmaz.
 
 - Sohbet bilgisi, Medya: çok mesajlı gruplarda sekme yalnızca en eski medyayı gösteriyor, yenileri (örneğin dün alınan bir belge) atlıyordu. Artık sohbetin tüm geçmişini okuyor.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Media tab: read the whole chat history, not only the oldest 20000 messages (#1034)
+      <description xml:lang="ro" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -851,6 +857,7 @@ NOUTĂȚI
 
 CORECTĂRI
 
+- Neonize: după ce contul este asociat din nou, la deschiderea unei conversații cu o gaură între mesajele vechi și cele noi, WinZapp cere acum telefonului porțiunea lipsă, fără să apeși Home în partea de sus a conversației.
 - Contacte primite: butonul „Conversații” (și Enter sau „Conversații” din meniul contextual) nu făcea nimic când nu aveai încă o conversație cu contactul sau când conversația lui era salvată cu altă formă a numărului. Acum WinZapp deschide conversația existentă sau începe una nouă cu contactul.
 
 - Deschiderea WinZapp: pe un disc lent, WinZapp se putea opri la pornire cu „Database call timed out after 20s” în timp ce salva lista de contacte, și se deschidea normal la următoarea încercare. Salvarea unui număr mare de contacte așteaptă acum la fel de mult ca celelalte salvări în bloc, iar un contact care nu poate fi salvat la pornire nu mai împiedică deschiderea WinZapp.
@@ -900,7 +907,7 @@ CORECTĂRI
 - Meta AI: dacă termenii au fost deja acceptați pe telefon, dar WhatsApp tot nu confirmă acceptarea înregistrată de WinZapp, mesajul este trimis oricum, în loc ca WinZapp să se oprească cu „nu a putut înregistra acceptarea termenilor”. Dacă WhatsApp îl refuză cu adevărat, apare în continuare avertismentul că termenii probabil nu au fost acceptați. Întrebarea nu se repetă în aceeași sesiune.
 
 - Informații despre conversație, Media: în grupurile cu multe mesaje, fila arăta doar fișierele cele mai vechi și le omitea pe cele recente (de exemplu, un document primit ieri). Acum citește întregul istoric al conversației.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Media tab: read the whole chat history, not only the oldest 20000 messages (#1034)
+      <description xml:lang="ar" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -978,6 +985,7 @@ WHAT'S NEW
 
 FIXES
 
+- Neonize: بعد إعادة اقتران الحساب، عند فتح محادثة تنقصها رسائل بين القديم والجديد، يطلب WinZapp من الهاتف الجزء الناقص، ولا يحتاج الأمر إلى الضغط على Home في أعلى المحادثة.
 - جهات الاتصال المستلمة: كان زر "دردشة" (والضغط على Enter أو "دردشة" في قائمة السياق) لا يفعل شيئًا عندما لا تكون لديك محادثة مع جهة الاتصال بعد، أو عندما تكون محادثتها محفوظة بصيغة أخرى للرقم. الآن يفتح WinZapp المحادثة الموجودة أو يبدأ محادثة جديدة مع جهة الاتصال.
 
 - فتح WinZapp: على قرص بطيء، كان WinZapp قد يتوقف عند بدء التشغيل مع الرسالة "Database call timed out after 20s" أثناء حفظ قائمة جهات الاتصال، ثم يفتح بشكل طبيعي في المحاولة التالية. أصبح حفظ عدد كبير من جهات الاتصال ينتظر مثل عمليات الحفظ المجمّعة الأخرى، ولم تعد جهة اتصال يتعذر حفظها عند بدء التشغيل تمنع WinZapp من الفتح.
@@ -1027,7 +1035,7 @@ FIXES
 - Meta AI: إذا كانت الشروط قد قُبلت بالفعل على الهاتف لكن واتساب ما زال لا يؤكد القبول الذي يسجّله WinZapp، فتُرسل الرسالة الآن على أي حال بدل أن يتوقف WinZapp برسالة «تعذّر تسجيل قبول الشروط». وإذا رفضها واتساب فعلًا، يظهر التنبيه بأن الشروط على الأرجح لم تُقبل. ولا يتكرر السؤال في الجلسة نفسها.
 
 - معلومات المحادثة، الوسائط: في المجموعات الكثيرة الرسائل كانت علامة التبويب تعرض أقدم الوسائط فقط وتتجاهل الحديثة (مثل مستند وصل أمس). أصبحت الآن تقرأ سجل المحادثة كله.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Media tab: read the whole chat history, not only the oldest 20000 messages (#1034)
+      <description xml:lang="it" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1105,6 +1113,7 @@ WHAT'S NEW
 
 FIXES
 
+- Neonize: dopo un nuovo abbinamento dell'account, aprendo una conversazione con un buco tra i messaggi vecchi e quelli nuovi, WinZapp ora chiede al telefono il tratto mancante, senza premere Home in cima alla conversazione.
 - Contatti ricevuti: il pulsante "Chat" (e Invio, o "Chat" nel menu contestuale) non faceva nulla quando non avevi ancora una conversazione con il contatto, o quando la sua conversazione era salvata con un altro formato del numero. Ora WinZapp apre la conversazione esistente o ne avvia una nuova con il contatto.
 
 - Opening WinZapp: on a slow disk, WinZapp could stop at startup with "Database call timed out after 20s" while it saved the address book, and open normally on the next try. Saving a large number of contacts now waits as long as the other bulk saves, and a contact that cannot be saved at startup no longer stops WinZapp from opening.
@@ -1154,7 +1163,7 @@ FIXES
 - Meta AI: se i termini sono già stati accettati sul telefono ma WhatsApp continua a non confermare l'accettazione registrata da WinZapp, il messaggio viene inviato comunque, invece di fermarsi con «impossibile registrare l'accettazione dei termini». Se WhatsApp lo rifiuta davvero, compare ancora l'avviso che i termini probabilmente non sono stati accettati. La domanda non viene ripetuta nella stessa sessione.
 
 - Info chat, Media: nei gruppi con molti messaggi la scheda mostrava solo i media più vecchi e ometteva quelli recenti (per esempio un documento ricevuto ieri). Ora legge l'intera cronologia della chat.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Media tab: read the whole chat history, not only the oldest 20000 messages (#1034)
+      <description xml:lang="cs" sparkle:format="plain-text">- Ask the phone for the missing history stretch when an opened chat has a gap (#1035)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1232,6 +1241,7 @@ NOVINKY
 
 OPRAVY
 
+- Neonize: po novém spárování účtu teď WinZapp při otevření konverzace s mezerou mezi starými a novými zprávami požádá telefon o chybějící úsek, aniž byste museli stisknout Home na začátku konverzace.
 - Přijaté kontakty: tlačítko „Chatovat“ (a Enter nebo „Chatovat“ v místní nabídce) nic nedělalo, když jste s kontaktem ještě neměli konverzaci nebo když byla jeho konverzace uložena pod jiným tvarem čísla. WinZapp teď otevře existující konverzaci nebo s kontaktem založí novou.
 
 - Spuštění WinZapp: na pomalém disku se WinZapp mohl při spuštění zastavit s chybou „Database call timed out after 20s“, když ukládal seznam kontaktů, a při dalším pokusu se normálně otevřel. Uložení velkého počtu kontaktů nyní čeká stejně dlouho jako ostatní hromadná ukládání a kontakt, který se při spuštění nepodaří uložit, už WinZapp neznemožní otevřít.
@@ -1281,6 +1291,15 @@ OPRAVY
 - Meta AI: pokud byly podmínky už přijaty v telefonu, ale WhatsApp stále nepotvrzuje přijetí zaznamenané WinZappem, zpráva se nyní přesto odešle, místo aby se WinZapp zastavil s hláškou „nepodařilo se zaznamenat přijetí podmínek“. Pokud ji WhatsApp skutečně odmítne, nadále se zobrazí upozornění, že podmínky pravděpodobně nebyly přijaty. Otázka se v téže relaci neopakuje.
 
 - Informace o konverzaci, Média: ve skupinách s mnoha zprávami karta zobrazovala jen nejstarší média a vynechávala nedávná (například včera přijatý dokument). Nyní načítá celou historii konverzace.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6077alpha/WinZapp-macOS-arm64.zip" length="354492594" type="application/octet-stream" sparkle:edSignature="V13DmMqxpSfgVYr/tF3SXQlhzpmubB+HX+OCtq+YBjdNuoGLNnXhfQ/GW4bxqbFdcEAJG3SIlBYX51VVWu41Aw=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6076alpha</title>
+      <pubDate>Thu, 03 Dec 2026 14:18:36 +0000</pubDate>
+      <sparkle:version>3.1.0.60761</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6076alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6076alpha/WinZapp-macOS-arm64.zip" length="354489956" type="application/octet-stream" sparkle:edSignature="+87jE0408oXghyT7EFtfhmwL0fBIJoIO11DsFtswOi6b/Fvd8S5iPudXSpWqffTTb7S9HL3Ww70LI7d8IoujBA=="></enclosure>
     </item>
     <item>
@@ -1309,15 +1328,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6068alpha/WinZapp-macOS-arm64.zip" length="354470343" type="application/octet-stream" sparkle:edSignature="o8At3LhbBFOCWIefGNvwiPnRQTYzLqhnrjUDrgKmqs4rEug86vtssVNSL4z4C9XzforSp2CEA9f9JWeE3ae+Dw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6067alpha</title>
-      <pubDate>Wed, 02 Dec 2026 23:21:13 +0000</pubDate>
-      <sparkle:version>3.1.0.60671</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6067alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6067alpha/WinZapp-macOS-arm64.zip" length="354468261" type="application/octet-stream" sparkle:edSignature="mV4gU8fiMLEZCQlx+aM/mUWAtnTJfA6uHaoBWKnnVY3qU8MecErtNsKzgsvTtEn7U5BCYsVulo0kDaJVH8QnCw=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -2435,6 +2445,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: qqn9ZiEJ2Afv7MtM6ap5fDeA/aqoN2SOGaH7ufVemOs78OUJW0BULsqmBr6Zhj4ZXwIt3hd0igo4xOmFyZxICw==
-length: 571244
+edSignature: xP1mKUPOVQb66XtgMUKS9kKiGk+GEwy5ELN76EYMolDp67evIJlznq/jLBTssOsiqLjxFbn+yQQURKkLmEAAAQ==
+length: 573567
 -->
