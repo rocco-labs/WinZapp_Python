@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6081alpha</title>
-      <pubDate>Fri, 04 Dec 2026 14:27:24 +0000</pubDate>
-      <sparkle:version>3.1.0.60811</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6081alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6082alpha</title>
+      <pubDate>Fri, 04 Dec 2026 14:53:03 +0000</pubDate>
+      <sparkle:version>3.1.0.60821</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6082alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Log process memory, OS handles and growing object types in the UI census (#1041)
+      <description xml:lang="en" sparkle:format="plain-text">- Warn when the Neonize engine keeps failing to decrypt (#1040) (#1042)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -141,8 +141,9 @@ FIXES
 - Meta AI: when the terms were already accepted on the phone but WhatsApp still does not confirm the acceptance WinZapp records, the message is now sent anyway, instead of WinZapp stopping with "could not record the acceptance of the terms". If WhatsApp really refuses it, the notice that the terms were probably not accepted still appears. The question is not repeated in the same session.
 
 - Chat info, Media: in groups with many messages, the tab showed only the oldest media and left out recent ones (for example, a document received yesterday). It now reads the whole chat history.
-- Chat list: a group created long ago (whose address contains a hyphen) is no longer mistaken for a copy of "Messages to myself" and merged into it. Before, one stray record could move thousands of messages of that group into your own chat.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Log process memory, OS handles and growing object types in the UI census (#1041)
+- Chat list: a group created long ago (whose address contains a hyphen) is no longer mistaken for a copy of "Messages to myself" and merged into it. Before, one stray record could move thousands of messages of that group into your own chat.
+- Neonize, diagnostics: when WhatsApp fails many times in a row to decrypt messages on the account (MAC, session or key errors), WinZapp says so once, at most every six hours, and suggests exporting the logs in Settings, Advanced, to send to the developer. The notice only informs; no session or key is deleted.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Warn when the Neonize engine keeps failing to decrypt (#1040) (#1042)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -272,8 +273,9 @@ CORREÇÕES
 - Meta AI: se os termos já foram aceitos no celular, mas o WhatsApp continua não confirmando o aceite pelo WinZapp, a mensagem agora é enviada mesmo assim, em vez de o WinZapp parar com "não conseguiu registrar o aceite dos termos". Se o WhatsApp realmente recusar, o aviso de que os termos provavelmente não foram aceitos continua aparecendo. A pergunta não é repetida na mesma sessão.
 
 - Dados da conversa, Mídia: em grupos com muitas mensagens, a aba mostrava só as mídias mais antigas e omitia as recentes (por exemplo, um documento recebido ontem). Agora ela lê o histórico inteiro da conversa.
-- Lista de conversas: um grupo criado há muito tempo (cujo endereço contém um hífen) deixa de ser confundido com uma cópia de "Mensagens para mim" e misturado a ela. Antes, um único registro estranho podia levar milhares de mensagens desse grupo para a sua própria conversa.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Log process memory, OS handles and growing object types in the UI census (#1041)
+- Lista de conversas: um grupo criado há muito tempo (cujo endereço contém um hífen) deixa de ser confundido com uma cópia de "Mensagens para mim" e misturado a ela. Antes, um único registro estranho podia levar milhares de mensagens desse grupo para a sua própria conversa.
+- Neonize, diagnóstico: quando o WhatsApp falha muitas vezes seguidas ao descriptografar mensagens da conta (erros de MAC, de sessão ou de chave), o WinZapp avisa por voz uma vez, no máximo a cada seis horas, e sugere exportar os logs em Configurações, Avançadas, para enviar ao desenvolvedor. O aviso só informa; nenhuma sessão ou chave é apagada.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Warn when the Neonize engine keeps failing to decrypt (#1040) (#1042)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -403,8 +405,9 @@ CORREÇÕES
 - Meta AI: se os termos já foram aceites no telemóvel, mas o WhatsApp continua a não confirmar o aceite pelo WinZapp, a mensagem passa a ser enviada na mesma, em vez de o WinZapp parar com «não conseguiu registar o aceite dos termos». Se o WhatsApp recusar mesmo, o aviso de que os termos provavelmente não foram aceites continua a aparecer. A pergunta não é repetida na mesma sessão.
 
 - Dados da conversa, Multimédia: em grupos com muitas mensagens, o separador mostrava só os ficheiros multimédia mais antigos e omitia os recentes (por exemplo, um documento recebido ontem). Agora lê o histórico inteiro da conversa.
-- Lista de conversas: um grupo criado há muito tempo (cujo endereço contém um hífen) deixa de ser confundido com uma cópia de "Mensagens para mim" e misturado nela. Antes, um único registo estranho podia levar milhares de mensagens desse grupo para a sua própria conversa.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Log process memory, OS handles and growing object types in the UI census (#1041)
+- Lista de conversas: um grupo criado há muito tempo (cujo endereço contém um hífen) deixa de ser confundido com uma cópia de "Mensagens para mim" e misturado nela. Antes, um único registo estranho podia levar milhares de mensagens desse grupo para a sua própria conversa.
+- Neonize, diagnóstico: quando o WhatsApp falha muitas vezes seguidas ao desencriptar mensagens da conta (erros de MAC, de sessão ou de chave), o WinZapp avisa por voz uma vez, no máximo a cada seis horas, e sugere exportar os registos em Definições, Avançadas, para enviar ao programador. O aviso só informa; nenhuma sessão ou chave é apagada.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Warn when the Neonize engine keeps failing to decrypt (#1040) (#1042)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -534,8 +537,9 @@ CORRECCIONES
 - Meta AI: si los términos ya se aceptaron en el teléfono pero WhatsApp sigue sin confirmar la aceptación que registra WinZapp, el mensaje se envía igualmente, en lugar de que WinZapp se detenga con «no pudo registrar la aceptación de los términos». Si WhatsApp lo rechaza de verdad, sigue apareciendo el aviso de que probablemente no se aceptaron los términos. La pregunta no se repite en la misma sesión.
 
 - Datos del chat, Multimedia: en grupos con muchos mensajes, la pestaña mostraba solo los archivos más antiguos y omitía los recientes (por ejemplo, un documento recibido ayer). Ahora lee todo el historial del chat.
-- Lista de chats: un grupo creado hace mucho tiempo (cuya dirección contiene un guion) deja de confundirse con una copia de "Mensajes para mí" y de mezclarse con ella. Antes, un solo registro extraño podía llevar miles de mensajes de ese grupo a tu propio chat.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Log process memory, OS handles and growing object types in the UI census (#1041)
+- Lista de chats: un grupo creado hace mucho tiempo (cuya dirección contiene un guion) deja de confundirse con una copia de "Mensajes para mí" y de mezclarse con ella. Antes, un solo registro extraño podía llevar miles de mensajes de ese grupo a tu propio chat.
+- Neonize, diagnóstico: cuando WhatsApp falla muchas veces seguidas al descifrar mensajes de la cuenta (errores de MAC, de sesión o de clave), WinZapp lo avisa una vez, como máximo cada seis horas, y sugiere exportar los registros en Configuración, Avanzadas, para enviarlos al desarrollador. El aviso solo informa; no se borra ninguna sesión ni clave.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Warn when the Neonize engine keeps failing to decrypt (#1040) (#1042)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -665,8 +669,9 @@ POPRAWKI
 - Meta AI: jeśli warunki zostały już zaakceptowane na telefonie, ale WhatsApp nadal nie potwierdza akceptacji zapisanej przez WinZapp, wiadomość jest teraz wysyłana mimo to, zamiast zatrzymywać się z komunikatem „nie udało się zapisać akceptacji warunków”. Jeśli WhatsApp naprawdę ją odrzuci, nadal pojawia się komunikat, że warunki prawdopodobnie nie zostały zaakceptowane. Pytanie nie powtarza się w tej samej sesji.
 
 - Informacje o czacie, Multimedia: w grupach z wieloma wiadomościami karta pokazywała tylko najstarsze pliki i pomijała najnowsze (na przykład dokument otrzymany wczoraj). Teraz odczytuje całą historię czatu.
-- Lista czatów: grupa utworzona dawno temu (jej adres zawiera myślnik) nie jest już mylona z kopią czatu "Wiadomości do siebie" i nie jest do niego włączana. Wcześniej jeden dziwny rekord mógł przenieść tysiące wiadomości tej grupy do Twojego własnego czatu.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Log process memory, OS handles and growing object types in the UI census (#1041)
+- Lista czatów: grupa utworzona dawno temu (jej adres zawiera myślnik) nie jest już mylona z kopią czatu "Wiadomości do siebie" i nie jest do niego włączana. Wcześniej jeden dziwny rekord mógł przenieść tysiące wiadomości tej grupy do Twojego własnego czatu.
+- Neonize, diagnostyka: gdy WhatsApp wielokrotnie z rzędu nie potrafi odszyfrować wiadomości konta (błędy MAC, sesji lub klucza), WinZapp informuje o tym raz, najwyżej co sześć godzin, i proponuje wyeksportowanie logów w Ustawieniach, Zaawansowane, aby wysłać je deweloperowi. Komunikat tylko informuje; żadna sesja ani klucz nie jest usuwany.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Warn when the Neonize engine keeps failing to decrypt (#1040) (#1042)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -796,8 +801,9 @@ DÜZELTMELER
 - Meta AI: şartlar telefonda zaten kabul edilmişse ancak WhatsApp, WinZapp'in kaydettiği kabulü hâlâ onaylamıyorsa, ileti artık WinZapp "şartların kabulü kaydedilemedi" diyerek durmak yerine yine de gönderilir. WhatsApp gerçekten reddederse, şartların büyük olasılıkla kabul edilmediğini bildiren uyarı yine görünür. Soru aynı oturumda tekrarlanmaz.
 
 - Sohbet bilgisi, Medya: çok mesajlı gruplarda sekme yalnızca en eski medyayı gösteriyor, yenileri (örneğin dün alınan bir belge) atlıyordu. Artık sohbetin tüm geçmişini okuyor.
-- Sohbet listesi: uzun zaman önce oluşturulmuş bir grup (adresinde tire bulunan), artık "Kendime mesajlar" sohbetinin kopyası sanılıp ona karıştırılmıyor. Önceden tek bir garip kayıt, o grubun binlerce mesajını kendi sohbetinize taşıyabiliyordu.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Log process memory, OS handles and growing object types in the UI census (#1041)
+- Sohbet listesi: uzun zaman önce oluşturulmuş bir grup (adresinde tire bulunan), artık "Kendime mesajlar" sohbetinin kopyası sanılıp ona karıştırılmıyor. Önceden tek bir garip kayıt, o grubun binlerce mesajını kendi sohbetinize taşıyabiliyordu.
+- Neonize, tanılama: WhatsApp hesaptaki mesajların şifresini art arda çok kez çözemediğinde (MAC, oturum veya anahtar hataları), WinZapp bunu en fazla altı saatte bir olmak üzere bir kez bildirir ve günlükleri Ayarlar, Gelişmiş bölümünden dışa aktarıp geliştiriciye göndermenizi önerir. Bildirim yalnızca bilgi verir; hiçbir oturum veya anahtar silinmez.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Warn when the Neonize engine keeps failing to decrypt (#1040) (#1042)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -927,8 +933,9 @@ CORECTĂRI
 - Meta AI: dacă termenii au fost deja acceptați pe telefon, dar WhatsApp tot nu confirmă acceptarea înregistrată de WinZapp, mesajul este trimis oricum, în loc ca WinZapp să se oprească cu „nu a putut înregistra acceptarea termenilor”. Dacă WhatsApp îl refuză cu adevărat, apare în continuare avertismentul că termenii probabil nu au fost acceptați. Întrebarea nu se repetă în aceeași sesiune.
 
 - Informații despre conversație, Media: în grupurile cu multe mesaje, fila arăta doar fișierele cele mai vechi și le omitea pe cele recente (de exemplu, un document primit ieri). Acum citește întregul istoric al conversației.
-- Lista de conversații: un grup creat cu mult timp în urmă (a cărui adresă conține o cratimă) nu mai este confundat cu o copie a conversației „Mesaje către mine” și nu mai este amestecat cu ea. Înainte, o singură înregistrare ciudată putea muta mii de mesaje ale grupului în propria ta conversație.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Log process memory, OS handles and growing object types in the UI census (#1041)
+- Lista de conversații: un grup creat cu mult timp în urmă (a cărui adresă conține o cratimă) nu mai este confundat cu o copie a conversației „Mesaje către mine” și nu mai este amestecat cu ea. Înainte, o singură înregistrare ciudată putea muta mii de mesaje ale grupului în propria ta conversație.
+- Neonize, diagnosticare: când WhatsApp nu reușește de multe ori la rând să decripteze mesajele contului (erori de MAC, de sesiune sau de cheie), WinZapp anunță o dată, cel mult la fiecare șase ore, și sugerează exportul jurnalelor din Setări, Avansate, pentru a fi trimise dezvoltatorului. Anunțul doar informează; nicio sesiune sau cheie nu este ștearsă.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Warn when the Neonize engine keeps failing to decrypt (#1040) (#1042)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1058,8 +1065,9 @@ FIXES
 - Meta AI: إذا كانت الشروط قد قُبلت بالفعل على الهاتف لكن واتساب ما زال لا يؤكد القبول الذي يسجّله WinZapp، فتُرسل الرسالة الآن على أي حال بدل أن يتوقف WinZapp برسالة «تعذّر تسجيل قبول الشروط». وإذا رفضها واتساب فعلًا، يظهر التنبيه بأن الشروط على الأرجح لم تُقبل. ولا يتكرر السؤال في الجلسة نفسها.
 
 - معلومات المحادثة، الوسائط: في المجموعات الكثيرة الرسائل كانت علامة التبويب تعرض أقدم الوسائط فقط وتتجاهل الحديثة (مثل مستند وصل أمس). أصبحت الآن تقرأ سجل المحادثة كله.
-- قائمة المحادثات: لم تعد المجموعة التي أُنشئت منذ زمن بعيد (والتي يحتوي عنوانها على شرطة) تُعدّ نسخة من محادثة "رسائل لنفسي" ولا تُدمج فيها. كان سجل غريب واحد يمكن أن ينقل آلاف رسائل هذه المجموعة إلى محادثتك الشخصية.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Log process memory, OS handles and growing object types in the UI census (#1041)
+- قائمة المحادثات: لم تعد المجموعة التي أُنشئت منذ زمن بعيد (والتي يحتوي عنوانها على شرطة) تُعدّ نسخة من محادثة "رسائل لنفسي" ولا تُدمج فيها. كان سجل غريب واحد يمكن أن ينقل آلاف رسائل هذه المجموعة إلى محادثتك الشخصية.
+- Neonize، التشخيص: عندما يفشل WhatsApp مرات كثيرة متتالية في فك تشفير رسائل الحساب (أخطاء MAC أو الجلسة أو المفتاح)، يُعلمك WinZapp بذلك مرة واحدة، كل ست ساعات على الأكثر، ويقترح تصدير السجلات من الإعدادات، متقدم، لإرسالها إلى المطوّر. التنبيه للإعلام فقط؛ لا تُحذف أي جلسة أو مفتاح.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Warn when the Neonize engine keeps failing to decrypt (#1040) (#1042)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1189,8 +1197,9 @@ FIXES
 - Meta AI: se i termini sono già stati accettati sul telefono ma WhatsApp continua a non confermare l'accettazione registrata da WinZapp, il messaggio viene inviato comunque, invece di fermarsi con «impossibile registrare l'accettazione dei termini». Se WhatsApp lo rifiuta davvero, compare ancora l'avviso che i termini probabilmente non sono stati accettati. La domanda non viene ripetuta nella stessa sessione.
 
 - Info chat, Media: nei gruppi con molti messaggi la scheda mostrava solo i media più vecchi e ometteva quelli recenti (per esempio un documento ricevuto ieri). Ora legge l'intera cronologia della chat.
-- Elenco delle chat: un gruppo creato molto tempo fa (il cui indirizzo contiene un trattino) non viene più scambiato per una copia di "Messaggi a me stesso" e unito a essa. Prima, un solo record anomalo poteva spostare migliaia di messaggi di quel gruppo nella tua chat personale.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Log process memory, OS handles and growing object types in the UI census (#1041)
+- Elenco delle chat: un gruppo creato molto tempo fa (il cui indirizzo contiene un trattino) non viene più scambiato per una copia di "Messaggi a me stesso" e unito a essa. Prima, un solo record anomalo poteva spostare migliaia di messaggi di quel gruppo nella tua chat personale.
+- Neonize, diagnostica: quando WhatsApp non riesce molte volte di seguito a decifrare i messaggi dell'account (errori di MAC, di sessione o di chiave), WinZapp lo segnala una volta, al massimo ogni sei ore, e suggerisce di esportare il registro in Impostazioni, Avanzata, per inviarlo allo sviluppatore. L'avviso informa soltanto; nessuna sessione o chiave viene eliminata.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Warn when the Neonize engine keeps failing to decrypt (#1040) (#1042)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1320,7 +1329,17 @@ OPRAVY
 - Meta AI: pokud byly podmínky už přijaty v telefonu, ale WhatsApp stále nepotvrzuje přijetí zaznamenané WinZappem, zpráva se nyní přesto odešle, místo aby se WinZapp zastavil s hláškou „nepodařilo se zaznamenat přijetí podmínek“. Pokud ji WhatsApp skutečně odmítne, nadále se zobrazí upozornění, že podmínky pravděpodobně nebyly přijaty. Otázka se v téže relaci neopakuje.
 
 - Informace o konverzaci, Média: ve skupinách s mnoha zprávami karta zobrazovala jen nejstarší média a vynechávala nedávná (například včera přijatý dokument). Nyní načítá celou historii konverzace.
-- Seznam chatů: dávno vytvořená skupina (jejíž adresa obsahuje pomlčku) se už nezaměňuje za kopii chatu „Zprávy sobě“ a nesloučí se s ním. Dříve mohl jediný podivný záznam přesunout tisíce zpráv této skupiny do vašeho vlastního chatu.</description>
+- Seznam chatů: dávno vytvořená skupina (jejíž adresa obsahuje pomlčku) se už nezaměňuje za kopii chatu „Zprávy sobě“ a nesloučí se s ním. Dříve mohl jediný podivný záznam přesunout tisíce zpráv této skupiny do vašeho vlastního chatu.
+- Neonize, diagnostika: když WhatsApp opakovaně za sebou selže při dešifrování zpráv účtu (chyby MAC, relace nebo klíče), WinZapp to jednou oznámí, nejvýše každých šest hodin, a doporučí exportovat protokoly v Nastavení, Pokročilé, a poslat je vývojáři. Oznámení pouze informuje; žádná relace ani klíč se nemaže.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6082alpha/WinZapp-macOS-x86_64.zip" length="395030455" type="application/octet-stream" sparkle:edSignature="KDB37h2AcEN4GDStnit1MoR/dM7ulLAgYv2DqzCNABYZM6nhEpAPMv4C5VPb7XlRdyo5YNeSG/D1Afei7MtqBA=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6081alpha</title>
+      <pubDate>Fri, 04 Dec 2026 14:27:24 +0000</pubDate>
+      <sparkle:version>3.1.0.60811</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6081alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6081alpha/WinZapp-macOS-x86_64.zip" length="395025061" type="application/octet-stream" sparkle:edSignature="N10HxQUoJ+PuWAL487GDSRExr//dl1WgqhARdZS9IOp68lt0xt6DeS8XhOkMq5XvFvgu4tUg9efAavZU4xyTDA=="></enclosure>
     </item>
     <item>
@@ -1349,15 +1368,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6077alpha/WinZapp-macOS-x86_64.zip" length="395670577" type="application/octet-stream" sparkle:edSignature="IbPngk+z+U0mG4QQCVWw8n6s228iL+2dXZ9l2LterwmzKdSaxZ1chycrTbQuwn/mWd8C824wYMU9GyF4PC00DQ=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6076alpha</title>
-      <pubDate>Thu, 03 Dec 2026 14:18:37 +0000</pubDate>
-      <sparkle:version>3.1.0.60761</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6076alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6076alpha/WinZapp-macOS-x86_64.zip" length="395668012" type="application/octet-stream" sparkle:edSignature="mnaczUyL8JTBbDZ+5g6GVQ7/eSXIOCRFkDx03pr7STQeInThB3iNacFrSZ5lIuGPbiDKNwAE5mqoJERb/T1BBQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -2475,6 +2485,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: hsByA63D9oQhNLADCWm/EUQ/uysDYLu1GOKM/0kRhd/wl77YV84VCfxTmsGcnkw+HAaTNCnPoR27htFQdV5ZBA==
-length: 582567
+edSignature: yaGJ42iL6ueNBs5OSUeMkSsV/wNYRgqU0iVeQLrEoiOb6EeAQ1f2Ds98gl+a9crUFLjP/9VK2tLSvfz1VJRhCg==
+length: 586161
 -->
