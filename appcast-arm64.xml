@@ -5,13 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6083alpha</title>
-      <pubDate>Fri, 04 Dec 2026 17:42:31 +0000</pubDate>
-      <sparkle:version>3.1.0.60831</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6083alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6087alpha</title>
+      <pubDate>Fri, 04 Dec 2026 20:24:58 +0000</pubDate>
+      <sparkle:version>3.1.0.60871</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6087alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Time the accessibility answers of wx.Accessible subclasses in the UI census (#1043)
+      <description xml:lang="en" sparkle:format="plain-text">- Move Reply to the top of the message context menu (#1049)
+- Fix Neonize upload progress reading 100% from the start (#1050)
+- Delete message: Enter deletes from the radio buttons; no dialog when confirmation is off (#1045) (#1051)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -89,6 +91,12 @@ WHAT'S NEW
 
 - In Settings &gt; Storage, the new "Retain disappearing messages of groups (otherwise they are deleted, with their media files, when they expire)" option is off by default. While it is off, WinZapp automatically deletes the disappearing messages of groups, and their media files, once the time set in the group has run out, with both engines (WPPConnect and Neonize). Starred messages, and messages from before the timer was turned on, are kept. Only the copy on this computer is deleted; nothing is deleted from WhatsApp. Tick the option to keep them all, as before.
 
+- In Chat info and Group info, the Media tab has a new "Sort by" choice: oldest first, newest first, largest first, smallest first, or by name. Photos, videos and audio received from now on also show their file size.
+
+- In a message's context menu, "Reply" is now the first item, even before "Go to quoted message".
+
+- Deleting messages: in the delete message window, press Enter on "Delete for me" or "Delete for everyone" to delete right away, without Tabbing to the Delete button. In Settings &gt; Interface &gt; Confirmations, the new "Ask for confirmation before deleting messages" option is on by default; when you turn it off, a message that can only be deleted for you is deleted at once, with no window, and its media follows the "Also delete the media from your phone" default in Settings.
+
 FIXES
 
 - Neonize: after an account is paired again, opening a conversation with a hole between its old and new messages now makes WinZapp ask the phone for the missing stretch, without pressing Home at the top of the conversation.
@@ -143,7 +151,9 @@ FIXES
 - Chat info, Media: in groups with many messages, the tab showed only the oldest media and left out recent ones (for example, a document received yesterday). It now reads the whole chat history.
 - Chat list: a group created long ago (whose address contains a hyphen) is no longer mistaken for a copy of "Messages to myself" and merged into it. Before, one stray record could move thousands of messages of that group into your own chat.
 - Neonize, diagnostics: when WhatsApp fails many times in a row to decrypt messages on the account (MAC, session or key errors), WinZapp says so once, at most every six hours, and suggests exporting the logs in Settings, Advanced, to send to the developer. The notice only informs; no session or key is deleted.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Time the accessibility answers of wx.Accessible subclasses in the UI census (#1043)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Move Reply to the top of the message context menu (#1049)
+- Fix Neonize upload progress reading 100% from the start (#1050)
+- Delete message: Enter deletes from the radio buttons; no dialog when confirmation is off (#1045) (#1051)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -221,6 +231,12 @@ NOVIDADES
 
 - Em Configurações &gt; Armazenamento, a nova opção "Reter mensagens temporárias dos grupos (desmarcado, elas são apagadas com seus arquivos de mídia quando expiram)" vem desmarcada. Desmarcada, o WinZapp apaga sozinho as mensagens temporárias dos grupos, e os arquivos de mídia delas, quando passa o tempo definido no grupo, nos dois motores (WPPConnect e Neonize). Mensagens favoritas e mensagens de antes de o tempo ser ativado ficam. Só a cópia deste computador é apagada; nada é apagado do WhatsApp. Marque a opção para guardar tudo, como antes.
 
+- Nos dados da conversa e do grupo, a aba Mídia ganhou "Ordenar por": a lista pode ficar das mais antigas, das mais recentes, das maiores, das menores ou por nome. Fotos, vídeos e áudios recebidos daqui para frente também mostram o tamanho do arquivo.
+
+- No menu de contexto de uma mensagem, "Responder" agora é o primeiro item, antes até de "Ir para a mensagem citada".
+
+- Apagar mensagens: na janela de apagar mensagem, pressione Enter em "Apagar para mim" ou "Apagar para todos" para apagar na hora, sem ir com Tab até o botão Apagar. Em Configurações &gt; Interface &gt; Confirmações, a nova opção "Pedir confirmação antes de apagar mensagens" vem ativada; ao desativá-la, uma mensagem que só pode ser apagada para você é apagada na hora, sem janela, e a mídia segue a opção padrão "Apagar também a mídia do celular" das Configurações.
+
 CORREÇÕES
 
 - Neonize: depois de parear a conta de novo, ao abrir uma conversa com um buraco entre as mensagens antigas e as novas, o WinZapp agora pede ao celular o trecho que falta, sem precisar apertar Home no topo da conversa.
@@ -275,7 +291,9 @@ CORREÇÕES
 - Dados da conversa, Mídia: em grupos com muitas mensagens, a aba mostrava só as mídias mais antigas e omitia as recentes (por exemplo, um documento recebido ontem). Agora ela lê o histórico inteiro da conversa.
 - Lista de conversas: um grupo criado há muito tempo (cujo endereço contém um hífen) deixa de ser confundido com uma cópia de "Mensagens para mim" e misturado a ela. Antes, um único registro estranho podia levar milhares de mensagens desse grupo para a sua própria conversa.
 - Neonize, diagnóstico: quando o WhatsApp falha muitas vezes seguidas ao descriptografar mensagens da conta (erros de MAC, de sessão ou de chave), o WinZapp avisa por voz uma vez, no máximo a cada seis horas, e sugere exportar os logs em Configurações, Avançadas, para enviar ao desenvolvedor. O aviso só informa; nenhuma sessão ou chave é apagada.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Time the accessibility answers of wx.Accessible subclasses in the UI census (#1043)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Move Reply to the top of the message context menu (#1049)
+- Fix Neonize upload progress reading 100% from the start (#1050)
+- Delete message: Enter deletes from the radio buttons; no dialog when confirmation is off (#1045) (#1051)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -353,6 +371,12 @@ NOVIDADES
 
 - Em Definições &gt; Armazenamento, a nova opção "Reter as mensagens temporárias dos grupos (desmarcado, são apagadas com os respetivos ficheiros multimédia quando expiram)" vem desmarcada. Desmarcada, o WinZapp apaga automaticamente as mensagens temporárias dos grupos, e os ficheiros multimédia respetivos, quando passa o tempo definido no grupo, nos dois motores (WPPConnect e Neonize). As mensagens favoritas e as de antes de o tempo ser ativado ficam. Só a cópia deste computador é apagada; nada é apagado do WhatsApp. Marque a opção para guardar tudo, como antes.
 
+- Nos dados da conversa e do grupo, o separador Multimédia ganhou "Ordenar por": a lista pode ficar das mais antigas, das mais recentes, das maiores, das menores ou por nome. As fotos, os vídeos e os áudios recebidos a partir de agora também mostram o tamanho do ficheiro.
+
+- No menu de contexto de uma mensagem, "Responder" passa a ser o primeiro item, antes até de "Ir para a mensagem citada".
+
+- Eliminar mensagens: na janela de eliminar mensagem, prima Enter em "Eliminar para mim" ou "Eliminar para todos" para eliminar logo, sem ir com Tab até ao botão Eliminar. Em Definições &gt; Interface &gt; Confirmações, a nova opção "Pedir confirmação antes de eliminar mensagens" vem ativada; ao desativá-la, uma mensagem que só pode ser eliminada para si é eliminada logo, sem janela, e a multimédia segue a opção predefinida "Eliminar também a multimédia do telemóvel" das Definições.
+
 CORREÇÕES
 
 - Neonize: depois de emparelhar a conta de novo, ao abrir uma conversa com um buraco entre as mensagens antigas e as novas, o WinZapp pede agora ao telemóvel o troço que falta, sem ser preciso premir Home no topo da conversa.
@@ -407,7 +431,9 @@ CORREÇÕES
 - Dados da conversa, Multimédia: em grupos com muitas mensagens, o separador mostrava só os ficheiros multimédia mais antigos e omitia os recentes (por exemplo, um documento recebido ontem). Agora lê o histórico inteiro da conversa.
 - Lista de conversas: um grupo criado há muito tempo (cujo endereço contém um hífen) deixa de ser confundido com uma cópia de "Mensagens para mim" e misturado nela. Antes, um único registo estranho podia levar milhares de mensagens desse grupo para a sua própria conversa.
 - Neonize, diagnóstico: quando o WhatsApp falha muitas vezes seguidas ao desencriptar mensagens da conta (erros de MAC, de sessão ou de chave), o WinZapp avisa por voz uma vez, no máximo a cada seis horas, e sugere exportar os registos em Definições, Avançadas, para enviar ao programador. O aviso só informa; nenhuma sessão ou chave é apagada.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Time the accessibility answers of wx.Accessible subclasses in the UI census (#1043)
+      <description xml:lang="es" sparkle:format="plain-text">- Move Reply to the top of the message context menu (#1049)
+- Fix Neonize upload progress reading 100% from the start (#1050)
+- Delete message: Enter deletes from the radio buttons; no dialog when confirmation is off (#1045) (#1051)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -485,6 +511,12 @@ NOVEDADES
 
 - En Ajustes &gt; Almacenamiento, la nueva opción "Conservar los mensajes temporales de los grupos (si no, se eliminan con sus archivos multimedia al caducar)" viene desmarcada. Mientras está desmarcada, WinZapp elimina automáticamente los mensajes temporales de los grupos, y sus archivos multimedia, cuando pasa el tiempo definido en el grupo, con los dos motores (WPPConnect y Neonize). Los mensajes destacados y los anteriores a la activación del temporizador se conservan. Solo se elimina la copia de este equipo; no se elimina nada de WhatsApp. Marca la opción para conservarlo todo, como antes.
 
+- En la información del chat y del grupo, Multimedia tiene una nueva opción "Ordenar por": más antiguos primero, más recientes primero, más grandes primero, más pequeños primero o por nombre. Las fotos, los vídeos y los audios recibidos a partir de ahora también muestran el tamaño del archivo.
+
+- En el menú contextual de un mensaje, "Responder" es ahora el primer elemento, incluso antes de "Ir al mensaje citado".
+
+- Eliminar mensajes: en la ventana de eliminar mensaje, pulsa Enter en "Eliminar para mí" o "Eliminar para todos" para eliminar al instante, sin ir con Tab hasta el botón Eliminar. En Ajustes &gt; Interfaz &gt; Confirmaciones, la nueva opción "Pedir confirmación antes de eliminar mensajes" viene activada; al desactivarla, un mensaje que solo se puede eliminar para ti se elimina al instante, sin ventana, y el archivo multimedia sigue la opción predeterminada "Eliminar también el archivo multimedia del teléfono" de los Ajustes.
+
 CORRECCIONES
 
 - Neonize: tras volver a vincular una cuenta, al abrir una conversación con un hueco entre los mensajes antiguos y los nuevos, WinZapp ahora pide al teléfono el tramo que falta, sin pulsar Inicio en lo alto de la conversación.
@@ -539,7 +571,9 @@ CORRECCIONES
 - Datos del chat, Multimedia: en grupos con muchos mensajes, la pestaña mostraba solo los archivos más antiguos y omitía los recientes (por ejemplo, un documento recibido ayer). Ahora lee todo el historial del chat.
 - Lista de chats: un grupo creado hace mucho tiempo (cuya dirección contiene un guion) deja de confundirse con una copia de "Mensajes para mí" y de mezclarse con ella. Antes, un solo registro extraño podía llevar miles de mensajes de ese grupo a tu propio chat.
 - Neonize, diagnóstico: cuando WhatsApp falla muchas veces seguidas al descifrar mensajes de la cuenta (errores de MAC, de sesión o de clave), WinZapp lo avisa una vez, como máximo cada seis horas, y sugiere exportar los registros en Configuración, Avanzadas, para enviarlos al desarrollador. El aviso solo informa; no se borra ninguna sesión ni clave.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Time the accessibility answers of wx.Accessible subclasses in the UI census (#1043)
+      <description xml:lang="pl" sparkle:format="plain-text">- Move Reply to the top of the message context menu (#1049)
+- Fix Neonize upload progress reading 100% from the start (#1050)
+- Delete message: Enter deletes from the radio buttons; no dialog when confirmation is off (#1045) (#1051)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -617,6 +651,12 @@ NOWOŚCI
 
 - W Ustawienia &gt; Pamięć nowa opcja "Zachowuj znikające wiadomości w grupach (w przeciwnym razie są usuwane razem z plikami multimedialnymi po wygaśnięciu)" jest domyślnie wyłączona. Gdy jest wyłączona, WinZapp automatycznie usuwa znikające wiadomości w grupach i ich pliki multimedialne, gdy minie czas ustawiony w grupie, w obu silnikach (WPPConnect i Neonize). Wiadomości z gwiazdką i wiadomości sprzed włączenia czasomierza zostają. Usuwana jest tylko kopia na tym komputerze; z WhatsApp nic nie jest usuwane. Zaznacz opcję, aby zachować wszystko, jak dawniej.
 
+- W informacjach o czacie i grupie karta Media ma nowy wybór „Sortuj według”: najstarsze najpierw, najnowsze najpierw, największe najpierw, najmniejsze najpierw lub według nazwy. Zdjęcia, filmy i nagrania audio odebrane od teraz pokazują też rozmiar pliku.
+
+- W menu kontekstowym wiadomości „Odpowiedz” jest teraz pierwszą pozycją, jeszcze przed „Przejdź do cytowanej wiadomości”.
+
+- Usuwanie wiadomości: w oknie usuwania wiadomości naciśnij Enter na „Usuń u mnie” lub „Usuń u wszystkich”, aby usunąć od razu, bez przechodzenia klawiszem Tab do przycisku Usuń. W Ustawienia &gt; Interfejs &gt; Potwierdzenia nowa opcja „Pytaj o potwierdzenie przed usunięciem wiadomości” jest domyślnie włączona; po jej wyłączeniu wiadomość, którą można usunąć tylko u Ciebie, jest usuwana od razu, bez okna, a multimedia zgodnie z domyślną opcją „Usuń też multimedia z telefonu” w ustawieniach.
+
 POPRAWKI
 
 - Neonize: po ponownym sparowaniu konta otwarcie rozmowy z luką między starymi a nowymi wiadomościami powoduje teraz, że WinZapp prosi telefon o brakujący fragment, bez naciskania Home na początku rozmowy.
@@ -671,7 +711,9 @@ POPRAWKI
 - Informacje o czacie, Multimedia: w grupach z wieloma wiadomościami karta pokazywała tylko najstarsze pliki i pomijała najnowsze (na przykład dokument otrzymany wczoraj). Teraz odczytuje całą historię czatu.
 - Lista czatów: grupa utworzona dawno temu (jej adres zawiera myślnik) nie jest już mylona z kopią czatu "Wiadomości do siebie" i nie jest do niego włączana. Wcześniej jeden dziwny rekord mógł przenieść tysiące wiadomości tej grupy do Twojego własnego czatu.
 - Neonize, diagnostyka: gdy WhatsApp wielokrotnie z rzędu nie potrafi odszyfrować wiadomości konta (błędy MAC, sesji lub klucza), WinZapp informuje o tym raz, najwyżej co sześć godzin, i proponuje wyeksportowanie logów w Ustawieniach, Zaawansowane, aby wysłać je deweloperowi. Komunikat tylko informuje; żadna sesja ani klucz nie jest usuwany.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Time the accessibility answers of wx.Accessible subclasses in the UI census (#1043)
+      <description xml:lang="tr" sparkle:format="plain-text">- Move Reply to the top of the message context menu (#1049)
+- Fix Neonize upload progress reading 100% from the start (#1050)
+- Delete message: Enter deletes from the radio buttons; no dialog when confirmation is off (#1045) (#1051)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -749,6 +791,12 @@ YENİLİKLER
 
 - Ayarlar &gt; Depolama içindeki yeni "Gruplardaki kaybolan mesajları sakla (aksi halde süreleri dolunca medya dosyalarıyla birlikte silinir)" seçeneği varsayılan olarak kapalıdır. Kapalıyken WinZapp, grupta ayarlanan süre dolunca gruplardaki kaybolan mesajları ve medya dosyalarını iki motorda da (WPPConnect ve Neonize) kendiliğinden siler. Yıldızlı mesajlar ve zamanlayıcı açılmadan önceki mesajlar kalır. Yalnızca bu bilgisayardaki kopya silinir; WhatsApp'tan hiçbir şey silinmez. Her şeyi eskisi gibi saklamak için seçeneği işaretleyin.
 
+- Sohbet ve grup bilgilerinde Medya sekmesinde yeni bir "Sıralama ölçütü" seçimi var: en eski önce, en yeni önce, en büyük önce, en küçük önce veya ada göre. Bundan sonra alınan fotoğraflar, videolar ve sesler de dosya boyutunu gösterir.
+
+- Bir iletinin bağlam menüsünde "Yanıtla" artık ilk öğedir, "Alıntılanan iletiye git"ten bile önce.
+
+- Mesaj silme: mesaj silme penceresinde "Benden sil" veya "Herkesten sil" üzerinde Enter'a basarak, Tab ile Sil düğmesine gitmeden hemen silebilirsiniz. Ayarlar &gt; Arayüz &gt; Onaylar bölümündeki yeni "Mesajları silmeden önce onay iste" seçeneği varsayılan olarak açıktır; kapatırsanız yalnızca sizin için silinebilen bir mesaj pencere açılmadan hemen silinir ve medya, Ayarlar'daki "Medyayı telefondan da sil" varsayılanını izler.
+
 DÜZELTMELER
 
 - Neonize: hesap yeniden eşleştirildikten sonra, eski ve yeni mesajlar arasında boşluk olan bir sohbet açıldığında WinZapp artık eksik kısmı telefondan ister; sohbetin başında Home'a basmanız gerekmez.
@@ -803,7 +851,9 @@ DÜZELTMELER
 - Sohbet bilgisi, Medya: çok mesajlı gruplarda sekme yalnızca en eski medyayı gösteriyor, yenileri (örneğin dün alınan bir belge) atlıyordu. Artık sohbetin tüm geçmişini okuyor.
 - Sohbet listesi: uzun zaman önce oluşturulmuş bir grup (adresinde tire bulunan), artık "Kendime mesajlar" sohbetinin kopyası sanılıp ona karıştırılmıyor. Önceden tek bir garip kayıt, o grubun binlerce mesajını kendi sohbetinize taşıyabiliyordu.
 - Neonize, tanılama: WhatsApp hesaptaki mesajların şifresini art arda çok kez çözemediğinde (MAC, oturum veya anahtar hataları), WinZapp bunu en fazla altı saatte bir olmak üzere bir kez bildirir ve günlükleri Ayarlar, Gelişmiş bölümünden dışa aktarıp geliştiriciye göndermenizi önerir. Bildirim yalnızca bilgi verir; hiçbir oturum veya anahtar silinmez.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Time the accessibility answers of wx.Accessible subclasses in the UI census (#1043)
+      <description xml:lang="ro" sparkle:format="plain-text">- Move Reply to the top of the message context menu (#1049)
+- Fix Neonize upload progress reading 100% from the start (#1050)
+- Delete message: Enter deletes from the radio buttons; no dialog when confirmation is off (#1045) (#1051)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -881,6 +931,12 @@ NOUTĂȚI
 
 - În Setări &gt; Stocare, noua opțiune "Păstrează mesajele care dispar din grupuri (altfel sunt șterse, împreună cu fișierele media, când expiră)" este dezactivată implicit. Cât timp este dezactivată, WinZapp șterge automat mesajele care dispar din grupuri și fișierele lor media când trece timpul setat în grup, cu ambele motoare (WPPConnect și Neonize). Mesajele cu stea și cele de dinainte de pornirea temporizatorului rămân. Se șterge doar copia de pe acest computer; nimic nu se șterge din WhatsApp. Bifează opțiunea pentru a păstra tot, ca înainte.
 
+- În informațiile conversației și ale grupului, fila Media are o alegere nouă „Sortează după”: cele mai vechi primele, cele mai noi primele, cele mai mari primele, cele mai mici primele sau după nume. Fotografiile, videoclipurile și fișierele audio primite de acum încolo arată și dimensiunea fișierului.
+
+- În meniul contextual al unui mesaj, „Răspunde” este acum primul element, chiar înainte de „Mergi la mesajul citat”.
+
+- Ștergerea mesajelor: în fereastra de ștergere a mesajului, apasă Enter pe „Șterge pentru mine” sau „Șterge pentru toată lumea” ca să ștergi imediat, fără să ajungi cu Tab la butonul Șterge. În Setări &gt; Interfață &gt; Confirmări, noua opțiune „Cere confirmare înainte de a șterge mesajele” este activată implicit; dacă o dezactivezi, un mesaj care poate fi șters doar pentru tine este șters imediat, fără fereastră, iar conținutul media urmează opțiunea implicită „Șterge și conținutul media din telefon” din Setări.
+
 CORECTĂRI
 
 - Neonize: după ce contul este asociat din nou, la deschiderea unei conversații cu o gaură între mesajele vechi și cele noi, WinZapp cere acum telefonului porțiunea lipsă, fără să apeși Home în partea de sus a conversației.
@@ -935,7 +991,9 @@ CORECTĂRI
 - Informații despre conversație, Media: în grupurile cu multe mesaje, fila arăta doar fișierele cele mai vechi și le omitea pe cele recente (de exemplu, un document primit ieri). Acum citește întregul istoric al conversației.
 - Lista de conversații: un grup creat cu mult timp în urmă (a cărui adresă conține o cratimă) nu mai este confundat cu o copie a conversației „Mesaje către mine” și nu mai este amestecat cu ea. Înainte, o singură înregistrare ciudată putea muta mii de mesaje ale grupului în propria ta conversație.
 - Neonize, diagnosticare: când WhatsApp nu reușește de multe ori la rând să decripteze mesajele contului (erori de MAC, de sesiune sau de cheie), WinZapp anunță o dată, cel mult la fiecare șase ore, și sugerează exportul jurnalelor din Setări, Avansate, pentru a fi trimise dezvoltatorului. Anunțul doar informează; nicio sesiune sau cheie nu este ștearsă.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Time the accessibility answers of wx.Accessible subclasses in the UI census (#1043)
+      <description xml:lang="ar" sparkle:format="plain-text">- Move Reply to the top of the message context menu (#1049)
+- Fix Neonize upload progress reading 100% from the start (#1050)
+- Delete message: Enter deletes from the radio buttons; no dialog when confirmation is off (#1045) (#1051)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1013,6 +1071,12 @@ WHAT'S NEW
 
 - في الإعدادات &gt; التخزين، خيار "الاحتفاظ برسائل الاختفاء في المجموعات (وإلا تُحذف مع ملفات الوسائط الخاصة بها عند انتهاء صلاحيتها)" الجديد غير مفعّل افتراضيًا. وما دام غير مفعّل، يحذف WinZapp تلقائيًا رسائل الاختفاء في المجموعات وملفات الوسائط الخاصة بها عند انتهاء المدة المحددة في المجموعة، مع المحركين (WPPConnect وNeonize). تبقى الرسائل المميزة بنجمة والرسائل السابقة لتفعيل المؤقت. يُحذف فقط النسخة الموجودة على هذا الكمبيوتر، ولا يُحذف شيء من واتساب. فعّل الخيار للاحتفاظ بكل شيء كما كان.
 
+- في معلومات المحادثة والمجموعة، أصبح في تبويب الوسائط خيار جديد "ترتيب حسب": الأقدم أولاً أو الأحدث أولاً أو الأكبر أولاً أو الأصغر أولاً أو حسب الاسم. والصور ومقاطع الفيديو والملفات الصوتية التي تصلك من الآن تعرض أيضاً حجم الملف.
+
+- في قائمة السياق للرسالة، أصبح «رد» أول عنصر، حتى قبل «الانتقال إلى الرسالة المقتبسة».
+
+- حذف الرسائل: في نافذة حذف الرسالة، اضغط Enter على «حذف لي» أو «حذف للجميع» لتحذف فورًا، دون الانتقال بمفتاح Tab إلى زر الحذف. في الإعدادات &gt; الواجهة &gt; التأكيدات، الخيار الجديد «طلب التأكيد قبل حذف الرسائل» مفعّل افتراضيًا؛ وعند إلغاء تفعيله تُحذف الرسالة التي يمكن حذفها لك وحدك فورًا دون نافذة، وتتبع الوسائط الخيار الافتراضي «حذف الوسائط أيضًا من هاتفك» في الإعدادات.
+
 FIXES
 
 - Neonize: بعد إعادة اقتران الحساب، عند فتح محادثة تنقصها رسائل بين القديم والجديد، يطلب WinZapp من الهاتف الجزء الناقص، ولا يحتاج الأمر إلى الضغط على Home في أعلى المحادثة.
@@ -1067,7 +1131,9 @@ FIXES
 - معلومات المحادثة، الوسائط: في المجموعات الكثيرة الرسائل كانت علامة التبويب تعرض أقدم الوسائط فقط وتتجاهل الحديثة (مثل مستند وصل أمس). أصبحت الآن تقرأ سجل المحادثة كله.
 - قائمة المحادثات: لم تعد المجموعة التي أُنشئت منذ زمن بعيد (والتي يحتوي عنوانها على شرطة) تُعدّ نسخة من محادثة "رسائل لنفسي" ولا تُدمج فيها. كان سجل غريب واحد يمكن أن ينقل آلاف رسائل هذه المجموعة إلى محادثتك الشخصية.
 - Neonize، التشخيص: عندما يفشل WhatsApp مرات كثيرة متتالية في فك تشفير رسائل الحساب (أخطاء MAC أو الجلسة أو المفتاح)، يُعلمك WinZapp بذلك مرة واحدة، كل ست ساعات على الأكثر، ويقترح تصدير السجلات من الإعدادات، متقدم، لإرسالها إلى المطوّر. التنبيه للإعلام فقط؛ لا تُحذف أي جلسة أو مفتاح.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Time the accessibility answers of wx.Accessible subclasses in the UI census (#1043)
+      <description xml:lang="it" sparkle:format="plain-text">- Move Reply to the top of the message context menu (#1049)
+- Fix Neonize upload progress reading 100% from the start (#1050)
+- Delete message: Enter deletes from the radio buttons; no dialog when confirmation is off (#1045) (#1051)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1145,6 +1211,12 @@ WHAT'S NEW
 
 - In Impostazioni &gt; Conservazione, la nuova opzione "Conserva i messaggi effimeri dei gruppi (altrimenti vengono eliminati, con i loro file multimediali, alla scadenza)" è disattivata di default. Finché è disattivata, WinZapp elimina automaticamente i messaggi effimeri dei gruppi, e i loro file multimediali, quando scade il tempo impostato nel gruppo, con entrambi i motori (WPPConnect e Neonize). I messaggi preferiti e quelli precedenti all'attivazione del timer restano. Viene eliminata solo la copia su questo computer; da WhatsApp non si elimina nulla. Attiva l'opzione per conservarli tutti, come prima.
 
+- Nelle informazioni della chat e del gruppo, la scheda Media ha una nuova scelta "Ordina per": prima i più vecchi, prima i più recenti, prima i più grandi, prima i più piccoli o per nome. Foto, video e audio ricevuti da ora in poi mostrano anche la dimensione del file.
+
+- Nel menu contestuale di un messaggio, "Rispondi" è ora la prima voce, persino prima di "Vai al messaggio citato".
+
+- Eliminare messaggi: nella finestra di eliminazione del messaggio, premi Invio su "Elimina per me" o "Elimina per tutti" per eliminare subito, senza spostarti con Tab fino al pulsante Elimina. In Impostazioni &gt; Interfaccia &gt; Conferme, la nuova opzione "Chiedi conferma prima di eliminare i messaggi" è attiva per impostazione predefinita; se la disattivi, un messaggio che può essere eliminato solo per te viene eliminato subito, senza finestra, e i media seguono l'opzione predefinita "Elimina anche i media dal tuo telefono" delle impostazioni.
+
 FIXES
 
 - Neonize: dopo un nuovo abbinamento dell'account, aprendo una conversazione con un buco tra i messaggi vecchi e quelli nuovi, WinZapp ora chiede al telefono il tratto mancante, senza premere Home in cima alla conversazione.
@@ -1199,7 +1271,9 @@ FIXES
 - Info chat, Media: nei gruppi con molti messaggi la scheda mostrava solo i media più vecchi e ometteva quelli recenti (per esempio un documento ricevuto ieri). Ora legge l'intera cronologia della chat.
 - Elenco delle chat: un gruppo creato molto tempo fa (il cui indirizzo contiene un trattino) non viene più scambiato per una copia di "Messaggi a me stesso" e unito a essa. Prima, un solo record anomalo poteva spostare migliaia di messaggi di quel gruppo nella tua chat personale.
 - Neonize, diagnostica: quando WhatsApp non riesce molte volte di seguito a decifrare i messaggi dell'account (errori di MAC, di sessione o di chiave), WinZapp lo segnala una volta, al massimo ogni sei ore, e suggerisce di esportare il registro in Impostazioni, Avanzata, per inviarlo allo sviluppatore. L'avviso informa soltanto; nessuna sessione o chiave viene eliminata.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Time the accessibility answers of wx.Accessible subclasses in the UI census (#1043)
+      <description xml:lang="cs" sparkle:format="plain-text">- Move Reply to the top of the message context menu (#1049)
+- Fix Neonize upload progress reading 100% from the start (#1050)
+- Delete message: Enter deletes from the radio buttons; no dialog when confirmation is off (#1045) (#1051)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1277,6 +1351,12 @@ NOVINKY
 
 - V Nastavení &gt; Úložiště je nová volba "Ponechat mizející zprávy ve skupinách (jinak se po vypršení smažou i s mediálními soubory)" ve výchozím stavu vypnutá. Dokud je vypnutá, WinZapp automaticky maže mizející zprávy ve skupinách a jejich mediální soubory, jakmile uplyne čas nastavený ve skupině, u obou motorů (WPPConnect i Neonize). Zprávy s hvězdičkou a zprávy z doby před zapnutím časovače zůstanou. Smaže se jen kopie v tomto počítači; z WhatsAppu se nesmaže nic. Zaškrtněte volbu, pokud chcete vše ponechat jako dřív.
 
+- V informacích o chatu a skupině má karta Média novou volbu „Řadit podle“: nejstarší první, nejnovější první, největší první, nejmenší první nebo podle názvu. Fotky, videa a zvuky přijaté od teď zobrazují také velikost souboru.
+
+- V kontextové nabídce zprávy je nyní „Odpovědět“ první položkou, ještě před „Přejít na citovanou zprávu“.
+
+- Mazání zpráv: v okně mazání zprávy stiskněte Enter na „Smazat pro mě“ nebo „Smazat pro všechny“ a zpráva se smaže hned, bez přecházení klávesou Tab na tlačítko Smazat. V Nastavení &gt; Rozhraní &gt; Potvrzení je nová volba „Před smazáním zpráv žádat o potvrzení“ ve výchozím stavu zapnutá; po vypnutí se zpráva, kterou lze smazat jen pro vás, smaže hned, bez okna, a média se řídí výchozí volbou „Smazat média i z telefonu“ v Nastavení.
+
 OPRAVY
 
 - Neonize: po novém spárování účtu teď WinZapp při otevření konverzace s mezerou mezi starými a novými zprávami požádá telefon o chybějící úsek, aniž byste museli stisknout Home na začátku konverzace.
@@ -1331,6 +1411,15 @@ OPRAVY
 - Informace o konverzaci, Média: ve skupinách s mnoha zprávami karta zobrazovala jen nejstarší média a vynechávala nedávná (například včera přijatý dokument). Nyní načítá celou historii konverzace.
 - Seznam chatů: dávno vytvořená skupina (jejíž adresa obsahuje pomlčku) se už nezaměňuje za kopii chatu „Zprávy sobě“ a nesloučí se s ním. Dříve mohl jediný podivný záznam přesunout tisíce zpráv této skupiny do vašeho vlastního chatu.
 - Neonize, diagnostika: když WhatsApp opakovaně za sebou selže při dešifrování zpráv účtu (chyby MAC, relace nebo klíče), WinZapp to jednou oznámí, nejvýše každých šest hodin, a doporučí exportovat protokoly v Nastavení, Pokročilé, a poslat je vývojáři. Oznámení pouze informuje; žádná relace ani klíč se nemaže.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6087alpha/WinZapp-macOS-arm64.zip" length="359517276" type="application/octet-stream" sparkle:edSignature="pcyrMJNEndoCF2Z6GsyJpG3NCxaBoKxi6hCr3subDcFUI0WHZRwOEG1hc897e9Baj+Qf/kNm+55yYNGad/ipDQ=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6083alpha</title>
+      <pubDate>Fri, 04 Dec 2026 17:42:31 +0000</pubDate>
+      <sparkle:version>3.1.0.60831</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6083alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6083alpha/WinZapp-macOS-arm64.zip" length="359425312" type="application/octet-stream" sparkle:edSignature="bSTI5BeVhhbkYjjYCDHhW9VjkptGA80e8w6iRT6di8WVWgfqYUtVIeejMwW6Ktx5ZwoN8Hz7Ucf10aJqaKajDQ=="></enclosure>
     </item>
     <item>
@@ -1359,15 +1448,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6080alpha/WinZapp-macOS-arm64.zip" length="359516405" type="application/octet-stream" sparkle:edSignature="wXMEt+i0gnTlujoiuHLw9VAEffYKA2cdI/CKIFtbsnBt8R/OgDx8rl4l64Lv8DlWFZxi6DGQSkMeFEjbnlMcBw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6079alpha</title>
-      <pubDate>Thu, 03 Dec 2026 20:44:27 +0000</pubDate>
-      <sparkle:version>3.1.0.60791</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6079alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6079alpha/WinZapp-macOS-arm64.zip" length="354060604" type="application/octet-stream" sparkle:edSignature="AWxYxnc9x8gyoeadCAoBqae1aL9+L4eL6sZOqazabSn/WOhZLN6RKweR+Ca/mLqgtPDXD4z+7lNJaZK/m+p+Dg=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -2485,6 +2565,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: h/2GwnDEgKUnqLXSdGsw/0xn8Jx6d7vUf+oaB4WqA52hs8jvF2p2xfaOLMa+T8ZgU7GSvk05TdPDOl8R1s0RCA==
-length: 586292
+edSignature: JjN0ujUc753II939QNhZ0P8CDRqIM6hv1YHmOAGTp3QfUKr2SSCcQq6vYobYmgb5X7oCQs5BPqhTeFCgc+PjAw==
+length: 597210
 -->
