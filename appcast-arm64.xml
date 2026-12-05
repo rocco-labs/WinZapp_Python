@@ -5,18 +5,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6098alpha</title>
-      <pubDate>Sat, 05 Dec 2026 16:17:22 +0000</pubDate>
-      <sparkle:version>3.1.0.60981</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6098alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6104alpha</title>
+      <pubDate>Sat, 05 Dec 2026 23:24:42 +0000</pubDate>
+      <sparkle:version>3.1.0.61041</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6104alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Add dark mode with an Appearance setting (#1063) (#1066)
-- Media tab: Alt+Shift+X shortcut and spoken loading/empty notices (#1067)
+      <description xml:lang="en" sparkle:format="plain-text">- Add ACCESSIBILITY.md (#1072)
+- Sound events: optional old WhatsApp sounds (2016) (#1074)
+- Voice notes: add SpeexDSP and WebRTC noise reduction levels (#1073)
+- Add a setting to keep WinZapp running in the background on close (#1070) (#1075)
+- Drop the GIL trial; add an env switch to run without wx.Accessible objects (#1077)
+- Remove __pycache__ files committed by mistake (#1078)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
+
+- Voice messages: in the noise reducer window (Settings &gt; Audio), the engine list now has two more levels besides Neural and the noise gate: "Medium (SpeexDSP)" and "Light (WebRTC)". Both clean the whole recording when you send it, with no model to download. If the chosen one cannot run, the basic noise reduction is used and WinZapp says so.
 
 - Voice messages: press Shift+Enter on a received voice message or audio file, or choose "Translate message" in its context menu, to translate it. WinZapp uses the transcription already saved with the message; without one it transcribes it with your online AI providers (with the usual consent window) or with Whisper on this computer, then translates the text with the translation provider you set up. With automatic translation on, incoming voice messages that are transcribed automatically are translated too, within the automatic translation age limit.
 - Voice message translation: "Translate message" (Shift+Enter or the context menu) on a voice message now opens the read-only "Translate message" window with the translation and leaves the message row as it is, also when the speech is already in the target language (the window says so and shows the text). The new "Translate in the message row" item, only in the context menu of voice messages, puts the translation in the row itself, following "Translation display" (if that is a separate window, after the original). Shift+Enter now translates a voice message too. Automatic translation of incoming voice messages is unchanged.
@@ -26,6 +32,9 @@ WHAT'S NEW
 - In Chat info &gt; Media, search by sender, file name or website and press Enter. Press Enter on a result to go to the original message. Ctrl+Shift+F9 moves bookmark 0 to the current message. Ctrl+0 returns to it from another chat. In the chat list, the context menu can announce one contact’s visible online and offline changes until you turn it off or disconnect.
 - AI descriptions: opening Ctrl+Shift+I on a photo, sticker or video that already has a description saved with its message now shows that saved text at once, without a new request and without using your quota. "Run again (new request)" and follow-up questions are still there.
 - Dark mode (requested in issue 1063): in Settings &gt; Interface &gt; Appearance, choose "Follow system appearance", "Light mode" or "Dark mode". Dark mode gives windows, lists and text fields a dark background and a dark title bar, and also applies to windows opened later. "Follow system appearance" follows Windows, including when you switch it while WinZapp is open. The option starts on "Light mode", as it always was, and with a Windows high-contrast theme on, WinZapp keeps that theme's colors.
+- Closing the window: in Settings &gt; General, the option "Keep WinZapp running in the background when I close the window" is checked by default. Checked, closing the window (X or Alt+F4) hides it to the tray and WinZapp keeps receiving messages, as it always did. Unchecked, closing the window exits WinZapp (requested in issue 1070).
+- Sound events: new option "Use old WhatsApp sounds (2016)" in Settings &gt; Event sounds. Checked, messages arriving in the open chat play WhatsApp's 2016 incoming-message tone (notifications keep their sounds), starting a voice message recording plays the 2016 start sound, sending the voice message plays the 2016 stop sound, discarding a voice message plays the 2016 error sound, and a recording that fails to start plays it too. Checking the box offers to download the 2016 sounds into the sounds folder, and if the download fails the current sounds stay in use; on an install that keeps only the original WhatsApp sounds, the option appears disabled with the reason next to it.
+- Portable: the offer to use the installed WinZapp's accounts now speaks the installed copy's language when the portable has not chosen one yet, instead of always appearing in English.
 
 - AI chat summaries: the text sent for a summary now includes the AI description already saved with photos, stickers and videos, the options of polls (and their votes, when known) and a short excerpt of the message each reply quotes. When something asks you a question, a request, a date or a link, the summary ends with a short list of those items.
 
@@ -156,12 +165,18 @@ FIXES
 - Chat info, Media: in groups with many messages, the tab showed only the oldest media and left out recent ones (for example, a document received yesterday). It now reads the whole chat history.
 - Chat list: a group created long ago (whose address contains a hyphen) is no longer mistaken for a copy of "Messages to myself" and merged into it. Before, one stray record could move thousands of messages of that group into your own chat.
 - Neonize, diagnostics: when WhatsApp fails many times in a row to decrypt messages on the account (MAC, session or key errors), WinZapp says so once, at most every six hours, and suggests exporting the logs in Settings, Advanced, to send to the developer. The notice only informs; no session or key is deleted.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Add dark mode with an Appearance setting (#1063) (#1066)
-- Media tab: Alt+Shift+X shortcut and spoken loading/empty notices (#1067)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Add ACCESSIBILITY.md (#1072)
+- Sound events: optional old WhatsApp sounds (2016) (#1074)
+- Voice notes: add SpeexDSP and WebRTC noise reduction levels (#1073)
+- Add a setting to keep WinZapp running in the background on close (#1070) (#1075)
+- Drop the GIL trial; add an env switch to run without wx.Accessible objects (#1077)
+- Remove __pycache__ files committed by mistake (#1078)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
+
+- Mensagens de voz: na janela do redutor de ruído (Configurações &gt; Áudio), a lista de motores tem agora mais dois níveis além de Neural e do gate de ruído: "Média (SpeexDSP)" e "Leve (WebRTC)". Os dois limpam a gravação inteira ao enviar, sem baixar nenhum modelo. Se o escolhido não puder ser executado, a redução de ruído básica é usada e o WinZapp avisa.
 
 - Mensagens de voz: pressione Shift+Enter numa mensagem de voz ou arquivo de áudio recebido, ou escolha "Traduzir mensagem" no menu de contexto, para traduzi-lo. O WinZapp usa a transcrição já salva na mensagem; sem ela, transcreve com os seus provedores de IA online (com a janela de consentimento de sempre) ou com o Whisper neste computador e traduz o texto com o provedor de tradução que você configurou. Com a tradução automática ligada, as mensagens de voz recebidas e transcritas automaticamente também são traduzidas, dentro do limite de idade da tradução automática.
 - Tradução de mensagens de voz: "Traduzir mensagem" (Shift+Enter ou o menu de contexto) numa mensagem de voz agora abre a janela somente leitura "Traduzir mensagem" com a tradução, sem mudar a linha da mensagem, também quando a fala já está no idioma de destino (a janela avisa e mostra o texto). O novo item "Traduzir na linha da mensagem", só no menu de contexto de mensagens de voz, põe a tradução na própria linha, conforme "Exibição da tradução" (se for em janela separada, depois do original). Shift+Enter agora também traduz uma mensagem de voz. A tradução automática das mensagens de voz recebidas não muda.
@@ -171,6 +186,9 @@ NOVIDADES
 - Nos dados da conversa, abra Mídia, pesquise pelo remetente, nome do arquivo ou site e pressione Enter. Pressione Enter no resultado para ir à mensagem original. Ctrl+Shift+F9 move o marcador 0 para a mensagem atual. Ctrl+0 volta a ela de outra conversa. O menu de contexto da lista de conversas permite anunciar as mudanças visíveis de conexão de um contato até desativar a opção ou perder a conexão.
 - Descrições com IA: ao abrir Ctrl+Shift+I numa foto, figurinha ou vídeo que já tem uma descrição salva com a mensagem, o WinZapp mostra esse texto na hora, sem fazer um novo pedido e sem gastar a sua cota. "Executar novamente (nova solicitação)" e as perguntas de acompanhamento continuam disponíveis.
 - Modo escuro (pedido na issue 1063): em Configurações &gt; Interface &gt; Aparência, escolha "Seguir a aparência do sistema", "Modo claro" ou "Modo escuro". O modo escuro deixa as janelas, as listas e os campos de texto com fundo escuro e a barra de título escura, e vale também para as janelas abertas depois. "Seguir a aparência do sistema" acompanha o Windows, inclusive quando você o troca com o WinZapp aberto. A opção vem em "Modo claro", como sempre foi, e com um tema de alto contraste do Windows ligado o WinZapp mantém as cores desse tema.
+- Fechar a janela: em Configurações &gt; Geral, a opção "Continuar executando o WinZapp em segundo plano ao fechar a janela" vem marcada. Marcada, fechar a janela (X ou Alt+F4) a esconde na bandeja e o WinZapp continua recebendo mensagens, como sempre foi. Desmarcada, fechar a janela encerra o WinZapp (pedido na issue 1070).
+- Sons de eventos: nova opção "Usar sons antigos do WhatsApp (2016)" em Configurações &gt; Sons de eventos. Marcada, as mensagens que chegam à conversa aberta tocam o tom de mensagem recebida do WhatsApp de 2016 (as notificações mantêm seus sons), ao começar a gravar uma mensagem de voz toca o som de início de 2016, ao enviá-la toca o som de parada de 2016; ao cancelar uma mensagem de voz toca o som de erro de 2016, e uma gravação que não consegue começar também toca esse som. Ao marcar a caixa, é oferecido baixar os sons de 2016 para a pasta de sons, e se o download falhar os sons atuais continuam em uso; em uma instalação que mantém apenas os sons originais do WhatsApp, a opção aparece desabilitada com o motivo ao lado.
+- Portátil: a oferta para usar as contas do WinZapp instalado agora aparece no idioma da cópia instalada quando o portátil ainda não escolheu um idioma, em vez de aparecer sempre em inglês.
 
 - Resumo de mensagens com IA: o texto enviado para o resumo agora inclui a descrição por IA já salva de fotos, figurinhas e vídeos, as opções das enquetes (e os votos, quando conhecidos) e um trecho da mensagem que cada resposta cita. Quando algo pede de você uma resposta, um pedido, uma data ou um link, o resumo termina com uma lista curta desses itens.
 
@@ -301,12 +319,18 @@ CORREÇÕES
 - Dados da conversa, Mídia: em grupos com muitas mensagens, a aba mostrava só as mídias mais antigas e omitia as recentes (por exemplo, um documento recebido ontem). Agora ela lê o histórico inteiro da conversa.
 - Lista de conversas: um grupo criado há muito tempo (cujo endereço contém um hífen) deixa de ser confundido com uma cópia de "Mensagens para mim" e misturado a ela. Antes, um único registro estranho podia levar milhares de mensagens desse grupo para a sua própria conversa.
 - Neonize, diagnóstico: quando o WhatsApp falha muitas vezes seguidas ao descriptografar mensagens da conta (erros de MAC, de sessão ou de chave), o WinZapp avisa por voz uma vez, no máximo a cada seis horas, e sugere exportar os logs em Configurações, Avançadas, para enviar ao desenvolvedor. O aviso só informa; nenhuma sessão ou chave é apagada.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Add dark mode with an Appearance setting (#1063) (#1066)
-- Media tab: Alt+Shift+X shortcut and spoken loading/empty notices (#1067)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Add ACCESSIBILITY.md (#1072)
+- Sound events: optional old WhatsApp sounds (2016) (#1074)
+- Voice notes: add SpeexDSP and WebRTC noise reduction levels (#1073)
+- Add a setting to keep WinZapp running in the background on close (#1070) (#1075)
+- Drop the GIL trial; add an env switch to run without wx.Accessible objects (#1077)
+- Remove __pycache__ files committed by mistake (#1078)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
+
+- Mensagens de voz: na janela do redutor de ruído (Definições &gt; Áudio), a lista de motores tem agora mais dois níveis além de Neuronal e do gate de ruído: "Média (SpeexDSP)" e "Ligeira (WebRTC)". Os dois limpam a gravação inteira ao enviar, sem descarregar nenhum modelo. Se o escolhido não puder ser executado, é usada a redução de ruído básica e o WinZapp avisa.
 
 - Mensagens de voz: prima Shift+Enter numa mensagem de voz ou ficheiro de áudio recebido, ou escolha "Traduzir mensagem" no menu de contexto, para o traduzir. O WinZapp usa a transcrição já guardada na mensagem; sem ela, transcreve com os seus fornecedores de IA online (com a janela de consentimento habitual) ou com o Whisper neste computador e traduz o texto com o fornecedor de tradução que configurou. Com a tradução automática ligada, as mensagens de voz recebidas e transcritas automaticamente também são traduzidas, dentro do limite de idade da tradução automática.
 - Tradução de mensagens de voz: "Traduzir mensagem" (Shift+Enter ou o menu de contexto) numa mensagem de voz abre agora a janela só de leitura "Traduzir mensagem" com a tradução, sem alterar a linha da mensagem, mesmo quando a fala já está no idioma de destino (a janela avisa e mostra o texto). O novo item "Traduzir na linha da mensagem", só no menu de contexto das mensagens de voz, coloca a tradução na própria linha, conforme "Apresentação da tradução" (se for numa janela separada, depois do original). Shift+Enter também traduz agora uma mensagem de voz. A tradução automática das mensagens de voz recebidas não muda.
@@ -316,6 +340,9 @@ NOVIDADES
 - Nos dados da conversa, abra Multimédia, pesquise pelo remetente, nome do ficheiro ou site e prima Enter. Prima Enter no resultado para ir para a mensagem original. Ctrl+Shift+F9 move o marcador 0 para a mensagem atual. Ctrl+0 regressa a ela a partir de outra conversa. O menu de contexto da lista de conversas permite anunciar as alterações visíveis do estado de um contacto até desativar a opção ou perder a ligação.
 - Descrições com IA: ao abrir Ctrl+Shift+I numa foto, autocolante ou vídeo que já tem uma descrição guardada com a mensagem, o WinZapp mostra esse texto de imediato, sem fazer um novo pedido e sem gastar a sua quota. "Executar novamente (novo pedido)" e as perguntas de acompanhamento continuam disponíveis.
 - Modo escuro (pedido na issue 1063): em Definições &gt; Interface &gt; Aspeto, escolha "Seguir o aspeto do sistema", "Modo claro" ou "Modo escuro". O modo escuro dá às janelas, às listas e aos campos de texto um fundo escuro e uma barra de título escura, e aplica-se também às janelas abertas depois. "Seguir o aspeto do sistema" acompanha o Windows, mesmo quando o muda com o WinZapp aberto. A opção vem em "Modo claro", como sempre foi, e com um tema de alto contraste do Windows ligado o WinZapp mantém as cores desse tema.
+- Fechar a janela: em Definições &gt; Geral, a opção "Continuar a executar o WinZapp em segundo plano ao fechar a janela" vem selecionada. Selecionada, fechar a janela (X ou Alt+F4) esconde-a no tabuleiro e o WinZapp continua a receber mensagens, como sempre foi. Desmarcada, fechar a janela encerra o WinZapp (pedido na issue 1070).
+- Sons de eventos: nova opção "Utilizar sons antigos do WhatsApp (2016)" em Definições &gt; Sons de eventos. Ativada, as mensagens que chegam à conversa aberta tocam o tom de mensagem recebida do WhatsApp de 2016 (as notificações mantêm os seus sons), ao começar a gravar uma mensagem de voz toca o som de início de 2016, ao enviá-la toca o som de paragem de 2016; ao cancelar uma mensagem de voz toca o som de erro de 2016, e uma gravação que não consegue começar também toca esse som. Ao marcar a caixa, é oferecida a transferência dos sons de 2016 para a pasta de sons, e se a transferência falhar os sons atuais continuam em uso; numa instalação que mantém apenas os sons originais do WhatsApp, a opção aparece indisponível com o motivo ao lado.
+- Portátil: a oferta para utilizar as contas do WinZapp instalado aparece agora no idioma da cópia instalada quando o portátil ainda não escolheu um idioma, em vez de aparecer sempre em inglês.
 
 - Resumo de mensagens com IA: o texto enviado para o resumo passa a incluir a descrição por IA já guardada de fotos, autocolantes e vídeos, as opções das sondagens (e os votos, quando conhecidos) e um excerto da mensagem que cada resposta cita. Quando algo lhe pede uma resposta, um pedido, uma data ou uma ligação, o resumo termina com uma lista curta desses itens.
 
@@ -446,12 +473,18 @@ CORREÇÕES
 - Dados da conversa, Multimédia: em grupos com muitas mensagens, o separador mostrava só os ficheiros multimédia mais antigos e omitia os recentes (por exemplo, um documento recebido ontem). Agora lê o histórico inteiro da conversa.
 - Lista de conversas: um grupo criado há muito tempo (cujo endereço contém um hífen) deixa de ser confundido com uma cópia de "Mensagens para mim" e misturado nela. Antes, um único registo estranho podia levar milhares de mensagens desse grupo para a sua própria conversa.
 - Neonize, diagnóstico: quando o WhatsApp falha muitas vezes seguidas ao desencriptar mensagens da conta (erros de MAC, de sessão ou de chave), o WinZapp avisa por voz uma vez, no máximo a cada seis horas, e sugere exportar os registos em Definições, Avançadas, para enviar ao programador. O aviso só informa; nenhuma sessão ou chave é apagada.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Add dark mode with an Appearance setting (#1063) (#1066)
-- Media tab: Alt+Shift+X shortcut and spoken loading/empty notices (#1067)
+      <description xml:lang="es" sparkle:format="plain-text">- Add ACCESSIBILITY.md (#1072)
+- Sound events: optional old WhatsApp sounds (2016) (#1074)
+- Voice notes: add SpeexDSP and WebRTC noise reduction levels (#1073)
+- Add a setting to keep WinZapp running in the background on close (#1070) (#1075)
+- Drop the GIL trial; add an env switch to run without wx.Accessible objects (#1077)
+- Remove __pycache__ files committed by mistake (#1078)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
 NOVEDADES
+
+- Mensajes de voz: en la ventana del reductor de ruido (Ajustes &gt; Audio), la lista de motores tiene ahora dos niveles más además de Neuronal y la compuerta de ruido: "Media (SpeexDSP)" y "Ligera (WebRTC)". Los dos limpian toda la grabación al enviarla, sin descargar ningún modelo. Si el elegido no puede ejecutarse, se usa la reducción de ruido básica y WinZapp lo avisa.
 
 - Mensajes de voz: pulsa Shift+Enter en un mensaje de voz o archivo de audio recibido, o elige "Traducir mensaje" en su menú contextual, para traducirlo. WinZapp usa la transcripción ya guardada con el mensaje; si no la hay, lo transcribe con tus proveedores de IA en línea (con la ventana de consentimiento de siempre) o con Whisper en este equipo y traduce el texto con el proveedor de traducción que configuraste. Con la traducción automática activada, los mensajes de voz recibidos y transcritos automáticamente también se traducen, dentro del límite de antigüedad de la traducción automática.
 - Traducción de mensajes de voz: "Traducir mensaje" (Shift+Enter o el menú contextual) en un mensaje de voz abre ahora la ventana de solo lectura "Traducir mensaje" con la traducción y deja intacta la línea del mensaje, también cuando el habla ya está en el idioma de destino (la ventana lo dice y muestra el texto). El nuevo elemento "Traducir en la línea del mensaje", solo en el menú contextual de los mensajes de voz, pone la traducción en la propia línea, según "Presentación de la traducción" (si es una ventana aparte, después del original). Shift+Enter también traduce ahora un mensaje de voz. La traducción automática de los mensajes de voz recibidos no cambia.
@@ -461,6 +494,9 @@ NOVEDADES
 - En la información del chat, abre Multimedia, busca por remitente, nombre de archivo o sitio web y pulsa Intro. Pulsa Intro en el resultado para ir al mensaje original. Ctrl+Mayús+F9 mueve el marcador 0 al mensaje actual. Ctrl+0 vuelve a él desde otro chat. El menú contextual de la lista de chats permite anunciar los cambios visibles de conexión de un contacto hasta desactivar la opción o desconectarse.
 - Descripciones con IA: al abrir Ctrl+Shift+I en una foto, un sticker o un vídeo que ya tiene una descripción guardada con el mensaje, WinZapp muestra ese texto al instante, sin hacer una nueva solicitud y sin gastar tu cuota. "Ejecutar de nuevo (nueva petición)" y las preguntas de seguimiento siguen disponibles.
 - Modo oscuro (pedido en la issue 1063): en Configuración &gt; Interfaz &gt; Apariencia, elija "Seguir la apariencia del sistema", "Modo claro" o "Modo oscuro". El modo oscuro da a las ventanas, las listas y los campos de texto un fondo oscuro y una barra de título oscura, y se aplica también a las ventanas que se abran después. "Seguir la apariencia del sistema" acompaña a Windows, incluso cuando lo cambia con WinZapp abierto. La opción empieza en "Modo claro", como siempre fue, y con un tema de alto contraste de Windows activado WinZapp conserva los colores de ese tema.
+- Cerrar la ventana: en Ajustes &gt; General, la opción "Seguir ejecutando WinZapp en segundo plano al cerrar la ventana" viene marcada. Marcada, cerrar la ventana (X o Alt+F4) la oculta en la bandeja y WinZapp sigue recibiendo mensajes, como siempre. Desmarcada, cerrar la ventana cierra WinZapp (pedido en la issue 1070).
+- Sonidos de eventos: nueva opción "Utilizar sonidos antiguos de WhatsApp (2016)" en Configuración &gt; Sonidos de eventos. Activada, los mensajes que llegan al chat abierto suenan con el tono de mensaje entrante de WhatsApp de 2016 (las notificaciones conservan sus sonidos), al empezar a grabar una nota de voz suena el sonido de inicio de 2016, al enviarla suena el sonido de detención de 2016; al cancelar una nota de voz suena el sonido de error de 2016, y una grabación que no puede empezar también suena con ese sonido. Al marcar la casilla se ofrece descargar los sonidos de 2016 a la carpeta de sonidos, y si la descarga falla se siguen usando los sonidos actuales; en una instalación que conserva solo los sonidos originales de WhatsApp, la opción aparece desactivada con el motivo al lado.
+- Portable: la oferta para usar las cuentas del WinZapp instalado ahora aparece en el idioma de la copia instalada cuando el portable aún no eligió idioma, en lugar de aparecer siempre en inglés.
 
 - Resumen de mensajes con IA: el texto que se envía para el resumen ahora incluye la descripción por IA ya guardada de fotos, stickers y vídeos, las opciones de las encuestas (y sus votos, cuando se conocen) y un extracto del mensaje que cita cada respuesta. Cuando algo te pide una respuesta, una petición, una fecha o un enlace, el resumen termina con una lista breve de esos elementos.
 
@@ -591,12 +627,18 @@ CORRECCIONES
 - Datos del chat, Multimedia: en grupos con muchos mensajes, la pestaña mostraba solo los archivos más antiguos y omitía los recientes (por ejemplo, un documento recibido ayer). Ahora lee todo el historial del chat.
 - Lista de chats: un grupo creado hace mucho tiempo (cuya dirección contiene un guion) deja de confundirse con una copia de "Mensajes para mí" y de mezclarse con ella. Antes, un solo registro extraño podía llevar miles de mensajes de ese grupo a tu propio chat.
 - Neonize, diagnóstico: cuando WhatsApp falla muchas veces seguidas al descifrar mensajes de la cuenta (errores de MAC, de sesión o de clave), WinZapp lo avisa una vez, como máximo cada seis horas, y sugiere exportar los registros en Configuración, Avanzadas, para enviarlos al desarrollador. El aviso solo informa; no se borra ninguna sesión ni clave.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Add dark mode with an Appearance setting (#1063) (#1066)
-- Media tab: Alt+Shift+X shortcut and spoken loading/empty notices (#1067)
+      <description xml:lang="pl" sparkle:format="plain-text">- Add ACCESSIBILITY.md (#1072)
+- Sound events: optional old WhatsApp sounds (2016) (#1074)
+- Voice notes: add SpeexDSP and WebRTC noise reduction levels (#1073)
+- Add a setting to keep WinZapp running in the background on close (#1070) (#1075)
+- Drop the GIL trial; add an env switch to run without wx.Accessible objects (#1077)
+- Remove __pycache__ files committed by mistake (#1078)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
 NOWOŚCI
+
+- Wiadomości głosowe: w oknie redukcji szumów (Ustawienia &gt; Dźwięk) lista silników ma teraz dwa dodatkowe poziomy obok neuronowego i bramki szumów: „Średnia (SpeexDSP)” i „Lekka (WebRTC)”. Obie czyszczą całe nagranie przy wysyłaniu, bez pobierania modelu. Jeśli wybrany silnik nie może działać, używana jest podstawowa redukcja szumów, a WinZapp o tym informuje.
 
 - Tłumaczenie wiadomości głosowych: na otrzymanej wiadomości głosowej lub pliku audio naciśnij Shift+Enter albo wybierz „Przetłumacz wiadomość” z menu kontekstowego. WinZapp użyje zapisanej transkrypcji. Gdy jej brakuje, skorzysta z dostępnego dostawcy AI online po uzyskaniu wymaganej zgody albo z Whispera na tym komputerze. Tekst przetłumaczy skonfigurowany dostawca tłumaczeń. Jeśli włączysz automatyczne tłumaczenie, WinZapp będzie także tłumaczyć automatycznie transkrybowane przychodzące wiadomości głosowe, o ile mieszczą się w limicie wieku wiadomości.
 - Tłumaczenie wiadomości głosowych: „Przetłumacz wiadomość” (Shift+Enter albo menu kontekstowe) na wiadomości głosowej otwiera teraz okno tylko do odczytu „Przetłumacz wiadomość” z tłumaczeniem i nie zmienia wiersza wiadomości, także gdy mowa jest już w języku docelowym (okno to mówi i pokazuje tekst). Nowa pozycja „Przetłumacz w wierszu wiadomości”, dostępna tylko w menu kontekstowym wiadomości głosowych, umieszcza tłumaczenie w samym wierszu, zgodnie z ustawieniem „Sposób wyświetlania tłumaczenia” (jeśli jest to osobne okno, po oryginale). Shift+Enter tłumaczy teraz także wiadomość głosową. Automatyczne tłumaczenie przychodzących wiadomości głosowych się nie zmienia.
@@ -606,6 +648,9 @@ NOWOŚCI
 - W informacjach o czacie otwórz kartę Media. Wpisz nazwę nadawcy, nazwę pliku lub link i naciśnij Enter. Naciśnij Enter na wyniku, aby przejść do wiadomości zawierającej plik. Ctrl+Shift+F9 przenosi zakładkę 0 do bieżącej wiadomości. Ctrl+0 pozwala wrócić do tej wiadomości z innego czatu. W menu kontekstowym listy czatów można też włączyć ogłaszanie zmian statusu online jednego kontaktu. Ogłaszanie działa do wyłączenia tej opcji lub rozłączenia z WhatsAppem.
 - Opisy AI: gdy zdjęcie, naklejka lub film mają zapisany opis, Ctrl+Shift+I od razu go wyświetla. WinZapp nie wysyła wtedy kolejnego żądania i nie zużywa limitu. Nadal można wybrać „Wykonaj ponownie (nowe żądanie)” lub zadać pytanie uzupełniające.
 - Tryb ciemny (z prośby w issue 1063): w Ustawienia &gt; Interfejs &gt; Wygląd wybierz "Zgodnie z wyglądem systemu", "Tryb jasny" lub "Tryb ciemny". Tryb ciemny nadaje oknom, listom i polom tekstowym ciemne tło oraz ciemny pasek tytułu i obejmuje także okna otwierane później. "Zgodnie z wyglądem systemu" podąża za Windows, także gdy zmienisz go przy otwartym WinZapp. Opcja zaczyna od "Tryb jasny", jak zawsze, a przy włączonym motywie wysokiego kontrastu Windows WinZapp zachowuje kolory tego motywu.
+- Zamykanie okna: w Ustawienia &gt; Ogólne opcja "Nadal uruchamiaj WinZapp w tle po zamknięciu okna" jest domyślnie zaznaczona. Zaznaczona: zamknięcie okna (X lub Alt+F4) ukrywa je w zasobniku systemowym, a WinZapp nadal odbiera wiadomości, jak dotąd. Odznaczona: zamknięcie okna wyłącza WinZapp (prośba z zgłoszenia 1070).
+- Dźwięki zdarzeń: nowa opcja "Używaj starych dźwięków WhatsAppa (2016)" w Ustawieniach &gt; Dźwięki zdarzeń. Gdy jest zaznaczona, wiadomości przychodzące do otwartego czatu odtwarzają ton wiadomości przychodzącej WhatsApp z 2016 roku (powiadomienia zachowują swoje dźwięki), rozpoczęcie nagrywania wiadomości głosowej odtwarza dźwięk rozpoczęcia z 2016 roku, wysłanie jej odtwarza dźwięk zatrzymania z 2016 roku, anulowanie wiadomości głosowej odtwarza dźwięk błędu z 2016 roku, a nagranie, które nie może się rozpocząć, odtwarza ten sam dźwięk. Zaznaczenie pola proponuje pobranie dźwięków z 2016 roku do folderu dźwięków, a jeśli pobieranie się nie powiedzie, nadal używane są obecne dźwięki; w instalacji zachowującej tylko oryginalne dźwięki WhatsAppa opcja jest wyłączona, a powód widnieje obok.
+- Wersja przenośna: oferta użycia kont zainstalowanego WinZappa pojawia się teraz w języku zainstalowanej kopii, gdy wersja przenośna nie wybrała jeszcze języka, zamiast zawsze pojawiać się po angielsku.
 
 - Podsumowania czatów przez AI: tekst przekazywany do podsumowania obejmuje też zapisane opisy zdjęć, naklejek i filmów, odpowiedzi w ankietach wraz z liczbą głosów, jeśli jest znana, oraz krótkie fragmenty cytowanych wiadomości. Na końcu podsumowania AI wymienia istotne pytania, prośby, terminy i linki, jeśli pojawiają się w wiadomościach.
 
@@ -736,12 +781,18 @@ POPRAWKI
 - Informacje o czacie, Multimedia: w grupach z wieloma wiadomościami karta pokazywała tylko najstarsze pliki i pomijała najnowsze (na przykład dokument otrzymany wczoraj). Teraz odczytuje całą historię czatu.
 - Lista czatów: grupa utworzona dawno temu (jej adres zawiera myślnik) nie jest już mylona z kopią czatu "Wiadomości do siebie" i nie jest do niego włączana. Wcześniej jeden dziwny rekord mógł przenieść tysiące wiadomości tej grupy do Twojego własnego czatu.
 - Neonize, diagnostyka: gdy WhatsApp wielokrotnie z rzędu nie potrafi odszyfrować wiadomości konta (błędy MAC, sesji lub klucza), WinZapp informuje o tym raz, najwyżej co sześć godzin, i proponuje wyeksportowanie logów w Ustawieniach, Zaawansowane, aby wysłać je deweloperowi. Komunikat tylko informuje; żadna sesja ani klucz nie jest usuwany.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Add dark mode with an Appearance setting (#1063) (#1066)
-- Media tab: Alt+Shift+X shortcut and spoken loading/empty notices (#1067)
+      <description xml:lang="tr" sparkle:format="plain-text">- Add ACCESSIBILITY.md (#1072)
+- Sound events: optional old WhatsApp sounds (2016) (#1074)
+- Voice notes: add SpeexDSP and WebRTC noise reduction levels (#1073)
+- Add a setting to keep WinZapp running in the background on close (#1070) (#1075)
+- Drop the GIL trial; add an env switch to run without wx.Accessible objects (#1077)
+- Remove __pycache__ files committed by mistake (#1078)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
 YENİLİKLER
+
+- Sesli mesajlar: gürültü azaltıcı penceresinde (Ayarlar &gt; Ses) motor listesinde Sinirsel ve gürültü kapısının yanında iki seviye daha var: "Orta (SpeexDSP)" ve "Hafif (WebRTC)". İkisi de gönderirken kaydın tamamını temizler, indirilecek model yoktur. Seçilen motor çalışamazsa temel gürültü azaltma kullanılır ve WinZapp bunu bildirir.
 
 - Sesli mesajlar: aldığınız bir sesli mesajda veya ses dosyasında Shift+Enter tuşuna basın ya da bağlam menüsünden "Mesajı çevir" seçeneğini seçin. WinZapp mesajla birlikte kayıtlı olan yazıya dökümü kullanır; yoksa mesajı çevrimiçi yapay zeka sağlayıcılarınızla (her zamanki onay penceresiyle) veya bu bilgisayardaki Whisper ile yazıya döker ve metni ayarladığınız çeviri sağlayıcısıyla çevirir. Otomatik çeviri açıkken, otomatik olarak yazıya dökülen gelen sesli mesajlar da otomatik çeviri yaş sınırı içinde çevrilir.
 - Sesli mesaj çevirisi: bir sesli mesajda "Mesajı çevir" (Shift+Enter veya bağlam menüsü) artık çeviriyi içeren salt okunur "Mesajı çevir" penceresini açar ve mesaj satırını değiştirmez; konuşma zaten hedef dildeyse de böyledir (pencere bunu söyler ve metni gösterir). Yalnızca sesli mesajların bağlam menüsündeki yeni "Mesaj satırında çevir" öğesi çeviriyi satırın kendisine koyar; bunu "Çeviri görünümü" ayarı belirler (ayrı pencere ise orijinalden sonra). Shift+Enter artık sesli mesajı da çevirir. Gelen sesli mesajların otomatik çevirisi değişmez.
@@ -751,6 +802,9 @@ YENİLİKLER
 - Sohbet bilgilerinde Medya sekmesini açın, göndereni, dosya adını veya siteyi aratıp Enter tuşuna basın. Özgün mesaja gitmek için sonuç üzerinde Enter tuşuna basın. Ctrl+Shift+F9, 0 numaralı yer imini geçerli mesaja taşır. Ctrl+0 başka bir sohbetten bu mesaja döner. Sohbet listesinin bağlam menüsünden bir kişinin görünür çevrimiçi durum değişikliklerini duyurabilirsiniz. Duyurular kapattığınızda veya bağlantı kesildiğinde sona erer.
 - Yapay zeka açıklamaları: iletiyle birlikte kaydedilmiş bir açıklaması olan bir fotoğraf, çıkartma veya videoda Ctrl+Shift+I açıldığında WinZapp bu kayıtlı metni hemen gösterir; yeni bir istek yapmaz ve kotanızı harcamaz. "Yeniden çalıştır (yeni istek)" ve ek sorular kullanılabilir kalır.
 - Koyu mod (1063 numaralı issue'daki istek): Ayarlar &gt; Arayüz &gt; Görünüm bölümünde "Sistem görünümünü izle", "Açık mod" veya "Koyu mod" seçeneğini seçin. Koyu mod pencerelere, listelere ve metin alanlarına koyu bir arka plan ve koyu bir başlık çubuğu verir, sonradan açılan pencerelere de uygulanır. "Sistem görünümünü izle" Windows'u izler, WinZapp açıkken onu değiştirdiğinizde de. Seçenek her zaman olduğu gibi "Açık mod" ile başlar ve Windows yüksek karşıtlık teması açıkken WinZapp o temanın renklerini korur.
+- Pencereyi kapatma: Ayarlar &gt; Genel bölümündeki "Pencereyi kapattığımda WinZapp arka planda çalışmaya devam etsin" seçeneği varsayılan olarak işaretlidir. İşaretliyken pencereyi kapatmak (X veya Alt+F4) onu sistem tepsisine gizler ve WinZapp eskisi gibi mesaj almaya devam eder. İşaret kaldırılırsa pencereyi kapatmak WinZapp'ten çıkar (1070 numaralı istek).
+- Olay sesleri: Ayarlar &gt; Olay sesleri bölümünde yeni "Eski WhatsApp seslerini kullan (2016)" seçeneği. İşaretliyken açık sohbete gelen mesajlar WhatsApp'ın 2016 gelen mesaj tonunu çalar (bildirimler kendi seslerini korur), sesli mesaj kaydı başlarken 2016 başlangıç sesi, sesli mesaj gönderilirken 2016 durdurma sesi çalar; sesli mesaj iptal edildiğinde 2016 hata sesi çalar ve başlatılamayan bir kayıt da aynı sesi çalar. Kutu işaretlendiğinde 2016 seslerinin ses klasörüne indirilmesi önerilir ve indirme başarısız olursa mevcut sesler kullanılmaya devam eder; yalnızca özgün WhatsApp seslerini tutan bir kurulumda seçenek, yanında nedeniyle birlikte devre dışı görünür.
+- Taşınabilir: kurulu WinZapp'in hesaplarını kullanma teklifi, taşınabilir sürüm henüz dil seçmediyse artık her zaman İngilizce görünmek yerine kurulu kopyanın dilinde görünür.
 
 - Yapay zeka ile ileti özeti: özet için gönderilen metin artık fotoğraf, çıkartma ve videolar için önceden kaydedilmiş yapay zeka açıklamasını, anketlerin seçeneklerini (biliniyorsa oylarını) ve her yanıtın alıntıladığı iletiden kısa bir bölümü içerir. Bir şey sizden yanıt, rica, tarih veya bağlantı istiyorsa özet bu öğelerin kısa bir listesiyle biter.
 
@@ -881,12 +935,18 @@ DÜZELTMELER
 - Sohbet bilgisi, Medya: çok mesajlı gruplarda sekme yalnızca en eski medyayı gösteriyor, yenileri (örneğin dün alınan bir belge) atlıyordu. Artık sohbetin tüm geçmişini okuyor.
 - Sohbet listesi: uzun zaman önce oluşturulmuş bir grup (adresinde tire bulunan), artık "Kendime mesajlar" sohbetinin kopyası sanılıp ona karıştırılmıyor. Önceden tek bir garip kayıt, o grubun binlerce mesajını kendi sohbetinize taşıyabiliyordu.
 - Neonize, tanılama: WhatsApp hesaptaki mesajların şifresini art arda çok kez çözemediğinde (MAC, oturum veya anahtar hataları), WinZapp bunu en fazla altı saatte bir olmak üzere bir kez bildirir ve günlükleri Ayarlar, Gelişmiş bölümünden dışa aktarıp geliştiriciye göndermenizi önerir. Bildirim yalnızca bilgi verir; hiçbir oturum veya anahtar silinmez.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Add dark mode with an Appearance setting (#1063) (#1066)
-- Media tab: Alt+Shift+X shortcut and spoken loading/empty notices (#1067)
+      <description xml:lang="ro" sparkle:format="plain-text">- Add ACCESSIBILITY.md (#1072)
+- Sound events: optional old WhatsApp sounds (2016) (#1074)
+- Voice notes: add SpeexDSP and WebRTC noise reduction levels (#1073)
+- Add a setting to keep WinZapp running in the background on close (#1070) (#1075)
+- Drop the GIL trial; add an env switch to run without wx.Accessible objects (#1077)
+- Remove __pycache__ files committed by mistake (#1078)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
 NOUTĂȚI
+
+- Mesaje vocale: în fereastra reducerii zgomotului (Setări &gt; Audio), lista de motoare are acum două niveluri în plus față de Neural și poarta de zgomot: "Medie (SpeexDSP)" și "Ușoară (WebRTC)". Ambele curăță toată înregistrarea la trimitere, fără niciun model de descărcat. Dacă motorul ales nu poate rula, se folosește reducerea de bază a zgomotului, iar WinZapp te anunță.
 
 - Mesaje vocale: apasă Shift+Enter pe un mesaj vocal sau un fișier audio primit, ori alege "Tradu mesajul" din meniul contextual, pentru a-l traduce. WinZapp folosește transcrierea deja salvată cu mesajul; dacă nu există, îl transcrie cu furnizorii tăi de IA online (cu fereastra obișnuită de consimțământ) sau cu Whisper pe acest computer și traduce textul cu furnizorul de traducere configurat. Cu traducerea automată pornită, mesajele vocale primite și transcrise automat sunt traduse și ele, în limita de vechime a traducerii automate.
 - Traducerea mesajelor vocale: "Tradu mesajul" (Shift+Enter sau meniul contextual) pe un mesaj vocal deschide acum fereastra doar pentru citire "Tradu mesajul" cu traducerea și lasă rândul mesajului neschimbat, chiar și când vorbirea este deja în limba țintă (fereastra spune asta și arată textul). Noul element "Traduce în rândul mesajului", doar în meniul contextual al mesajelor vocale, pune traducerea chiar în rând, după "Afișarea traducerii" (dacă este o fereastră separată, după original). Shift+Enter traduce acum și un mesaj vocal. Traducerea automată a mesajelor vocale primite nu se schimbă.
@@ -896,6 +956,9 @@ NOUTĂȚI
 - În informațiile conversației, deschide fila Media, caută după expeditor, numele fișierului sau site și apasă Enter. Apasă Enter pe un rezultat pentru a ajunge la mesajul original. Ctrl+Shift+F9 mută marcajul 0 la mesajul curent. Ctrl+0 revine la el din altă conversație. Meniul contextual al listei de conversații poate anunța schimbările vizibile ale stării unui contact până la dezactivare sau deconectare.
 - Descrieri cu IA: la deschiderea Ctrl+Shift+I pe o fotografie, un sticker sau un videoclip care are deja o descriere salvată împreună cu mesajul, WinZapp afișează imediat acel text, fără o nouă cerere și fără să consume cota ta. "Rulează din nou (cerere nouă)" și întrebările suplimentare rămân disponibile.
 - Mod întunecat (cerut în issue 1063): în Setări &gt; Interfață &gt; Aspect, alegeți "Urmează aspectul sistemului", "Mod luminos" sau "Mod întunecat". Modul întunecat dă ferestrelor, listelor și câmpurilor de text un fundal întunecat și o bară de titlu întunecată și se aplică și ferestrelor deschise ulterior. "Urmează aspectul sistemului" urmează Windows, inclusiv când îl schimbați cu WinZapp deschis. Opțiunea începe pe "Mod luminos", ca întotdeauna, iar cu o temă Windows de contrast ridicat activă WinZapp păstrează culorile acelei teme.
+- Închiderea ferestrei: în Setări &gt; Generale, opțiunea "Continuă să rulezi WinZapp în fundal când închid fereastra" este bifată implicit. Bifată, închiderea ferestrei (X sau Alt+F4) o ascunde în bara de sistem, iar WinZapp primește în continuare mesaje, ca până acum. Debifată, închiderea ferestrei închide WinZapp (cerut în issue 1070).
+- Sunete de evenimente: opțiune nouă "Folosește sunetele vechi de WhatsApp (2016)" în Setări &gt; Sunete de evenimente. Bifată, mesajele care ajung în conversația deschisă redau tonul de mesaj primit al WhatsApp din 2016 (notificările își păstrează sunetele), la începerea înregistrării unui mesaj vocal se aude sunetul de început din 2016, la trimiterea lui se aude sunetul de oprire din 2016, anularea unui mesaj vocal redă sunetul de eroare din 2016, iar o înregistrare care nu poate începe redă același sunet. Bifarea casetei oferă descărcarea sunetelor din 2016 în folderul de sunete, iar dacă descărcarea eșuează se folosesc în continuare sunetele actuale; într-o instalare care păstrează doar sunetele originale WhatsApp, opțiunea apare dezactivată cu motivul alături.
+- Portabil: oferta de a folosi conturile WinZapp-ului instalat apare acum în limba copiei instalate atunci când versiunea portabilă nu și-a ales încă limba, în loc să apară mereu în engleză.
 
 - Rezumatul mesajelor cu IA: textul trimis pentru rezumat include acum descrierea IA deja salvată a fotografiilor, stickerelor și videoclipurilor, opțiunile sondajelor (și voturile, când sunt cunoscute) și un fragment din mesajul citat de fiecare răspuns. Când ceva îți cere un răspuns, o solicitare, o dată sau un link, rezumatul se încheie cu o listă scurtă a acestor elemente.
 
@@ -1026,12 +1089,18 @@ CORECTĂRI
 - Informații despre conversație, Media: în grupurile cu multe mesaje, fila arăta doar fișierele cele mai vechi și le omitea pe cele recente (de exemplu, un document primit ieri). Acum citește întregul istoric al conversației.
 - Lista de conversații: un grup creat cu mult timp în urmă (a cărui adresă conține o cratimă) nu mai este confundat cu o copie a conversației „Mesaje către mine” și nu mai este amestecat cu ea. Înainte, o singură înregistrare ciudată putea muta mii de mesaje ale grupului în propria ta conversație.
 - Neonize, diagnosticare: când WhatsApp nu reușește de multe ori la rând să decripteze mesajele contului (erori de MAC, de sesiune sau de cheie), WinZapp anunță o dată, cel mult la fiecare șase ore, și sugerează exportul jurnalelor din Setări, Avansate, pentru a fi trimise dezvoltatorului. Anunțul doar informează; nicio sesiune sau cheie nu este ștearsă.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Add dark mode with an Appearance setting (#1063) (#1066)
-- Media tab: Alt+Shift+X shortcut and spoken loading/empty notices (#1067)
+      <description xml:lang="ar" sparkle:format="plain-text">- Add ACCESSIBILITY.md (#1072)
+- Sound events: optional old WhatsApp sounds (2016) (#1074)
+- Voice notes: add SpeexDSP and WebRTC noise reduction levels (#1073)
+- Add a setting to keep WinZapp running in the background on close (#1070) (#1075)
+- Drop the GIL trial; add an env switch to run without wx.Accessible objects (#1077)
+- Remove __pycache__ files committed by mistake (#1078)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
 WHAT'S NEW
+
+- الرسائل الصوتية: في نافذة مخفض الضوضاء (الإعدادات &gt; الصوت)، تضم قائمة المحركات الآن مستويين إضافيين إلى جانب العصبي وبوابة الضوضاء: "متوسط (SpeexDSP)" و"خفيف (WebRTC)". كلاهما ينظف التسجيل كاملاً عند الإرسال دون تنزيل أي نموذج. إذا تعذر تشغيل المحرك المختار، يُستخدم تقليل الضوضاء الأساسي ويُعلمك WinZapp بذلك.
 
 - الرسائل الصوتية: اضغط Shift+Enter على رسالة صوتية أو ملف صوتي مستلم، أو اختر "ترجمة الرسالة" من قائمة السياق، لترجمته. يستخدم WinZapp التفريغ النصي المحفوظ مع الرسالة؛ وإن لم يوجد فإنه يفرّغها عبر مزوّدي الذكاء الاصطناعي عبر الإنترنت لديك (مع نافذة الموافقة المعتادة) أو عبر Whisper على هذا الكمبيوتر، ثم يترجم النص بمزوّد الترجمة الذي أعددته. وعند تشغيل الترجمة التلقائية تُترجم أيضًا الرسائل الصوتية الواردة التي تُفرَّغ تلقائيًا، ضمن حد عمر الترجمة التلقائية.
 - ترجمة الرسائل الصوتية: "ترجمة الرسالة" (Shift+Enter أو قائمة السياق) على رسالة صوتية تفتح الآن نافذة "ترجمة الرسالة" للقراءة فقط وفيها الترجمة، وتترك سطر الرسالة كما هو، حتى عندما يكون الكلام بلغة الهدف أصلًا (تذكر النافذة ذلك وتعرض النص). العنصر الجديد "الترجمة في سطر الرسالة"، وهو في قائمة السياق للرسائل الصوتية فقط، يضع الترجمة في السطر نفسه بحسب "طريقة عرض الترجمة" (وإن كان نافذة منفصلة فبعد الأصل). كما يترجم Shift+Enter الآن الرسالة الصوتية. أما الترجمة التلقائية للرسائل الصوتية الواردة فلا تتغير.
@@ -1041,6 +1110,9 @@ WHAT'S NEW
 - في معلومات المحادثة، افتح تبويب الوسائط وابحث باسم المرسل أو الملف أو الموقع ثم اضغط Enter. اضغط Enter على النتيجة للانتقال إلى الرسالة الأصلية. ينقل Ctrl+Shift+F9 العلامة 0 إلى الرسالة الحالية، ويعيدك Ctrl+0 إليها من محادثة أخرى. من قائمة سياق المحادثة يمكنك تفعيل إعلان تغيّر حالة اتصال شخص واحد عندما يتيح واتساب حالته. ينتهي الإعلان عند إيقافه أو انقطاع اتصالك.
 - أوصاف الذكاء الاصطناعي: عند فتح Ctrl+Shift+I على صورة أو ملصق أو فيديو لديه وصف محفوظ مع رسالته، يعرض WinZapp هذا النص المحفوظ فورًا، دون طلب جديد ودون استهلاك حصتك. يبقى "تشغيل مرة أخرى (طلب جديد)" والأسئلة الإضافية متاحين.
 - الوضع الداكن (بناءً على طلب في issue 1063): من الإعدادات &gt; واجهة المستخدم &gt; المظهر اختر "اتباع مظهر النظام" أو "الوضع الفاتح" أو "الوضع الداكن". يمنح الوضع الداكن النوافذ والقوائم وحقول النص خلفية داكنة وشريط عنوان داكنًا، ويسري أيضًا على النوافذ التي تُفتح لاحقًا. يتبع "اتباع مظهر النظام" إعداد Windows، حتى عند تغييره أثناء فتح WinZapp. يبدأ الخيار على "الوضع الفاتح" كما كان دائمًا، ومع تفعيل سمة التباين العالي في Windows يحتفظ WinZapp بألوان تلك السمة.
+- إغلاق النافذة: في الإعدادات &gt; عام، الخيار "متابعة تشغيل WinZapp في الخلفية عند إغلاق النافذة" محدد افتراضيًا. عند تحديده، يؤدي إغلاق النافذة (X أو Alt+F4) إلى إخفائها في منطقة الإشعارات ويواصل WinZapp استقبال الرسائل كما كان دائمًا. عند إلغاء تحديده، يؤدي إغلاق النافذة إلى إنهاء WinZapp (طُلب في issue 1070).
+- أحداث الصوت: خيار جديد "استخدام أصوات WhatsApp القديمة (2016)" في الإعدادات &gt; أحداث الصوت. عند تفعيله تُشغِّل الرسائل الواردة إلى المحادثة المفتوحة نغمة الرسائل الواردة في WhatsApp لعام 2016 (تحتفظ الإشعارات بأصواتها)، وعند بدء تسجيل رسالة صوتية يُسمع صوت البدء لعام 2016، وعند إرسالها يُسمع صوت الإيقاف لعام 2016، وعند إلغاء رسالة صوتية يُسمع صوت الخطأ لعام 2016، والتسجيل الذي يتعذر بدؤه يُشغِّل الصوت نفسه. عند تحديد الخانة يُعرض تنزيل أصوات 2016 إلى مجلد الأصوات، وإذا فشل التنزيل تبقى الأصوات الحالية قيد الاستخدام؛ أما في التثبيت الذي يحتفظ بأصوات WhatsApp الأصلية فقط فتظهر الخانة معطّلة ومعها السبب بجانبها.
+- النسخة المحمولة: يظهر عرض استخدام حسابات WinZapp المثبّت الآن بلغة النسخة المثبّتة عندما لم تختر النسخة المحمولة لغةً بعد، بدلاً من الظهور دائمًا بالإنجليزية.
 
 - تلخيص الرسائل بالذكاء الاصطناعي: يتضمن النص المرسل للتلخيص الآن وصف الذكاء الاصطناعي المحفوظ مسبقًا للصور والملصقات ومقاطع الفيديو، وخيارات الاستطلاعات (وأصواتها عند معرفتها)، ومقتطفًا قصيرًا من الرسالة التي يقتبسها كل رد. وعندما يطلب منك شيء ما إجابة أو طلبًا أو تاريخًا أو رابطًا، ينتهي الملخص بقائمة قصيرة بهذه العناصر.
 
@@ -1171,12 +1243,18 @@ FIXES
 - معلومات المحادثة، الوسائط: في المجموعات الكثيرة الرسائل كانت علامة التبويب تعرض أقدم الوسائط فقط وتتجاهل الحديثة (مثل مستند وصل أمس). أصبحت الآن تقرأ سجل المحادثة كله.
 - قائمة المحادثات: لم تعد المجموعة التي أُنشئت منذ زمن بعيد (والتي يحتوي عنوانها على شرطة) تُعدّ نسخة من محادثة "رسائل لنفسي" ولا تُدمج فيها. كان سجل غريب واحد يمكن أن ينقل آلاف رسائل هذه المجموعة إلى محادثتك الشخصية.
 - Neonize، التشخيص: عندما يفشل WhatsApp مرات كثيرة متتالية في فك تشفير رسائل الحساب (أخطاء MAC أو الجلسة أو المفتاح)، يُعلمك WinZapp بذلك مرة واحدة، كل ست ساعات على الأكثر، ويقترح تصدير السجلات من الإعدادات، متقدم، لإرسالها إلى المطوّر. التنبيه للإعلام فقط؛ لا تُحذف أي جلسة أو مفتاح.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Add dark mode with an Appearance setting (#1063) (#1066)
-- Media tab: Alt+Shift+X shortcut and spoken loading/empty notices (#1067)
+      <description xml:lang="it" sparkle:format="plain-text">- Add ACCESSIBILITY.md (#1072)
+- Sound events: optional old WhatsApp sounds (2016) (#1074)
+- Voice notes: add SpeexDSP and WebRTC noise reduction levels (#1073)
+- Add a setting to keep WinZapp running in the background on close (#1070) (#1075)
+- Drop the GIL trial; add an env switch to run without wx.Accessible objects (#1077)
+- Remove __pycache__ files committed by mistake (#1078)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
+
+- Voice messages: in the noise reducer window (Settings &gt; Audio), the engine list now has two more levels besides Neural and the noise gate: "Medium (SpeexDSP)" and "Light (WebRTC)". Both clean the whole recording when you send it, with no model to download. If the chosen one cannot run, the basic noise reduction is used and WinZapp says so.
 
 - Messaggi vocali: premi Shift+Invio su un messaggio vocale o un file audio ricevuto, oppure scegli "Traduci messaggio" nel menu contestuale, per tradurlo. WinZapp usa la trascrizione già salvata con il messaggio; senza, lo trascrive con i tuoi provider di IA online (con la solita finestra di consenso) o con Whisper su questo computer e traduce il testo con il provider di traduzione che hai configurato. Con la traduzione automatica attiva, anche i messaggi vocali in arrivo trascritti automaticamente vengono tradotti, entro il limite di età della traduzione automatica.
 - Traduzione dei messaggi vocali: "Traduci messaggio" (Shift+Invio o il menu contestuale) su un messaggio vocale ora apre la finestra di sola lettura "Traduci messaggio" con la traduzione e lascia invariata la riga del messaggio, anche quando il parlato è già nella lingua di destinazione (la finestra lo dice e mostra il testo). La nuova voce "Traduci nella riga del messaggio", solo nel menu contestuale dei messaggi vocali, mette la traduzione nella riga stessa, secondo "Visualizzazione della traduzione" (se è una finestra separata, dopo l'originale). Shift+Invio ora traduce anche un messaggio vocale. La traduzione automatica dei messaggi vocali in arrivo non cambia.
@@ -1186,6 +1264,9 @@ WHAT'S NEW
 - Nelle informazioni della chat, apri Media, cerca il mittente, il nome del file o il sito e premi Invio. Premi Invio sul risultato per andare al messaggio originale. Ctrl+Maiusc+F9 sposta il segnalibro 0 sul messaggio corrente. Ctrl+0 vi ritorna da un’altra chat. Dal menu contestuale delle chat puoi attivare gli annunci dei cambiamenti di stato visibili di un contatto fino alla disattivazione o alla disconnessione.
 - Descrizioni con IA: aprendo Ctrl+Shift+I su una foto, un adesivo o un video che ha già una descrizione salvata con il messaggio, WinZapp mostra subito quel testo, senza fare una nuova richiesta e senza consumare la tua quota. "Esegui di nuovo (nuova richiesta)" e le domande di approfondimento restano disponibili.
 - Modalità scura (richiesta nella issue 1063): in Impostazioni &gt; Interfaccia &gt; Aspetto, scegli "Segui l'aspetto del sistema", "Modalità chiara" o "Modalità scura". La modalità scura dà a finestre, elenchi e campi di testo uno sfondo scuro e una barra del titolo scura, e vale anche per le finestre aperte dopo. "Segui l'aspetto del sistema" segue Windows, anche quando lo cambi con WinZapp aperto. L'opzione parte su "Modalità chiara", come è sempre stato, e con un tema Windows ad alto contrasto attivo WinZapp mantiene i colori di quel tema.
+- Chiusura della finestra: in Impostazioni &gt; Generale, l'opzione "Continua a eseguire WinZapp in background quando chiudo la finestra" è selezionata per impostazione predefinita. Selezionata, chiudere la finestra (X o Alt+F4) la nasconde nell'area di notifica e WinZapp continua a ricevere messaggi, come è sempre stato. Deselezionata, chiudere la finestra chiude WinZapp (richiesto nella issue 1070).
+- Suoni eventi: nuova opzione "Usa i vecchi suoni di WhatsApp (2016)" in Impostazioni &gt; Suoni eventi. Se attivata, i messaggi in arrivo nella chat aperta riproducono il tono di messaggio in arrivo di WhatsApp del 2016 (le notifiche mantengono i loro suoni), all'avvio della registrazione di un messaggio vocale si sente il suono di inizio del 2016, all'invio si sente il suono di arresto del 2016, l'annullamento di un messaggio vocale riproduce il suono di errore del 2016, e anche una registrazione che non riesce ad avviarsi riproduce lo stesso suono. Selezionando la casella viene proposto di scaricare i suoni del 2016 nella cartella dei suoni e, se il download fallisce, restano in uso i suoni attuali; in un'installazione che mantiene solo i suoni originali di WhatsApp, l'opzione appare disabilitata con il motivo accanto.
+- Portatile: l'offerta di usare gli account del WinZapp installato ora appare nella lingua della copia installata quando il portatile non ha ancora scelto una lingua, invece di apparire sempre in inglese.
 
 - Riassunto dei messaggi con IA: il testo inviato per il riassunto ora include la descrizione IA già salvata di foto, adesivi e video, le opzioni dei sondaggi (e i voti, quando noti) e un estratto del messaggio che ogni risposta cita. Quando qualcosa ti chiede una risposta, una richiesta, una data o un link, il riassunto termina con un breve elenco di questi elementi.
 
@@ -1316,12 +1397,18 @@ FIXES
 - Info chat, Media: nei gruppi con molti messaggi la scheda mostrava solo i media più vecchi e ometteva quelli recenti (per esempio un documento ricevuto ieri). Ora legge l'intera cronologia della chat.
 - Elenco delle chat: un gruppo creato molto tempo fa (il cui indirizzo contiene un trattino) non viene più scambiato per una copia di "Messaggi a me stesso" e unito a essa. Prima, un solo record anomalo poteva spostare migliaia di messaggi di quel gruppo nella tua chat personale.
 - Neonize, diagnostica: quando WhatsApp non riesce molte volte di seguito a decifrare i messaggi dell'account (errori di MAC, di sessione o di chiave), WinZapp lo segnala una volta, al massimo ogni sei ore, e suggerisce di esportare il registro in Impostazioni, Avanzata, per inviarlo allo sviluppatore. L'avviso informa soltanto; nessuna sessione o chiave viene eliminata.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Add dark mode with an Appearance setting (#1063) (#1066)
-- Media tab: Alt+Shift+X shortcut and spoken loading/empty notices (#1067)
+      <description xml:lang="cs" sparkle:format="plain-text">- Add ACCESSIBILITY.md (#1072)
+- Sound events: optional old WhatsApp sounds (2016) (#1074)
+- Voice notes: add SpeexDSP and WebRTC noise reduction levels (#1073)
+- Add a setting to keep WinZapp running in the background on close (#1070) (#1075)
+- Drop the GIL trial; add an env switch to run without wx.Accessible objects (#1077)
+- Remove __pycache__ files committed by mistake (#1078)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
 NOVINKY
+
+- Hlasové zprávy: v okně redukce šumu (Nastavení &gt; Zvuk) mají motory vedle Neurálního a šumové brány dvě další úrovně: "Střední (SpeexDSP)" a "Lehká (WebRTC)". Obě vyčistí celou nahrávku při odeslání a nestahuje se žádný model. Pokud zvolený motor nelze spustit, použije se základní potlačení šumu a WinZapp to oznámí.
 
 - Hlasové zprávy: stiskněte Shift+Enter na přijaté hlasové zprávě nebo zvukovém souboru, nebo zvolte "Přeložit zprávu" v místní nabídce, a přeložíte ji. WinZapp použije přepis již uložený u zprávy; pokud žádný není, přepíše ji vašimi online poskytovateli AI (s obvyklým oknem souhlasu) nebo pomocí Whisperu v tomto počítači a text přeloží nastaveným poskytovatelem překladu. Je-li zapnutý automatický překlad, přeloží se i příchozí hlasové zprávy přepsané automaticky, v rámci věkového limitu automatického překladu.
 - Překlad hlasových zpráv: "Přeložit zprávu" (Shift+Enter nebo místní nabídka) na hlasové zprávě nyní otevře okno "Přeložit zprávu" jen pro čtení s překladem a řádek zprávy nechá beze změny, i když je řeč už v cílovém jazyce (okno to oznámí a ukáže text). Nová položka "Přeložit v řádku zprávy", jen v místní nabídce hlasových zpráv, vloží překlad přímo do řádku podle nastavení "Zobrazení překladu" (je-li to samostatné okno, za originál). Shift+Enter nyní přeloží i hlasovou zprávu. Automatický překlad příchozích hlasových zpráv se nemění.
@@ -1331,6 +1418,9 @@ NOVINKY
 - V informacích o chatu na kartě Média zadejte odesílatele, název souboru nebo web a stiskněte Enter. Klávesou Enter přejdete z výsledku na původní zprávu. Ctrl+Shift+F9 přesune záložku 0 na aktuální zprávu. Ctrl+0 se na ni vrátí z jiného chatu. V kontextové nabídce seznamu chatů můžete zapnout hlášení dostupného stavu jednoho kontaktu až do vypnutí nebo odpojení.
 - Popisy pomocí AI: stisknutím Ctrl+Shift+I u fotky, nálepky nebo videa, které už má popis uložený u zprávy, se tento uložený text zobrazí okamžitě, bez nového požadavku a bez čerpání vašeho limitu. Tlačítko „Spustit znovu (nový požadavek)“ i doplňující otázky zůstávají k dispozici.
 - Tmavý režim (na přání z issue 1063): v Nastavení &gt; Rozhraní &gt; Vzhled vyberte "Podle vzhledu systému", "Světlý režim" nebo "Tmavý režim". Tmavý režim dá oknům, seznamům a textovým polím tmavé pozadí a tmavý záhlaví okna a platí i pro okna otevřená později. "Podle vzhledu systému" sleduje Windows, i když jej změníte při spuštěném WinZappu. Volba začíná na "Světlý režim", jako vždy, a při zapnutém motivu Windows s vysokým kontrastem WinZapp ponechá barvy tohoto motivu.
+- Zavření okna: v Nastavení &gt; Obecné je volba "Po zavření okna nechat WinZapp běžet na pozadí" ve výchozím stavu zaškrtnutá. Zaškrtnutá: zavření okna (X nebo Alt+F4) je skryje do oznamovací oblasti a WinZapp dál přijímá zprávy jako dosud. Nezaškrtnutá: zavření okna WinZapp ukončí (požadavek z issue 1070).
+- Zvuky událostí: nová možnost "Používat staré zvuky WhatsAppu (2016)" v Nastavení &gt; Zvuky událostí. Je-li zaškrtnuta, zprávy příchozí do otevřeného chatu přehrávají tón příchozí zprávy WhatsAppu z roku 2016 (oznámení si ponechávají své zvuky), zahájení nahrávání hlasové zprávy přehraje úvodní zvuk z roku 2016, odeslání zprávy přehraje zvuk zastavení z roku 2016, zrušení hlasové zprávy přehraje chybový zvuk z roku 2016 a nahrávání, které se nepodaří spustit, přehraje týž zvuk. Zaškrtnutí políčka nabídne stažení zvuků z roku 2016 do složky se zvuky a pokud stahování selže, nadále se používají stávající zvuky; v instalaci, která si ponechává pouze původní zvuky WhatsAppu, je možnost nedostupná a důvod je uveden vedle ní.
+- Přenosná verze: nabídka použít účty nainstalovaného WinZappu se nyní zobrazí v jazyce nainstalované kopie, pokud si přenosná verze ještě nevybrala jazyk, místo aby se vždy zobrazovala anglicky.
 
 - Souhrn chatu pomocí AI: text odesílaný k souhrnu nyní zahrnuje popis AI už uložený u fotek, nálepek a videí, možnosti anket (a jejich hlasy, pokud jsou známé) a krátký úryvek zprávy, kterou každá odpověď cituje. Pokud něco vyžaduje odpověď, požadavek, datum nebo odkaz, souhrn končí krátkým seznamem těchto položek.
 
@@ -1461,6 +1551,15 @@ OPRAVY
 - Informace o konverzaci, Média: ve skupinách s mnoha zprávami karta zobrazovala jen nejstarší média a vynechávala nedávná (například včera přijatý dokument). Nyní načítá celou historii konverzace.
 - Seznam chatů: dávno vytvořená skupina (jejíž adresa obsahuje pomlčku) se už nezaměňuje za kopii chatu „Zprávy sobě“ a nesloučí se s ním. Dříve mohl jediný podivný záznam přesunout tisíce zpráv této skupiny do vašeho vlastního chatu.
 - Neonize, diagnostika: když WhatsApp opakovaně za sebou selže při dešifrování zpráv účtu (chyby MAC, relace nebo klíče), WinZapp to jednou oznámí, nejvýše každých šest hodin, a doporučí exportovat protokoly v Nastavení, Pokročilé, a poslat je vývojáři. Oznámení pouze informuje; žádná relace ani klíč se nemaže.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6104alpha/WinZapp-macOS-arm64.zip" length="353977332" type="application/octet-stream" sparkle:edSignature="XdgE7C6nYU4PQWApPrmc7T5KJzajCbHyP5G6Lt+KFj9LyVF1wKnplLcWdhQqRjMH+kCFgvYJvfuZu2RxhyzrCA=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6098alpha</title>
+      <pubDate>Sat, 05 Dec 2026 16:17:22 +0000</pubDate>
+      <sparkle:version>3.1.0.60981</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6098alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6098alpha/WinZapp-macOS-arm64.zip" length="353877876" type="application/octet-stream" sparkle:edSignature="Xqlyd9OXfWFFUURs8sLioGc8xY+xeegL80ByOgbV8J3P+aXL3hK4dnNcBen2amcFAy6IklPe6kmJmZxHL2zmBg=="></enclosure>
     </item>
     <item>
@@ -1489,15 +1588,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6093alpha/WinZapp-macOS-arm64.zip" length="353954854" type="application/octet-stream" sparkle:edSignature="aybDtBdtw+5Piqt2CgKWTBC1FKDFwy4YIBW6aUi/TvM0VUfCSekQLiijcjjNLVt2A1roOEPhpakID4Z6FyEDCw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6088alpha</title>
-      <pubDate>Fri, 04 Dec 2026 23:08:53 +0000</pubDate>
-      <sparkle:version>3.1.0.60881</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6088alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6088alpha/WinZapp-macOS-arm64.zip" length="353957531" type="application/octet-stream" sparkle:edSignature="sSWwaVkEGVi3zAnDpycWeFGcPWQkL/mTesTtbBktFeo66PSf1QflYNlnX++1WoZEbgA9ljrrdi3iNdn3UNZ0Aw=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -2615,6 +2705,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 6KREFsoFF1fFt3N92MWusmF71f3KUh6JB1JigDZ4OSUyugF+4rwA9qNv1qFtj8A91OJ8gR23zvnCQWBmRbM9DA==
-length: 618990
+edSignature: GSp09Uoee3M5E5CbhQe5u4H0r0fa4wLOCOKRwcFsDDSPF/pqb+CRseEVjLH5rsOSpX83GXkaB97gE+JipOEJDA==
+length: 639340
 -->
