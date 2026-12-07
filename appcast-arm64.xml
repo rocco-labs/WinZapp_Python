@@ -5,13 +5,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6188alpha</title>
-      <pubDate>Mon, 07 Dec 2026 19:01:10 +0000</pubDate>
-      <sparkle:version>3.1.0.61881</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6188alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6190alpha</title>
+      <pubDate>Mon, 07 Dec 2026 23:29:08 +0000</pubDate>
+      <sparkle:version>3.1.0.61901</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6190alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
+      <description xml:lang="en" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
+- Meta AI: keep streamed replies whole and never mark them edited (#1126)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -62,7 +63,7 @@ WHAT'S NEW
 
 - Videos: in the AI window of a video, the new "Understand full video" button tells what is seen and what is said in one text. It uses the transcription already saved with the video, or transcribes the speech on this computer (a progress window with Cancel); the sound never leaves the computer. A consent of its own, asked every time the window opens and never remembered, says that the pictures taken from the video and the transcribed text are sent, and names the providers. If the speech cannot be transcribed you are told why and may describe only the images, and the answer then says it covers only the images. The text sent is limited to its first 12,000 characters. Follow-up questions and "Run again (new request)" keep working; the answer is not put in the message line, so it never replaces the saved description or transcription.
 
-- Message reading profiles: in Settings &gt; User interface &gt; Messages, "Customize how each message row is read" chooses the order in which your screen reader says each message. "Default" is the row you already know. "Content first" says the message before the sender, time and status. "Concise" leaves out the sender and the time when they repeat the previous message's. Searching the conversation still finds messages by content and by name.
+- Message reading profiles: in Settings &gt; Accessibility &gt; Spoken content, "Customize how each message row is read" chooses the order in which your screen reader says each message. "Default" is the row you already know. "Content first" says the message before the sender, time and status. "Concise" leaves out the sender and the time when they repeat the previous message's. Searching the conversation still finds messages by content and by name.
 
 - Jump by type of message: Alt+F5 / Alt+Shift+F5 go to the next / previous voice message not played yet, Alt+F6 to a photo, video or sticker, Alt+F7 to a document, Alt+F8 to a poll and Alt+F9 to a link (Alt+Shift adds the previous one). The screen reader says the type and the position ("Document: 2 of 5") and, past the last or the first one, says there is no more instead of starting over. The keys can be changed in Settings &gt; Keyboard shortcuts.
 
@@ -189,8 +190,10 @@ FIXES
 - Global hotkeys (issue 1113): in Settings &gt; Keyboard shortcuts, pressing Shift before Ctrl or Alt while capturing a global hotkey now waits for the rest of the combination instead of saying "Use Control or Alt with a letter or digit". In Settings &gt; General, Delete by itself now clears the global hotkey field, and combinations such as Ctrl+Alt+Shift+Backspace are captured instead of clearing it.
 - Global shortcuts (requested in issue 1112): the Windows key can now be part of a global shortcut, such as Win+Ctrl+W, for the show-WinZapp key and the keys that answer and reject calls. The capture field in Settings records the Windows key together with Ctrl or Alt. Custom modifier keys such as Insert or CapsLock are still not supported.
 - My status: when you open a video or a photo of your own statuses in Alt+5 &gt; My status, the picture now shows in full, because the window grows to hold it (before, it was cut off or out of view). The photos of your statuses are now shown in the window, as those of other people already were.
-- Status: in the "My status" window, the new "Who viewed" button shows who viewed the status being shown and when, on both WPPConnect and Neonize (saved names, never the raw number).</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
+- Status: in the "My status" window, the new "Who viewed" button shows who viewed the status being shown and when, on both WPPConnect and Neonize (saved names, never the raw number).
+- Meta AI (issue 1122): a Meta AI reply is no longer cut off mid-sentence in the message list, the chat list and the window opened with Enter, and it is no longer marked "Edited" when nobody edited it. WinZapp reads the reply again a few seconds after it arrives to keep the full text.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
+- Meta AI: keep streamed replies whole and never mark them edited (#1126)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -241,7 +244,7 @@ NOVIDADES
 
 - Vídeos: na janela de IA de um vídeo, o novo botão "Entender o vídeo completo" conta num só texto o que se vê e o que se fala. Ele usa a transcrição já guardada com o vídeo ou transcreve a fala neste computador (uma janela de progresso com Cancelar); o som nunca sai do computador. Um consentimento próprio, pedido toda vez que a janela abre e nunca lembrado, diz que os quadros tirados do vídeo e o texto transcrito são enviados e cita os provedores. Se a fala não puder ser transcrita, o WinZapp diz o motivo e você pode descrever só as imagens, e a resposta então diz que cobre só as imagens. O texto enviado é limitado aos seus primeiros 12.000 caracteres. As perguntas de acompanhamento e "Executar novamente (nova solicitação)" continuam funcionando; a resposta não vai para a linha da mensagem, então nunca substitui a descrição nem a transcrição guardadas.
 
-- Perfis de leitura das mensagens: em Configurações &gt; Interface do usuário &gt; Mensagens, "Personalizar como cada mensagem é lida" escolhe a ordem em que o leitor de tela diz cada mensagem. "Padrão" é a linha que você já conhece. "Conteúdo primeiro" diz a mensagem antes do remetente, da hora e do estado. "Conciso" omite o remetente e a hora quando repetem os da mensagem anterior. A pesquisa na conversa continua achando as mensagens pelo conteúdo e pelo nome.
+- Perfis de leitura das mensagens: em Configurações &gt; Acessibilidade &gt; Conteúdo falado, "Personalizar como cada mensagem é lida" escolhe a ordem em que o leitor de tela diz cada mensagem. "Padrão" é a linha que você já conhece. "Conteúdo primeiro" diz a mensagem antes do remetente, da hora e do estado. "Conciso" omite o remetente e a hora quando repetem os da mensagem anterior. A pesquisa na conversa continua achando as mensagens pelo conteúdo e pelo nome.
 
 - Salto por tipo de mensagem: Alt+F5 / Alt+Shift+F5 vão para a próxima / anterior mensagem de voz ainda não reproduzida, Alt+F6 para uma foto, vídeo ou figurinha, Alt+F7 para um documento, Alt+F8 para uma enquete e Alt+F9 para um link (Alt+Shift traz a anterior). O leitor de tela diz o tipo e a posição ("Documento: 2 de 5") e, depois da última ou antes da primeira, diz que não há mais nenhuma em vez de recomeçar. As teclas podem ser mudadas em Configurações &gt; Atalhos de teclado.
 
@@ -368,8 +371,10 @@ CORREÇÕES
 - Atalhos globais (issue 1113): em Configurações &gt; Atalhos de teclado, pressionar Shift antes de Ctrl ou Alt ao capturar um atalho global agora espera o resto da combinação, em vez de dizer "Use Control ou Alt com uma letra ou dígito". Em Configurações &gt; Geral, Delete sozinho agora limpa o campo do atalho global, e combinações como Ctrl+Alt+Shift+Backspace são capturadas em vez de limpar o campo.
 - Atalhos globais (pedido na issue 1112): a tecla Windows agora pode fazer parte de um atalho global, como Win+Ctrl+W, no atalho para mostrar o WinZapp e nos atalhos para atender e recusar ligações. O campo de captura em Configurações grava a tecla Windows junto com Ctrl ou Alt. Teclas modificadoras personalizadas, como Insert ou CapsLock, continuam não suportadas.
 - Meus status: ao abrir um vídeo ou uma foto dos seus próprios status em Alt+5 &gt; Meu status, a imagem agora aparece inteira, porque a janela cresce para caber nela (antes ela ficava cortada ou fora da vista). As fotos dos seus status passam a ser mostradas na janela, como já eram as dos outros.
-- Status: na janela "Meu status", o novo botão "Ver visualizações" mostra quem viu o status que está sendo exibido e quando, tanto na WPPConnect quanto no Neonize (nomes salvos, nunca o número cru).</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
+- Status: na janela "Meu status", o novo botão "Ver visualizações" mostra quem viu o status que está sendo exibido e quando, tanto na WPPConnect quanto no Neonize (nomes salvos, nunca o número cru).
+- Meta AI (issue 1122): a resposta da Meta AI não aparece mais cortada no meio da frase na lista de mensagens, na lista de conversas e na janela aberta com Enter, e deixa de ser marcada como "Editada" quando ninguém a editou. O WinZapp relê a resposta alguns segundos depois de ela chegar para guardar o texto completo.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
+- Meta AI: keep streamed replies whole and never mark them edited (#1126)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -420,7 +425,7 @@ NOVIDADES
 
 - Vídeos: na janela de IA de um vídeo, o novo botão "Perceber o vídeo completo" conta num só texto o que se vê e o que se fala. Usa a transcrição já guardada com o vídeo ou transcreve a fala neste computador (uma janela de progresso com Cancelar); o som nunca sai do computador. Um consentimento próprio, pedido sempre que a janela abre e nunca memorizado, diz que as imagens retiradas do vídeo e o texto transcrito são enviados e indica os fornecedores. Se a fala não puder ser transcrita, o WinZapp diz o motivo e pode descrever só as imagens, e a resposta diz então que abrange só as imagens. O texto enviado é limitado aos primeiros 12 000 caracteres. As perguntas de acompanhamento e "Executar novamente (novo pedido)" continuam a funcionar; a resposta não vai para a linha da mensagem, por isso nunca substitui a descrição nem a transcrição guardadas.
 
-- Perfis de leitura das mensagens: em Definições &gt; Interface do utilizador &gt; Mensagens, "Perfil de leitura de cada mensagem (ordem e redução)" escolhe a ordem em que o leitor de ecrã diz cada mensagem. "Predefinido" é a linha que já conhece. "Conteúdo primeiro" diz a mensagem antes do remetente, da hora e do estado. "Conciso" omite o remetente e a hora quando repetem os da mensagem anterior. A pesquisa na conversa continua a encontrar as mensagens pelo conteúdo e pelo nome.
+- Perfis de leitura das mensagens: em Definições &gt; Acessibilidade &gt; Conteúdo falado, "Perfil de leitura de cada mensagem (ordem e redução)" escolhe a ordem em que o leitor de ecrã diz cada mensagem. "Predefinido" é a linha que já conhece. "Conteúdo primeiro" diz a mensagem antes do remetente, da hora e do estado. "Conciso" omite o remetente e a hora quando repetem os da mensagem anterior. A pesquisa na conversa continua a encontrar as mensagens pelo conteúdo e pelo nome.
 
 - Salto por tipo de mensagem: Alt+F5 / Alt+Shift+F5 vão para a mensagem de voz seguinte / anterior ainda por reproduzir, Alt+F6 para uma foto, vídeo ou sticker, Alt+F7 para um documento, Alt+F8 para uma sondagem e Alt+F9 para uma ligação (Alt+Shift traz a anterior). O leitor de ecrã diz o tipo e a posição ("Documento: 2 de 5") e, depois da última ou antes da primeira, diz que não há mais nenhuma em vez de recomeçar. As teclas podem ser mudadas em Definições &gt; Atalhos de teclado.
 
@@ -547,8 +552,10 @@ CORREÇÕES
 - Atalhos globais (issue 1113): em Definições &gt; Atalhos de teclado, premir Shift antes de Ctrl ou Alt ao capturar um atalho global passa a esperar pelo resto da combinação, em vez de dizer "Use Control ou Alt com uma letra ou dígito". Em Definições &gt; Geral, Delete sozinho passa a limpar o campo do atalho global, e combinações como Ctrl+Alt+Shift+Backspace são capturadas em vez de limpar o campo.
 - Atalhos globais (pedido na issue 1112): a tecla Windows passa a poder fazer parte de um atalho global, como Win+Ctrl+W, no atalho para mostrar o WinZapp e nos atalhos para atender e recusar chamadas. O campo de captura nas Definições guarda a tecla Windows juntamente com Ctrl ou Alt. As teclas modificadoras personalizadas, como Insert ou CapsLock, continuam a não ser suportadas.
 - O meu estado: ao abrir um vídeo ou uma fotografia dos seus próprios estados em Alt+5 &gt; O meu estado, a imagem passa a aparecer inteira, porque a janela cresce para a comportar (antes ficava cortada ou fora de vista). As fotografias dos seus estados passam a ser mostradas na janela, como já eram as dos outros.
-- Estados: na janela "O meu estado", o novo botão "Ver visualizações" mostra quem viu o estado que está a ser mostrado e quando, tanto na WPPConnect como no Neonize (nomes guardados, nunca o número em bruto).</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
+- Estados: na janela "O meu estado", o novo botão "Ver visualizações" mostra quem viu o estado que está a ser mostrado e quando, tanto na WPPConnect como no Neonize (nomes guardados, nunca o número em bruto).
+- Meta AI (issue 1122): a resposta da Meta AI deixa de aparecer cortada a meio da frase na lista de mensagens, na lista de conversas e na janela aberta com Enter, e deixa de ser marcada como "Editada" quando ninguém a editou. O WinZapp volta a ler a resposta alguns segundos depois de chegar, para guardar o texto completo.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
+- Meta AI: keep streamed replies whole and never mark them edited (#1126)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -599,7 +606,7 @@ NOVEDADES
 
 - Vídeos: en la ventana de IA de un vídeo, el nuevo botón "Entender el vídeo completo" cuenta en un solo texto lo que se ve y lo que se dice. Usa la transcripción ya guardada con el vídeo o transcribe lo que se dice en este equipo (una ventana de progreso con Cancelar); el sonido nunca sale del equipo. Un consentimiento propio, que se pide cada vez que se abre la ventana y nunca se recuerda, indica que se envían las imágenes tomadas del vídeo y el texto transcrito, y nombra a los proveedores. Si no se puede transcribir lo que se dice, se te explica el motivo y puedes describir solo las imágenes, y la respuesta indica entonces que solo incluye las imágenes. El texto enviado se limita a sus primeros 12.000 caracteres. Las preguntas de seguimiento y "Ejecutar de nuevo (nueva petición)" siguen funcionando; la respuesta no se coloca en la línea del mensaje, así que nunca sustituye la descripción ni la transcripción guardadas.
 
-- Perfiles de lectura de los mensajes: en Configuración &gt; Interfaz de usuario &gt; Mensajes, "Diseño de la lectura de cada mensaje" elige el orden en que el lector de pantalla dice cada mensaje. "Predeterminado" es la línea que ya conoces. "Contenido primero" dice el mensaje antes del remitente, la hora y el estado. "Conciso" omite el remitente y la hora cuando se repiten los del mensaje anterior. La búsqueda en la conversación sigue encontrando los mensajes por contenido y por nombre.
+- Perfiles de lectura de los mensajes: en Configuración &gt; Accesibilidad &gt; Contenido hablado, "Diseño de la lectura de cada mensaje" elige el orden en que el lector de pantalla dice cada mensaje. "Predeterminado" es la línea que ya conoces. "Contenido primero" dice el mensaje antes del remitente, la hora y el estado. "Conciso" omite el remitente y la hora cuando se repiten los del mensaje anterior. La búsqueda en la conversación sigue encontrando los mensajes por contenido y por nombre.
 
 - Salto por tipo de mensaje: Alt+F5 / Alt+Shift+F5 van al mensaje de voz siguiente / anterior aún sin reproducir, Alt+F6 a una foto, vídeo o sticker, Alt+F7 a un documento, Alt+F8 a una encuesta y Alt+F9 a un enlace (Alt+Shift trae el anterior). El lector de pantalla dice el tipo y la posición ("Documento: 2 de 5") y, tras el último o antes del primero, dice que no hay más en lugar de empezar de nuevo. Las teclas se pueden cambiar en Configuración &gt; Atajos de teclado.
 
@@ -726,8 +733,10 @@ CORRECCIONES
 - Atajos globales (issue 1113): en Configuración &gt; Atajos de teclado, pulsar Shift antes de Ctrl o Alt al capturar un atajo global ahora espera al resto de la combinación, en lugar de decir «Usa Control o Alt con una letra o dígito». En Configuración &gt; General, Supr por sí sola ahora borra el campo del atajo global, y combinaciones como Ctrl+Alt+Shift+Retroceso se capturan en lugar de borrar el campo.
 - Atajos globales (solicitado en la issue 1112): la tecla Windows ya puede formar parte de un atajo global, como Win+Ctrl+W, en el atajo para mostrar WinZapp y en los atajos para contestar y rechazar llamadas. El campo de captura de los ajustes guarda la tecla Windows junto con Ctrl o Alt. Las teclas modificadoras personalizadas, como Insert o CapsLock, siguen sin ser compatibles.
 - Mi estado: al abrir un vídeo o una foto de tus propios estados en Alt+5 &gt; Mi estado, la imagen ahora se ve entera, porque la ventana crece para que quepa (antes quedaba cortada o fuera de la vista). Las fotos de tus estados ahora se muestran en la ventana, como ya ocurría con las de los demás.
-- Estados: en la ventana "Mi estado", el nuevo botón "Ver visualizaciones" muestra quién vio el estado que se está mostrando y cuándo, tanto en WPPConnect como en Neonize (nombres guardados, nunca el número en bruto).</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
+- Estados: en la ventana "Mi estado", el nuevo botón "Ver visualizaciones" muestra quién vio el estado que se está mostrando y cuándo, tanto en WPPConnect como en Neonize (nombres guardados, nunca el número en bruto).
+- Meta AI (issue 1122): la respuesta de Meta AI ya no aparece cortada a mitad de frase en la lista de mensajes, en la lista de chats ni en la ventana que se abre con Enter, y deja de marcarse como "Editado" cuando nadie la editó. WinZapp vuelve a leer la respuesta unos segundos después de recibirla para guardar el texto completo.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
+- Meta AI: keep streamed replies whole and never mark them edited (#1126)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -905,8 +914,10 @@ POPRAWKI
 - Skróty globalne (issue 1113): w Ustawieniach &gt; Skróty klawiszowe naciśnięcie Shift przed Ctrl lub Alt podczas przechwytywania skrótu globalnego teraz czeka na resztę kombinacji, zamiast mówić „Użyj Ctrl lub Alt z literą lub cyfrą”. W Ustawieniach &gt; Ogólne sam Delete czyści teraz pole skrótu globalnego, a kombinacje takie jak Ctrl+Alt+Shift+Backspace są przechwytywane zamiast czyścić pole.
 - Skróty globalne (prośba z issue 1112): klawisz Windows może teraz być częścią skrótu globalnego, takiego jak Win+Ctrl+W, dla skrótu pokazującego WinZapp oraz skrótów odbierających i odrzucających połączenia. Pole przechwytywania w Ustawieniach zapisuje klawisz Windows razem z Ctrl lub Alt. Własne klawisze modyfikujące, takie jak Insert czy CapsLock, nadal nie są obsługiwane.
 - Mój status: po otwarciu filmu lub zdjęcia z własnych statusów w Alt+5 &gt; Mój status obraz jest teraz widoczny w całości, bo okno powiększa się, by go pomieścić (wcześniej był ucięty lub poza widokiem). Zdjęcia z Twoich statusów są teraz pokazywane w oknie, tak jak zdjęcia innych osób.
-- Statusy: w oknie "Mój status" nowy przycisk "Zobacz wyświetlenia" pokazuje, kto wyświetlił pokazywany status i kiedy, zarówno w WPPConnect, jak i w Neonize (zapisane nazwy, nigdy surowy numer).</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
+- Statusy: w oknie "Mój status" nowy przycisk "Zobacz wyświetlenia" pokazuje, kto wyświetlił pokazywany status i kiedy, zarówno w WPPConnect, jak i w Neonize (zapisane nazwy, nigdy surowy numer).
+- Meta AI (issue 1122): odpowiedź Meta AI nie jest już ucięta w połowie zdania na liście wiadomości, na liście czatów ani w oknie otwieranym klawiszem Enter i nie jest oznaczana jako „Edytowana”, gdy nikt jej nie edytował. WinZapp odczytuje odpowiedź ponownie kilka sekund po jej nadejściu, aby zachować pełny tekst.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
+- Meta AI: keep streamed replies whole and never mark them edited (#1126)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1084,8 +1095,10 @@ DÜZELTMELER
 - Genel kısayollar (issue 1113): Ayarlar &gt; Klavye kısayolları bölümünde genel bir kısayol yakalanırken Ctrl veya Alt'tan önce Shift'e basmak artık «Ctrl veya Alt ile bir harf ya da rakam kullanın» demek yerine kombinasyonun geri kalanını bekler. Ayarlar &gt; Genel bölümünde tek başına Delete artık genel kısayol alanını temizler, Ctrl+Alt+Shift+Backspace gibi kombinasyonlar ise alanı temizlemek yerine yakalanır.
 - Genel kısayollar (issue 1112'de istendi): Windows tuşu artık WinZapp'ı gösteren kısayolda ve aramaları yanıtlayan ile reddeden kısayollarda Win+Ctrl+W gibi genel bir kısayolun parçası olabilir. Ayarlar'daki yakalama alanı Windows tuşunu Ctrl veya Alt ile birlikte kaydeder. Insert veya CapsLock gibi özel değiştirici tuşlar hâlâ desteklenmiyor.
 - Durumum: Alt+5 &gt; Durumum içinde kendi durumlarınızdan bir videoyu veya fotoğrafı açtığınızda görüntü artık tam görünür, çünkü pencere onu sığdırmak için büyür (önceden kesik kalıyordu veya görünüm dışındaydı). Durumlarınızdaki fotoğraflar da artık başkalarının fotoğrafları gibi pencerede gösterilir.
-- Durum: "Durumum" penceresinde yeni "Görüntüleyenleri görüntüle" düğmesi, gösterilmekte olan durumu kimin ve ne zaman görüntülediğini gösterir; WPPConnect'te de Neonize'de de çalışır (kaydedilmiş adlar, asla ham numara).</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
+- Durum: "Durumum" penceresinde yeni "Görüntüleyenleri görüntüle" düğmesi, gösterilmekte olan durumu kimin ve ne zaman görüntülediğini gösterir; WPPConnect'te de Neonize'de de çalışır (kaydedilmiş adlar, asla ham numara).
+- Meta AI (issue 1122): Meta AI yanıtı artık ileti listesinde, sohbet listesinde ve Enter ile açılan pencerede cümlenin ortasında kesilmiyor ve kimse düzenlemediğinde "Düzenlendi" olarak işaretlenmiyor. WinZapp, tam metni saklamak için yanıtı geldikten birkaç saniye sonra yeniden okur.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
+- Meta AI: keep streamed replies whole and never mark them edited (#1126)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1263,8 +1276,10 @@ CORECTĂRI
 - Comenzi rapide globale (issue 1113): în Setări &gt; Comenzi rapide de la tastatură, apăsarea Shift înaintea lui Ctrl sau Alt la capturarea unei comenzi globale așteaptă acum restul combinației, în loc să spună „Folosește Ctrl sau Alt cu o literă sau o cifră”. În Setări &gt; General, Delete singur șterge acum câmpul comenzii globale, iar combinații precum Ctrl+Alt+Shift+Backspace sunt capturate în loc să golească câmpul.
 - Comenzi rapide globale (cerut în issue 1112): tasta Windows poate face acum parte dintr-o comandă rapidă globală, de exemplu Win+Ctrl+W, pentru comanda care afișează WinZapp și pentru cele care răspund și resping apelurile. Câmpul de captare din Setări înregistrează tasta Windows împreună cu Ctrl sau Alt. Tastele modificatoare personalizate, precum Insert sau CapsLock, rămân nesuportate.
 - Starea mea: când deschideți un videoclip sau o fotografie din propriile stări în Alt+5 &gt; Starea mea, imaginea se vede acum întreagă, pentru că fereastra se mărește ca s-o încapă (înainte era tăiată sau în afara câmpului vizual). Fotografiile din stările dvs. sunt acum afișate în fereastră, ca cele ale celorlalți.
-- Stare: în fereastra "Starea mea", noul buton "Vizualizați vizualizările" arată cine a vizualizat starea afișată și când, atât pe WPPConnect, cât și pe Neonize (nume salvate, niciodată numărul brut).</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
+- Stare: în fereastra "Starea mea", noul buton "Vizualizați vizualizările" arată cine a vizualizat starea afișată și când, atât pe WPPConnect, cât și pe Neonize (nume salvate, niciodată numărul brut).
+- Meta AI (issue 1122): răspunsul Meta AI nu mai apare tăiat la mijlocul propoziției în lista de mesaje, în lista de conversații și în fereastra deschisă cu Enter și nu mai este marcat „Editat” când nimeni nu l-a editat. WinZapp citește din nou răspunsul la câteva secunde după ce a sosit, pentru a păstra textul complet.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
+- Meta AI: keep streamed replies whole and never mark them edited (#1126)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1442,8 +1457,10 @@ FIXES
 - الاختصارات العامة (issue 1113): في الإعدادات &gt; اختصارات لوحة المفاتيح، أصبح الضغط على Shift قبل Ctrl أو Alt أثناء التقاط اختصار عام ينتظر بقية التركيبة بدلًا من قول «استخدم Ctrl أو Alt مع حرف أو رقم». وفي الإعدادات &gt; عام، أصبح Delete وحده يمسح حقل الاختصار العام، وتُلتقط تركيبات مثل Ctrl+Alt+Shift+Backspace بدلًا من مسح الحقل.
 - الاختصارات العامة (مطلوب في المشكلة 1112): يمكن الآن أن يكون مفتاح Windows جزءًا من اختصار عام، مثل Win+Ctrl+W، لاختصار إظهار WinZapp واختصارات الرد على المكالمات ورفضها. يسجل حقل الالتقاط في الإعدادات مفتاح Windows مع Ctrl أو Alt. لا تزال مفاتيح التعديل المخصصة مثل Insert أو CapsLock غير مدعومة.
 - حالتي: عند فتح فيديو أو صورة من حالاتك في Alt+5 &gt; حالتي، تظهر الصورة الآن كاملة لأن النافذة تكبر لتتسع لها (كانت من قبل مقطوعة أو خارج الرؤية). وتُعرض صور حالاتك الآن في النافذة كما كانت تُعرض صور حالات الآخرين.
-- الحالات: في نافذة "حالتي"، الزر الجديد "عرض المشاهدات" يعرض من شاهد الحالة المعروضة ومتى، في WPPConnect وفي Neonize على السواء (أسماء محفوظة، وليس الرقم الخام أبدًا).</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
+- الحالات: في نافذة "حالتي"، الزر الجديد "عرض المشاهدات" يعرض من شاهد الحالة المعروضة ومتى، في WPPConnect وفي Neonize على السواء (أسماء محفوظة، وليس الرقم الخام أبدًا).
+- Meta AI (issue 1122): لم يعد رد Meta AI يظهر مقطوعًا في منتصف الجملة في قائمة الرسائل وقائمة المحادثات والنافذة التي تُفتح بالضغط على Enter، ولم يعد يُوسَم بأنه «معدّل» عندما لا يعدّله أحد. يعيد WinZapp قراءة الرد بعد وصوله بثوانٍ للاحتفاظ بالنص الكامل.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
+- Meta AI: keep streamed replies whole and never mark them edited (#1126)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1621,8 +1638,10 @@ FIXES
 - Scorciatoie globali (issue 1113): in Impostazioni &gt; Scorciatoie da tastiera, premere Maiusc prima di Ctrl o Alt durante l'acquisizione di una scorciatoia globale ora attende il resto della combinazione, invece di dire «Usa Ctrl o Alt con una lettera o una cifra». In Impostazioni &gt; Generale, Canc da solo ora svuota il campo della scorciatoia globale, e combinazioni come Ctrl+Alt+Maiusc+Backspace vengono acquisite invece di svuotare il campo.
 - Scorciatoie globali (richiesto nella issue 1112): il tasto Windows ora può far parte di una scorciatoia globale, come Win+Ctrl+W, per la scorciatoia che mostra WinZapp e per quelle che rispondono e rifiutano le chiamate. Il campo di acquisizione nelle impostazioni registra il tasto Windows insieme a Ctrl o Alt. I tasti modificatori personalizzati, come Insert o CapsLock, restano non supportati.
 - Il Mio Stato: quando apri un video o una foto dei tuoi stati in Alt+5 &gt; Il Mio Stato, l'immagine ora si vede per intero, perché la finestra si allarga per contenerla (prima era tagliata o fuori vista). Le foto dei tuoi stati ora sono mostrate nella finestra, come già quelle degli altri.
-- Stati: nella finestra "Il Mio Stato", il nuovo pulsante "Visualizza visualizzazioni" mostra chi ha visualizzato lo stato mostrato e quando, sia su WPPConnect che su Neonize (nomi salvati, mai il numero grezzo).</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
+- Stati: nella finestra "Il Mio Stato", il nuovo pulsante "Visualizza visualizzazioni" mostra chi ha visualizzato lo stato mostrato e quando, sia su WPPConnect che su Neonize (nomi salvati, mai il numero grezzo).
+- Meta AI (issue 1122): la risposta di Meta AI non viene più tagliata a metà frase nell'elenco dei messaggi, nell'elenco delle chat e nella finestra aperta con Invio, e non viene più contrassegnata come "Modificato" quando nessuno l'ha modificata. WinZapp rilegge la risposta alcuni secondi dopo il suo arrivo per conservare il testo completo.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
+- Meta AI: keep streamed replies whole and never mark them edited (#1126)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1800,7 +1819,17 @@ OPRAVY
 - Globální zkratky (issue 1113): v Nastavení &gt; Klávesové zkratky nyní stisknutí Shift před Ctrl nebo Alt při zachytávání globální zkratky počká na zbytek kombinace, místo aby řeklo „Použijte Ctrl nebo Alt s písmenem nebo číslicí“. V Nastavení &gt; Obecné nyní samotná klávesa Delete vymaže pole globální zkratky a kombinace jako Ctrl+Alt+Shift+Backspace se zachytí, místo aby pole vymazaly.
 - Globální zkratky (požadavek z issue 1112): klávesa Windows nyní může být součástí globální zkratky, například Win+Ctrl+W, u zkratky pro zobrazení WinZappu a zkratek pro přijetí a odmítnutí hovoru. Pole pro zachycení v Nastavení zaznamená klávesu Windows spolu s Ctrl nebo Alt. Vlastní modifikační klávesy, například Insert nebo CapsLock, stále nejsou podporovány.
 - Můj status: když v Alt+5 &gt; Můj status otevřete video nebo fotku z vlastních statusů, obraz se nyní zobrazí celý, protože se okno zvětší, aby se do něj vešel (dříve byl oříznutý nebo mimo dohled). Fotky z vašich statusů se nyní v okně zobrazují, jako už dříve u statusů ostatních.
-- Statusy: v okně "Můj status" nové tlačítko "Zobrazit zobrazení" ukazuje, kdo a kdy zobrazil aktuálně zobrazený status, a to jak ve WPPConnect, tak v Neonize (uložená jména, nikdy syrové číslo).</description>
+- Statusy: v okně "Můj status" nové tlačítko "Zobrazit zobrazení" ukazuje, kdo a kdy zobrazil aktuálně zobrazený status, a to jak ve WPPConnect, tak v Neonize (uložená jména, nikdy syrové číslo).
+- Meta AI (issue 1122): odpověď Meta AI už není useknutá uprostřed věty v seznamu zpráv, v seznamu konverzací ani v okně otevřeném klávesou Enter a není označena jako „Upraveno“, když ji nikdo neupravil. WinZapp odpověď několik sekund po doručení načte znovu, aby uložil celý text.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6190alpha/WinZapp-macOS-arm64.zip" length="354413526" type="application/octet-stream" sparkle:edSignature="m0OsbPxWJijSdH+KOtVGFelFcQoCC7ucQ1pYedf6hmTi4UuFPHg7omuxVjc2lRrzQnOypVTNKVZYV+hSlix3CQ=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6188alpha</title>
+      <pubDate>Mon, 07 Dec 2026 19:01:10 +0000</pubDate>
+      <sparkle:version>3.1.0.61881</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6188alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6188alpha/WinZapp-macOS-arm64.zip" length="354409498" type="application/octet-stream" sparkle:edSignature="Pwg/LtFbG1SUBP3XjpyPqt+J9oWu9IYDeI0/9gAidHI3z1rd/orxdT9a9hUndBRCzarlArPGSToWOJHuUpEFDg=="></enclosure>
     </item>
     <item>
@@ -1829,15 +1858,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6121alpha/WinZapp-macOS-arm64.zip" length="354272174" type="application/octet-stream" sparkle:edSignature="hbXhzsstdW1i4fr+ogu+VDBCrnimYD7B7xvPPxNMePfcwsTRCx5QMhWvRaQ2ACuWAdZZWeCAJ6crsRfRl8ohDg=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6118alpha</title>
-      <pubDate>Mon, 07 Dec 2026 04:20:41 +0000</pubDate>
-      <sparkle:version>3.1.0.61181</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6118alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6118alpha/WinZapp-macOS-arm64.zip" length="359591064" type="application/octet-stream" sparkle:edSignature="kPeZiK13m807xfOSOn3QEWVZJC9vtBiOU4Ej7dV4fcOnvquk9wfKlrlABBfhVGoWIJpPEL+eBFc9tvOgxu0+Cg=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -2955,6 +2975,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YuZiFbYNQ7UitQtxdRX9cBjvKR4qF8aRXR5d97IIZGCDsVQP2nOgw2HvCHAC1iWc+grzeTsDK7qlZjO/uO7XDg==
-length: 775771
+edSignature: 0xYMJJmvM3LiPMmcFAt13nZUOplHWhF4SFSFpbCbtSdqYNgGcJkq3+tTRERbKOYChlnnd/GLwjzoOKgNTJ0fDg==
+length: 779838
 -->
