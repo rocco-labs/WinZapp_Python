@@ -5,21 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6187alpha</title>
-      <pubDate>Mon, 07 Dec 2026 17:33:01 +0000</pubDate>
-      <sparkle:version>3.1.0.61871</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6187alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6188alpha</title>
+      <pubDate>Mon, 07 Dec 2026 19:01:11 +0000</pubDate>
+      <sparkle:version>3.1.0.61881</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6188alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Repeat our typing and recording state while it goes on (#1110)
-- Allow the Windows key in global shortcuts (issue 1112) (#1116)
-- Virtual buffer (part 1 of 4): the setting, the Chats and Messages buffers, item navigation (#1115)
-- Fix global hotkey capture quirks (#1113) (#1114)
-- Virtual buffer (part 2 of 4): send, reply, and record voice messages from any app (#1117)
-- Virtual buffer (part 3 of 4): open links and background speech modes (#1118)
-- Virtual buffer (part 4 of 4): hand the keys between accounts from an Accounts buffer (#1119)
-- Shortcuts: keep focus in the Keyboard shortcuts window after a conflict warning (#1100) (#1121)
-- Show the picture of own video and photo statuses in My status (#1120)
+      <description xml:lang="en" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -196,16 +188,9 @@ FIXES
 - Typing and recording: while you keep typing or recording, WinZapp now repeats that notice to the other person every 10 seconds, like the official apps, so "typing" and "recording audio" do not vanish on their phone in the middle of a long message or recording. If you stop typing for a few seconds, the notice ends.
 - Global hotkeys (issue 1113): in Settings &gt; Keyboard shortcuts, pressing Shift before Ctrl or Alt while capturing a global hotkey now waits for the rest of the combination instead of saying "Use Control or Alt with a letter or digit". In Settings &gt; General, Delete by itself now clears the global hotkey field, and combinations such as Ctrl+Alt+Shift+Backspace are captured instead of clearing it.
 - Global shortcuts (requested in issue 1112): the Windows key can now be part of a global shortcut, such as Win+Ctrl+W, for the show-WinZapp key and the keys that answer and reject calls. The capture field in Settings records the Windows key together with Ctrl or Alt. Custom modifier keys such as Insert or CapsLock are still not supported.
-- My status: when you open a video or a photo of your own statuses in Alt+5 &gt; My status, the picture now shows in full, because the window grows to hold it (before, it was cut off or out of view). The photos of your statuses are now shown in the window, as those of other people already were.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Repeat our typing and recording state while it goes on (#1110)
-- Allow the Windows key in global shortcuts (issue 1112) (#1116)
-- Virtual buffer (part 1 of 4): the setting, the Chats and Messages buffers, item navigation (#1115)
-- Fix global hotkey capture quirks (#1113) (#1114)
-- Virtual buffer (part 2 of 4): send, reply, and record voice messages from any app (#1117)
-- Virtual buffer (part 3 of 4): open links and background speech modes (#1118)
-- Virtual buffer (part 4 of 4): hand the keys between accounts from an Accounts buffer (#1119)
-- Shortcuts: keep focus in the Keyboard shortcuts window after a conflict warning (#1100) (#1121)
-- Show the picture of own video and photo statuses in My status (#1120)
+- My status: when you open a video or a photo of your own statuses in Alt+5 &gt; My status, the picture now shows in full, because the window grows to hold it (before, it was cut off or out of view). The photos of your statuses are now shown in the window, as those of other people already were.
+- Status: in the "My status" window, the new "Who viewed" button shows who viewed the status being shown and when, on both WPPConnect and Neonize (saved names, never the raw number).</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -382,16 +367,9 @@ CORREÇÕES
 - Digitando e gravando áudio: enquanto você continua digitando ou gravando, o WinZapp agora repete esse aviso para a outra pessoa a cada 10 segundos, como os apps oficiais, para que "digitando" e "gravando áudio" não sumam no celular dela no meio de uma mensagem ou gravação longa. Se você para de digitar por alguns segundos, o aviso é encerrado.
 - Atalhos globais (issue 1113): em Configurações &gt; Atalhos de teclado, pressionar Shift antes de Ctrl ou Alt ao capturar um atalho global agora espera o resto da combinação, em vez de dizer "Use Control ou Alt com uma letra ou dígito". Em Configurações &gt; Geral, Delete sozinho agora limpa o campo do atalho global, e combinações como Ctrl+Alt+Shift+Backspace são capturadas em vez de limpar o campo.
 - Atalhos globais (pedido na issue 1112): a tecla Windows agora pode fazer parte de um atalho global, como Win+Ctrl+W, no atalho para mostrar o WinZapp e nos atalhos para atender e recusar ligações. O campo de captura em Configurações grava a tecla Windows junto com Ctrl ou Alt. Teclas modificadoras personalizadas, como Insert ou CapsLock, continuam não suportadas.
-- Meus status: ao abrir um vídeo ou uma foto dos seus próprios status em Alt+5 &gt; Meu status, a imagem agora aparece inteira, porque a janela cresce para caber nela (antes ela ficava cortada ou fora da vista). As fotos dos seus status passam a ser mostradas na janela, como já eram as dos outros.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Repeat our typing and recording state while it goes on (#1110)
-- Allow the Windows key in global shortcuts (issue 1112) (#1116)
-- Virtual buffer (part 1 of 4): the setting, the Chats and Messages buffers, item navigation (#1115)
-- Fix global hotkey capture quirks (#1113) (#1114)
-- Virtual buffer (part 2 of 4): send, reply, and record voice messages from any app (#1117)
-- Virtual buffer (part 3 of 4): open links and background speech modes (#1118)
-- Virtual buffer (part 4 of 4): hand the keys between accounts from an Accounts buffer (#1119)
-- Shortcuts: keep focus in the Keyboard shortcuts window after a conflict warning (#1100) (#1121)
-- Show the picture of own video and photo statuses in My status (#1120)
+- Meus status: ao abrir um vídeo ou uma foto dos seus próprios status em Alt+5 &gt; Meu status, a imagem agora aparece inteira, porque a janela cresce para caber nela (antes ela ficava cortada ou fora da vista). As fotos dos seus status passam a ser mostradas na janela, como já eram as dos outros.
+- Status: na janela "Meu status", o novo botão "Ver visualizações" mostra quem viu o status que está sendo exibido e quando, tanto na WPPConnect quanto no Neonize (nomes salvos, nunca o número cru).</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -568,16 +546,9 @@ CORREÇÕES
 - A escrever e a gravar áudio: enquanto continua a escrever ou a gravar, o WinZapp passa a repetir esse aviso à outra pessoa a cada 10 segundos, como as aplicações oficiais, para que "a escrever" e "a gravar áudio" não desapareçam no telemóvel dela a meio de uma mensagem ou gravação longa. Se pára de escrever durante alguns segundos, o aviso termina.
 - Atalhos globais (issue 1113): em Definições &gt; Atalhos de teclado, premir Shift antes de Ctrl ou Alt ao capturar um atalho global passa a esperar pelo resto da combinação, em vez de dizer "Use Control ou Alt com uma letra ou dígito". Em Definições &gt; Geral, Delete sozinho passa a limpar o campo do atalho global, e combinações como Ctrl+Alt+Shift+Backspace são capturadas em vez de limpar o campo.
 - Atalhos globais (pedido na issue 1112): a tecla Windows passa a poder fazer parte de um atalho global, como Win+Ctrl+W, no atalho para mostrar o WinZapp e nos atalhos para atender e recusar chamadas. O campo de captura nas Definições guarda a tecla Windows juntamente com Ctrl ou Alt. As teclas modificadoras personalizadas, como Insert ou CapsLock, continuam a não ser suportadas.
-- O meu estado: ao abrir um vídeo ou uma fotografia dos seus próprios estados em Alt+5 &gt; O meu estado, a imagem passa a aparecer inteira, porque a janela cresce para a comportar (antes ficava cortada ou fora de vista). As fotografias dos seus estados passam a ser mostradas na janela, como já eram as dos outros.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Repeat our typing and recording state while it goes on (#1110)
-- Allow the Windows key in global shortcuts (issue 1112) (#1116)
-- Virtual buffer (part 1 of 4): the setting, the Chats and Messages buffers, item navigation (#1115)
-- Fix global hotkey capture quirks (#1113) (#1114)
-- Virtual buffer (part 2 of 4): send, reply, and record voice messages from any app (#1117)
-- Virtual buffer (part 3 of 4): open links and background speech modes (#1118)
-- Virtual buffer (part 4 of 4): hand the keys between accounts from an Accounts buffer (#1119)
-- Shortcuts: keep focus in the Keyboard shortcuts window after a conflict warning (#1100) (#1121)
-- Show the picture of own video and photo statuses in My status (#1120)
+- O meu estado: ao abrir um vídeo ou uma fotografia dos seus próprios estados em Alt+5 &gt; O meu estado, a imagem passa a aparecer inteira, porque a janela cresce para a comportar (antes ficava cortada ou fora de vista). As fotografias dos seus estados passam a ser mostradas na janela, como já eram as dos outros.
+- Estados: na janela "O meu estado", o novo botão "Ver visualizações" mostra quem viu o estado que está a ser mostrado e quando, tanto na WPPConnect como no Neonize (nomes guardados, nunca o número em bruto).</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -754,16 +725,9 @@ CORRECCIONES
 - Escribiendo y grabando audio: mientras sigues escribiendo o grabando, WinZapp ahora repite ese aviso a la otra persona cada 10 segundos, como las apps oficiales, para que "escribiendo" y "grabando audio" no desaparezcan de su móvil en mitad de un mensaje o una grabación largos. Si dejas de escribir unos segundos, el aviso termina.
 - Atajos globales (issue 1113): en Configuración &gt; Atajos de teclado, pulsar Shift antes de Ctrl o Alt al capturar un atajo global ahora espera al resto de la combinación, en lugar de decir «Usa Control o Alt con una letra o dígito». En Configuración &gt; General, Supr por sí sola ahora borra el campo del atajo global, y combinaciones como Ctrl+Alt+Shift+Retroceso se capturan en lugar de borrar el campo.
 - Atajos globales (solicitado en la issue 1112): la tecla Windows ya puede formar parte de un atajo global, como Win+Ctrl+W, en el atajo para mostrar WinZapp y en los atajos para contestar y rechazar llamadas. El campo de captura de los ajustes guarda la tecla Windows junto con Ctrl o Alt. Las teclas modificadoras personalizadas, como Insert o CapsLock, siguen sin ser compatibles.
-- Mi estado: al abrir un vídeo o una foto de tus propios estados en Alt+5 &gt; Mi estado, la imagen ahora se ve entera, porque la ventana crece para que quepa (antes quedaba cortada o fuera de la vista). Las fotos de tus estados ahora se muestran en la ventana, como ya ocurría con las de los demás.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Repeat our typing and recording state while it goes on (#1110)
-- Allow the Windows key in global shortcuts (issue 1112) (#1116)
-- Virtual buffer (part 1 of 4): the setting, the Chats and Messages buffers, item navigation (#1115)
-- Fix global hotkey capture quirks (#1113) (#1114)
-- Virtual buffer (part 2 of 4): send, reply, and record voice messages from any app (#1117)
-- Virtual buffer (part 3 of 4): open links and background speech modes (#1118)
-- Virtual buffer (part 4 of 4): hand the keys between accounts from an Accounts buffer (#1119)
-- Shortcuts: keep focus in the Keyboard shortcuts window after a conflict warning (#1100) (#1121)
-- Show the picture of own video and photo statuses in My status (#1120)
+- Mi estado: al abrir un vídeo o una foto de tus propios estados en Alt+5 &gt; Mi estado, la imagen ahora se ve entera, porque la ventana crece para que quepa (antes quedaba cortada o fuera de la vista). Las fotos de tus estados ahora se muestran en la ventana, como ya ocurría con las de los demás.
+- Estados: en la ventana "Mi estado", el nuevo botón "Ver visualizaciones" muestra quién vio el estado que se está mostrando y cuándo, tanto en WPPConnect como en Neonize (nombres guardados, nunca el número en bruto).</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -940,16 +904,9 @@ POPRAWKI
 - „Pisze” i „nagrywa wiadomość głosową”: dopóki piszesz lub nagrywasz, WinZapp powtarza teraz to powiadomienie drugiej osobie co 10 sekund, jak oficjalne aplikacje, aby „pisze” i „nagrywa wiadomość głosową” nie znikały z jej telefonu w połowie długiej wiadomości lub nagrania. Gdy przestaniesz pisać na kilka sekund, powiadomienie się kończy.
 - Skróty globalne (issue 1113): w Ustawieniach &gt; Skróty klawiszowe naciśnięcie Shift przed Ctrl lub Alt podczas przechwytywania skrótu globalnego teraz czeka na resztę kombinacji, zamiast mówić „Użyj Ctrl lub Alt z literą lub cyfrą”. W Ustawieniach &gt; Ogólne sam Delete czyści teraz pole skrótu globalnego, a kombinacje takie jak Ctrl+Alt+Shift+Backspace są przechwytywane zamiast czyścić pole.
 - Skróty globalne (prośba z issue 1112): klawisz Windows może teraz być częścią skrótu globalnego, takiego jak Win+Ctrl+W, dla skrótu pokazującego WinZapp oraz skrótów odbierających i odrzucających połączenia. Pole przechwytywania w Ustawieniach zapisuje klawisz Windows razem z Ctrl lub Alt. Własne klawisze modyfikujące, takie jak Insert czy CapsLock, nadal nie są obsługiwane.
-- Mój status: po otwarciu filmu lub zdjęcia z własnych statusów w Alt+5 &gt; Mój status obraz jest teraz widoczny w całości, bo okno powiększa się, by go pomieścić (wcześniej był ucięty lub poza widokiem). Zdjęcia z Twoich statusów są teraz pokazywane w oknie, tak jak zdjęcia innych osób.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Repeat our typing and recording state while it goes on (#1110)
-- Allow the Windows key in global shortcuts (issue 1112) (#1116)
-- Virtual buffer (part 1 of 4): the setting, the Chats and Messages buffers, item navigation (#1115)
-- Fix global hotkey capture quirks (#1113) (#1114)
-- Virtual buffer (part 2 of 4): send, reply, and record voice messages from any app (#1117)
-- Virtual buffer (part 3 of 4): open links and background speech modes (#1118)
-- Virtual buffer (part 4 of 4): hand the keys between accounts from an Accounts buffer (#1119)
-- Shortcuts: keep focus in the Keyboard shortcuts window after a conflict warning (#1100) (#1121)
-- Show the picture of own video and photo statuses in My status (#1120)
+- Mój status: po otwarciu filmu lub zdjęcia z własnych statusów w Alt+5 &gt; Mój status obraz jest teraz widoczny w całości, bo okno powiększa się, by go pomieścić (wcześniej był ucięty lub poza widokiem). Zdjęcia z Twoich statusów są teraz pokazywane w oknie, tak jak zdjęcia innych osób.
+- Statusy: w oknie "Mój status" nowy przycisk "Zobacz wyświetlenia" pokazuje, kto wyświetlił pokazywany status i kiedy, zarówno w WPPConnect, jak i w Neonize (zapisane nazwy, nigdy surowy numer).</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1126,16 +1083,9 @@ DÜZELTMELER
 - Yazıyor ve ses kaydediyor: yazmaya veya kaydetmeye devam ettiğin sürece WinZapp artık bu bildirimi, resmi uygulamalar gibi, karşı tarafa her 10 saniyede bir tekrarlıyor; böylece uzun bir mesaj ya da kaydın ortasında "yazıyor" ve "ses kaydediyor" onun telefonunda kaybolmuyor. Birkaç saniye yazmayı bırakırsan bildirim sona erer.
 - Genel kısayollar (issue 1113): Ayarlar &gt; Klavye kısayolları bölümünde genel bir kısayol yakalanırken Ctrl veya Alt'tan önce Shift'e basmak artık «Ctrl veya Alt ile bir harf ya da rakam kullanın» demek yerine kombinasyonun geri kalanını bekler. Ayarlar &gt; Genel bölümünde tek başına Delete artık genel kısayol alanını temizler, Ctrl+Alt+Shift+Backspace gibi kombinasyonlar ise alanı temizlemek yerine yakalanır.
 - Genel kısayollar (issue 1112'de istendi): Windows tuşu artık WinZapp'ı gösteren kısayolda ve aramaları yanıtlayan ile reddeden kısayollarda Win+Ctrl+W gibi genel bir kısayolun parçası olabilir. Ayarlar'daki yakalama alanı Windows tuşunu Ctrl veya Alt ile birlikte kaydeder. Insert veya CapsLock gibi özel değiştirici tuşlar hâlâ desteklenmiyor.
-- Durumum: Alt+5 &gt; Durumum içinde kendi durumlarınızdan bir videoyu veya fotoğrafı açtığınızda görüntü artık tam görünür, çünkü pencere onu sığdırmak için büyür (önceden kesik kalıyordu veya görünüm dışındaydı). Durumlarınızdaki fotoğraflar da artık başkalarının fotoğrafları gibi pencerede gösterilir.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Repeat our typing and recording state while it goes on (#1110)
-- Allow the Windows key in global shortcuts (issue 1112) (#1116)
-- Virtual buffer (part 1 of 4): the setting, the Chats and Messages buffers, item navigation (#1115)
-- Fix global hotkey capture quirks (#1113) (#1114)
-- Virtual buffer (part 2 of 4): send, reply, and record voice messages from any app (#1117)
-- Virtual buffer (part 3 of 4): open links and background speech modes (#1118)
-- Virtual buffer (part 4 of 4): hand the keys between accounts from an Accounts buffer (#1119)
-- Shortcuts: keep focus in the Keyboard shortcuts window after a conflict warning (#1100) (#1121)
-- Show the picture of own video and photo statuses in My status (#1120)
+- Durumum: Alt+5 &gt; Durumum içinde kendi durumlarınızdan bir videoyu veya fotoğrafı açtığınızda görüntü artık tam görünür, çünkü pencere onu sığdırmak için büyür (önceden kesik kalıyordu veya görünüm dışındaydı). Durumlarınızdaki fotoğraflar da artık başkalarının fotoğrafları gibi pencerede gösterilir.
+- Durum: "Durumum" penceresinde yeni "Görüntüleyenleri görüntüle" düğmesi, gösterilmekte olan durumu kimin ve ne zaman görüntülediğini gösterir; WPPConnect'te de Neonize'de de çalışır (kaydedilmiş adlar, asla ham numara).</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1312,16 +1262,9 @@ CORECTĂRI
 - Scrie și înregistrează audio: cât timp continui să scrii sau să înregistrezi, WinZapp repetă acum această notificare către cealaltă persoană la fiecare 10 secunde, ca aplicațiile oficiale, ca „scrie” și „înregistrează audio” să nu dispară de pe telefonul ei în mijlocul unui mesaj sau al unei înregistrări lungi. Dacă te oprești din scris câteva secunde, notificarea se încheie.
 - Comenzi rapide globale (issue 1113): în Setări &gt; Comenzi rapide de la tastatură, apăsarea Shift înaintea lui Ctrl sau Alt la capturarea unei comenzi globale așteaptă acum restul combinației, în loc să spună „Folosește Ctrl sau Alt cu o literă sau o cifră”. În Setări &gt; General, Delete singur șterge acum câmpul comenzii globale, iar combinații precum Ctrl+Alt+Shift+Backspace sunt capturate în loc să golească câmpul.
 - Comenzi rapide globale (cerut în issue 1112): tasta Windows poate face acum parte dintr-o comandă rapidă globală, de exemplu Win+Ctrl+W, pentru comanda care afișează WinZapp și pentru cele care răspund și resping apelurile. Câmpul de captare din Setări înregistrează tasta Windows împreună cu Ctrl sau Alt. Tastele modificatoare personalizate, precum Insert sau CapsLock, rămân nesuportate.
-- Starea mea: când deschideți un videoclip sau o fotografie din propriile stări în Alt+5 &gt; Starea mea, imaginea se vede acum întreagă, pentru că fereastra se mărește ca s-o încapă (înainte era tăiată sau în afara câmpului vizual). Fotografiile din stările dvs. sunt acum afișate în fereastră, ca cele ale celorlalți.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Repeat our typing and recording state while it goes on (#1110)
-- Allow the Windows key in global shortcuts (issue 1112) (#1116)
-- Virtual buffer (part 1 of 4): the setting, the Chats and Messages buffers, item navigation (#1115)
-- Fix global hotkey capture quirks (#1113) (#1114)
-- Virtual buffer (part 2 of 4): send, reply, and record voice messages from any app (#1117)
-- Virtual buffer (part 3 of 4): open links and background speech modes (#1118)
-- Virtual buffer (part 4 of 4): hand the keys between accounts from an Accounts buffer (#1119)
-- Shortcuts: keep focus in the Keyboard shortcuts window after a conflict warning (#1100) (#1121)
-- Show the picture of own video and photo statuses in My status (#1120)
+- Starea mea: când deschideți un videoclip sau o fotografie din propriile stări în Alt+5 &gt; Starea mea, imaginea se vede acum întreagă, pentru că fereastra se mărește ca s-o încapă (înainte era tăiată sau în afara câmpului vizual). Fotografiile din stările dvs. sunt acum afișate în fereastră, ca cele ale celorlalți.
+- Stare: în fereastra "Starea mea", noul buton "Vizualizați vizualizările" arată cine a vizualizat starea afișată și când, atât pe WPPConnect, cât și pe Neonize (nume salvate, niciodată numărul brut).</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1498,16 +1441,9 @@ FIXES
 - يكتب ويسجّل صوتًا: ما دمت تواصل الكتابة أو التسجيل، يكرر WinZapp الآن هذا الإشعار للطرف الآخر كل 10 ثوانٍ، مثل التطبيقات الرسمية، حتى لا يختفي «يكتب» و«يسجّل صوتًا» من هاتفه في منتصف رسالة أو تسجيل طويل. وإذا توقفت عن الكتابة لبضع ثوانٍ ينتهي الإشعار.
 - الاختصارات العامة (issue 1113): في الإعدادات &gt; اختصارات لوحة المفاتيح، أصبح الضغط على Shift قبل Ctrl أو Alt أثناء التقاط اختصار عام ينتظر بقية التركيبة بدلًا من قول «استخدم Ctrl أو Alt مع حرف أو رقم». وفي الإعدادات &gt; عام، أصبح Delete وحده يمسح حقل الاختصار العام، وتُلتقط تركيبات مثل Ctrl+Alt+Shift+Backspace بدلًا من مسح الحقل.
 - الاختصارات العامة (مطلوب في المشكلة 1112): يمكن الآن أن يكون مفتاح Windows جزءًا من اختصار عام، مثل Win+Ctrl+W، لاختصار إظهار WinZapp واختصارات الرد على المكالمات ورفضها. يسجل حقل الالتقاط في الإعدادات مفتاح Windows مع Ctrl أو Alt. لا تزال مفاتيح التعديل المخصصة مثل Insert أو CapsLock غير مدعومة.
-- حالتي: عند فتح فيديو أو صورة من حالاتك في Alt+5 &gt; حالتي، تظهر الصورة الآن كاملة لأن النافذة تكبر لتتسع لها (كانت من قبل مقطوعة أو خارج الرؤية). وتُعرض صور حالاتك الآن في النافذة كما كانت تُعرض صور حالات الآخرين.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Repeat our typing and recording state while it goes on (#1110)
-- Allow the Windows key in global shortcuts (issue 1112) (#1116)
-- Virtual buffer (part 1 of 4): the setting, the Chats and Messages buffers, item navigation (#1115)
-- Fix global hotkey capture quirks (#1113) (#1114)
-- Virtual buffer (part 2 of 4): send, reply, and record voice messages from any app (#1117)
-- Virtual buffer (part 3 of 4): open links and background speech modes (#1118)
-- Virtual buffer (part 4 of 4): hand the keys between accounts from an Accounts buffer (#1119)
-- Shortcuts: keep focus in the Keyboard shortcuts window after a conflict warning (#1100) (#1121)
-- Show the picture of own video and photo statuses in My status (#1120)
+- حالتي: عند فتح فيديو أو صورة من حالاتك في Alt+5 &gt; حالتي، تظهر الصورة الآن كاملة لأن النافذة تكبر لتتسع لها (كانت من قبل مقطوعة أو خارج الرؤية). وتُعرض صور حالاتك الآن في النافذة كما كانت تُعرض صور حالات الآخرين.
+- الحالات: في نافذة "حالتي"، الزر الجديد "عرض المشاهدات" يعرض من شاهد الحالة المعروضة ومتى، في WPPConnect وفي Neonize على السواء (أسماء محفوظة، وليس الرقم الخام أبدًا).</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1684,16 +1620,9 @@ FIXES
 - Sta scrivendo e sta registrando un audio: finché continui a scrivere o a registrare, WinZapp ora ripete l'avviso all'altra persona ogni 10 secondi, come le app ufficiali, così "sta scrivendo" e "sta registrando un audio" non spariscono dal suo telefono a metà di un messaggio o di una registrazione lunghi. Se smetti di scrivere per qualche secondo, l'avviso termina.
 - Scorciatoie globali (issue 1113): in Impostazioni &gt; Scorciatoie da tastiera, premere Maiusc prima di Ctrl o Alt durante l'acquisizione di una scorciatoia globale ora attende il resto della combinazione, invece di dire «Usa Ctrl o Alt con una lettera o una cifra». In Impostazioni &gt; Generale, Canc da solo ora svuota il campo della scorciatoia globale, e combinazioni come Ctrl+Alt+Maiusc+Backspace vengono acquisite invece di svuotare il campo.
 - Scorciatoie globali (richiesto nella issue 1112): il tasto Windows ora può far parte di una scorciatoia globale, come Win+Ctrl+W, per la scorciatoia che mostra WinZapp e per quelle che rispondono e rifiutano le chiamate. Il campo di acquisizione nelle impostazioni registra il tasto Windows insieme a Ctrl o Alt. I tasti modificatori personalizzati, come Insert o CapsLock, restano non supportati.
-- Il Mio Stato: quando apri un video o una foto dei tuoi stati in Alt+5 &gt; Il Mio Stato, l'immagine ora si vede per intero, perché la finestra si allarga per contenerla (prima era tagliata o fuori vista). Le foto dei tuoi stati ora sono mostrate nella finestra, come già quelle degli altri.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Repeat our typing and recording state while it goes on (#1110)
-- Allow the Windows key in global shortcuts (issue 1112) (#1116)
-- Virtual buffer (part 1 of 4): the setting, the Chats and Messages buffers, item navigation (#1115)
-- Fix global hotkey capture quirks (#1113) (#1114)
-- Virtual buffer (part 2 of 4): send, reply, and record voice messages from any app (#1117)
-- Virtual buffer (part 3 of 4): open links and background speech modes (#1118)
-- Virtual buffer (part 4 of 4): hand the keys between accounts from an Accounts buffer (#1119)
-- Shortcuts: keep focus in the Keyboard shortcuts window after a conflict warning (#1100) (#1121)
-- Show the picture of own video and photo statuses in My status (#1120)
+- Il Mio Stato: quando apri un video o una foto dei tuoi stati in Alt+5 &gt; Il Mio Stato, l'immagine ora si vede per intero, perché la finestra si allarga per contenerla (prima era tagliata o fuori vista). Le foto dei tuoi stati ora sono mostrate nella finestra, come già quelle degli altri.
+- Stati: nella finestra "Il Mio Stato", il nuovo pulsante "Visualizza visualizzazioni" mostra chi ha visualizzato lo stato mostrato e quando, sia su WPPConnect che su Neonize (nomi salvati, mai il numero grezzo).</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Status: see who viewed your own posted statuses (WPPConnect + Neonize) (#1123)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1870,7 +1799,17 @@ OPRAVY
 - Píše a nahrává zvuk: dokud píšeš nebo nahráváš, WinZapp nyní toto upozornění druhé osobě opakuje každých 10 sekund, stejně jako oficiální aplikace, aby "píše" a "nahrává zvuk" nezmizelo z jejího telefonu uprostřed dlouhé zprávy či nahrávky. Když na pár sekund přestaneš psát, upozornění skončí.
 - Globální zkratky (issue 1113): v Nastavení &gt; Klávesové zkratky nyní stisknutí Shift před Ctrl nebo Alt při zachytávání globální zkratky počká na zbytek kombinace, místo aby řeklo „Použijte Ctrl nebo Alt s písmenem nebo číslicí“. V Nastavení &gt; Obecné nyní samotná klávesa Delete vymaže pole globální zkratky a kombinace jako Ctrl+Alt+Shift+Backspace se zachytí, místo aby pole vymazaly.
 - Globální zkratky (požadavek z issue 1112): klávesa Windows nyní může být součástí globální zkratky, například Win+Ctrl+W, u zkratky pro zobrazení WinZappu a zkratek pro přijetí a odmítnutí hovoru. Pole pro zachycení v Nastavení zaznamená klávesu Windows spolu s Ctrl nebo Alt. Vlastní modifikační klávesy, například Insert nebo CapsLock, stále nejsou podporovány.
-- Můj status: když v Alt+5 &gt; Můj status otevřete video nebo fotku z vlastních statusů, obraz se nyní zobrazí celý, protože se okno zvětší, aby se do něj vešel (dříve byl oříznutý nebo mimo dohled). Fotky z vašich statusů se nyní v okně zobrazují, jako už dříve u statusů ostatních.</description>
+- Můj status: když v Alt+5 &gt; Můj status otevřete video nebo fotku z vlastních statusů, obraz se nyní zobrazí celý, protože se okno zvětší, aby se do něj vešel (dříve byl oříznutý nebo mimo dohled). Fotky z vašich statusů se nyní v okně zobrazují, jako už dříve u statusů ostatních.
+- Statusy: v okně "Můj status" nové tlačítko "Zobrazit zobrazení" ukazuje, kdo a kdy zobrazil aktuálně zobrazený status, a to jak ve WPPConnect, tak v Neonize (uložená jména, nikdy syrové číslo).</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6188alpha/WinZapp-macOS-x86_64.zip" length="395583610" type="application/octet-stream" sparkle:edSignature="QGl33eLXbTIlvkYCF3lwuHLxWX0XhdyZzR+QF6aE8ZO/bdV71yR/tNCDQl6AVlGJBtQk+gQkEGBk3cNp/KPPCQ=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6187alpha</title>
+      <pubDate>Mon, 07 Dec 2026 17:33:01 +0000</pubDate>
+      <sparkle:version>3.1.0.61871</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6187alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6187alpha/WinZapp-macOS-x86_64.zip" length="395556866" type="application/octet-stream" sparkle:edSignature="NZBLoY/PqdkWRberncqh3lxm+asx052ArrCb8bYYi2tx+y4e5RDCNbAOYt4fIESuZ+8K3gdo3DTf6S46ZIYrBw=="></enclosure>
     </item>
     <item>
@@ -1899,15 +1838,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6118alpha/WinZapp-macOS-x86_64.zip" length="395200575" type="application/octet-stream" sparkle:edSignature="ahN2qyq4QhP/UqHGuxMjWTDyIvXU8TaV3DP3FqepW+ZK8oYdYuh/qxBbF0a1E1RUjBqxLQg0CQ4bBTUYzh+2AA=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6117alpha</title>
-      <pubDate>Mon, 07 Dec 2026 02:41:25 +0000</pubDate>
-      <sparkle:version>3.1.0.61171</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6117alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6117alpha/WinZapp-macOS-x86_64.zip" length="395200809" type="application/octet-stream" sparkle:edSignature="z7/Zz1mw0ynGzO8p81unqVK3yns7naMNMPiZ++QsA+pqcnURfIJrQUue44EPlCmudpMMDTNRaWeO9lwWmH1+CA=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3025,6 +2955,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Zg6MZZWdy7k8Cx3KAMWkxDoWfPu3TAlg/n/TexnrpIDbDsJy6q1ERGnUiIz8uLr0gRic/DEJWjhYTtChrlmkCg==
-length: 779961
+edSignature: gg6f9J6IyMmjVQDmqJUhdfGuEJKtXP90GPlY8MZTYrAM6nSb6k8dljSYC94kN2jze61dTuSzGuBMQ/AA+31TBA==
+length: 775780
 -->
