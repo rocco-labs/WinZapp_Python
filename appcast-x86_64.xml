@@ -5,15 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6121alpha</title>
-      <pubDate>Mon, 07 Dec 2026 14:02:10 +0000</pubDate>
-      <sparkle:version>3.1.0.61211</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6121alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6122alpha</title>
+      <pubDate>Mon, 07 Dec 2026 15:16:29 +0000</pubDate>
+      <sparkle:version>3.1.0.61221</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6122alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Narrow the all-conversations search by message type (issue 1101) (#1103)
-- Name the command and key in the save-time shortcut conflict message (issue 1100) (#1102)
-- Find contacts and chats from the all-conversations search (issue 1101) (#1105)
+      <description xml:lang="en" sparkle:format="plain-text">- Announce typing and recording once per continuous session (#1106)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -176,10 +174,9 @@ FIXES
 - Message editing (issue 1098): after editing one of your messages, leaving the chat and coming back showed the original text again; the edited text is now saved.
 - Search all conversations (requested in issue 1101): in the Ctrl+Shift+G window, the new "Type" list narrows the search to links, photos, videos, audio and voice messages or documents, together with the text you type. "All messages" keeps the search as it was.
 - Search all conversations, contacts (requested in issue 1101): the "Type" list of the Ctrl+Shift+G window has a new "Contacts and chats" choice. It lists chats, groups and saved contacts whose name or number holds what you typed, also contacts you never wrote to; each row says whether it is a chat, a group or a contact, and Enter opens the chat, creating it for a contact that had none.
-- Shortcuts (issue 1100): when you save Settings, the shortcut conflict message now names the command and the key in conflict, as well as the commands that already use the key. The Shortcuts window opens with that command selected, so Change is one Tab away.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Narrow the all-conversations search by message type (issue 1101) (#1103)
-- Name the command and key in the save-time shortcut conflict message (issue 1100) (#1102)
-- Find contacts and chats from the all-conversations search (issue 1101) (#1105)
+- Shortcuts (issue 1100): when you save Settings, the shortcut conflict message now names the command and the key in conflict, as well as the commands that already use the key. The Shortcuts window opens with that command selected, so Change is one Tab away.
+- Typing and recording: WinZapp announced the same person typing or recording audio several times, because WhatsApp repeats that notice about every 10 seconds while they keep going. It is now spoken once per continuous typing or recording, with both engines, and spoken again when the person stops and starts again.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Announce typing and recording once per continuous session (#1106)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -342,10 +339,9 @@ CORREÇÕES
 - Edição de mensagens (issue 1098): depois de editar uma mensagem sua, sair da conversa e voltar mostrava o texto original de novo; agora o texto editado fica salvo.
 - Pesquisar em todas as conversas (pedido na issue 1101): na janela do Ctrl+Shift+G, a nova lista "Tipo" limita a pesquisa a links, fotos, vídeos, áudio e mensagens de voz ou documentos, junto com o texto digitado. "Todas as mensagens" mantém a pesquisa como era.
 - Pesquisar em todas as conversas, contatos (pedido na issue 1101): a lista "Tipo" da janela do Ctrl+Shift+G tem uma nova opção, "Contatos e conversas". Ela lista conversas, grupos e contatos salvos cujo nome ou número contém o que você digitou, também contatos com quem você nunca escreveu; cada linha diz se é conversa, grupo ou contato, e Enter abre a conversa, criando-a para um contato que não tinha.
-- Atalhos (issue 1100): ao salvar as configurações, a mensagem de conflito de atalhos agora diz qual comando e qual tecla estão em conflito, além dos comandos que já usam a tecla. A janela de Atalhos abre com esse comando selecionado, para você chegar ao botão Alterar com um Tab.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Narrow the all-conversations search by message type (issue 1101) (#1103)
-- Name the command and key in the save-time shortcut conflict message (issue 1100) (#1102)
-- Find contacts and chats from the all-conversations search (issue 1101) (#1105)
+- Atalhos (issue 1100): ao salvar as configurações, a mensagem de conflito de atalhos agora diz qual comando e qual tecla estão em conflito, além dos comandos que já usam a tecla. A janela de Atalhos abre com esse comando selecionado, para você chegar ao botão Alterar com um Tab.
+- Digitando e gravando áudio: o WinZapp anunciava várias vezes que a mesma pessoa estava digitando ou gravando áudio, porque o WhatsApp repete esse aviso mais ou menos a cada 10 segundos enquanto ela continua. Agora o aviso é falado uma vez só por digitação ou gravação contínua, nos dois motores, e volta a ser falado quando a pessoa para e recomeça.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Announce typing and recording once per continuous session (#1106)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -508,10 +504,9 @@ CORREÇÕES
 - Edição de mensagens (issue 1098): depois de editar uma mensagem sua, sair da conversa e voltar mostrava de novo o texto original; agora o texto editado fica guardado.
 - Procurar em todas as conversas (pedido na issue 1101): na janela do Ctrl+Shift+G, a nova lista "Tipo" limita a procura a ligações, fotografias, vídeos, áudio e mensagens de voz ou documentos, juntamente com o texto escrito. "Todas as mensagens" mantém a procura como era.
 - Procurar em todas as conversas, contactos (pedido na issue 1101): a lista "Tipo" da janela do Ctrl+Shift+G tem uma nova opção, "Contactos e conversas". Lista conversas, grupos e contactos guardados cujo nome ou número contém o que escreveu, também contactos a quem nunca escreveu; cada linha diz se é conversa, grupo ou contacto, e Enter abre a conversa, criando-a para um contacto que não tinha.
-- Atalhos (issue 1100): ao guardar as definições, a mensagem de conflito de atalhos passa a dizer qual o comando e qual a tecla em conflito, além dos comandos que já usam a tecla. A janela de Atalhos abre com esse comando selecionado, para chegar ao botão Alterar com um Tab.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Narrow the all-conversations search by message type (issue 1101) (#1103)
-- Name the command and key in the save-time shortcut conflict message (issue 1100) (#1102)
-- Find contacts and chats from the all-conversations search (issue 1101) (#1105)
+- Atalhos (issue 1100): ao guardar as definições, a mensagem de conflito de atalhos passa a dizer qual o comando e qual a tecla em conflito, além dos comandos que já usam a tecla. A janela de Atalhos abre com esse comando selecionado, para chegar ao botão Alterar com um Tab.
+- A escrever e a gravar áudio: o WinZapp anunciava várias vezes que a mesma pessoa estava a escrever ou a gravar áudio, porque o WhatsApp repete esse aviso mais ou menos a cada 10 segundos enquanto ela continua. Agora o aviso é falado uma só vez por escrita ou gravação contínua, nos dois motores, e volta a ser falado quando a pessoa pára e recomeça.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Announce typing and recording once per continuous session (#1106)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -674,10 +669,9 @@ CORRECCIONES
 - Edición de mensajes (issue 1098): después de editar un mensaje tuyo, salir del chat y volver mostraba otra vez el texto original; ahora el texto editado se guarda.
 - Buscar en todos los chats (pedido en la issue 1101): en la ventana de Ctrl+Shift+G, la nueva lista "Tipo" limita la búsqueda a enlaces, fotos, vídeos, audio y mensajes de voz o documentos, junto con el texto escrito. "Todos los mensajes" mantiene la búsqueda como era.
 - Buscar en todos los chats, contactos (pedido en la issue 1101): la lista "Tipo" de la ventana de Ctrl+Shift+G tiene una nueva opción, "Contactos y chats". Lista chats, grupos y contactos guardados cuyo nombre o número contiene lo escrito, también contactos a quienes nunca escribiste; cada fila dice si es chat, grupo o contacto, y Enter abre el chat, creándolo para un contacto que no tenía.
-- Atajos (issue 1100): al guardar los ajustes, el mensaje de conflicto de atajos ahora indica el comando y la tecla en conflicto, además de los comandos que ya usan la tecla. La ventana de atajos se abre con ese comando seleccionado, de modo que Cambiar queda a un Tab.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Narrow the all-conversations search by message type (issue 1101) (#1103)
-- Name the command and key in the save-time shortcut conflict message (issue 1100) (#1102)
-- Find contacts and chats from the all-conversations search (issue 1101) (#1105)
+- Atajos (issue 1100): al guardar los ajustes, el mensaje de conflicto de atajos ahora indica el comando y la tecla en conflicto, además de los comandos que ya usan la tecla. La ventana de atajos se abre con ese comando seleccionado, de modo que Cambiar queda a un Tab.
+- Escribiendo y grabando audio: WinZapp anunciaba varias veces que la misma persona estaba escribiendo o grabando audio, porque WhatsApp repite ese aviso aproximadamente cada 10 segundos mientras sigue. Ahora se anuncia una sola vez por escritura o grabación continua, con los dos motores, y se vuelve a anunciar cuando la persona se detiene y empieza de nuevo.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Announce typing and recording once per continuous session (#1106)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -840,10 +834,9 @@ POPRAWKI
 - Edycja wiadomości (issue 1098): po edycji własnej wiadomości wyjście z rozmowy i powrót do niej znów pokazywały oryginalny tekst; edytowany tekst jest teraz zapisywany.
 - Szukaj we wszystkich czatach (prośba w issue 1101): w oknie Ctrl+Shift+G nowa lista "Rodzaj" zawęża wyszukiwanie do linków, zdjęć, wideo, audio i wiadomości głosowych lub dokumentów, razem z wpisanym tekstem. "Wszystkie wiadomości" zostawia wyszukiwanie bez zmian.
 - Szukaj we wszystkich czatach, kontakty (prośba w issue 1101): lista "Rodzaj" w oknie Ctrl+Shift+G ma nową pozycję "Kontakty i czaty". Wyświetla czaty, grupy i zapisane kontakty, których nazwa lub numer zawiera wpisany tekst, także kontakty, do których nigdy nie pisałeś; każdy wiersz mówi, czy to czat, grupa czy kontakt, a Enter otwiera czat, tworząc go dla kontaktu, który go nie miał.
-- Skróty (issue 1100): przy zapisie ustawień komunikat o konflikcie skrótów podaje teraz polecenie i klawisz, które są w konflikcie, oraz polecenia, które już używają tego klawisza. Okno skrótów otwiera się z zaznaczonym tym poleceniem, więc przycisk Zmień jest o jeden Tab dalej.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Narrow the all-conversations search by message type (issue 1101) (#1103)
-- Name the command and key in the save-time shortcut conflict message (issue 1100) (#1102)
-- Find contacts and chats from the all-conversations search (issue 1101) (#1105)
+- Skróty (issue 1100): przy zapisie ustawień komunikat o konflikcie skrótów podaje teraz polecenie i klawisz, które są w konflikcie, oraz polecenia, które już używają tego klawisza. Okno skrótów otwiera się z zaznaczonym tym poleceniem, więc przycisk Zmień jest o jeden Tab dalej.
+- „Pisze” i „nagrywa wiadomość głosową”: WinZapp zapowiadał wielokrotnie, że ta sama osoba pisze lub nagrywa wiadomość głosową, bo WhatsApp powtarza to powiadomienie mniej więcej co 10 sekund, dopóki osoba nie przestanie. Teraz zapowiedź jest czytana raz na ciągłe pisanie lub nagrywanie, w obu silnikach, i czytana ponownie, gdy osoba przestanie i zacznie od nowa.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Announce typing and recording once per continuous session (#1106)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1006,10 +999,9 @@ DÜZELTMELER
 - Mesaj düzenleme (issue 1098): kendi mesajınızı düzenledikten sonra sohbetten çıkıp geri döndüğünüzde özgün metin yeniden görünüyordu; düzenlenen metin artık kaydediliyor.
 - Tüm sohbetlerde ara (issue 1101'de istendi): Ctrl+Shift+G penceresindeki yeni "Tür" listesi, aramayı yazdığınız metinle birlikte bağlantılara, fotoğraflara, videolara, ses ve sesli mesajlara veya belgelere daraltır. "Tüm mesajlar" aramayı eskisi gibi bırakır.
 - Tüm sohbetlerde ara, kişiler (issue 1101'de istendi): Ctrl+Shift+G penceresindeki "Tür" listesinde yeni bir seçenek var, "Kişiler ve sohbetler". Adı veya numarası yazdığınız metni içeren sohbetleri, grupları ve kayıtlı kişileri, hiç yazmadığınız kişiler dahil, listeler; her satır sohbet, grup veya kişi olduğunu söyler ve Enter sohbeti açar, sohbeti olmayan kişi için oluşturur.
-- Kısayollar (issue 1100): Ayarlar kaydedilirken kısayol çakışması iletisi artık çakışan komutu ve tuşu, tuşu zaten kullanan komutlarla birlikte belirtiyor. Kısayollar penceresi bu komut seçili olarak açılır, böylece Değiştir düğmesi bir Tab uzaklıktadır.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Narrow the all-conversations search by message type (issue 1101) (#1103)
-- Name the command and key in the save-time shortcut conflict message (issue 1100) (#1102)
-- Find contacts and chats from the all-conversations search (issue 1101) (#1105)
+- Kısayollar (issue 1100): Ayarlar kaydedilirken kısayol çakışması iletisi artık çakışan komutu ve tuşu, tuşu zaten kullanan komutlarla birlikte belirtiyor. Kısayollar penceresi bu komut seçili olarak açılır, böylece Değiştir düğmesi bir Tab uzaklıktadır.
+- Yazıyor ve ses kaydediyor: WinZapp, aynı kişinin yazdığını veya ses kaydettiğini birkaç kez duyuruyordu; çünkü WhatsApp, kişi devam ettiği sürece bu bildirimi yaklaşık her 10 saniyede bir tekrarlar. Artık duyuru, kesintisiz her yazma veya kayıt için iki motorda da bir kez okunuyor ve kişi durup yeniden başlarsa tekrar okunuyor.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Announce typing and recording once per continuous session (#1106)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1172,10 +1164,9 @@ CORECTĂRI
 - Editarea mesajelor (issue 1098): după ce editați un mesaj al dumneavoastră, ieșirea din conversație și revenirea afișau din nou textul original; textul editat este acum salvat.
 - Căutare în toate conversațiile (cerută în issue 1101): în fereastra Ctrl+Shift+G, noua listă "Tip" limitează căutarea la link-uri, fotografii, videoclipuri, audio și mesaje vocale sau documente, împreună cu textul scris. "Toate mesajele" păstrează căutarea ca înainte.
 - Căutare în toate conversațiile, contacte (cerută în issue 1101): lista "Tip" din fereastra Ctrl+Shift+G are o opțiune nouă, "Contacte și conversații". Afișează conversații, grupuri și contacte salvate al căror nume sau număr conține textul scris, inclusiv contacte cărora nu le-ați scris niciodată; fiecare rând spune dacă este conversație, grup sau contact, iar Enter deschide conversația, creând-o pentru un contact care nu avea una.
-- Comenzi rapide (issue 1100): la salvarea setărilor, mesajul de conflict al comenzilor rapide indică acum comanda și tasta aflate în conflict, pe lângă comenzile care folosesc deja tasta. Fereastra Comenzi rapide se deschide cu acea comandă selectată, astfel încât butonul Modifică este la un Tab distanță.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Narrow the all-conversations search by message type (issue 1101) (#1103)
-- Name the command and key in the save-time shortcut conflict message (issue 1100) (#1102)
-- Find contacts and chats from the all-conversations search (issue 1101) (#1105)
+- Comenzi rapide (issue 1100): la salvarea setărilor, mesajul de conflict al comenzilor rapide indică acum comanda și tasta aflate în conflict, pe lângă comenzile care folosesc deja tasta. Fereastra Comenzi rapide se deschide cu acea comandă selectată, astfel încât butonul Modifică este la un Tab distanță.
+- Scrie și înregistrează audio: WinZapp anunța de mai multe ori că aceeași persoană scrie sau înregistrează audio, pentru că WhatsApp repetă această notificare aproximativ la fiecare 10 secunde cât timp persoana continuă. Acum anunțul este citit o singură dată pentru fiecare scriere sau înregistrare continuă, cu ambele motoare, și este citit din nou când persoana se oprește și reîncepe.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Announce typing and recording once per continuous session (#1106)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1338,10 +1329,9 @@ FIXES
 - تعديل الرسائل (issue 1098): بعد تعديل إحدى رسائلك، كان الخروج من المحادثة والعودة إليها يعرض النص الأصلي من جديد؛ يتم الآن حفظ النص المعدّل.
 - البحث في جميع الدردشات (طُلب في issue 1101): في نافذة Ctrl+Shift+G، تحصر القائمة الجديدة "النوع" البحث في الروابط أو الصور أو مقاطع الفيديو أو الصوت والرسائل الصوتية أو المستندات، مع النص الذي تكتبه. "كل الرسائل" تُبقي البحث كما كان.
 - البحث في جميع الدردشات، جهات الاتصال (طُلب في issue 1101): في قائمة "النوع" بنافذة Ctrl+Shift+G خيار جديد هو "جهات الاتصال والدردشات". يعرض الدردشات والمجموعات وجهات الاتصال المحفوظة التي يحتوي اسمها أو رقمها على ما كتبته، بما فيها جهات لم تراسلها قط؛ ويذكر كل سطر هل هو دردشة أم مجموعة أم جهة اتصال، ويفتح Enter الدردشة وينشئها لجهة الاتصال التي ليست لها دردشة.
-- الاختصارات (المشكلة 1100): عند حفظ الإعدادات، تذكر رسالة تعارض الاختصارات الآن الأمر والمفتاح المتعارضين، إضافةً إلى الأوامر التي تستخدم المفتاح بالفعل. تُفتح نافذة الاختصارات والأمر محدد، فيكون زر تغيير على بُعد ضغطة Tab واحدة.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Narrow the all-conversations search by message type (issue 1101) (#1103)
-- Name the command and key in the save-time shortcut conflict message (issue 1100) (#1102)
-- Find contacts and chats from the all-conversations search (issue 1101) (#1105)
+- الاختصارات (المشكلة 1100): عند حفظ الإعدادات، تذكر رسالة تعارض الاختصارات الآن الأمر والمفتاح المتعارضين، إضافةً إلى الأوامر التي تستخدم المفتاح بالفعل. تُفتح نافذة الاختصارات والأمر محدد، فيكون زر تغيير على بُعد ضغطة Tab واحدة.
+- يكتب ويسجّل صوتًا: كان WinZapp يعلن عدة مرات أن الشخص نفسه يكتب أو يسجّل صوتًا، لأن واتساب يكرر هذا الإشعار تقريبًا كل 10 ثوانٍ ما دام الشخص مستمرًا. الآن يُقرأ الإعلان مرة واحدة لكل كتابة أو تسجيل متواصل، مع المحركين معًا، ويُقرأ من جديد عندما يتوقف الشخص ثم يبدأ مرة أخرى.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Announce typing and recording once per continuous session (#1106)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1504,10 +1494,9 @@ FIXES
 - Message editing (issue 1098): after editing one of your messages, leaving the chat and coming back showed the original text again; the edited text is now saved.
 - Cerca in tutte le chat (richiesto nella issue 1101): nella finestra di Ctrl+Shift+G, il nuovo elenco "Tipo" limita la ricerca a link, foto, video, audio e messaggi vocali o documenti, insieme al testo digitato. "Tutti i messaggi" lascia la ricerca com'era.
 - Cerca in tutte le chat, contatti (richiesto nella issue 1101): l'elenco "Tipo" della finestra di Ctrl+Shift+G ha una nuova voce, "Contatti e chat". Elenca chat, gruppi e contatti salvati il cui nome o numero contiene il testo digitato, anche contatti a cui non hai mai scritto; ogni riga dice se è una chat, un gruppo o un contatto, e Invio apre la chat, creandola per un contatto che non ne aveva.
-- Scorciatoie (issue 1100): quando salvi le impostazioni, il messaggio di conflitto tra scorciatoie ora indica il comando e il tasto in conflitto, oltre ai comandi che già usano il tasto. La finestra delle scorciatoie si apre con quel comando selezionato, così il pulsante Modifica è a un Tab di distanza.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Narrow the all-conversations search by message type (issue 1101) (#1103)
-- Name the command and key in the save-time shortcut conflict message (issue 1100) (#1102)
-- Find contacts and chats from the all-conversations search (issue 1101) (#1105)
+- Scorciatoie (issue 1100): quando salvi le impostazioni, il messaggio di conflitto tra scorciatoie ora indica il comando e il tasto in conflitto, oltre ai comandi che già usano il tasto. La finestra delle scorciatoie si apre con quel comando selezionato, così il pulsante Modifica è a un Tab di distanza.
+- Sta scrivendo e sta registrando un audio: WinZapp annunciava più volte che la stessa persona stava scrivendo o registrando un audio, perché WhatsApp ripete quell'avviso circa ogni 10 secondi finché continua. Ora l'avviso viene letto una sola volta per ogni scrittura o registrazione continua, con entrambi i motori, e viene letto di nuovo quando la persona si ferma e ricomincia.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Announce typing and recording once per continuous session (#1106)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1670,7 +1659,17 @@ OPRAVY
 - Úprava zpráv (issue 1098): po úpravě vlastní zprávy se po opuštění konverzace a návratu do ní znovu zobrazil původní text; upravený text se nyní ukládá.
 - Prohledat všechny konverzace (požadavek v issue 1101): v okně Ctrl+Shift+G nový seznam "Typ" zúží hledání na odkazy, fotky, videa, zvuk a hlasové zprávy nebo dokumenty spolu s napsaným textem. "Všechny zprávy" nechává hledání, jak bylo.
 - Prohledat všechny konverzace, kontakty (požadavek v issue 1101): seznam "Typ" v okně Ctrl+Shift+G má novou volbu "Kontakty a chaty". Vypíše chaty, skupiny a uložené kontakty, jejichž jméno nebo číslo obsahuje napsaný text, i kontakty, kterým jste nikdy nepsali; každý řádek říká, zda jde o chat, skupinu nebo kontakt, a Enter otevře chat, pro kontakt bez chatu ho vytvoří.
-- Zkratky (issue 1100): při ukládání nastavení zpráva o konfliktu zkratek nyní uvádí příkaz a klávesu, které jsou v konfliktu, a také příkazy, které už klávesu používají. Okno Zkratky se otevře s tímto příkazem vybraným, takže tlačítko Změnit je na jeden Tab.</description>
+- Zkratky (issue 1100): při ukládání nastavení zpráva o konfliktu zkratek nyní uvádí příkaz a klávesu, které jsou v konfliktu, a také příkazy, které už klávesu používají. Okno Zkratky se otevře s tímto příkazem vybraným, takže tlačítko Změnit je na jeden Tab.
+- Píše a nahrává zvuk: WinZapp několikrát oznamoval, že stejná osoba píše nebo nahrává zvuk, protože WhatsApp toto upozornění opakuje zhruba každých 10 sekund, dokud osoba pokračuje. Nyní se oznámí jen jednou při každém nepřerušeném psaní nebo nahrávání, u obou enginů, a znovu se oznámí, když osoba přestane a začne znovu.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6122alpha/WinZapp-macOS-x86_64.zip" length="395450489" type="application/octet-stream" sparkle:edSignature="su5BnyoH31WEiYbLjt1L+pWBzzzAD8SJ9lSU9Cn+EMl7fo46jkXtSP8rEEARUXy1XNq+yikXPg5tyeJX635oCA=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6121alpha</title>
+      <pubDate>Mon, 07 Dec 2026 14:02:10 +0000</pubDate>
+      <sparkle:version>3.1.0.61211</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6121alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6121alpha/WinZapp-macOS-x86_64.zip" length="395445022" type="application/octet-stream" sparkle:edSignature="1kaSYaxM1VXifix16rDfSxkfesWpCInhQvdssI3L9kEBPwzbbype51zmyNrGopj05NRHYJ/XT5U/1no/X9qNDA=="></enclosure>
     </item>
     <item>
@@ -1699,15 +1698,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6114alpha/WinZapp-macOS-x86_64.zip" length="395293461" type="application/octet-stream" sparkle:edSignature="eq7UEieqm7sQDIv4BJN82psY7oti8UpTanEEd9pzah6vGKgG9Rdjy/hdtuwL9XFW8KcdjAlcbOpA4myeCad6Bg=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6113alpha</title>
-      <pubDate>Sun, 06 Dec 2026 16:47:34 +0000</pubDate>
-      <sparkle:version>3.1.0.61131</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6113alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6113alpha/WinZapp-macOS-x86_64.zip" length="395248302" type="application/octet-stream" sparkle:edSignature="fgKixeDQYCb6FGc9XH8GqEASGeynvDnEKUPO2L7y+zpIdIqVjiYjWL5DxCBMr88Hav0JyYDFt4+oWYI/VkH5BQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -2825,6 +2815,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: dTSfp7VUYfb3hgM1cimmsns6MA45j1rVo7tKBIMAItaZE3iKBHTXs/Ablwlo4q41DATHst0Z7J+lrxV8aRghAQ==
-length: 706743
+edSignature: bRxD560Rzbf7sNvQq1XIwAFz6vYEyVKYzr830CFenrkU8yWw2U6hiSsg1FTE+7U0KOZ5AJRTPQdDhnMjen0YBA==
+length: 708749
 -->
