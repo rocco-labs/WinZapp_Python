@@ -5,15 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6113alpha</title>
-      <pubDate>Sun, 06 Dec 2026 16:47:34 +0000</pubDate>
-      <sparkle:version>3.1.0.61131</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6113alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6114alpha</title>
+      <pubDate>Mon, 07 Dec 2026 00:21:35 +0000</pubDate>
+      <sparkle:version>3.1.0.61141</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6114alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Add a Choose sound file button to custom alert tones (#1080) (#1090)
-- Customizable output format when copying messages (#1047) (#1089)
-- Neonize: one bridge port for the whole copy of WinZapp, not per account (#1087)
+      <description xml:lang="en" sparkle:format="plain-text">- Scheduled messages: schedule, list and unschedule texts through WhatsApp Web (#1092)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -110,6 +108,7 @@ WHAT'S NEW
 - Copying messages: in Settings &gt; Interface, the new "Copy format..." button opens the choice of which fields each copied line holds (Date and time, Sender, Message) and their order; Alt+Shift+Up and Alt+Shift+Down move the focused field. With "Ask for the copy format before copying messages" checked, that window opens before each copy of selected messages and remembers your last choice; the option starts unchecked, so the saved format is used. The date and time in copied messages follow the Windows regional format (issue 1047).
 
 - Window title (requested in issue 919): in Settings &gt; Notifications, choose whether the unread count goes after the name ("WinZapp (1)", as it always was) or before it ("1) WinZapp"), and whether the title counts chats with unread messages (as it always did) or unread messages. The change applies at once.
+- Scheduled messages (requested in issue 1063): in the attachment menu of a chat, choose "Schedule message" to write a text and pick the date and time it will be sent, between 10 minutes and 14 days from now, using WhatsApp's own scheduling (the message is sent on time even if WinZapp is closed, and it arrives like any other message). A text already in the message field is offered as the message. "Scheduled messages" in the same menu lists what is waiting in that chat, with the date, time and text, and lets you unschedule one. A chat holds up to 30 scheduled messages, and scheduling is not available in channels. "Edit" in the same list changes one: WhatsApp cannot edit a scheduled message, so WinZapp unschedules it and schedules the new text. This works with both engines; with Neonize, the list shows the messages scheduled from WinZapp.
 
 FIXES
 
@@ -170,9 +169,7 @@ FIXES
 - Neonize, diagnostics: when WhatsApp fails many times in a row to decrypt messages on the account (MAC, session or key errors), WinZapp says so once, at most every six hours, and suggests exporting the logs in Settings, Advanced, to send to the developer. The notice only informs; no session or key is deleted.
 - Updates: Help &gt; "Check for updates" now always looks for the newest release, also when an update has already been downloaded and is waiting to be installed. If a newer one exists, WinZapp says it is downloading it and replaces the waiting package once it has been verified, so you no longer have to install every intermediate alpha first. While that download runs, the check says so instead of saying the older update is ready (issue 1081).
 - Alert tones (requested in issue 1080): when you choose "Custom" for the background notification sound of private chats or groups (Settings &gt; Event sounds), a "Choose sound file..." button now opens a file chooser, so you no longer have to type the path. The same button is in the per-chat tone in Conversation data and in the edit alerts window.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Add a Choose sound file button to custom alert tones (#1080) (#1090)
-- Customizable output format when copying messages (#1047) (#1089)
-- Neonize: one bridge port for the whole copy of WinZapp, not per account (#1087)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Scheduled messages: schedule, list and unschedule texts through WhatsApp Web (#1092)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -269,6 +266,7 @@ NOVIDADES
 - Cópia de mensagens: em Configurações &gt; Interface, o novo botão "Formato da cópia..." abre a escolha dos campos de cada linha copiada (Data e hora, Remetente, Mensagem) e da ordem deles; Alt+Shift+Seta para cima e Alt+Shift+Seta para baixo movem o campo em foco. Com "Perguntar o formato da cópia antes de copiar mensagens" marcada, essa janela abre antes de cada cópia de mensagens selecionadas e lembra a última escolha; a opção vem desmarcada e, assim, vale o formato salvo. A data e a hora das mensagens copiadas seguem o formato regional do Windows (issue 1047).
 
 - Título da janela (pedido na issue 919): em Configurações &gt; Notificações, escolha se a contagem de não lidas fica depois do nome ("WinZapp (1)", como sempre foi) ou antes dele ("1) WinZapp"), e se o título conta as conversas com mensagens não lidas (como sempre foi) ou as mensagens não lidas. A mudança vale na hora.
+- Mensagens agendadas (pedido na issue 1063): no menu de anexos de uma conversa, escolha "Agendar mensagem" para escrever um texto e escolher a data e a hora do envio, entre 10 minutos e 14 dias a partir de agora, usando o próprio agendamento do WhatsApp (a mensagem sai na hora marcada mesmo com o WinZapp fechado e chega como qualquer outra mensagem). Um texto que já esteja no campo de mensagem é oferecido como a mensagem. "Mensagens agendadas" no mesmo menu lista o que está esperando naquela conversa, com data, hora e texto, e permite desagendar uma delas. Cada conversa guarda até 30 mensagens agendadas, e não dá para agendar em canais. "Editar" na mesma lista altera uma: o WhatsApp não edita mensagem agendada, então o WinZapp desagenda a antiga e agenda o novo texto. Funciona com os dois motores; no Neonize, a lista mostra as mensagens agendadas pelo WinZapp.
 
 CORREÇÕES
 
@@ -329,9 +327,7 @@ CORREÇÕES
 - Neonize, diagnóstico: quando o WhatsApp falha muitas vezes seguidas ao descriptografar mensagens da conta (erros de MAC, de sessão ou de chave), o WinZapp avisa por voz uma vez, no máximo a cada seis horas, e sugere exportar os logs em Configurações, Avançadas, para enviar ao desenvolvedor. O aviso só informa; nenhuma sessão ou chave é apagada.
 - Atualizações: Ajuda &gt; "Verificar atualizações" agora sempre procura a versão mais nova, também quando uma atualização já foi baixada e espera para ser instalada. Se houver uma mais nova, o WinZapp avisa que está baixando e troca o pacote que espera quando ela for verificada, então não é preciso instalar antes cada alpha intermediária. Enquanto esse download roda, a verificação diz isso, em vez de dizer que a atualização mais antiga está pronta (issue 1081).
 - Tons de alerta (pedido na issue 1080): ao escolher "Personalizado" no som de notificação em segundo plano de conversas privadas ou grupos (Configurações &gt; Sons de eventos), um botão "Escolher arquivo de som..." agora abre um seletor de arquivos, sem precisar digitar o caminho. O mesmo botão existe no tom por conversa, nos Dados da conversa, e na janela de alertas de edição.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Add a Choose sound file button to custom alert tones (#1080) (#1090)
-- Customizable output format when copying messages (#1047) (#1089)
-- Neonize: one bridge port for the whole copy of WinZapp, not per account (#1087)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Scheduled messages: schedule, list and unschedule texts through WhatsApp Web (#1092)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -428,6 +424,7 @@ NOVIDADES
 - Cópia de mensagens: em Definições &gt; Interface, o novo botão "Formato da cópia..." abre a escolha dos campos de cada linha copiada (Data e hora, Remetente, Mensagem) e da ordem deles; Alt+Shift+Seta acima e Alt+Shift+Seta abaixo movem o campo em foco. Com "Perguntar o formato da cópia antes de copiar mensagens" marcada, essa janela abre antes de cada cópia de mensagens selecionadas e lembra a última escolha; a opção vem desmarcada e, assim, vale o formato guardado. A data e a hora das mensagens copiadas seguem o formato regional do Windows (issue 1047).
 
 - Título da janela (pedido na issue 919): em Definições &gt; Notificações, escolha se a contagem de não lidas fica depois do nome ("WinZapp (1)", como sempre foi) ou antes dele ("1) WinZapp"), e se o título conta as conversas com mensagens não lidas (como sempre foi) ou as mensagens não lidas. A mudança vale logo.
+- Mensagens agendadas (pedido na issue 1063): no menu de anexos de uma conversa, escolha "Agendar mensagem" para escrever um texto e escolher a data e a hora do envio, entre 10 minutos e 14 dias a partir de agora, com o próprio agendamento do WhatsApp (a mensagem sai à hora marcada mesmo com o WinZapp fechado e chega como qualquer outra mensagem). Um texto que já esteja no campo de mensagem é proposto como a mensagem. "Mensagens agendadas" no mesmo menu lista o que está à espera nessa conversa, com data, hora e texto, e permite desagendar uma delas. Cada conversa guarda até 30 mensagens agendadas, e não é possível agendar em canais. "Editar" na mesma lista altera uma: o WhatsApp não edita mensagens agendadas, por isso o WinZapp desagenda a antiga e agenda o novo texto. Funciona com os dois motores; no Neonize, a lista mostra as mensagens agendadas pelo WinZapp.
 
 CORREÇÕES
 
@@ -488,9 +485,7 @@ CORREÇÕES
 - Neonize, diagnóstico: quando o WhatsApp falha muitas vezes seguidas ao desencriptar mensagens da conta (erros de MAC, de sessão ou de chave), o WinZapp avisa por voz uma vez, no máximo a cada seis horas, e sugere exportar os registos em Definições, Avançadas, para enviar ao programador. O aviso só informa; nenhuma sessão ou chave é apagada.
 - Atualizações: Ajuda &gt; "Verificar atualizações" procura agora sempre a versão mais recente, mesmo quando já há uma atualização descarregada à espera de ser instalada. Se existir uma mais recente, o WinZapp avisa que a está a descarregar e substitui o pacote em espera quando for verificada, pelo que já não é preciso instalar primeiro cada alpha intermédia. Enquanto esse descarregamento decorre, a verificação di-lo, em vez de dizer que a atualização mais antiga está pronta (issue 1081).
 - Tons de alerta (pedido na issue 1080): ao escolher "Personalizado" no som de notificação em segundo plano de conversas privadas ou grupos (Definições &gt; Sons de eventos), um botão "Escolher ficheiro de som..." abre agora um seletor de ficheiros, sem ser preciso escrever o caminho. O mesmo botão existe no tom por conversa, nos Dados da conversa, e na janela de alertas de edição.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Add a Choose sound file button to custom alert tones (#1080) (#1090)
-- Customizable output format when copying messages (#1047) (#1089)
-- Neonize: one bridge port for the whole copy of WinZapp, not per account (#1087)
+      <description xml:lang="es" sparkle:format="plain-text">- Scheduled messages: schedule, list and unschedule texts through WhatsApp Web (#1092)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -587,6 +582,7 @@ NOVEDADES
 - Copia de mensajes: en Ajustes &gt; Interfaz, el nuevo botón "Formato de copia..." abre la elección de los campos de cada línea copiada (Fecha y hora, Remitente, Mensaje) y de su orden; Alt+Mayús+Flecha arriba y Alt+Mayús+Flecha abajo mueven el campo enfocado. Con "Preguntar el formato de copia antes de copiar mensajes" marcada, esa ventana se abre antes de cada copia de mensajes seleccionados y recuerda la última elección; la opción viene desmarcada, así que se usa el formato guardado. La fecha y la hora de los mensajes copiados siguen el formato regional de Windows (issue 1047).
 
 - Título de la ventana (pedido en la issue 919): en Configuración &gt; Notificaciones, elige si el recuento de no leídos va después del nombre ("WinZapp (1)", como siempre) o antes ("1) WinZapp"), y si el título cuenta los chats con mensajes no leídos (como siempre) o los mensajes no leídos. El cambio se aplica al instante.
+- Mensajes programados (petición de la issue 1063): en el menú de adjuntos de un chat, elige "Programar mensaje" para escribir un texto y elegir la fecha y la hora de envío, entre 10 minutos y 14 días a partir de ahora, con la programación del propio WhatsApp (el mensaje sale a la hora indicada aunque WinZapp esté cerrado y llega como cualquier otro mensaje). Si ya hay un texto en el campo de mensaje, se ofrece como el mensaje. "Mensajes programados", en el mismo menú, lista lo que está esperando en ese chat, con fecha, hora y texto, y permite desprogramar uno. Cada chat admite hasta 30 mensajes programados, y no se puede programar en canales. "Editar", en la misma lista, modifica una: WhatsApp no permite editar un mensaje programado, así que WinZapp desprograma el anterior y programa el nuevo texto. Funciona con los dos motores; en Neonize, la lista muestra los mensajes programados desde WinZapp.
 
 CORRECCIONES
 
@@ -647,9 +643,7 @@ CORRECCIONES
 - Neonize, diagnóstico: cuando WhatsApp falla muchas veces seguidas al descifrar mensajes de la cuenta (errores de MAC, de sesión o de clave), WinZapp lo avisa una vez, como máximo cada seis horas, y sugiere exportar los registros en Configuración, Avanzadas, para enviarlos al desarrollador. El aviso solo informa; no se borra ninguna sesión ni clave.
 - Actualizaciones: Ayuda &gt; "Comprobar actualizaciones" busca ahora siempre la versión más reciente, también cuando ya hay una actualización descargada esperando a instalarse. Si existe una más reciente, WinZapp avisa de que la está descargando y sustituye el paquete en espera cuando se verifica, así que ya no hace falta instalar antes cada alfa intermedia. Mientras esa descarga está en curso, la comprobación lo dice en lugar de decir que la actualización anterior está lista (issue 1081).
 - Tonos de alerta (pedido en la issue 1080): al elegir "Personalizado" en el sonido de notificación en segundo plano de chats privados o grupos (Configuración &gt; Sonidos de eventos), un botón "Elegir archivo de sonido..." abre ahora un selector de archivos, sin tener que escribir la ruta. El mismo botón está en el tono por conversación, en Datos de la conversación, y en la ventana de alertas de edición.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Add a Choose sound file button to custom alert tones (#1080) (#1090)
-- Customizable output format when copying messages (#1047) (#1089)
-- Neonize: one bridge port for the whole copy of WinZapp, not per account (#1087)
+      <description xml:lang="pl" sparkle:format="plain-text">- Scheduled messages: schedule, list and unschedule texts through WhatsApp Web (#1092)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -746,6 +740,7 @@ NOWOŚCI
 - Kopiowanie wiadomości: w Ustawienia &gt; Interfejs nowy przycisk „Format kopiowania...” otwiera wybór pól każdego skopiowanego wiersza (Data i godzina, Nadawca, Wiadomość) i ich kolejności; Alt+Shift+Strzałka w górę i Alt+Shift+Strzałka w dół przesuwają pole z fokusem. Gdy zaznaczono „Pytaj o format kopiowania przed skopiowaniem wiadomości”, to okno otwiera się przed każdym kopiowaniem zaznaczonych wiadomości i pamięta ostatni wybór; opcja jest domyślnie odznaczona, więc używany jest zapisany format. Data i godzina w skopiowanych wiadomościach są zgodne z formatem regionalnym Windows (issue 1047).
 
 - Tytuł okna (prośba z issue 919): w Ustawienia &gt; Powiadomienia wybierzesz, czy licznik nieprzeczytanych stoi po nazwie ("WinZapp (1)", jak dotąd) czy przed nią ("1) WinZapp"), oraz czy tytuł liczy czaty z nieprzeczytanymi wiadomościami (jak dotąd) czy nieprzeczytane wiadomości. Zmiana działa od razu.
+- Zaplanowane wiadomości (prośba z zgłoszenia 1063): w menu załączników czatu wybierz "Zaplanuj wiadomość", aby napisać tekst i wybrać datę i godzinę wysłania, od 10 minut do 14 dni od teraz, przy użyciu planowania samego WhatsAppa (wiadomość zostanie wysłana o czasie nawet przy zamkniętym WinZapp i dotrze jak każda inna). Tekst, który już jest w polu wiadomości, jest proponowany jako treść. "Zaplanowane wiadomości" w tym samym menu pokazują, co czeka w tym czacie, z datą, godziną i tekstem, i pozwalają usunąć jedną z planu. Czat może mieć do 30 zaplanowanych wiadomości, a w kanałach nie można planować. "Edytuj" na tej samej liście zmienia jedną z nich: WhatsApp nie pozwala edytować zaplanowanej wiadomości, więc WinZapp usuwa starą z planu i planuje nowy tekst. Działa z obydwoma silnikami; w Neonize lista pokazuje wiadomości zaplanowane z WinZapp.
 
 POPRAWKI
 
@@ -806,9 +801,7 @@ POPRAWKI
 - Neonize, diagnostyka: gdy WhatsApp wielokrotnie z rzędu nie potrafi odszyfrować wiadomości konta (błędy MAC, sesji lub klucza), WinZapp informuje o tym raz, najwyżej co sześć godzin, i proponuje wyeksportowanie logów w Ustawieniach, Zaawansowane, aby wysłać je deweloperowi. Komunikat tylko informuje; żadna sesja ani klucz nie jest usuwany.
 - Aktualizacje: Pomoc &gt; "Sprawdź aktualizacje" zawsze szuka teraz najnowszego wydania, także gdy aktualizacja została już pobrana i czeka na instalację. Jeśli istnieje nowsza, WinZapp mówi, że ją pobiera, i zastępuje oczekujący pakiet po jej zweryfikowaniu, więc nie trzeba już najpierw instalować każdej pośredniej wersji alfa. Gdy to pobieranie trwa, sprawdzanie o tym informuje zamiast mówić, że starsza aktualizacja jest gotowa (issue 1081).
 - Tony alertów (prośba z issue 1080): po wybraniu "Własny" dla dźwięku powiadomienia w tle czatów prywatnych lub grup (Ustawienia &gt; Dźwięki zdarzeń) przycisk "Wybierz plik dźwiękowy..." otwiera teraz okno wyboru pliku, bez wpisywania ścieżki. Ten sam przycisk jest przy tonie dla pojedynczej rozmowy w Danych rozmowy oraz w oknie alertów edycji.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Add a Choose sound file button to custom alert tones (#1080) (#1090)
-- Customizable output format when copying messages (#1047) (#1089)
-- Neonize: one bridge port for the whole copy of WinZapp, not per account (#1087)
+      <description xml:lang="tr" sparkle:format="plain-text">- Scheduled messages: schedule, list and unschedule texts through WhatsApp Web (#1092)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -905,6 +898,7 @@ YENİLİKLER
 - Mesajları kopyalama: Ayarlar &gt; Arayüz bölümündeki yeni "Kopyalama biçimi..." düğmesi, kopyalanan her satırda hangi alanların olacağını (Tarih ve saat, Gönderen, Mesaj) ve sıralarını seçmenizi sağlar; Alt+Shift+Yukarı ok ve Alt+Shift+Aşağı ok odaktaki alanı taşır. "Mesajları kopyalamadan önce kopyalama biçimini sor" işaretliyse bu pencere, seçili mesajların her kopyalanışından önce açılır ve son seçiminizi hatırlar; seçenek işaretsiz gelir, bu durumda kayıtlı biçim kullanılır. Kopyalanan mesajlardaki tarih ve saat Windows bölgesel biçimini izler (issue 1047).
 
 - Pencere başlığı (issue 919'da istendi): Ayarlar &gt; Bildirimler bölümünde okunmamış sayısının adın sonrasında ("WinZapp (1)", eskiden olduğu gibi) mı yoksa öncesinde ("1) WinZapp") mı görüneceğini ve başlığın okunmamış mesajı olan sohbetleri (eskiden olduğu gibi) mı yoksa okunmamış mesajları mı sayacağını seçebilirsiniz. Değişiklik hemen uygulanır.
+- Zamanlanmış iletiler (1063 numaralı issue'daki istek): bir sohbetin ekler menüsünde "İletiyi zamanla"yı seçerek bir metin yazın ve gönderim tarihini ve saatini, şu andan 10 dakika ile 14 gün arasında olacak şekilde seçin; WhatsApp'ın kendi zamanlaması kullanılır (ileti, WinZapp kapalı olsa bile zamanında gönderilir ve diğer iletiler gibi gelir). İleti alanında zaten bir metin varsa ileti olarak önerilir. Aynı menüdeki "Zamanlanmış iletiler", o sohbette bekleyenleri tarih, saat ve metinle listeler ve birinin zamanlamasını iptal etmenizi sağlar. Bir sohbette en çok 30 zamanlanmış ileti olabilir; kanallarda zamanlama yapılamaz. Aynı listedeki "Düzenle" birini değiştirir: WhatsApp zamanlanmış bir iletiyi düzenlemeye izin vermez; bu yüzden WinZapp eskisinin zamanlamasını kaldırır ve yeni metni zamanlar. İki motorla da çalışır; Neonize'da liste, WinZapp'tan zamanlanan iletileri gösterir.
 
 DÜZELTMELER
 
@@ -965,9 +959,7 @@ DÜZELTMELER
 - Neonize, tanılama: WhatsApp hesaptaki mesajların şifresini art arda çok kez çözemediğinde (MAC, oturum veya anahtar hataları), WinZapp bunu en fazla altı saatte bir olmak üzere bir kez bildirir ve günlükleri Ayarlar, Gelişmiş bölümünden dışa aktarıp geliştiriciye göndermenizi önerir. Bildirim yalnızca bilgi verir; hiçbir oturum veya anahtar silinmez.
 - Güncellemeler: Yardım &gt; "Güncellemeleri denetle" artık her zaman en yeni sürümü arar; indirilmiş ve kurulmayı bekleyen bir güncelleme olsa bile. Daha yenisi varsa WinZapp onu indirdiğini söyler ve doğrulandığında bekleyen paketin yerine koyar; böylece önce her ara alfayı kurmanız gerekmez. Bu indirme sürerken denetim, eski güncellemenin hazır olduğunu söylemek yerine bunu söyler (issue 1081).
 - Uyarı sesleri (issue 1080 isteği): özel sohbetler veya gruplar için arka plan bildirim sesinde "Özel" seçildiğinde (Ayarlar &gt; Olay sesleri), "Ses dosyası seç..." düğmesi artık bir dosya seçici açar; yolu yazmanız gerekmez. Aynı düğme Konuşma verilerindeki sohbete özel seste ve düzenleme uyarıları penceresinde de vardır.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Add a Choose sound file button to custom alert tones (#1080) (#1090)
-- Customizable output format when copying messages (#1047) (#1089)
-- Neonize: one bridge port for the whole copy of WinZapp, not per account (#1087)
+      <description xml:lang="ro" sparkle:format="plain-text">- Scheduled messages: schedule, list and unschedule texts through WhatsApp Web (#1092)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1064,6 +1056,7 @@ NOUTĂȚI
 - Copierea mesajelor: în Setări &gt; Interfață, noul buton „Formatul copierii...” deschide alegerea câmpurilor fiecărei linii copiate (Data și ora, Expeditor, Mesaj) și a ordinii lor; Alt+Shift+Săgeată sus și Alt+Shift+Săgeată jos mută câmpul cu focalizare. Cu „Întreabă formatul copierii înainte de a copia mesajele” bifată, această fereastră se deschide înainte de fiecare copiere a mesajelor selectate și ține minte ultima alegere; opțiunea vine debifată, așa că se folosește formatul salvat. Data și ora mesajelor copiate urmează formatul regional din Windows (issue 1047).
 
 - Titlul ferestrei (cerut în issue 919): în Setări &gt; Notificări, alegi dacă numărul de necitite apare după nume ("WinZapp (1)", ca până acum) sau înaintea lui ("1) WinZapp") și dacă titlul numără conversațiile cu mesaje necitite (ca până acum) sau mesajele necitite. Schimbarea se aplică imediat.
+- Mesaje programate (cerere din issue 1063): în meniul de atașări al unei conversații, alegeți "Programează mesajul" ca să scrieți un text și să alegeți data și ora trimiterii, între 10 minute și 14 zile de acum, folosind programarea WhatsApp (mesajul pleacă la ora stabilită chiar dacă WinZapp este închis și ajunge ca orice alt mesaj). Un text deja scris în câmpul de mesaj este propus ca mesaj. "Mesaje programate", din același meniu, listează ce așteaptă în conversația respectivă, cu data, ora și textul, și permite anularea programării unuia. O conversație poate avea cel mult 30 de mesaje programate, iar în canale nu se poate programa. "Editează", din aceeași listă, modifică unul: WhatsApp nu permite editarea unui mesaj programat, așa că WinZapp anulează programarea celui vechi și programează noul text. Funcționează cu ambele motoare; în Neonize, lista arată mesajele programate din WinZapp.
 
 CORECTĂRI
 
@@ -1124,9 +1117,7 @@ CORECTĂRI
 - Neonize, diagnosticare: când WhatsApp nu reușește de multe ori la rând să decripteze mesajele contului (erori de MAC, de sesiune sau de cheie), WinZapp anunță o dată, cel mult la fiecare șase ore, și sugerează exportul jurnalelor din Setări, Avansate, pentru a fi trimise dezvoltatorului. Anunțul doar informează; nicio sesiune sau cheie nu este ștearsă.
 - Actualizări: Ajutor &gt; "Verificați actualizările" caută acum întotdeauna cea mai nouă versiune, inclusiv când o actualizare a fost deja descărcată și așteaptă să fie instalată. Dacă există una mai nouă, WinZapp anunță că o descarcă și înlocuiește pachetul aflat în așteptare după ce este verificată, așa că nu mai trebuie să instalați mai întâi fiecare alfa intermediară. Cât timp descărcarea rulează, verificarea spune acest lucru, în loc să spună că actualizarea mai veche este gata (issue 1081).
 - Tonuri de alertă (cerut în issue 1080): când alegeți "Personalizat" la sunetul notificării în fundal pentru conversațiile private sau grupuri (Setări &gt; Sunetele evenimentelor), un buton "Alegeți fișierul audio..." deschide acum un selector de fișiere, fără a mai scrie calea. Același buton există la tonul pe conversație, în Datele conversației, și în fereastra alertelor de editare.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Add a Choose sound file button to custom alert tones (#1080) (#1090)
-- Customizable output format when copying messages (#1047) (#1089)
-- Neonize: one bridge port for the whole copy of WinZapp, not per account (#1087)
+      <description xml:lang="ar" sparkle:format="plain-text">- Scheduled messages: schedule, list and unschedule texts through WhatsApp Web (#1092)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1223,6 +1214,7 @@ WHAT'S NEW
 - نسخ الرسائل: في الإعدادات &gt; واجهة المستخدم، يفتح الزر الجديد "تنسيق النسخ..." اختيار حقول كل سطر منسوخ (التاريخ والوقت، المرسل، الرسالة) وترتيبها؛ ينقل Alt+Shift+السهم لأعلى وAlt+Shift+السهم لأسفل الحقل المحدد. عند تحديد "السؤال عن تنسيق النسخ قبل نسخ الرسائل" تُفتح هذه النافذة قبل كل نسخ للرسائل المحددة وتتذكر آخر اختيار؛ الخيار غير محدد افتراضيًا، فيُستخدم التنسيق المحفوظ. يتبع تاريخ الرسائل المنسوخة ووقتها التنسيق الإقليمي في Windows (issue 1047).
 
 - عنوان النافذة (طُلب في issue 919): في الإعدادات &gt; الإشعارات، اختر هل يأتي عدد غير المقروءة بعد الاسم ("WinZapp (1)"، كما كان دائمًا) أم قبله ("1) WinZapp")، وهل يحسب العنوان الدردشات التي بها رسائل غير مقروءة (كما كان دائمًا) أم الرسائل غير المقروءة. يسري التغيير فورًا.
+- الرسائل المجدولة (طلب في المسألة 1063): من قائمة المرفقات في الدردشة اختر "جدولة رسالة" لكتابة نص واختيار تاريخ ووقت إرساله، بين 10 دقائق و14 يومًا من الآن، باستخدام جدولة واتساب نفسها (تُرسل الرسالة في وقتها حتى لو كان WinZapp مغلقًا، وتصل كأي رسالة أخرى). إذا كان في حقل الرسالة نص بالفعل فيُقترح كنص للرسالة. "الرسائل المجدولة" في القائمة نفسها تعرض ما ينتظر في تلك الدردشة مع التاريخ والوقت والنص، وتتيح إلغاء جدولة إحداها. تتسع الدردشة الواحدة لـ 30 رسالة مجدولة كحد أقصى، ولا تتوفر الجدولة في القنوات. "تعديل" في القائمة نفسها يغيّر إحداها: لا يتيح واتساب تعديل رسالة مجدولة، فيلغي WinZapp جدولة القديمة ويجدول النص الجديد. تعمل مع المحركين؛ وفي Neonize تعرض القائمة الرسائل المجدولة من WinZapp.
 
 FIXES
 
@@ -1283,9 +1275,7 @@ FIXES
 - Neonize، التشخيص: عندما يفشل WhatsApp مرات كثيرة متتالية في فك تشفير رسائل الحساب (أخطاء MAC أو الجلسة أو المفتاح)، يُعلمك WinZapp بذلك مرة واحدة، كل ست ساعات على الأكثر، ويقترح تصدير السجلات من الإعدادات، متقدم، لإرسالها إلى المطوّر. التنبيه للإعلام فقط؛ لا تُحذف أي جلسة أو مفتاح.
 - التحديثات: صار «مساعدة &gt; التحقق من التحديثات» يبحث دائمًا عن أحدث إصدار، حتى عندما يكون هناك تحديث تم تنزيله بالفعل وينتظر التثبيت. إذا وُجد إصدار أحدث، يخبرك WinZapp بأنه يقوم بتنزيله ويستبدل به الحزمة المنتظِرة بعد التحقق منه، فلا حاجة إلى تثبيت كل نسخة ألفا وسيطة أولًا. وأثناء هذا التنزيل تذكر عملية التحقق ذلك بدل أن تقول إن التحديث الأقدم جاهز (issue 1081).
 - نغمات التنبيه (طلب في issue 1080): عند اختيار "مخصص" لصوت إشعار الخلفية للمحادثات الخاصة أو المجموعات (الإعدادات &gt; أصوات الأحداث)، يفتح زر "اختيار ملف صوتي..." الآن نافذة لاختيار الملف دون الحاجة إلى كتابة المسار. الزر نفسه موجود في نغمة المحادثة الواحدة ضمن بيانات المحادثة وفي نافذة تنبيهات التعديل.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Add a Choose sound file button to custom alert tones (#1080) (#1090)
-- Customizable output format when copying messages (#1047) (#1089)
-- Neonize: one bridge port for the whole copy of WinZapp, not per account (#1087)
+      <description xml:lang="it" sparkle:format="plain-text">- Scheduled messages: schedule, list and unschedule texts through WhatsApp Web (#1092)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1382,6 +1372,7 @@ WHAT'S NEW
 - Copia dei messaggi: in Impostazioni &gt; Interfaccia, il nuovo pulsante "Formato di copia..." apre la scelta dei campi di ogni riga copiata (Data e ora, Mittente, Messaggio) e del loro ordine; Alt+Maiusc+Freccia su e Alt+Maiusc+Freccia giù spostano il campo con il focus. Con "Chiedi il formato di copia prima di copiare i messaggi" selezionata, questa finestra si apre prima di ogni copia dei messaggi selezionati e ricorda l'ultima scelta; l'opzione è deselezionata di default, quindi si usa il formato salvato. Data e ora dei messaggi copiati seguono il formato regionale di Windows (issue 1047).
 
 - Titolo della finestra (richiesto nella issue 919): in Impostazioni &gt; Notifiche scegli se il conteggio dei non letti sta dopo il nome ("WinZapp (1)", come sempre) o prima ("1) WinZapp"), e se il titolo conta le chat con messaggi non letti (come sempre) o i messaggi non letti. La modifica si applica subito.
+- Messaggi pianificati (richiesta della issue 1063): nel menu degli allegati di una chat, scegli "Pianifica messaggio" per scrivere un testo e scegliere data e ora dell'invio, tra 10 minuti e 14 giorni da adesso, con la pianificazione di WhatsApp stesso (il messaggio parte all'ora stabilita anche con WinZapp chiuso e arriva come qualsiasi altro messaggio). Un testo già presente nel campo del messaggio viene proposto come messaggio. "Messaggi pianificati", nello stesso menu, elenca ciò che è in attesa in quella chat, con data, ora e testo, e permette di annullare la pianificazione di uno. Una chat può contenere fino a 30 messaggi pianificati e nei canali non si può pianificare. "Modifica", nello stesso elenco, ne cambia una: WhatsApp non permette di modificare un messaggio pianificato, quindi WinZapp annulla la pianificazione del vecchio e pianifica il nuovo testo. Funziona con entrambi i motori; con Neonize l'elenco mostra i messaggi pianificati da WinZapp.
 
 FIXES
 
@@ -1442,9 +1433,7 @@ FIXES
 - Neonize, diagnostica: quando WhatsApp non riesce molte volte di seguito a decifrare i messaggi dell'account (errori di MAC, di sessione o di chiave), WinZapp lo segnala una volta, al massimo ogni sei ore, e suggerisce di esportare il registro in Impostazioni, Avanzata, per inviarlo allo sviluppatore. L'avviso informa soltanto; nessuna sessione o chiave viene eliminata.
 - Aggiornamenti: Guida &gt; "Cerca aggiornamenti" cerca ora sempre la versione più recente, anche quando un aggiornamento è già stato scaricato e attende di essere installato. Se ne esiste una più recente, WinZapp avvisa che la sta scaricando e sostituisce il pacchetto in attesa quando è verificata, così non serve più installare prima ogni alpha intermedia. Mentre il download è in corso, il controllo lo dice invece di dire che l'aggiornamento più vecchio è pronto (issue 1081).
 - Toni di avviso (richiesto nell'issue 1080): scegliendo "Personalizzato" per il suono di notifica in background delle chat private o dei gruppi (Impostazioni &gt; Suoni degli eventi), un pulsante "Scegli file suoneria..." apre ora un selettore di file, senza dover digitare il percorso. Lo stesso pulsante c'è nel tono per conversazione, nei Dati della conversazione, e nella finestra degli avvisi di modifica.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Add a Choose sound file button to custom alert tones (#1080) (#1090)
-- Customizable output format when copying messages (#1047) (#1089)
-- Neonize: one bridge port for the whole copy of WinZapp, not per account (#1087)
+      <description xml:lang="cs" sparkle:format="plain-text">- Scheduled messages: schedule, list and unschedule texts through WhatsApp Web (#1092)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1541,6 +1530,7 @@ NOVINKY
 - Kopírování zpráv: v Nastavení &gt; Rozhraní nové tlačítko "Formát kopírování..." otevře výběr polí každého zkopírovaného řádku (Datum a čas, Odesílatel, Zpráva) a jejich pořadí; Alt+Shift+Šipka nahoru a Alt+Shift+Šipka dolů přesunou pole s fokusem. Je-li zaškrtnuto "Před kopírováním zpráv se zeptat na formát kopírování", toto okno se otevře před každým kopírováním vybraných zpráv a zapamatuje si poslední výběr; volba je ve výchozím stavu nezaškrtnutá, takže se použije uložený formát. Datum a čas ve zkopírovaných zprávách se řídí regionálním formátem Windows (issue 1047).
 
 - Titulek okna (požadavek z issue 919): v Nastavení &gt; Oznámení si vyberete, zda počet nepřečtených stojí za názvem ("WinZapp (1)", jako dosud) nebo před ním ("1) WinZapp"), a zda titulek počítá chaty s nepřečtenými zprávami (jako dosud), nebo nepřečtené zprávy. Změna se projeví hned.
+- Naplánované zprávy (požadavek z issue 1063): v nabídce příloh chatu zvolte "Naplánovat zprávu", napište text a vyberte datum a čas odeslání, od 10 minut do 14 dní od teď, pomocí plánování samotného WhatsAppu (zpráva se odešle včas, i když je WinZapp zavřený, a dorazí jako každá jiná zpráva). Text, který už je v poli zprávy, se nabídne jako zpráva. "Naplánované zprávy" ve stejné nabídce vypíšou, co v daném chatu čeká, s datem, časem a textem, a umožní zrušit plán jedné z nich. Chat pojme nejvýše 30 naplánovaných zpráv a v kanálech plánovat nelze. "Upravit" ve stejném seznamu jednu změní: WhatsApp neumí upravit naplánovanou zprávu, proto WinZapp zruší plán staré a naplánuje nový text. Funguje s oběma enginy; u Neonize seznam ukazuje zprávy naplánované z WinZappu.
 
 OPRAVY
 
@@ -1601,6 +1591,15 @@ OPRAVY
 - Neonize, diagnostika: když WhatsApp opakovaně za sebou selže při dešifrování zpráv účtu (chyby MAC, relace nebo klíče), WinZapp to jednou oznámí, nejvýše každých šest hodin, a doporučí exportovat protokoly v Nastavení, Pokročilé, a poslat je vývojáři. Oznámení pouze informuje; žádná relace ani klíč se nemaže.
 - Aktualizace: Nápověda &gt; "Zkontrolovat aktualizace" nyní vždy hledá nejnovější verzi, i když už je stažená aktualizace a čeká na instalaci. Pokud existuje novější, WinZapp oznámí, že ji stahuje, a po jejím ověření nahradí čekající balíček, takže už nemusíte nejprve instalovat každou mezilehlou alfu. Dokud stahování běží, kontrola to řekne místo toho, aby oznámila, že starší aktualizace je připravena (issue 1081).
 - Tóny upozornění (požadavek z issue 1080): když u zvuku oznámení na pozadí soukromých chatů nebo skupin vyberete "Vlastní" (Nastavení &gt; Zvuky událostí), tlačítko "Vybrat zvukový soubor..." nyní otevře výběr souboru, takže nemusíte psát cestu. Totéž tlačítko je u tónu pro jednotlivou konverzaci v Údajích o konverzaci a v okně upozornění na úpravy.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6114alpha/WinZapp-macOS-x86_64.zip" length="395293461" type="application/octet-stream" sparkle:edSignature="eq7UEieqm7sQDIv4BJN82psY7oti8UpTanEEd9pzah6vGKgG9Rdjy/hdtuwL9XFW8KcdjAlcbOpA4myeCad6Bg=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6113alpha</title>
+      <pubDate>Sun, 06 Dec 2026 16:47:34 +0000</pubDate>
+      <sparkle:version>3.1.0.61131</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6113alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6113alpha/WinZapp-macOS-x86_64.zip" length="395248302" type="application/octet-stream" sparkle:edSignature="fgKixeDQYCb6FGc9XH8GqEASGeynvDnEKUPO2L7y+zpIdIqVjiYjWL5DxCBMr88Hav0JyYDFt4+oWYI/VkH5BQ=="></enclosure>
     </item>
     <item>
@@ -1629,15 +1628,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6104alpha/WinZapp-macOS-x86_64.zip" length="395154208" type="application/octet-stream" sparkle:edSignature="dmo+Oj98aJDpDlhe7HH7WA2lIs3zE556b3GH0FMvAARSOEnAr17ei0koYHIaXWryiZqJ3IS2zcM69IerpHJuAg=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6098alpha</title>
-      <pubDate>Sat, 05 Dec 2026 16:17:23 +0000</pubDate>
-      <sparkle:version>3.1.0.60981</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6098alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6098alpha/WinZapp-macOS-x86_64.zip" length="395054142" type="application/octet-stream" sparkle:edSignature="t0MgZczRmfM5L4XDf/CPL1sskKvQXdTv3mYDhdu04iBvsyXgM9pG6pxEQZn39uZ8gpMWZT6kcJEL+jn0FFp5CQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -2755,6 +2745,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +8fsRlq2HponO8ndSvCC+ZIEKe4rGSonOvHapHJcVIeNTXYvNPQ9HSoH2Q1jhX4Cs99tTxpV9t1q/A9oq1t9Cw==
-length: 675203
+edSignature: ik89aJxMEptGcTK4ZSIrI9KV94QlLKfcD0mYNXWGVO0xPFczreZJ8M66MEl39y0WceKR+yzaOnhHUuYnhQZEBA==
+length: 683277
 -->
