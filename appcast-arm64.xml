@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6199alpha</title>
-      <pubDate>Tue, 08 Dec 2026 03:07:18 +0000</pubDate>
-      <sparkle:version>3.1.0.61991</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6199alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6200alpha</title>
+      <pubDate>Tue, 08 Dec 2026 04:47:11 +0000</pubDate>
+      <sparkle:version>3.1.0.62001</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6200alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Meta AI: take the fullest reply text and handle persona chats (#1139)
+      <description xml:lang="en" sparkle:format="plain-text">- Meta AI: read old text-less replies again by id after a sync (#1140)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -197,8 +197,9 @@ FIXES
 - Voice messages and videos: the playback progress slider now reads its position as a full sentence in your language, for example "1 minute and 40 seconds of 2 minutes and 29 seconds" or "5 minutes of 1 hour, 4 minutes and 19 seconds", with the right singular or plural and without zero parts. It is updated when you seek with the slider or the keyboard.
 - Help &gt; "Official page" opens the WinZapp website (https://blind-center.com.br/projects/winzapp/) in your browser.
 - Virtual buffer quick composer: sending a message right after a background sync no longer says "Message not sent" when the chat is still the same one.
-- Meta AI (issue 1122): Meta AI replies were still cut off mid-sentence, including in persona chats with another name (such as "Muse"). WinZapp now uses the fullest text of the reply and reads any reply of this kind again, and these replies never read "Edited".</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Meta AI: take the fullest reply text and handle persona chats (#1139)
+- Meta AI (issue 1122): Meta AI replies were still cut off mid-sentence, including in persona chats with another name (such as "Muse"). WinZapp now uses the fullest text of the reply and reads any reply of this kind again, and these replies never read "Edited".
+- Meta AI (issue 1122): older Meta AI replies that came without text in the message list ("Incompatible message") now have their text read again, one by one, after the chat syncs.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Meta AI: read old text-less replies again by id after a sync (#1140)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -384,8 +385,9 @@ CORREÇÕES
 - Mensagens de voz e vídeos: o controle deslizante de progresso da reprodução agora lê a posição como uma frase completa no seu idioma, por exemplo "1 minuto e 40 segundos de 2 minutos e 29 segundos" ou "5 minutos de 1 hora, 4 minutos e 19 segundos", com singular e plural corretos e sem as partes zeradas. Ela é atualizada ao avançar ou voltar pelo controle ou pelo teclado.
 - Ajuda &gt; "Página oficial" abre o site do WinZapp (https://blind-center.com.br/projects/winzapp/) no navegador.
 - Janela de escrita rápida do buffer virtual: enviar uma mensagem logo depois de uma sincronização em segundo plano não diz mais "Mensagem não enviada" quando a conversa continua a mesma.
-- Meta AI (issue 1122): respostas da Meta AI continuavam cortadas no meio da frase, inclusive em conversas de personas com outro nome (como "Muse"). O WinZapp agora usa o texto mais completo da resposta e relê qualquer resposta desse tipo, e essas respostas nunca aparecem como "Editada".</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Meta AI: take the fullest reply text and handle persona chats (#1139)
+- Meta AI (issue 1122): respostas da Meta AI continuavam cortadas no meio da frase, inclusive em conversas de personas com outro nome (como "Muse"). O WinZapp agora usa o texto mais completo da resposta e relê qualquer resposta desse tipo, e essas respostas nunca aparecem como "Editada".
+- Meta AI (issue 1122): respostas antigas da Meta AI que vinham sem texto na lista de mensagens ("Mensagem incompatível") agora têm o texto lido de novo, uma a uma, depois de sincronizar a conversa.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Meta AI: read old text-less replies again by id after a sync (#1140)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -571,8 +573,9 @@ CORREÇÕES
 - Mensagens de voz e vídeos: o controlo deslizante de progresso da reprodução passa a ler a posição como uma frase completa no seu idioma, por exemplo "1 minuto e 40 segundos de 2 minutos e 29 segundos" ou "5 minutos de 1 hora, 4 minutos e 19 segundos", com o singular e o plural corretos e sem as partes a zero. É atualizada quando avança ou recua pelo controlo ou pelo teclado.
 - Ajuda &gt; "Página oficial" abre o site do WinZapp (https://blind-center.com.br/projects/winzapp/) no navegador.
 - Janela de escrita rápida do buffer virtual: enviar uma mensagem logo a seguir a uma sincronização em segundo plano já não diz "Mensagem não enviada" quando a conversa continua a mesma.
-- Meta AI (issue 1122): as respostas da Meta AI continuavam cortadas a meio da frase, incluindo em conversas de personas com outro nome (como "Muse"). O WinZapp passa a usar o texto mais completo da resposta e volta a ler qualquer resposta deste tipo, e estas respostas nunca aparecem como "Editada".</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Meta AI: take the fullest reply text and handle persona chats (#1139)
+- Meta AI (issue 1122): as respostas da Meta AI continuavam cortadas a meio da frase, incluindo em conversas de personas com outro nome (como "Muse"). O WinZapp passa a usar o texto mais completo da resposta e volta a ler qualquer resposta deste tipo, e estas respostas nunca aparecem como "Editada".
+- Meta AI (issue 1122): as respostas antigas da Meta AI que vinham sem texto na lista de mensagens ("mensagem não suportada") passam a ter o texto lido de novo, uma a uma, depois de sincronizar a conversa.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Meta AI: read old text-less replies again by id after a sync (#1140)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -758,8 +761,9 @@ CORRECCIONES
 - Mensajes de voz y vídeos: el control deslizante de progreso de la reproducción ahora lee la posición como una frase completa en tu idioma, por ejemplo "1 minuto y 40 segundos de 2 minutos y 29 segundos" o "5 minutos de 1 hora, 4 minutos y 19 segundos", con el singular y el plural correctos y sin las partes en cero. Se actualiza al avanzar o retroceder con el control o con el teclado.
 - Ayuda &gt; "Página oficial" abre el sitio web de WinZapp (https://blind-center.com.br/projects/winzapp/) en el navegador.
 - Ventana de escritura rápida del búfer virtual: enviar un mensaje justo después de una sincronización en segundo plano ya no dice "Mensaje no enviado" cuando el chat sigue siendo el mismo.
-- Meta AI (issue 1122): las respuestas de Meta AI seguían apareciendo cortadas a mitad de frase, también en chats de personajes con otro nombre (como "Muse"). WinZapp ahora usa el texto más completo de la respuesta y vuelve a leer cualquier respuesta de este tipo, y estas respuestas nunca aparecen como "Editado".</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Meta AI: take the fullest reply text and handle persona chats (#1139)
+- Meta AI (issue 1122): las respuestas de Meta AI seguían apareciendo cortadas a mitad de frase, también en chats de personajes con otro nombre (como "Muse"). WinZapp ahora usa el texto más completo de la respuesta y vuelve a leer cualquier respuesta de este tipo, y estas respuestas nunca aparecen como "Editado".
+- Meta AI (issue 1122): las respuestas antiguas de Meta AI que llegaban sin texto en la lista de mensajes («mensaje no compatible») ahora vuelven a leerse una a una después de sincronizar el chat.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Meta AI: read old text-less replies again by id after a sync (#1140)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -945,8 +949,9 @@ POPRAWKI
 - Wiadomości głosowe i filmy: suwak postępu odtwarzania odczytuje teraz pozycję jako pełne zdanie w Twoim języku, na przykład „1 minuta i 40 sekund, łącznie 2 minuty i 29 sekund” albo „5 minut, łącznie 1 godzina, 4 minuty i 19 sekund”, z poprawną odmianą i bez zerowych części. Odświeża się po przewinięciu suwakiem lub klawiaturą.
 - Pomoc &gt; „Oficjalna strona” otwiera stronę WinZapp (https://blind-center.com.br/projects/winzapp/) w przeglądarce.
 - Okno szybkiego pisania bufora wirtualnego: wysłanie wiadomości zaraz po synchronizacji w tle nie mówi już „Wiadomość nie została wysłana”, gdy czat jest nadal ten sam.
-- Meta AI (issue 1122): odpowiedzi Meta AI nadal były ucinane w połowie zdania, także w czatach person o innej nazwie (na przykład „Muse”). WinZapp używa teraz pełniejszego tekstu odpowiedzi i odczytuje ponownie każdą taką odpowiedź, a takie odpowiedzi nigdy nie są oznaczane jako „Edytowana”.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Meta AI: take the fullest reply text and handle persona chats (#1139)
+- Meta AI (issue 1122): odpowiedzi Meta AI nadal były ucinane w połowie zdania, także w czatach person o innej nazwie (na przykład „Muse”). WinZapp używa teraz pełniejszego tekstu odpowiedzi i odczytuje ponownie każdą taką odpowiedź, a takie odpowiedzi nigdy nie są oznaczane jako „Edytowana”.
+- Meta AI (issue 1122): starsze odpowiedzi Meta AI, które na liście wiadomości pojawiały się bez tekstu („nieobsługiwana wiadomość”), są teraz odczytywane ponownie, pojedynczo, po synchronizacji czatu.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Meta AI: read old text-less replies again by id after a sync (#1140)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1132,8 +1137,9 @@ DÜZELTMELER
 - Sesli mesajlar ve videolar: oynatma ilerleme çubuğu artık konumu kendi dilinizde tam bir cümle olarak okuyor, örneğin "1 dakika ve 40 saniye, toplam 2 dakika ve 29 saniye" veya "5 dakika, toplam 1 saat, 4 dakika ve 19 saniye"; sıfır olan parçalar söylenmez. Çubukla veya klavyeyle ileri ya da geri sardığınızda güncellenir.
 - Yardım &gt; "Resmi sayfa", WinZapp web sitesini (https://blind-center.com.br/projects/winzapp/) tarayıcıda açar.
 - Sanal arabellek hızlı yazma penceresi: arka plan eşitlemesinden hemen sonra mesaj göndermek, sohbet aynıysa artık "Mesaj gönderilmedi" demiyor.
-- Meta AI (issue 1122): Meta AI yanıtları, başka bir adı olan persona sohbetlerinde (örneğin "Muse") da hâlâ cümlenin ortasında kesiliyordu. WinZapp artık yanıtın en eksiksiz metnini kullanıyor ve bu türden her yanıtı yeniden okuyor; bu yanıtlar hiçbir zaman "Düzenlendi" olarak görünmez.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Meta AI: take the fullest reply text and handle persona chats (#1139)
+- Meta AI (issue 1122): Meta AI yanıtları, başka bir adı olan persona sohbetlerinde (örneğin "Muse") da hâlâ cümlenin ortasında kesiliyordu. WinZapp artık yanıtın en eksiksiz metnini kullanıyor ve bu türden her yanıtı yeniden okuyor; bu yanıtlar hiçbir zaman "Düzenlendi" olarak görünmez.
+- Meta AI (issue 1122): ileti listesinde metinsiz görünen eski Meta AI yanıtlarının ("desteklenmeyen ileti") metni, sohbet eşitlendikten sonra tek tek yeniden okunuyor.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Meta AI: read old text-less replies again by id after a sync (#1140)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1319,8 +1325,9 @@ CORECTĂRI
 - Mesaje vocale și videoclipuri: cursorul de progres al redării citește acum poziția ca o propoziție completă în limba ta, de exemplu „1 minut și 40 de secunde din 2 minute și 29 de secunde” sau „5 minute din 1 oră, 4 minute și 19 secunde”, cu singularul și pluralul corecte și fără părțile zero. Se actualizează când derulezi cu cursorul sau cu tastatura.
 - Ajutor &gt; „Pagina oficială” deschide site-ul WinZapp (https://blind-center.com.br/projects/winzapp/) în browser.
 - Fereastra de scriere rapidă a bufferului virtual: trimiterea unui mesaj imediat după o sincronizare în fundal nu mai spune „Mesajul nu a fost trimis” când conversația este aceeași.
-- Meta AI (issue 1122): răspunsurile Meta AI rămâneau tăiate la mijlocul propoziției, inclusiv în conversațiile cu personaje care au alt nume (precum „Muse”). WinZapp folosește acum textul cel mai complet al răspunsului și citește din nou orice răspuns de acest fel, iar aceste răspunsuri nu mai apar niciodată ca „Editat”.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Meta AI: take the fullest reply text and handle persona chats (#1139)
+- Meta AI (issue 1122): răspunsurile Meta AI rămâneau tăiate la mijlocul propoziției, inclusiv în conversațiile cu personaje care au alt nume (precum „Muse”). WinZapp folosește acum textul cel mai complet al răspunsului și citește din nou orice răspuns de acest fel, iar aceste răspunsuri nu mai apar niciodată ca „Editat”.
+- Meta AI (issue 1122): răspunsurile mai vechi ale Meta AI care apăreau fără text în lista de mesaje („mesaj neacceptat”) sunt acum citite din nou, pe rând, după sincronizarea conversației.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Meta AI: read old text-less replies again by id after a sync (#1140)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1506,8 +1513,9 @@ FIXES
 - الرسائل الصوتية ومقاطع الفيديو: يقرأ شريط تقدّم التشغيل الآن الموضع كجملة كاملة بلغتك، مثل "1 دقيقة و40 ثانية من 2 دقيقتين و29 ثانية" أو "5 دقائق من 1 ساعة و4 دقائق و19 ثانية"، مع الصيغة الصحيحة للمفرد والجمع ودون الأجزاء الصفرية. ويتحدّث عند التقديم أو الترجيع بالشريط أو بلوحة المفاتيح.
 - مساعدة &gt; "الصفحة الرسمية" تفتح موقع WinZapp (https://blind-center.com.br/projects/winzapp/) في المتصفح.
 - نافذة الكتابة السريعة في المخزن الافتراضي: إرسال رسالة بعد المزامنة في الخلفية مباشرة لم يعد يقول «لم يتم إرسال الرسالة» عندما تبقى المحادثة نفسها.
-- Meta AI (issue 1122): كانت ردود Meta AI ما زالت تظهر مقطوعة في منتصف الجملة، حتى في محادثات الشخصيات ذات الأسماء الأخرى (مثل «Muse»). يستخدم WinZapp الآن النص الأكمل للرد ويعيد قراءة أي رد من هذا النوع، ولا تظهر هذه الردود أبدًا بأنها «معدّلة».</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Meta AI: take the fullest reply text and handle persona chats (#1139)
+- Meta AI (issue 1122): كانت ردود Meta AI ما زالت تظهر مقطوعة في منتصف الجملة، حتى في محادثات الشخصيات ذات الأسماء الأخرى (مثل «Muse»). يستخدم WinZapp الآن النص الأكمل للرد ويعيد قراءة أي رد من هذا النوع، ولا تظهر هذه الردود أبدًا بأنها «معدّلة».
+- Meta AI (issue 1122): ردود Meta AI القديمة التي كانت تظهر بلا نص في قائمة الرسائل («رسالة غير مدعومة») تُقرأ الآن من جديد واحدة واحدة بعد مزامنة المحادثة.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Meta AI: read old text-less replies again by id after a sync (#1140)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1693,8 +1701,9 @@ FIXES
 - Messaggi vocali e video: il cursore di avanzamento della riproduzione ora legge la posizione come una frase completa nella tua lingua, ad esempio "1 minuto e 40 secondi di 2 minuti e 29 secondi" o "5 minuti di 1 ora, 4 minuti e 19 secondi", con singolare e plurale corretti e senza le parti a zero. Si aggiorna quando ti sposti con il cursore o con la tastiera.
 - Guida &gt; "Pagina ufficiale" apre il sito di WinZapp (https://blind-center.com.br/projects/winzapp/) nel browser.
 - Finestra di scrittura rapida del buffer virtuale: inviare un messaggio subito dopo una sincronizzazione in background non dice più "Messaggio non inviato" quando la chat è sempre la stessa.
-- Meta AI (issue 1122): le risposte di Meta AI risultavano ancora tagliate a metà frase, anche nelle chat dei personaggi con un altro nome (come "Muse"). WinZapp ora usa il testo più completo della risposta e rilegge ogni risposta di questo tipo, e queste risposte non risultano mai "Modificato".</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Meta AI: take the fullest reply text and handle persona chats (#1139)
+- Meta AI (issue 1122): le risposte di Meta AI risultavano ancora tagliate a metà frase, anche nelle chat dei personaggi con un altro nome (come "Muse"). WinZapp ora usa il testo più completo della risposta e rilegge ogni risposta di questo tipo, e queste risposte non risultano mai "Modificato".
+- Meta AI (issue 1122): le vecchie risposte di Meta AI che comparivano senza testo nell'elenco dei messaggi («messaggio non supportato») ora vengono rilette una per una dopo la sincronizzazione della chat.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Meta AI: read old text-less replies again by id after a sync (#1140)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1880,7 +1889,17 @@ OPRAVY
 - Hlasové zprávy a videa: posuvník průběhu přehrávání nyní čte pozici jako úplnou větu ve vašem jazyce, například „1 minuta a 40 sekund, celkem 2 minuty a 29 sekund“ nebo „5 minut, celkem 1 hodina, 4 minuty a 19 sekund“, se správným číslem a bez nulových částí. Aktualizuje se při převíjení posuvníkem nebo klávesnicí.
 - Nápověda &gt; „Oficiální stránka“ otevře web WinZapp (https://blind-center.com.br/projects/winzapp/) v prohlížeči.
 - Okno rychlého psaní virtuálního bufferu: odeslání zprávy hned po synchronizaci na pozadí už neřekne „Zpráva nebyla odeslána“, pokud je chat stále stejný.
-- Meta AI (issue 1122): odpovědi Meta AI byly stále useknuté uprostřed věty, i v konverzacích person s jiným názvem (například „Muse“). WinZapp nyní používá úplnější text odpovědi a každou takovou odpověď načte znovu a tyto odpovědi nikdy nejsou označeny jako „Upraveno“.</description>
+- Meta AI (issue 1122): odpovědi Meta AI byly stále useknuté uprostřed věty, i v konverzacích person s jiným názvem (například „Muse“). WinZapp nyní používá úplnější text odpovědi a každou takovou odpověď načte znovu a tyto odpovědi nikdy nejsou označeny jako „Upraveno“.
+- Meta AI (issue 1122): starší odpovědi Meta AI, které se v seznamu zpráv zobrazovaly bez textu („nepodporovaná zpráva“), se po synchronizaci konverzace nyní jednotlivě načtou znovu.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6200alpha/WinZapp-macOS-arm64.zip" length="354455334" type="application/octet-stream" sparkle:edSignature="XpU35vmRSlEUzqYWbqqHGs33UVArpEh3EQW8SMxHm72mVl9ogXc3OGcwy5+T//t27+xRikeggKgSHndglid1Bg=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6199alpha</title>
+      <pubDate>Tue, 08 Dec 2026 03:07:18 +0000</pubDate>
+      <sparkle:version>3.1.0.61991</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6199alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6199alpha/WinZapp-macOS-arm64.zip" length="354454699" type="application/octet-stream" sparkle:edSignature="CGouy7qX6nf3KRq6CUB0HX8GJX8VoT4NZQrlucjhfACP7DOooinBV9V1YgKG6pbx/K/75SKPiPSnFcjNfWSRCg=="></enclosure>
     </item>
     <item>
@@ -1909,15 +1928,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6191alpha/WinZapp-macOS-arm64.zip" length="354418914" type="application/octet-stream" sparkle:edSignature="rCF5+n0Yu+xeU20VbOhRzBZG5iu/+cuFBlWV8IajqNBWCASBl3mueHAwMrmkACN/9ljpJcmf3Ft+Z0XZesmlDA=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6190alpha</title>
-      <pubDate>Mon, 07 Dec 2026 23:29:08 +0000</pubDate>
-      <sparkle:version>3.1.0.61901</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6190alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6190alpha/WinZapp-macOS-arm64.zip" length="354413526" type="application/octet-stream" sparkle:edSignature="m0OsbPxWJijSdH+KOtVGFelFcQoCC7ucQ1pYedf6hmTi4UuFPHg7omuxVjc2lRrzQnOypVTNKVZYV+hSlix3CQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3035,6 +3045,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: f+vKZn62XJKo8WykTpI7KNFGT5YuDPJ7ArhvTkTQLCBgvFmf3YlTKIlXNSgGz+j3ODADKjfmsdTwyT9AxdjMAA==
-length: 804153
+edSignature: sSD0IjNUtRYx0Q7v5qI8w2bCRWj7wtRuAyjNArQf/3Msp3qe2papvXNRtU0eYcj12q9j7Hmf38z2NGbooiegCw==
+length: 806185
 -->
