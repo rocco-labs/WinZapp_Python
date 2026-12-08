@@ -5,14 +5,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6196alpha</title>
-      <pubDate>Tue, 08 Dec 2026 01:04:24 +0000</pubDate>
-      <sparkle:version>3.1.0.61961</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6196alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6198alpha</title>
+      <pubDate>Tue, 08 Dec 2026 02:10:50 +0000</pubDate>
+      <sparkle:version>3.1.0.61981</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6198alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Closing the window: choose background, exit or ask (#1070) (#1135)
-- Playback slider: speak progress as a full localized sentence (#1136)
+      <description xml:lang="en" sparkle:format="plain-text">- Quick composer: keep sending after a background sync refreshes the chat (#1137)
+- Add Help &gt; Official page menu item (#1138)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -195,9 +195,11 @@ FIXES
 - My status: when you open a video or a photo of your own statuses in Alt+5 &gt; My status, the picture now shows in full, because the window grows to hold it (before, it was cut off or out of view). The photos of your statuses are now shown in the window, as those of other people already were.
 - Status: in the "My status" window, the new "Who viewed" button shows who viewed the status being shown and when, on both WPPConnect and Neonize (saved names, never the raw number).
 - Meta AI (issue 1122): a Meta AI reply is no longer cut off mid-sentence in the message list, the chat list and the window opened with Enter, and it is no longer marked "Edited" when nobody edited it. WinZapp reads the reply again a few seconds after it arrives to keep the full text.
-- Voice messages and videos: the playback progress slider now reads its position as a full sentence in your language, for example "1 minute and 40 seconds of 2 minutes and 29 seconds" or "5 minutes of 1 hour, 4 minutes and 19 seconds", with the right singular or plural and without zero parts. It is updated when you seek with the slider or the keyboard.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Closing the window: choose background, exit or ask (#1070) (#1135)
-- Playback slider: speak progress as a full localized sentence (#1136)
+- Voice messages and videos: the playback progress slider now reads its position as a full sentence in your language, for example "1 minute and 40 seconds of 2 minutes and 29 seconds" or "5 minutes of 1 hour, 4 minutes and 19 seconds", with the right singular or plural and without zero parts. It is updated when you seek with the slider or the keyboard.
+- Help &gt; "Official page" opens the WinZapp website (https://blind-center.com.br/projects/winzapp/) in your browser.
+- Virtual buffer quick composer: sending a message right after a background sync no longer says "Message not sent" when the chat is still the same one.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Quick composer: keep sending after a background sync refreshes the chat (#1137)
+- Add Help &gt; Official page menu item (#1138)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -380,9 +382,11 @@ CORREÇÕES
 - Meus status: ao abrir um vídeo ou uma foto dos seus próprios status em Alt+5 &gt; Meu status, a imagem agora aparece inteira, porque a janela cresce para caber nela (antes ela ficava cortada ou fora da vista). As fotos dos seus status passam a ser mostradas na janela, como já eram as dos outros.
 - Status: na janela "Meu status", o novo botão "Ver visualizações" mostra quem viu o status que está sendo exibido e quando, tanto na WPPConnect quanto no Neonize (nomes salvos, nunca o número cru).
 - Meta AI (issue 1122): a resposta da Meta AI não aparece mais cortada no meio da frase na lista de mensagens, na lista de conversas e na janela aberta com Enter, e deixa de ser marcada como "Editada" quando ninguém a editou. O WinZapp relê a resposta alguns segundos depois de ela chegar para guardar o texto completo.
-- Mensagens de voz e vídeos: o controle deslizante de progresso da reprodução agora lê a posição como uma frase completa no seu idioma, por exemplo "1 minuto e 40 segundos de 2 minutos e 29 segundos" ou "5 minutos de 1 hora, 4 minutos e 19 segundos", com singular e plural corretos e sem as partes zeradas. Ela é atualizada ao avançar ou voltar pelo controle ou pelo teclado.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Closing the window: choose background, exit or ask (#1070) (#1135)
-- Playback slider: speak progress as a full localized sentence (#1136)
+- Mensagens de voz e vídeos: o controle deslizante de progresso da reprodução agora lê a posição como uma frase completa no seu idioma, por exemplo "1 minuto e 40 segundos de 2 minutos e 29 segundos" ou "5 minutos de 1 hora, 4 minutos e 19 segundos", com singular e plural corretos e sem as partes zeradas. Ela é atualizada ao avançar ou voltar pelo controle ou pelo teclado.
+- Ajuda &gt; "Página oficial" abre o site do WinZapp (https://blind-center.com.br/projects/winzapp/) no navegador.
+- Janela de escrita rápida do buffer virtual: enviar uma mensagem logo depois de uma sincronização em segundo plano não diz mais "Mensagem não enviada" quando a conversa continua a mesma.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Quick composer: keep sending after a background sync refreshes the chat (#1137)
+- Add Help &gt; Official page menu item (#1138)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -565,9 +569,11 @@ CORREÇÕES
 - O meu estado: ao abrir um vídeo ou uma fotografia dos seus próprios estados em Alt+5 &gt; O meu estado, a imagem passa a aparecer inteira, porque a janela cresce para a comportar (antes ficava cortada ou fora de vista). As fotografias dos seus estados passam a ser mostradas na janela, como já eram as dos outros.
 - Estados: na janela "O meu estado", o novo botão "Ver visualizações" mostra quem viu o estado que está a ser mostrado e quando, tanto na WPPConnect como no Neonize (nomes guardados, nunca o número em bruto).
 - Meta AI (issue 1122): a resposta da Meta AI deixa de aparecer cortada a meio da frase na lista de mensagens, na lista de conversas e na janela aberta com Enter, e deixa de ser marcada como "Editada" quando ninguém a editou. O WinZapp volta a ler a resposta alguns segundos depois de chegar, para guardar o texto completo.
-- Mensagens de voz e vídeos: o controlo deslizante de progresso da reprodução passa a ler a posição como uma frase completa no seu idioma, por exemplo "1 minuto e 40 segundos de 2 minutos e 29 segundos" ou "5 minutos de 1 hora, 4 minutos e 19 segundos", com o singular e o plural corretos e sem as partes a zero. É atualizada quando avança ou recua pelo controlo ou pelo teclado.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Closing the window: choose background, exit or ask (#1070) (#1135)
-- Playback slider: speak progress as a full localized sentence (#1136)
+- Mensagens de voz e vídeos: o controlo deslizante de progresso da reprodução passa a ler a posição como uma frase completa no seu idioma, por exemplo "1 minuto e 40 segundos de 2 minutos e 29 segundos" ou "5 minutos de 1 hora, 4 minutos e 19 segundos", com o singular e o plural corretos e sem as partes a zero. É atualizada quando avança ou recua pelo controlo ou pelo teclado.
+- Ajuda &gt; "Página oficial" abre o site do WinZapp (https://blind-center.com.br/projects/winzapp/) no navegador.
+- Janela de escrita rápida do buffer virtual: enviar uma mensagem logo a seguir a uma sincronização em segundo plano já não diz "Mensagem não enviada" quando a conversa continua a mesma.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Quick composer: keep sending after a background sync refreshes the chat (#1137)
+- Add Help &gt; Official page menu item (#1138)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -750,9 +756,11 @@ CORRECCIONES
 - Mi estado: al abrir un vídeo o una foto de tus propios estados en Alt+5 &gt; Mi estado, la imagen ahora se ve entera, porque la ventana crece para que quepa (antes quedaba cortada o fuera de la vista). Las fotos de tus estados ahora se muestran en la ventana, como ya ocurría con las de los demás.
 - Estados: en la ventana "Mi estado", el nuevo botón "Ver visualizaciones" muestra quién vio el estado que se está mostrando y cuándo, tanto en WPPConnect como en Neonize (nombres guardados, nunca el número en bruto).
 - Meta AI (issue 1122): la respuesta de Meta AI ya no aparece cortada a mitad de frase en la lista de mensajes, en la lista de chats ni en la ventana que se abre con Enter, y deja de marcarse como "Editado" cuando nadie la editó. WinZapp vuelve a leer la respuesta unos segundos después de recibirla para guardar el texto completo.
-- Mensajes de voz y vídeos: el control deslizante de progreso de la reproducción ahora lee la posición como una frase completa en tu idioma, por ejemplo "1 minuto y 40 segundos de 2 minutos y 29 segundos" o "5 minutos de 1 hora, 4 minutos y 19 segundos", con el singular y el plural correctos y sin las partes en cero. Se actualiza al avanzar o retroceder con el control o con el teclado.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Closing the window: choose background, exit or ask (#1070) (#1135)
-- Playback slider: speak progress as a full localized sentence (#1136)
+- Mensajes de voz y vídeos: el control deslizante de progreso de la reproducción ahora lee la posición como una frase completa en tu idioma, por ejemplo "1 minuto y 40 segundos de 2 minutos y 29 segundos" o "5 minutos de 1 hora, 4 minutos y 19 segundos", con el singular y el plural correctos y sin las partes en cero. Se actualiza al avanzar o retroceder con el control o con el teclado.
+- Ayuda &gt; "Página oficial" abre el sitio web de WinZapp (https://blind-center.com.br/projects/winzapp/) en el navegador.
+- Ventana de escritura rápida del búfer virtual: enviar un mensaje justo después de una sincronización en segundo plano ya no dice "Mensaje no enviado" cuando el chat sigue siendo el mismo.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Quick composer: keep sending after a background sync refreshes the chat (#1137)
+- Add Help &gt; Official page menu item (#1138)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -935,9 +943,11 @@ POPRAWKI
 - Mój status: po otwarciu filmu lub zdjęcia z własnych statusów w Alt+5 &gt; Mój status obraz jest teraz widoczny w całości, bo okno powiększa się, by go pomieścić (wcześniej był ucięty lub poza widokiem). Zdjęcia z Twoich statusów są teraz pokazywane w oknie, tak jak zdjęcia innych osób.
 - Statusy: w oknie "Mój status" nowy przycisk "Zobacz wyświetlenia" pokazuje, kto wyświetlił pokazywany status i kiedy, zarówno w WPPConnect, jak i w Neonize (zapisane nazwy, nigdy surowy numer).
 - Meta AI (issue 1122): odpowiedź Meta AI nie jest już ucięta w połowie zdania na liście wiadomości, na liście czatów ani w oknie otwieranym klawiszem Enter i nie jest oznaczana jako „Edytowana”, gdy nikt jej nie edytował. WinZapp odczytuje odpowiedź ponownie kilka sekund po jej nadejściu, aby zachować pełny tekst.
-- Wiadomości głosowe i filmy: suwak postępu odtwarzania odczytuje teraz pozycję jako pełne zdanie w Twoim języku, na przykład „1 minuta i 40 sekund, łącznie 2 minuty i 29 sekund” albo „5 minut, łącznie 1 godzina, 4 minuty i 19 sekund”, z poprawną odmianą i bez zerowych części. Odświeża się po przewinięciu suwakiem lub klawiaturą.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Closing the window: choose background, exit or ask (#1070) (#1135)
-- Playback slider: speak progress as a full localized sentence (#1136)
+- Wiadomości głosowe i filmy: suwak postępu odtwarzania odczytuje teraz pozycję jako pełne zdanie w Twoim języku, na przykład „1 minuta i 40 sekund, łącznie 2 minuty i 29 sekund” albo „5 minut, łącznie 1 godzina, 4 minuty i 19 sekund”, z poprawną odmianą i bez zerowych części. Odświeża się po przewinięciu suwakiem lub klawiaturą.
+- Pomoc &gt; „Oficjalna strona” otwiera stronę WinZapp (https://blind-center.com.br/projects/winzapp/) w przeglądarce.
+- Okno szybkiego pisania bufora wirtualnego: wysłanie wiadomości zaraz po synchronizacji w tle nie mówi już „Wiadomość nie została wysłana”, gdy czat jest nadal ten sam.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Quick composer: keep sending after a background sync refreshes the chat (#1137)
+- Add Help &gt; Official page menu item (#1138)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1120,9 +1130,11 @@ DÜZELTMELER
 - Durumum: Alt+5 &gt; Durumum içinde kendi durumlarınızdan bir videoyu veya fotoğrafı açtığınızda görüntü artık tam görünür, çünkü pencere onu sığdırmak için büyür (önceden kesik kalıyordu veya görünüm dışındaydı). Durumlarınızdaki fotoğraflar da artık başkalarının fotoğrafları gibi pencerede gösterilir.
 - Durum: "Durumum" penceresinde yeni "Görüntüleyenleri görüntüle" düğmesi, gösterilmekte olan durumu kimin ve ne zaman görüntülediğini gösterir; WPPConnect'te de Neonize'de de çalışır (kaydedilmiş adlar, asla ham numara).
 - Meta AI (issue 1122): Meta AI yanıtı artık ileti listesinde, sohbet listesinde ve Enter ile açılan pencerede cümlenin ortasında kesilmiyor ve kimse düzenlemediğinde "Düzenlendi" olarak işaretlenmiyor. WinZapp, tam metni saklamak için yanıtı geldikten birkaç saniye sonra yeniden okur.
-- Sesli mesajlar ve videolar: oynatma ilerleme çubuğu artık konumu kendi dilinizde tam bir cümle olarak okuyor, örneğin "1 dakika ve 40 saniye, toplam 2 dakika ve 29 saniye" veya "5 dakika, toplam 1 saat, 4 dakika ve 19 saniye"; sıfır olan parçalar söylenmez. Çubukla veya klavyeyle ileri ya da geri sardığınızda güncellenir.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Closing the window: choose background, exit or ask (#1070) (#1135)
-- Playback slider: speak progress as a full localized sentence (#1136)
+- Sesli mesajlar ve videolar: oynatma ilerleme çubuğu artık konumu kendi dilinizde tam bir cümle olarak okuyor, örneğin "1 dakika ve 40 saniye, toplam 2 dakika ve 29 saniye" veya "5 dakika, toplam 1 saat, 4 dakika ve 19 saniye"; sıfır olan parçalar söylenmez. Çubukla veya klavyeyle ileri ya da geri sardığınızda güncellenir.
+- Yardım &gt; "Resmi sayfa", WinZapp web sitesini (https://blind-center.com.br/projects/winzapp/) tarayıcıda açar.
+- Sanal arabellek hızlı yazma penceresi: arka plan eşitlemesinden hemen sonra mesaj göndermek, sohbet aynıysa artık "Mesaj gönderilmedi" demiyor.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Quick composer: keep sending after a background sync refreshes the chat (#1137)
+- Add Help &gt; Official page menu item (#1138)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1305,9 +1317,11 @@ CORECTĂRI
 - Starea mea: când deschideți un videoclip sau o fotografie din propriile stări în Alt+5 &gt; Starea mea, imaginea se vede acum întreagă, pentru că fereastra se mărește ca s-o încapă (înainte era tăiată sau în afara câmpului vizual). Fotografiile din stările dvs. sunt acum afișate în fereastră, ca cele ale celorlalți.
 - Stare: în fereastra "Starea mea", noul buton "Vizualizați vizualizările" arată cine a vizualizat starea afișată și când, atât pe WPPConnect, cât și pe Neonize (nume salvate, niciodată numărul brut).
 - Meta AI (issue 1122): răspunsul Meta AI nu mai apare tăiat la mijlocul propoziției în lista de mesaje, în lista de conversații și în fereastra deschisă cu Enter și nu mai este marcat „Editat” când nimeni nu l-a editat. WinZapp citește din nou răspunsul la câteva secunde după ce a sosit, pentru a păstra textul complet.
-- Mesaje vocale și videoclipuri: cursorul de progres al redării citește acum poziția ca o propoziție completă în limba ta, de exemplu „1 minut și 40 de secunde din 2 minute și 29 de secunde” sau „5 minute din 1 oră, 4 minute și 19 secunde”, cu singularul și pluralul corecte și fără părțile zero. Se actualizează când derulezi cu cursorul sau cu tastatura.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Closing the window: choose background, exit or ask (#1070) (#1135)
-- Playback slider: speak progress as a full localized sentence (#1136)
+- Mesaje vocale și videoclipuri: cursorul de progres al redării citește acum poziția ca o propoziție completă în limba ta, de exemplu „1 minut și 40 de secunde din 2 minute și 29 de secunde” sau „5 minute din 1 oră, 4 minute și 19 secunde”, cu singularul și pluralul corecte și fără părțile zero. Se actualizează când derulezi cu cursorul sau cu tastatura.
+- Ajutor &gt; „Pagina oficială” deschide site-ul WinZapp (https://blind-center.com.br/projects/winzapp/) în browser.
+- Fereastra de scriere rapidă a bufferului virtual: trimiterea unui mesaj imediat după o sincronizare în fundal nu mai spune „Mesajul nu a fost trimis” când conversația este aceeași.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Quick composer: keep sending after a background sync refreshes the chat (#1137)
+- Add Help &gt; Official page menu item (#1138)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1490,9 +1504,11 @@ FIXES
 - حالتي: عند فتح فيديو أو صورة من حالاتك في Alt+5 &gt; حالتي، تظهر الصورة الآن كاملة لأن النافذة تكبر لتتسع لها (كانت من قبل مقطوعة أو خارج الرؤية). وتُعرض صور حالاتك الآن في النافذة كما كانت تُعرض صور حالات الآخرين.
 - الحالات: في نافذة "حالتي"، الزر الجديد "عرض المشاهدات" يعرض من شاهد الحالة المعروضة ومتى، في WPPConnect وفي Neonize على السواء (أسماء محفوظة، وليس الرقم الخام أبدًا).
 - Meta AI (issue 1122): لم يعد رد Meta AI يظهر مقطوعًا في منتصف الجملة في قائمة الرسائل وقائمة المحادثات والنافذة التي تُفتح بالضغط على Enter، ولم يعد يُوسَم بأنه «معدّل» عندما لا يعدّله أحد. يعيد WinZapp قراءة الرد بعد وصوله بثوانٍ للاحتفاظ بالنص الكامل.
-- الرسائل الصوتية ومقاطع الفيديو: يقرأ شريط تقدّم التشغيل الآن الموضع كجملة كاملة بلغتك، مثل "1 دقيقة و40 ثانية من 2 دقيقتين و29 ثانية" أو "5 دقائق من 1 ساعة و4 دقائق و19 ثانية"، مع الصيغة الصحيحة للمفرد والجمع ودون الأجزاء الصفرية. ويتحدّث عند التقديم أو الترجيع بالشريط أو بلوحة المفاتيح.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Closing the window: choose background, exit or ask (#1070) (#1135)
-- Playback slider: speak progress as a full localized sentence (#1136)
+- الرسائل الصوتية ومقاطع الفيديو: يقرأ شريط تقدّم التشغيل الآن الموضع كجملة كاملة بلغتك، مثل "1 دقيقة و40 ثانية من 2 دقيقتين و29 ثانية" أو "5 دقائق من 1 ساعة و4 دقائق و19 ثانية"، مع الصيغة الصحيحة للمفرد والجمع ودون الأجزاء الصفرية. ويتحدّث عند التقديم أو الترجيع بالشريط أو بلوحة المفاتيح.
+- مساعدة &gt; "الصفحة الرسمية" تفتح موقع WinZapp (https://blind-center.com.br/projects/winzapp/) في المتصفح.
+- نافذة الكتابة السريعة في المخزن الافتراضي: إرسال رسالة بعد المزامنة في الخلفية مباشرة لم يعد يقول «لم يتم إرسال الرسالة» عندما تبقى المحادثة نفسها.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Quick composer: keep sending after a background sync refreshes the chat (#1137)
+- Add Help &gt; Official page menu item (#1138)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1675,9 +1691,11 @@ FIXES
 - Il Mio Stato: quando apri un video o una foto dei tuoi stati in Alt+5 &gt; Il Mio Stato, l'immagine ora si vede per intero, perché la finestra si allarga per contenerla (prima era tagliata o fuori vista). Le foto dei tuoi stati ora sono mostrate nella finestra, come già quelle degli altri.
 - Stati: nella finestra "Il Mio Stato", il nuovo pulsante "Visualizza visualizzazioni" mostra chi ha visualizzato lo stato mostrato e quando, sia su WPPConnect che su Neonize (nomi salvati, mai il numero grezzo).
 - Meta AI (issue 1122): la risposta di Meta AI non viene più tagliata a metà frase nell'elenco dei messaggi, nell'elenco delle chat e nella finestra aperta con Invio, e non viene più contrassegnata come "Modificato" quando nessuno l'ha modificata. WinZapp rilegge la risposta alcuni secondi dopo il suo arrivo per conservare il testo completo.
-- Messaggi vocali e video: il cursore di avanzamento della riproduzione ora legge la posizione come una frase completa nella tua lingua, ad esempio "1 minuto e 40 secondi di 2 minuti e 29 secondi" o "5 minuti di 1 ora, 4 minuti e 19 secondi", con singolare e plurale corretti e senza le parti a zero. Si aggiorna quando ti sposti con il cursore o con la tastiera.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Closing the window: choose background, exit or ask (#1070) (#1135)
-- Playback slider: speak progress as a full localized sentence (#1136)
+- Messaggi vocali e video: il cursore di avanzamento della riproduzione ora legge la posizione come una frase completa nella tua lingua, ad esempio "1 minuto e 40 secondi di 2 minuti e 29 secondi" o "5 minuti di 1 ora, 4 minuti e 19 secondi", con singolare e plurale corretti e senza le parti a zero. Si aggiorna quando ti sposti con il cursore o con la tastiera.
+- Guida &gt; "Pagina ufficiale" apre il sito di WinZapp (https://blind-center.com.br/projects/winzapp/) nel browser.
+- Finestra di scrittura rapida del buffer virtuale: inviare un messaggio subito dopo una sincronizzazione in background non dice più "Messaggio non inviato" quando la chat è sempre la stessa.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Quick composer: keep sending after a background sync refreshes the chat (#1137)
+- Add Help &gt; Official page menu item (#1138)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1860,7 +1878,18 @@ OPRAVY
 - Můj status: když v Alt+5 &gt; Můj status otevřete video nebo fotku z vlastních statusů, obraz se nyní zobrazí celý, protože se okno zvětší, aby se do něj vešel (dříve byl oříznutý nebo mimo dohled). Fotky z vašich statusů se nyní v okně zobrazují, jako už dříve u statusů ostatních.
 - Statusy: v okně "Můj status" nové tlačítko "Zobrazit zobrazení" ukazuje, kdo a kdy zobrazil aktuálně zobrazený status, a to jak ve WPPConnect, tak v Neonize (uložená jména, nikdy syrové číslo).
 - Meta AI (issue 1122): odpověď Meta AI už není useknutá uprostřed věty v seznamu zpráv, v seznamu konverzací ani v okně otevřeném klávesou Enter a není označena jako „Upraveno“, když ji nikdo neupravil. WinZapp odpověď několik sekund po doručení načte znovu, aby uložil celý text.
-- Hlasové zprávy a videa: posuvník průběhu přehrávání nyní čte pozici jako úplnou větu ve vašem jazyce, například „1 minuta a 40 sekund, celkem 2 minuty a 29 sekund“ nebo „5 minut, celkem 1 hodina, 4 minuty a 19 sekund“, se správným číslem a bez nulových částí. Aktualizuje se při převíjení posuvníkem nebo klávesnicí.</description>
+- Hlasové zprávy a videa: posuvník průběhu přehrávání nyní čte pozici jako úplnou větu ve vašem jazyce, například „1 minuta a 40 sekund, celkem 2 minuty a 29 sekund“ nebo „5 minut, celkem 1 hodina, 4 minuty a 19 sekund“, se správným číslem a bez nulových částí. Aktualizuje se při převíjení posuvníkem nebo klávesnicí.
+- Nápověda &gt; „Oficiální stránka“ otevře web WinZapp (https://blind-center.com.br/projects/winzapp/) v prohlížeči.
+- Okno rychlého psaní virtuálního bufferu: odeslání zprávy hned po synchronizaci na pozadí už neřekne „Zpráva nebyla odeslána“, pokud je chat stále stejný.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6198alpha/WinZapp-macOS-x86_64.zip" length="395629482" type="application/octet-stream" sparkle:edSignature="lJ29DA++o/OwhE/aqrK13X8v19OsLPA7363xZIKOOlMXLfAXOUJPNa6q43mCv2IGZbaW2xh/qmGAF/bSm5+lCw=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6196alpha</title>
+      <pubDate>Tue, 08 Dec 2026 01:04:24 +0000</pubDate>
+      <sparkle:version>3.1.0.61961</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6196alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6196alpha/WinZapp-macOS-x86_64.zip" length="395625608" type="application/octet-stream" sparkle:edSignature="qkgraessDI8gsVoh83ckffkPXM7ge6YoR6Hp9m2ZpEGUF4XAgsIuiymdgXe4rFccC82YiObX8FYn/jodWdUkBQ=="></enclosure>
     </item>
     <item>
@@ -1889,15 +1918,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6188alpha/WinZapp-macOS-x86_64.zip" length="395583610" type="application/octet-stream" sparkle:edSignature="QGl33eLXbTIlvkYCF3lwuHLxWX0XhdyZzR+QF6aE8ZO/bdV71yR/tNCDQl6AVlGJBtQk+gQkEGBk3cNp/KPPCQ=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6187alpha</title>
-      <pubDate>Mon, 07 Dec 2026 17:33:01 +0000</pubDate>
-      <sparkle:version>3.1.0.61871</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6187alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6187alpha/WinZapp-macOS-x86_64.zip" length="395556866" type="application/octet-stream" sparkle:edSignature="NZBLoY/PqdkWRberncqh3lxm+asx052ArrCb8bYYi2tx+y4e5RDCNbAOYt4fIESuZ+8K3gdo3DTf6S46ZIYrBw=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3015,6 +3035,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: MUR57pDD4oFH4V9ERQBkq+ac1sahBaqp/E3HvPu3M+HbVO9+N5Bw2kRx4DAjL19eXp9ObmUXewBzikHQNQdPCg==
-length: 798553
+edSignature: DSY+8liXosqYK9gpAHoQIf4hSWrhY6drOXYBPdI3+kRy/0Ph2gzY6QRRzk6nyexZeu0ctfCfkPdC8+RhyhtHBA==
+length: 801588
 -->
