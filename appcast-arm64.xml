@@ -5,14 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6190alpha</title>
-      <pubDate>Mon, 07 Dec 2026 23:29:08 +0000</pubDate>
-      <sparkle:version>3.1.0.61901</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6190alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6191alpha</title>
+      <pubDate>Tue, 08 Dec 2026 00:12:29 +0000</pubDate>
+      <sparkle:version>3.1.0.61911</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6191alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
-- Meta AI: keep streamed replies whole and never mark them edited (#1126)
+      <description xml:lang="en" sparkle:format="plain-text">- Event sounds: clarify labels in Settings while the virtual buffer is on (#1128) (#1129)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -121,6 +120,7 @@ WHAT'S NEW
 
 FIXES
 
+- Event sounds: while the virtual buffer is turned on, Settings &gt; Event sounds updates the labels of the incoming-message sound events and the foreground sound choices to make clear that the virtual buffer uses the open-chat and other-chat sounds unless changed there (issue 1128).
 - Keyboard shortcuts: dismissing a conflict warning while changing a shortcut no longer leaves the focus on the disabled Settings window (screen readers said "unavailable"). The warning now belongs to the Keyboard shortcuts window and focus returns to it (issue 1100).
 - Updates: even with fewer requests, many people still saw "GitHub rate limit exceeded" when checking for updates, because GitHub's API limit applies per internet address and is shared by everyone on the same network. WinZapp now reads the versions from github.com's ordinary pages, which have no such limit (the API is used only if they fail), and updates are offered again.
 - Voice message noise reduction: ticking "Enable microphone noise reduction" in Settings &gt; Audio now offers to download the neural model when it is missing. Before, nothing offered it, so every voice message silently used the basic reduction. The question says what happens meanwhile; "No" keeps the option on.
@@ -192,8 +192,7 @@ FIXES
 - My status: when you open a video or a photo of your own statuses in Alt+5 &gt; My status, the picture now shows in full, because the window grows to hold it (before, it was cut off or out of view). The photos of your statuses are now shown in the window, as those of other people already were.
 - Status: in the "My status" window, the new "Who viewed" button shows who viewed the status being shown and when, on both WPPConnect and Neonize (saved names, never the raw number).
 - Meta AI (issue 1122): a Meta AI reply is no longer cut off mid-sentence in the message list, the chat list and the window opened with Enter, and it is no longer marked "Edited" when nobody edited it. WinZapp reads the reply again a few seconds after it arrives to keep the full text.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
-- Meta AI: keep streamed replies whole and never mark them edited (#1126)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Event sounds: clarify labels in Settings while the virtual buffer is on (#1128) (#1129)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -302,6 +301,7 @@ NOVIDADES
 
 CORREÇÕES
 
+- Sons de eventos: com o buffer virtual ativado, Configurações &gt; Sons de eventos atualiza os rótulos dos eventos de som de mensagens recebidas e das escolhas de som em primeiro plano para deixar claro que o buffer virtual usa os sons da conversa aberta e de outras conversas, salvo se alterado ali (issue 1128).
 - Atalhos de teclado: ao fechar o aviso de conflito durante a troca de um atalho, o foco não fica mais na janela de Configurações desativada (os leitores de tela diziam "indisponível"). O aviso agora pertence à janela de atalhos de teclado e o foco volta para ela (issue 1100).
 - Atualizações: mesmo com menos pedidos, muita gente ainda via "GitHub rate limit exceeded" ao procurar atualização, porque o limite da API do GitHub vale por endereço de internet e é dividido com todos que usam a mesma rede. Agora o WinZapp lê as versões nas páginas comuns do github.com, que não têm esse limite (a API só é usada se elas falharem), e as atualizações voltam a ser oferecidas.
 - Redução de ruído em mensagens de voz: ao marcar "Ativar a redução de ruído do microfone" em Configurações &gt; Áudio, o WinZapp agora oferece baixar o modelo neural quando ele não está instalado. Antes nada o oferecia, e toda mensagem de voz usava em silêncio a redução básica. A pergunta diz o que acontece enquanto isso; "Não" mantém a opção ligada.
@@ -373,8 +373,7 @@ CORREÇÕES
 - Meus status: ao abrir um vídeo ou uma foto dos seus próprios status em Alt+5 &gt; Meu status, a imagem agora aparece inteira, porque a janela cresce para caber nela (antes ela ficava cortada ou fora da vista). As fotos dos seus status passam a ser mostradas na janela, como já eram as dos outros.
 - Status: na janela "Meu status", o novo botão "Ver visualizações" mostra quem viu o status que está sendo exibido e quando, tanto na WPPConnect quanto no Neonize (nomes salvos, nunca o número cru).
 - Meta AI (issue 1122): a resposta da Meta AI não aparece mais cortada no meio da frase na lista de mensagens, na lista de conversas e na janela aberta com Enter, e deixa de ser marcada como "Editada" quando ninguém a editou. O WinZapp relê a resposta alguns segundos depois de ela chegar para guardar o texto completo.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
-- Meta AI: keep streamed replies whole and never mark them edited (#1126)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Event sounds: clarify labels in Settings while the virtual buffer is on (#1128) (#1129)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -483,6 +482,7 @@ NOVIDADES
 
 CORREÇÕES
 
+- Sons de eventos: com o buffer virtual ativado, Definições &gt; Sons de eventos atualiza as etiquetas dos eventos de som de mensagens recebidas e das escolhas de som em primeiro plano para deixar claro que o buffer virtual usa os sons da conversa aberta e de outras conversas, salvo se alterado ali (issue 1128).
 - Atalhos de teclado: ao fechar o aviso de conflito durante a alteração de um atalho, o foco já não fica na janela de Definições desativada (os leitores de ecrã diziam "indisponível"). O aviso passa a pertencer à janela de atalhos de teclado e o foco volta para ela (issue 1100).
 - Atualizações: mesmo com menos pedidos, muitas pessoas ainda viam "GitHub rate limit exceeded" ao procurar atualizações, porque o limite da API do GitHub vale por endereço de internet e é partilhado por todos os que usam a mesma rede. Agora o WinZapp lê as versões nas páginas normais do github.com, que não têm esse limite (a API só é usada se elas falharem), e as atualizações voltam a ser oferecidas.
 - Redução de ruído em mensagens de voz: ao marcar "Ativar a redução de ruído do microfone" em Definições &gt; Áudio, o WinZapp passa a oferecer a transferência do modelo neuronal quando este não está instalado. Antes nada o oferecia, e todas as mensagens de voz usavam em silêncio a redução básica. A pergunta diz o que acontece entretanto; "Não" mantém a opção ativa.
@@ -554,8 +554,7 @@ CORREÇÕES
 - O meu estado: ao abrir um vídeo ou uma fotografia dos seus próprios estados em Alt+5 &gt; O meu estado, a imagem passa a aparecer inteira, porque a janela cresce para a comportar (antes ficava cortada ou fora de vista). As fotografias dos seus estados passam a ser mostradas na janela, como já eram as dos outros.
 - Estados: na janela "O meu estado", o novo botão "Ver visualizações" mostra quem viu o estado que está a ser mostrado e quando, tanto na WPPConnect como no Neonize (nomes guardados, nunca o número em bruto).
 - Meta AI (issue 1122): a resposta da Meta AI deixa de aparecer cortada a meio da frase na lista de mensagens, na lista de conversas e na janela aberta com Enter, e deixa de ser marcada como "Editada" quando ninguém a editou. O WinZapp volta a ler a resposta alguns segundos depois de chegar, para guardar o texto completo.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
-- Meta AI: keep streamed replies whole and never mark them edited (#1126)
+      <description xml:lang="es" sparkle:format="plain-text">- Event sounds: clarify labels in Settings while the virtual buffer is on (#1128) (#1129)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -664,6 +663,7 @@ NOVEDADES
 
 CORRECCIONES
 
+- Sonidos de eventos: con el búfer virtual activado, Configuración &gt; Sonidos de eventos actualiza las etiquetas de los eventos de sonido de mensajes entrantes y de las opciones de sonido en primer plano para dejar claro que el búfer virtual usa los sonidos del chat abierto y de otros chats, salvo que se cambien allí (issue 1128).
 - Atajos de teclado: al cerrar el aviso de conflicto mientras se cambia un atajo, el foco ya no se queda en la ventana de Configuración desactivada (los lectores de pantalla decían "no disponible"). El aviso ahora pertenece a la ventana de atajos de teclado y el foco vuelve a ella (issue 1100).
 - Actualizaciones: incluso con menos solicitudes, mucha gente seguía viendo "GitHub rate limit exceeded" al buscar actualizaciones, porque el límite de la API de GitHub se aplica por dirección de internet y lo comparten todos los de la misma red. Ahora WinZapp lee las versiones en las páginas normales de github.com, que no tienen ese límite (la API solo se usa si fallan), y las actualizaciones vuelven a ofrecerse.
 - Reducción de ruido en mensajes de voz: al marcar "Activar la reducción de ruido del micrófono" en Ajustes &gt; Audio, WinZapp ahora ofrece descargar el modelo neuronal cuando falta. Antes nada lo ofrecía y todos los mensajes de voz usaban en silencio la reducción básica. La pregunta dice qué pasa mientras tanto; "No" deja la opción activada.
@@ -735,8 +735,7 @@ CORRECCIONES
 - Mi estado: al abrir un vídeo o una foto de tus propios estados en Alt+5 &gt; Mi estado, la imagen ahora se ve entera, porque la ventana crece para que quepa (antes quedaba cortada o fuera de la vista). Las fotos de tus estados ahora se muestran en la ventana, como ya ocurría con las de los demás.
 - Estados: en la ventana "Mi estado", el nuevo botón "Ver visualizaciones" muestra quién vio el estado que se está mostrando y cuándo, tanto en WPPConnect como en Neonize (nombres guardados, nunca el número en bruto).
 - Meta AI (issue 1122): la respuesta de Meta AI ya no aparece cortada a mitad de frase en la lista de mensajes, en la lista de chats ni en la ventana que se abre con Enter, y deja de marcarse como "Editado" cuando nadie la editó. WinZapp vuelve a leer la respuesta unos segundos después de recibirla para guardar el texto completo.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
-- Meta AI: keep streamed replies whole and never mark them edited (#1126)
+      <description xml:lang="pl" sparkle:format="plain-text">- Event sounds: clarify labels in Settings while the virtual buffer is on (#1128) (#1129)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -845,6 +844,7 @@ NOWOŚCI
 
 POPRAWKI
 
+- Dźwięki zdarzeń: gdy bufor wirtualny jest włączony, Ustawienia &gt; Dźwięki zdarzeń aktualizują etykiety zdarzeń dźwiękowych przychodzących wiadomości i wyboru dźwięku na pierwszym planie, aby było jasne, że bufor wirtualny używa dźwięków otwartego czatu i innych czatów, o ile nie zmieniono ich w tym miejscu (issue 1128).
 - Skróty klawiszowe: po zamknięciu ostrzeżenia o konflikcie podczas zmiany skrótu fokus nie zostaje już w wyłączonym oknie Ustawień (czytniki ekranu mówiły „niedostępne"). Ostrzeżenie należy teraz do okna skrótów klawiszowych, a fokus do niego wraca (issue 1100).
 - Aktualizacje: mimo mniejszej liczby żądań wiele osób nadal widziało „GitHub rate limit exceeded” przy sprawdzaniu aktualizacji, bo limit API GitHuba obowiązuje na adres internetowy i dzielą go wszyscy w tej samej sieci. Teraz WinZapp czyta wersje ze zwykłych stron github.com, które nie mają takiego limitu (API jest używane tylko, gdy te zawiodą), i aktualizacje znów są oferowane.
 - Redukcja szumów w wiadomościach głosowych: zaznaczenie opcji redukcji szumów mikrofonu w Ustawienia &gt; Dźwięk powoduje teraz propozycję pobrania modelu neuronowego, gdy go brakuje. Wcześniej nic tego nie proponowało i każda wiadomość głosowa po cichu używała podstawowej redukcji. Pytanie mówi, co dzieje się w międzyczasie; "Nie" zostawia opcję włączoną.
@@ -916,8 +916,7 @@ POPRAWKI
 - Mój status: po otwarciu filmu lub zdjęcia z własnych statusów w Alt+5 &gt; Mój status obraz jest teraz widoczny w całości, bo okno powiększa się, by go pomieścić (wcześniej był ucięty lub poza widokiem). Zdjęcia z Twoich statusów są teraz pokazywane w oknie, tak jak zdjęcia innych osób.
 - Statusy: w oknie "Mój status" nowy przycisk "Zobacz wyświetlenia" pokazuje, kto wyświetlił pokazywany status i kiedy, zarówno w WPPConnect, jak i w Neonize (zapisane nazwy, nigdy surowy numer).
 - Meta AI (issue 1122): odpowiedź Meta AI nie jest już ucięta w połowie zdania na liście wiadomości, na liście czatów ani w oknie otwieranym klawiszem Enter i nie jest oznaczana jako „Edytowana”, gdy nikt jej nie edytował. WinZapp odczytuje odpowiedź ponownie kilka sekund po jej nadejściu, aby zachować pełny tekst.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
-- Meta AI: keep streamed replies whole and never mark them edited (#1126)
+      <description xml:lang="tr" sparkle:format="plain-text">- Event sounds: clarify labels in Settings while the virtual buffer is on (#1128) (#1129)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1026,6 +1025,7 @@ YENİLİKLER
 
 DÜZELTMELER
 
+- Olay sesleri: sanal arabellek açıkken Ayarlar &gt; Olay sesleri, gelen mesaj ses olaylarının ve ön plan ses seçimlerinin etiketlerini güncelleyerek, orada değiştirilmediği sürece sanal arabelleğin açık sohbet ve diğer sohbet seslerini kullandığını açıkça gösterir (issue 1128).
 - Klavye kısayolları: bir kısayol değiştirilirken çakışma uyarısı kapatıldığında odak artık devre dışı Ayarlar penceresinde kalmıyor (ekran okuyucular "kullanılamıyor" diyordu). Uyarı artık Klavye kısayolları penceresine ait ve odak ona dönüyor (issue 1100).
 - Güncellemeler: daha az istek yapılsa bile birçok kişi güncelleme ararken hâlâ "GitHub rate limit exceeded" görüyordu; çünkü GitHub API sınırı internet adresi başınadır ve aynı ağdaki herkes tarafından paylaşılır. WinZapp artık sürümleri github.com'un bu sınırı olmayan olağan sayfalarından okuyor (API yalnızca bunlar başarısız olursa kullanılır) ve güncellemeler yeniden sunuluyor.
 - Sesli mesajlarda gürültü azaltma: Ayarlar &gt; Ses bölümünde mikrofon gürültü azaltmayı işaretlemek, model eksikse sinirsel modelin indirilmesini artık öneriyor. Daha önce hiçbir şey bunu önermiyordu ve her sesli mesaj sessizce temel azaltmayı kullanıyordu. Soru bu sırada ne olacağını söyler; "Hayır" seçeneği açık bırakır.
@@ -1097,8 +1097,7 @@ DÜZELTMELER
 - Durumum: Alt+5 &gt; Durumum içinde kendi durumlarınızdan bir videoyu veya fotoğrafı açtığınızda görüntü artık tam görünür, çünkü pencere onu sığdırmak için büyür (önceden kesik kalıyordu veya görünüm dışındaydı). Durumlarınızdaki fotoğraflar da artık başkalarının fotoğrafları gibi pencerede gösterilir.
 - Durum: "Durumum" penceresinde yeni "Görüntüleyenleri görüntüle" düğmesi, gösterilmekte olan durumu kimin ve ne zaman görüntülediğini gösterir; WPPConnect'te de Neonize'de de çalışır (kaydedilmiş adlar, asla ham numara).
 - Meta AI (issue 1122): Meta AI yanıtı artık ileti listesinde, sohbet listesinde ve Enter ile açılan pencerede cümlenin ortasında kesilmiyor ve kimse düzenlemediğinde "Düzenlendi" olarak işaretlenmiyor. WinZapp, tam metni saklamak için yanıtı geldikten birkaç saniye sonra yeniden okur.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
-- Meta AI: keep streamed replies whole and never mark them edited (#1126)
+      <description xml:lang="ro" sparkle:format="plain-text">- Event sounds: clarify labels in Settings while the virtual buffer is on (#1128) (#1129)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1207,6 +1206,7 @@ NOUTĂȚI
 
 CORECTĂRI
 
+- Sunete de evenimente: când bufferul virtual este activat, Setări &gt; Sunete de evenimente actualizează etichetele evenimentelor sonore pentru mesajele primite și ale opțiunilor de sunet în prim-plan, pentru a fi clar că bufferul virtual folosește sunetele pentru conversația deschisă și alte conversații, dacă nu sunt schimbate acolo (issue 1128).
 - Comenzi rapide de la tastatură: după închiderea avertismentului de conflict la schimbarea unei comenzi rapide, focalizarea nu mai rămâne în fereastra Setări dezactivată (cititoarele de ecran spuneau „indisponibil"). Avertismentul aparține acum ferestrei de comenzi rapide, iar focalizarea revine în ea (issue 1100).
 - Actualizări: chiar și cu mai puține cereri, mulți utilizatori vedeau în continuare „GitHub rate limit exceeded” la căutarea actualizărilor, pentru că limita API-ului GitHub se aplică pe adresă de internet și este împărțită de toți cei din aceeași rețea. Acum WinZapp citește versiunile din paginile obișnuite github.com, care nu au această limită (API-ul este folosit doar dacă acestea eșuează), iar actualizările sunt din nou oferite.
 - Reducerea zgomotului în mesajele vocale: bifarea reducerii zgomotului microfonului în Setări &gt; Audio oferă acum descărcarea modelului neuronal când lipsește. Înainte nimic nu o oferea, iar fiecare mesaj vocal folosea în tăcere reducerea de bază. Întrebarea spune ce se întâmplă între timp; "Nu" lasă opțiunea activată.
@@ -1278,8 +1278,7 @@ CORECTĂRI
 - Starea mea: când deschideți un videoclip sau o fotografie din propriile stări în Alt+5 &gt; Starea mea, imaginea se vede acum întreagă, pentru că fereastra se mărește ca s-o încapă (înainte era tăiată sau în afara câmpului vizual). Fotografiile din stările dvs. sunt acum afișate în fereastră, ca cele ale celorlalți.
 - Stare: în fereastra "Starea mea", noul buton "Vizualizați vizualizările" arată cine a vizualizat starea afișată și când, atât pe WPPConnect, cât și pe Neonize (nume salvate, niciodată numărul brut).
 - Meta AI (issue 1122): răspunsul Meta AI nu mai apare tăiat la mijlocul propoziției în lista de mesaje, în lista de conversații și în fereastra deschisă cu Enter și nu mai este marcat „Editat” când nimeni nu l-a editat. WinZapp citește din nou răspunsul la câteva secunde după ce a sosit, pentru a păstra textul complet.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
-- Meta AI: keep streamed replies whole and never mark them edited (#1126)
+      <description xml:lang="ar" sparkle:format="plain-text">- Event sounds: clarify labels in Settings while the virtual buffer is on (#1128) (#1129)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1388,6 +1387,7 @@ WHAT'S NEW
 
 FIXES
 
+- أحداث الصوت: أثناء تشغيل المخزن المؤقت الافتراضي، يحدّث الإعدادات &gt; أحداث الصوت تسميات أحداث صوت الرسائل الواردة وخيارات الصوت في المقدمة ليوضح أن المخزن المؤقت الافتراضي يستخدم صوتي الدردشة المفتوحة والدردشات الأخرى ما لم يُغيَّر ذلك هناك (issue 1128).
 - اختصارات لوحة المفاتيح: عند إغلاق تحذير التعارض أثناء تغيير اختصار، لم يعد التركيز يبقى في نافذة الإعدادات المعطّلة (كانت قارئات الشاشة تقول "غير متاح"). أصبح التحذير تابعًا لنافذة اختصارات لوحة المفاتيح ويعود التركيز إليها (issue 1100).
 - التحديثات: حتى مع تقليل الطلبات، ظل كثيرون يرون "GitHub rate limit exceeded" عند البحث عن تحديثات، لأن حد واجهة GitHub البرمجية يُطبَّق على عنوان الإنترنت ويشاركه كل من في الشبكة نفسها. الآن يقرأ WinZapp الإصدارات من صفحات github.com العادية التي لا يوجد عليها هذا الحد (وتُستخدم الواجهة البرمجية فقط إذا فشلت)، وتعود التحديثات إلى الظهور.
 - تقليل الضوضاء في الرسائل الصوتية: عند تحديد تقليل ضوضاء الميكروفون في الإعدادات &gt; الصوت، يعرض WinZapp الآن تنزيل النموذج العصبي إذا كان مفقودًا. سابقًا لم يكن شيء يعرضه، فكانت كل رسالة صوتية تستخدم التقليل الأساسي بصمت. يوضح السؤال ما يحدث في الأثناء؛ "لا" يُبقي الخيار مفعّلًا.
@@ -1459,8 +1459,7 @@ FIXES
 - حالتي: عند فتح فيديو أو صورة من حالاتك في Alt+5 &gt; حالتي، تظهر الصورة الآن كاملة لأن النافذة تكبر لتتسع لها (كانت من قبل مقطوعة أو خارج الرؤية). وتُعرض صور حالاتك الآن في النافذة كما كانت تُعرض صور حالات الآخرين.
 - الحالات: في نافذة "حالتي"، الزر الجديد "عرض المشاهدات" يعرض من شاهد الحالة المعروضة ومتى، في WPPConnect وفي Neonize على السواء (أسماء محفوظة، وليس الرقم الخام أبدًا).
 - Meta AI (issue 1122): لم يعد رد Meta AI يظهر مقطوعًا في منتصف الجملة في قائمة الرسائل وقائمة المحادثات والنافذة التي تُفتح بالضغط على Enter، ولم يعد يُوسَم بأنه «معدّل» عندما لا يعدّله أحد. يعيد WinZapp قراءة الرد بعد وصوله بثوانٍ للاحتفاظ بالنص الكامل.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
-- Meta AI: keep streamed replies whole and never mark them edited (#1126)
+      <description xml:lang="it" sparkle:format="plain-text">- Event sounds: clarify labels in Settings while the virtual buffer is on (#1128) (#1129)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1569,6 +1568,7 @@ WHAT'S NEW
 
 FIXES
 
+- Suoni eventi: mentre il buffer virtuale è attivo, Impostazioni &gt; Suoni eventi aggiorna le etichette degli eventi sonori dei messaggi in arrivo e delle scelte di suono in primo piano per chiarire che il buffer virtuale usa i suoni della chat aperta e delle altre chat, salvo diversa impostazione (issue 1128).
 - Scorciatoie da tastiera: chiudendo l'avviso di conflitto mentre si cambia una scorciatoia, il focus non resta più sulla finestra Impostazioni disattivata (gli screen reader dicevano "non disponibile"). L'avviso ora appartiene alla finestra delle scorciatoie da tastiera e il focus vi ritorna (issue 1100).
 - Aggiornamenti: anche con meno richieste, molti vedevano ancora "GitHub rate limit exceeded" cercando aggiornamenti, perché il limite dell'API di GitHub vale per indirizzo internet ed è condiviso da tutti sulla stessa rete. Ora WinZapp legge le versioni dalle normali pagine di github.com, che non hanno questo limite (l'API è usata solo se falliscono), e gli aggiornamenti vengono di nuovo proposti.
 - Riduzione del rumore nei messaggi vocali: spuntando "Attiva la riduzione del rumore del microfono" in Impostazioni &gt; Audio, WinZapp ora offre di scaricare il modello neurale quando manca. Prima nulla lo proponeva e ogni messaggio vocale usava in silenzio la riduzione di base. La domanda dice cosa succede nel frattempo; "No" lascia l'opzione attiva.
@@ -1640,8 +1640,7 @@ FIXES
 - Il Mio Stato: quando apri un video o una foto dei tuoi stati in Alt+5 &gt; Il Mio Stato, l'immagine ora si vede per intero, perché la finestra si allarga per contenerla (prima era tagliata o fuori vista). Le foto dei tuoi stati ora sono mostrate nella finestra, come già quelle degli altri.
 - Stati: nella finestra "Il Mio Stato", il nuovo pulsante "Visualizza visualizzazioni" mostra chi ha visualizzato lo stato mostrato e quando, sia su WPPConnect che su Neonize (nomi salvati, mai il numero grezzo).
 - Meta AI (issue 1122): la risposta di Meta AI non viene più tagliata a metà frase nell'elenco dei messaggi, nell'elenco delle chat e nella finestra aperta con Invio, e non viene più contrassegnata come "Modificato" quando nessuno l'ha modificata. WinZapp rilegge la risposta alcuni secondi dopo il suo arrivo per conservare il testo completo.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Move the message reading profile to Accessibility &gt; Spoken content (#1127)
-- Meta AI: keep streamed replies whole and never mark them edited (#1126)
+      <description xml:lang="cs" sparkle:format="plain-text">- Event sounds: clarify labels in Settings while the virtual buffer is on (#1128) (#1129)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1750,6 +1749,7 @@ NOVINKY
 
 OPRAVY
 
+- Zvuky událostí: když je zapnutý virtuální buffer, Nastavení &gt; Zvuky událostí aktualizuje popisky zvukových událostí příchozích zpráv a voleb zvuku v popředí, aby bylo jasné, že virtuální buffer používá zvuky otevřeného chatu a ostatních chatů, pokud tam nejsou změněny (issue 1128).
 - Klávesové zkratky: po zavření upozornění na konflikt při změně zkratky už fokus nezůstane v zakázaném okně Nastavení (čtečky obrazovky hlásily „nedostupné"). Upozornění nyní patří oknu klávesových zkratek a fokus se do něj vrací (issue 1100).
 - Aktualizace: i s menším počtem požadavků mnoho lidí stále vidělo „GitHub rate limit exceeded“ při hledání aktualizací, protože limit API GitHubu platí na internetovou adresu a sdílí ho všichni v téže síti. WinZapp nyní čte verze z běžných stránek github.com, které takový limit nemají (API se použije jen při jejich selhání), a aktualizace se opět nabízejí.
 - Potlačení šumu ve hlasových zprávách: zaškrtnutí potlačení šumu mikrofonu v Nastavení &gt; Zvuk nyní nabídne stažení neurálního modelu, pokud chybí. Dříve to nenabízelo nic a každá hlasová zpráva tiše použila základní potlačení. Otázka říká, co se děje mezitím; "Ne" nechá volbu zapnutou.
@@ -1821,6 +1821,15 @@ OPRAVY
 - Můj status: když v Alt+5 &gt; Můj status otevřete video nebo fotku z vlastních statusů, obraz se nyní zobrazí celý, protože se okno zvětší, aby se do něj vešel (dříve byl oříznutý nebo mimo dohled). Fotky z vašich statusů se nyní v okně zobrazují, jako už dříve u statusů ostatních.
 - Statusy: v okně "Můj status" nové tlačítko "Zobrazit zobrazení" ukazuje, kdo a kdy zobrazil aktuálně zobrazený status, a to jak ve WPPConnect, tak v Neonize (uložená jména, nikdy syrové číslo).
 - Meta AI (issue 1122): odpověď Meta AI už není useknutá uprostřed věty v seznamu zpráv, v seznamu konverzací ani v okně otevřeném klávesou Enter a není označena jako „Upraveno“, když ji nikdo neupravil. WinZapp odpověď několik sekund po doručení načte znovu, aby uložil celý text.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6191alpha/WinZapp-macOS-arm64.zip" length="354418914" type="application/octet-stream" sparkle:edSignature="rCF5+n0Yu+xeU20VbOhRzBZG5iu/+cuFBlWV8IajqNBWCASBl3mueHAwMrmkACN/9ljpJcmf3Ft+Z0XZesmlDA=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6190alpha</title>
+      <pubDate>Mon, 07 Dec 2026 23:29:08 +0000</pubDate>
+      <sparkle:version>3.1.0.61901</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6190alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6190alpha/WinZapp-macOS-arm64.zip" length="354413526" type="application/octet-stream" sparkle:edSignature="m0OsbPxWJijSdH+KOtVGFelFcQoCC7ucQ1pYedf6hmTi4UuFPHg7omuxVjc2lRrzQnOypVTNKVZYV+hSlix3CQ=="></enclosure>
     </item>
     <item>
@@ -1849,15 +1858,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6122alpha/WinZapp-macOS-arm64.zip" length="359840703" type="application/octet-stream" sparkle:edSignature="8cVaj/FqfjNrVq8Jmt5Zsu/SI2PHTsydXIE5htvOXo+s3BUDrHz8/IQtAQDGMwNSfJR99/9cGI5IQTvlYpYxDw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6121alpha</title>
-      <pubDate>Mon, 07 Dec 2026 14:02:10 +0000</pubDate>
-      <sparkle:version>3.1.0.61211</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6121alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6121alpha/WinZapp-macOS-arm64.zip" length="354272174" type="application/octet-stream" sparkle:edSignature="hbXhzsstdW1i4fr+ogu+VDBCrnimYD7B7xvPPxNMePfcwsTRCx5QMhWvRaQ2ACuWAdZZWeCAJ6crsRfRl8ohDg=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -2975,6 +2975,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 0xYMJJmvM3LiPMmcFAt13nZUOplHWhF4SFSFpbCbtSdqYNgGcJkq3+tTRERbKOYChlnnd/GLwjzoOKgNTJ0fDg==
-length: 779838
+edSignature: HcImsux3gzVXT1OyOxpndIpkeGti7/7uNwmRK7nkDHvmA28vYFDrI0rGPXl23fhTKs0i+YJxWd9JrnazK5e5AA==
+length: 782566
 -->
