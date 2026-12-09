@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6202alpha</title>
-      <pubDate>Wed, 09 Dec 2026 14:42:10 +0000</pubDate>
-      <sparkle:version>3.1.0.62021</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6202alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6203alpha</title>
+      <pubDate>Wed, 09 Dec 2026 17:32:24 +0000</pubDate>
+      <sparkle:version>3.1.0.62031</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6203alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
+      <description xml:lang="en" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -200,8 +200,9 @@ FIXES
 - Meta AI (issue 1122): Meta AI replies were still cut off mid-sentence, including in persona chats with another name (such as "Muse"). WinZapp now uses the fullest text of the reply and reads any reply of this kind again, and these replies never read "Edited".
 - Meta AI (issue 1122): older Meta AI replies that came without text in the message list ("Incompatible message") now have their text read again, one by one, after the chat syncs.
 - Meta AI on Neonize (issue 1122): Meta AI replies that WhatsApp sends piece by piece, as edits, were not updated: the reply kept its first words or stayed empty ("Incompatible message"). Each edit now replaces the reply's text. Replies already stored incomplete are not recovered by this.
-- Messages to myself: the messages of an old group (one whose address contains a hyphen) that an earlier version had wrongly merged into this chat go back to their group when WinZapp starts. Before, they stayed in your own chat, which could show hundreds of messages of that group.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
+- Messages to myself: the messages of an old group (one whose address contains a hyphen) that an earlier version had wrongly merged into this chat go back to their group when WinZapp starts. Before, they stayed in your own chat, which could show hundreds of messages of that group.
+- Calls: the microphone and speaker lists in the call audio window now show devices with the same names as Settings &gt; Audio, one per device, instead of repeated, truncated or code-like names. A saved device that is not connected stays in the list.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -390,8 +391,9 @@ CORREÇÕES
 - Meta AI (issue 1122): respostas da Meta AI continuavam cortadas no meio da frase, inclusive em conversas de personas com outro nome (como "Muse"). O WinZapp agora usa o texto mais completo da resposta e relê qualquer resposta desse tipo, e essas respostas nunca aparecem como "Editada".
 - Meta AI (issue 1122): respostas antigas da Meta AI que vinham sem texto na lista de mensagens ("Mensagem incompatível") agora têm o texto lido de novo, uma a uma, depois de sincronizar a conversa.
 - Meta AI no Neonize (issue 1122): as respostas da Meta AI que o WhatsApp envia aos poucos, como edições, não eram atualizadas: a resposta ficava com as primeiras palavras ou vazia ("Mensagem incompatível"). Agora cada edição substitui o texto da resposta. Respostas já guardadas incompletas não são recuperadas por isso.
-- Mensagens para mim: as mensagens de um grupo antigo (cujo endereço contém um hífen) que uma versão anterior misturou por engano nesta conversa voltam para o grupo quando o WinZapp inicia. Antes, elas ficavam na sua própria conversa, que podia mostrar centenas de mensagens desse grupo.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
+- Mensagens para mim: as mensagens de um grupo antigo (cujo endereço contém um hífen) que uma versão anterior misturou por engano nesta conversa voltam para o grupo quando o WinZapp inicia. Antes, elas ficavam na sua própria conversa, que podia mostrar centenas de mensagens desse grupo.
+- Chamadas: as listas de microfone e alto-falante da janela de áudio da chamada agora mostram os dispositivos com os mesmos nomes de Configurações &gt; Áudio, um por dispositivo, em vez de nomes repetidos, cortados ou com códigos. Um dispositivo salvo que não está conectado continua na lista.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -580,8 +582,9 @@ CORREÇÕES
 - Meta AI (issue 1122): as respostas da Meta AI continuavam cortadas a meio da frase, incluindo em conversas de personas com outro nome (como "Muse"). O WinZapp passa a usar o texto mais completo da resposta e volta a ler qualquer resposta deste tipo, e estas respostas nunca aparecem como "Editada".
 - Meta AI (issue 1122): as respostas antigas da Meta AI que vinham sem texto na lista de mensagens ("mensagem não suportada") passam a ter o texto lido de novo, uma a uma, depois de sincronizar a conversa.
 - Meta AI no Neonize (issue 1122): as respostas da Meta AI que o WhatsApp envia aos poucos, como edições, não eram atualizadas: a resposta ficava com as primeiras palavras ou vazia («Mensagem incompatível»). Agora cada edição substitui o texto da resposta. As respostas já guardadas incompletas não são recuperadas por isto.
-- Mensagens para mim: as mensagens de um grupo antigo (cujo endereço contém um hífen) que uma versão anterior misturou por engano nesta conversa voltam para o grupo quando o WinZapp arranca. Antes, ficavam na sua própria conversa, que podia mostrar centenas de mensagens desse grupo.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
+- Mensagens para mim: as mensagens de um grupo antigo (cujo endereço contém um hífen) que uma versão anterior misturou por engano nesta conversa voltam para o grupo quando o WinZapp arranca. Antes, ficavam na sua própria conversa, que podia mostrar centenas de mensagens desse grupo.
+- Chamadas: as listas de microfone e altifalante da janela de áudio da chamada passam a mostrar os dispositivos com os mesmos nomes de Definições &gt; Áudio, um por dispositivo, em vez de nomes repetidos, cortados ou com códigos. Um dispositivo guardado que não está ligado continua na lista.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -770,8 +773,9 @@ CORRECCIONES
 - Meta AI (issue 1122): las respuestas de Meta AI seguían apareciendo cortadas a mitad de frase, también en chats de personajes con otro nombre (como "Muse"). WinZapp ahora usa el texto más completo de la respuesta y vuelve a leer cualquier respuesta de este tipo, y estas respuestas nunca aparecen como "Editado".
 - Meta AI (issue 1122): las respuestas antiguas de Meta AI que llegaban sin texto en la lista de mensajes («mensaje no compatible») ahora vuelven a leerse una a una después de sincronizar el chat.
 - Meta AI en Neonize (issue 1122): las respuestas de Meta AI que WhatsApp envía poco a poco, como ediciones, no se actualizaban: la respuesta se quedaba con las primeras palabras o vacía («Mensaje incompatible»). Ahora cada edición reemplaza el texto de la respuesta. Las respuestas ya guardadas incompletas no se recuperan con esto.
-- Mensajes para mí: los mensajes de un grupo antiguo (cuya dirección contiene un guion) que una versión anterior había mezclado por error en este chat vuelven a su grupo al iniciar WinZapp. Antes se quedaban en tu propio chat, que podía mostrar cientos de mensajes de ese grupo.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
+- Mensajes para mí: los mensajes de un grupo antiguo (cuya dirección contiene un guion) que una versión anterior había mezclado por error en este chat vuelven a su grupo al iniciar WinZapp. Antes se quedaban en tu propio chat, que podía mostrar cientos de mensajes de ese grupo.
+- Llamadas: las listas de micrófono y altavoz de la ventana de audio de la llamada ahora muestran los dispositivos con los mismos nombres que Configuración &gt; Audio, uno por dispositivo, en lugar de nombres repetidos, cortados o con códigos. Un dispositivo guardado que no está conectado sigue en la lista.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -960,8 +964,9 @@ POPRAWKI
 - Meta AI (issue 1122): odpowiedzi Meta AI nadal były ucinane w połowie zdania, także w czatach person o innej nazwie (na przykład „Muse”). WinZapp używa teraz pełniejszego tekstu odpowiedzi i odczytuje ponownie każdą taką odpowiedź, a takie odpowiedzi nigdy nie są oznaczane jako „Edytowana”.
 - Meta AI (issue 1122): starsze odpowiedzi Meta AI, które na liście wiadomości pojawiały się bez tekstu („nieobsługiwana wiadomość”), są teraz odczytywane ponownie, pojedynczo, po synchronizacji czatu.
 - Meta AI w Neonize (issue 1122): odpowiedzi Meta AI, które WhatsApp wysyła po kawałku jako edycje, nie były aktualizowane: odpowiedź zostawała z pierwszymi słowami lub pusta („Niezgodna wiadomość”). Teraz każda edycja zastępuje tekst odpowiedzi. Odpowiedzi już zapisane jako niepełne nie są tym odzyskiwane.
-- Wiadomości do siebie: wiadomości starej grupy (której adres zawiera myślnik), które wcześniejsza wersja omyłkowo włączyła do tego czatu, wracają do swojej grupy przy uruchomieniu WinZapp. Wcześniej zostawały w Twoim własnym czacie, który mógł pokazywać setki wiadomości tej grupy.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
+- Wiadomości do siebie: wiadomości starej grupy (której adres zawiera myślnik), które wcześniejsza wersja omyłkowo włączyła do tego czatu, wracają do swojej grupy przy uruchomieniu WinZapp. Wcześniej zostawały w Twoim własnym czacie, który mógł pokazywać setki wiadomości tej grupy.
+- Połączenia: listy mikrofonu i głośnika w oknie dźwięku połączenia pokazują teraz urządzenia pod tymi samymi nazwami co w Ustawieniach &gt; Dźwięk, po jednym na urządzenie, zamiast powtórzonych, ściętych lub zakodowanych nazw. Zapisane urządzenie, które nie jest podłączone, zostaje na liście.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1150,8 +1155,9 @@ DÜZELTMELER
 - Meta AI (issue 1122): Meta AI yanıtları, başka bir adı olan persona sohbetlerinde (örneğin "Muse") da hâlâ cümlenin ortasında kesiliyordu. WinZapp artık yanıtın en eksiksiz metnini kullanıyor ve bu türden her yanıtı yeniden okuyor; bu yanıtlar hiçbir zaman "Düzenlendi" olarak görünmez.
 - Meta AI (issue 1122): ileti listesinde metinsiz görünen eski Meta AI yanıtlarının ("desteklenmeyen ileti") metni, sohbet eşitlendikten sonra tek tek yeniden okunuyor.
 - Neonize'da Meta AI (issue 1122): WhatsApp'ın parça parça, düzenleme olarak gönderdiği Meta AI yanıtları güncellenmiyordu: yanıt ilk sözcüklerle kalıyor ya da boş kalıyordu ("Uyumsuz ileti"). Artık her düzenleme yanıtın metnini değiştiriyor. Eksik olarak zaten kaydedilmiş yanıtlar bununla kurtarılmaz.
-- Kendime mesajlar: önceki bir sürümün yanlışlıkla bu sohbete kattığı eski bir grubun (adresinde tire bulunan) mesajları, WinZapp başlarken kendi grubuna geri döner. Önceden kendi sohbetinizde kalıyor ve o grubun yüzlerce mesajını gösterebiliyordu.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
+- Kendime mesajlar: önceki bir sürümün yanlışlıkla bu sohbete kattığı eski bir grubun (adresinde tire bulunan) mesajları, WinZapp başlarken kendi grubuna geri döner. Önceden kendi sohbetinizde kalıyor ve o grubun yüzlerce mesajını gösterebiliyordu.
+- Aramalar: arama ses penceresindeki mikrofon ve hoparlör listeleri artık aygıtları Ayarlar &gt; Ses ile aynı adlarla, aygıt başına bir tane olarak gösteriyor; tekrarlanan, kısaltılmış veya kodlu adlar yok. Kayıtlı ama bağlı olmayan bir aygıt listede kalır.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1340,8 +1346,9 @@ CORECTĂRI
 - Meta AI (issue 1122): răspunsurile Meta AI rămâneau tăiate la mijlocul propoziției, inclusiv în conversațiile cu personaje care au alt nume (precum „Muse”). WinZapp folosește acum textul cel mai complet al răspunsului și citește din nou orice răspuns de acest fel, iar aceste răspunsuri nu mai apar niciodată ca „Editat”.
 - Meta AI (issue 1122): răspunsurile mai vechi ale Meta AI care apăreau fără text în lista de mesaje („mesaj neacceptat”) sunt acum citite din nou, pe rând, după sincronizarea conversației.
 - Meta AI în Neonize (issue 1122): răspunsurile Meta AI pe care WhatsApp le trimite bucată cu bucată, ca editări, nu erau actualizate: răspunsul rămânea cu primele cuvinte sau gol („Mesaj incompatibil”). Acum fiecare editare înlocuiește textul răspunsului. Răspunsurile deja salvate incomplet nu sunt recuperate prin aceasta.
-- Mesaje către mine: mesajele unui grup vechi (a cărui adresă conține o cratimă) pe care o versiune anterioară le amestecase din greșeală în această conversație se întorc la grupul lor când pornește WinZapp. Înainte rămâneau în propria ta conversație, care putea arăta sute de mesaje ale acelui grup.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
+- Mesaje către mine: mesajele unui grup vechi (a cărui adresă conține o cratimă) pe care o versiune anterioară le amestecase din greșeală în această conversație se întorc la grupul lor când pornește WinZapp. Înainte rămâneau în propria ta conversație, care putea arăta sute de mesaje ale acelui grup.
+- Apeluri: listele de microfon și difuzor din fereastra audio a apelului arată acum dispozitivele cu aceleași nume ca în Setări &gt; Audio, câte unul pe dispozitiv, în loc de nume repetate, tăiate sau cu coduri. Un dispozitiv salvat care nu este conectat rămâne în listă.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1530,8 +1537,9 @@ FIXES
 - Meta AI (issue 1122): كانت ردود Meta AI ما زالت تظهر مقطوعة في منتصف الجملة، حتى في محادثات الشخصيات ذات الأسماء الأخرى (مثل «Muse»). يستخدم WinZapp الآن النص الأكمل للرد ويعيد قراءة أي رد من هذا النوع، ولا تظهر هذه الردود أبدًا بأنها «معدّلة».
 - Meta AI (issue 1122): ردود Meta AI القديمة التي كانت تظهر بلا نص في قائمة الرسائل («رسالة غير مدعومة») تُقرأ الآن من جديد واحدة واحدة بعد مزامنة المحادثة.
 - Meta AI في Neonize (issue 1122): ردود Meta AI التي يرسلها واتساب على دفعات على شكل تعديلات لم تكن تُحدَّث: كان الرد يبقى بأولى كلماته أو فارغًا («رسالة غير متوافقة»). الآن يستبدل كل تعديل نص الرد. الردود المحفوظة ناقصة من قبل لا تُستعاد بهذا الإصلاح.
-- رسائل لنفسي: رسائل مجموعة قديمة (يحتوي عنوانها على شرطة) كانت نسخة سابقة قد دمجتها بالخطأ في هذه المحادثة تعود إلى مجموعتها عند بدء تشغيل WinZapp. كانت تبقى سابقًا في محادثتك الشخصية، وقد تعرض مئات الرسائل من تلك المجموعة.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
+- رسائل لنفسي: رسائل مجموعة قديمة (يحتوي عنوانها على شرطة) كانت نسخة سابقة قد دمجتها بالخطأ في هذه المحادثة تعود إلى مجموعتها عند بدء تشغيل WinZapp. كانت تبقى سابقًا في محادثتك الشخصية، وقد تعرض مئات الرسائل من تلك المجموعة.
+- المكالمات: تعرض قائمتا الميكروفون والسماعة في نافذة صوت المكالمة الآن الأجهزة بالأسماء نفسها في الإعدادات &gt; الصوت، جهازًا واحدًا لكل جهاز، بدلًا من أسماء مكررة أو مقطوعة أو برموز. يبقى الجهاز المحفوظ غير المتصل في القائمة.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1720,8 +1728,9 @@ FIXES
 - Meta AI (issue 1122): le risposte di Meta AI risultavano ancora tagliate a metà frase, anche nelle chat dei personaggi con un altro nome (come "Muse"). WinZapp ora usa il testo più completo della risposta e rilegge ogni risposta di questo tipo, e queste risposte non risultano mai "Modificato".
 - Meta AI (issue 1122): le vecchie risposte di Meta AI che comparivano senza testo nell'elenco dei messaggi («messaggio non supportato») ora vengono rilette una per una dopo la sincronizzazione della chat.
 - Meta AI su Neonize (issue 1122): le risposte di Meta AI che WhatsApp invia a pezzi, come modifiche, non venivano aggiornate: la risposta restava con le prime parole o vuota («Messaggio incompatibile»). Ora ogni modifica sostituisce il testo della risposta. Le risposte già salvate incomplete non vengono recuperate da questa correzione.
-- Messaggi a me stesso: i messaggi di un vecchio gruppo (il cui indirizzo contiene un trattino) che una versione precedente aveva unito per errore a questa chat tornano al loro gruppo all'avvio di WinZapp. Prima restavano nella tua chat personale, che poteva mostrare centinaia di messaggi di quel gruppo.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
+- Messaggi a me stesso: i messaggi di un vecchio gruppo (il cui indirizzo contiene un trattino) che una versione precedente aveva unito per errore a questa chat tornano al loro gruppo all'avvio di WinZapp. Prima restavano nella tua chat personale, che poteva mostrare centinaia di messaggi di quel gruppo.
+- Chiamate: gli elenchi di microfono e altoparlante nella finestra audio della chiamata ora mostrano i dispositivi con gli stessi nomi di Impostazioni &gt; Audio, uno per dispositivo, invece di nomi ripetuti, troncati o con codici. Un dispositivo salvato non collegato resta nell'elenco.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1910,7 +1919,17 @@ OPRAVY
 - Meta AI (issue 1122): odpovědi Meta AI byly stále useknuté uprostřed věty, i v konverzacích person s jiným názvem (například „Muse“). WinZapp nyní používá úplnější text odpovědi a každou takovou odpověď načte znovu a tyto odpovědi nikdy nejsou označeny jako „Upraveno“.
 - Meta AI (issue 1122): starší odpovědi Meta AI, které se v seznamu zpráv zobrazovaly bez textu („nepodporovaná zpráva“), se po synchronizaci konverzace nyní jednotlivě načtou znovu.
 - Meta AI v Neonize (issue 1122): odpovědi Meta AI, které WhatsApp posílá po částech jako úpravy, se neaktualizovaly: odpověď zůstala s prvními slovy nebo prázdná („Nekompatibilní zpráva“). Nyní každá úprava nahradí text odpovědi. Již uložené neúplné odpovědi se tím neobnoví.
-- Zprávy sobě: zprávy staré skupiny (jejíž adresa obsahuje pomlčku), které dřívější verze omylem sloučila s tímto chatem, se při spuštění WinZappu vrátí do své skupiny. Dříve zůstávaly ve vašem vlastním chatu, který mohl ukazovat stovky zpráv této skupiny.</description>
+- Zprávy sobě: zprávy staré skupiny (jejíž adresa obsahuje pomlčku), které dřívější verze omylem sloučila s tímto chatem, se při spuštění WinZappu vrátí do své skupiny. Dříve zůstávaly ve vašem vlastním chatu, který mohl ukazovat stovky zpráv této skupiny.
+- Hovory: seznamy mikrofonu a reproduktoru v okně zvuku hovoru nyní ukazují zařízení pod stejnými názvy jako Nastavení &gt; Zvuk, jedno na zařízení, místo opakovaných, zkrácených nebo kódových názvů. Uložené zařízení, které není připojeno, zůstává v seznamu.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6203alpha/WinZapp-macOS-x86_64.zip" length="395244128" type="application/octet-stream" sparkle:edSignature="Oi/giX9d1uqaJXgD2mqLSF8A6j+LTH78kILQMYyM9oKRYPkGOQUKXrgWMxu3GqPti0viL5xXIyAv9jelw/v9BA=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6202alpha</title>
+      <pubDate>Wed, 09 Dec 2026 14:42:10 +0000</pubDate>
+      <sparkle:version>3.1.0.62021</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6202alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6202alpha/WinZapp-macOS-x86_64.zip" length="395233265" type="application/octet-stream" sparkle:edSignature="9zz1I4WhmbE29jo83GQBEuJnHpDmLGZpZO8J8vvvYED8YzbLDdeoMpKG/hlcdOnrXXej9u/KqMpDW6RWgMQ8Cw=="></enclosure>
     </item>
     <item>
@@ -1939,15 +1958,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6199alpha/WinZapp-macOS-x86_64.zip" length="395631569" type="application/octet-stream" sparkle:edSignature="AZeEruHZ+KLgNa0FwqLMg/eki+G/4S7s8wCQo7tYl/0UsTXYJCw6moxEbyCNvKFpzZaAPaP290pUXQO0FgrfDQ=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6198alpha</title>
-      <pubDate>Tue, 08 Dec 2026 02:10:50 +0000</pubDate>
-      <sparkle:version>3.1.0.61981</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6198alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6198alpha/WinZapp-macOS-x86_64.zip" length="395629482" type="application/octet-stream" sparkle:edSignature="lJ29DA++o/OwhE/aqrK13X8v19OsLPA7363xZIKOOlMXLfAXOUJPNa6q43mCv2IGZbaW2xh/qmGAF/bSm5+lCw=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3065,6 +3075,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 9TuKPO/dY1OYkSim9GIC157/AiN2KQusVP6FLFVap8thDYAzxliHPptOUqP/HYYxBEnyqv6KJ3UwOyH+4r4rDA==
-length: 812672
+edSignature: 7C2EHcYLldREYKA8lMdovwucJbq3TUslTcO3NrRN44rQAEp4vktRuZ8dZJdsQ8k9yoiXrfFz0XNYJh+NbVg8Cg==
+length: 815593
 -->
