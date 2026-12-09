@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6201alpha</title>
-      <pubDate>Tue, 08 Dec 2026 17:14:11 +0000</pubDate>
-      <sparkle:version>3.1.0.62011</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6201alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6202alpha</title>
+      <pubDate>Wed, 09 Dec 2026 14:42:10 +0000</pubDate>
+      <sparkle:version>3.1.0.62021</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6202alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Neonize: apply Meta AI streamed edits to the stored reply (#1141)
+      <description xml:lang="en" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -199,8 +199,9 @@ FIXES
 - Virtual buffer quick composer: sending a message right after a background sync no longer says "Message not sent" when the chat is still the same one.
 - Meta AI (issue 1122): Meta AI replies were still cut off mid-sentence, including in persona chats with another name (such as "Muse"). WinZapp now uses the fullest text of the reply and reads any reply of this kind again, and these replies never read "Edited".
 - Meta AI (issue 1122): older Meta AI replies that came without text in the message list ("Incompatible message") now have their text read again, one by one, after the chat syncs.
-- Meta AI on Neonize (issue 1122): Meta AI replies that WhatsApp sends piece by piece, as edits, were not updated: the reply kept its first words or stayed empty ("Incompatible message"). Each edit now replaces the reply's text. Replies already stored incomplete are not recovered by this.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Neonize: apply Meta AI streamed edits to the stored reply (#1141)
+- Meta AI on Neonize (issue 1122): Meta AI replies that WhatsApp sends piece by piece, as edits, were not updated: the reply kept its first words or stayed empty ("Incompatible message"). Each edit now replaces the reply's text. Replies already stored incomplete are not recovered by this.
+- Messages to myself: the messages of an old group (one whose address contains a hyphen) that an earlier version had wrongly merged into this chat go back to their group when WinZapp starts. Before, they stayed in your own chat, which could show hundreds of messages of that group.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -388,8 +389,9 @@ CORREÇÕES
 - Janela de escrita rápida do buffer virtual: enviar uma mensagem logo depois de uma sincronização em segundo plano não diz mais "Mensagem não enviada" quando a conversa continua a mesma.
 - Meta AI (issue 1122): respostas da Meta AI continuavam cortadas no meio da frase, inclusive em conversas de personas com outro nome (como "Muse"). O WinZapp agora usa o texto mais completo da resposta e relê qualquer resposta desse tipo, e essas respostas nunca aparecem como "Editada".
 - Meta AI (issue 1122): respostas antigas da Meta AI que vinham sem texto na lista de mensagens ("Mensagem incompatível") agora têm o texto lido de novo, uma a uma, depois de sincronizar a conversa.
-- Meta AI no Neonize (issue 1122): as respostas da Meta AI que o WhatsApp envia aos poucos, como edições, não eram atualizadas: a resposta ficava com as primeiras palavras ou vazia ("Mensagem incompatível"). Agora cada edição substitui o texto da resposta. Respostas já guardadas incompletas não são recuperadas por isso.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Neonize: apply Meta AI streamed edits to the stored reply (#1141)
+- Meta AI no Neonize (issue 1122): as respostas da Meta AI que o WhatsApp envia aos poucos, como edições, não eram atualizadas: a resposta ficava com as primeiras palavras ou vazia ("Mensagem incompatível"). Agora cada edição substitui o texto da resposta. Respostas já guardadas incompletas não são recuperadas por isso.
+- Mensagens para mim: as mensagens de um grupo antigo (cujo endereço contém um hífen) que uma versão anterior misturou por engano nesta conversa voltam para o grupo quando o WinZapp inicia. Antes, elas ficavam na sua própria conversa, que podia mostrar centenas de mensagens desse grupo.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -577,8 +579,9 @@ CORREÇÕES
 - Janela de escrita rápida do buffer virtual: enviar uma mensagem logo a seguir a uma sincronização em segundo plano já não diz "Mensagem não enviada" quando a conversa continua a mesma.
 - Meta AI (issue 1122): as respostas da Meta AI continuavam cortadas a meio da frase, incluindo em conversas de personas com outro nome (como "Muse"). O WinZapp passa a usar o texto mais completo da resposta e volta a ler qualquer resposta deste tipo, e estas respostas nunca aparecem como "Editada".
 - Meta AI (issue 1122): as respostas antigas da Meta AI que vinham sem texto na lista de mensagens ("mensagem não suportada") passam a ter o texto lido de novo, uma a uma, depois de sincronizar a conversa.
-- Meta AI no Neonize (issue 1122): as respostas da Meta AI que o WhatsApp envia aos poucos, como edições, não eram atualizadas: a resposta ficava com as primeiras palavras ou vazia («Mensagem incompatível»). Agora cada edição substitui o texto da resposta. As respostas já guardadas incompletas não são recuperadas por isto.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Neonize: apply Meta AI streamed edits to the stored reply (#1141)
+- Meta AI no Neonize (issue 1122): as respostas da Meta AI que o WhatsApp envia aos poucos, como edições, não eram atualizadas: a resposta ficava com as primeiras palavras ou vazia («Mensagem incompatível»). Agora cada edição substitui o texto da resposta. As respostas já guardadas incompletas não são recuperadas por isto.
+- Mensagens para mim: as mensagens de um grupo antigo (cujo endereço contém um hífen) que uma versão anterior misturou por engano nesta conversa voltam para o grupo quando o WinZapp arranca. Antes, ficavam na sua própria conversa, que podia mostrar centenas de mensagens desse grupo.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -766,8 +769,9 @@ CORRECCIONES
 - Ventana de escritura rápida del búfer virtual: enviar un mensaje justo después de una sincronización en segundo plano ya no dice "Mensaje no enviado" cuando el chat sigue siendo el mismo.
 - Meta AI (issue 1122): las respuestas de Meta AI seguían apareciendo cortadas a mitad de frase, también en chats de personajes con otro nombre (como "Muse"). WinZapp ahora usa el texto más completo de la respuesta y vuelve a leer cualquier respuesta de este tipo, y estas respuestas nunca aparecen como "Editado".
 - Meta AI (issue 1122): las respuestas antiguas de Meta AI que llegaban sin texto en la lista de mensajes («mensaje no compatible») ahora vuelven a leerse una a una después de sincronizar el chat.
-- Meta AI en Neonize (issue 1122): las respuestas de Meta AI que WhatsApp envía poco a poco, como ediciones, no se actualizaban: la respuesta se quedaba con las primeras palabras o vacía («Mensaje incompatible»). Ahora cada edición reemplaza el texto de la respuesta. Las respuestas ya guardadas incompletas no se recuperan con esto.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Neonize: apply Meta AI streamed edits to the stored reply (#1141)
+- Meta AI en Neonize (issue 1122): las respuestas de Meta AI que WhatsApp envía poco a poco, como ediciones, no se actualizaban: la respuesta se quedaba con las primeras palabras o vacía («Mensaje incompatible»). Ahora cada edición reemplaza el texto de la respuesta. Las respuestas ya guardadas incompletas no se recuperan con esto.
+- Mensajes para mí: los mensajes de un grupo antiguo (cuya dirección contiene un guion) que una versión anterior había mezclado por error en este chat vuelven a su grupo al iniciar WinZapp. Antes se quedaban en tu propio chat, que podía mostrar cientos de mensajes de ese grupo.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -955,8 +959,9 @@ POPRAWKI
 - Okno szybkiego pisania bufora wirtualnego: wysłanie wiadomości zaraz po synchronizacji w tle nie mówi już „Wiadomość nie została wysłana”, gdy czat jest nadal ten sam.
 - Meta AI (issue 1122): odpowiedzi Meta AI nadal były ucinane w połowie zdania, także w czatach person o innej nazwie (na przykład „Muse”). WinZapp używa teraz pełniejszego tekstu odpowiedzi i odczytuje ponownie każdą taką odpowiedź, a takie odpowiedzi nigdy nie są oznaczane jako „Edytowana”.
 - Meta AI (issue 1122): starsze odpowiedzi Meta AI, które na liście wiadomości pojawiały się bez tekstu („nieobsługiwana wiadomość”), są teraz odczytywane ponownie, pojedynczo, po synchronizacji czatu.
-- Meta AI w Neonize (issue 1122): odpowiedzi Meta AI, które WhatsApp wysyła po kawałku jako edycje, nie były aktualizowane: odpowiedź zostawała z pierwszymi słowami lub pusta („Niezgodna wiadomość”). Teraz każda edycja zastępuje tekst odpowiedzi. Odpowiedzi już zapisane jako niepełne nie są tym odzyskiwane.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Neonize: apply Meta AI streamed edits to the stored reply (#1141)
+- Meta AI w Neonize (issue 1122): odpowiedzi Meta AI, które WhatsApp wysyła po kawałku jako edycje, nie były aktualizowane: odpowiedź zostawała z pierwszymi słowami lub pusta („Niezgodna wiadomość”). Teraz każda edycja zastępuje tekst odpowiedzi. Odpowiedzi już zapisane jako niepełne nie są tym odzyskiwane.
+- Wiadomości do siebie: wiadomości starej grupy (której adres zawiera myślnik), które wcześniejsza wersja omyłkowo włączyła do tego czatu, wracają do swojej grupy przy uruchomieniu WinZapp. Wcześniej zostawały w Twoim własnym czacie, który mógł pokazywać setki wiadomości tej grupy.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1144,8 +1149,9 @@ DÜZELTMELER
 - Sanal arabellek hızlı yazma penceresi: arka plan eşitlemesinden hemen sonra mesaj göndermek, sohbet aynıysa artık "Mesaj gönderilmedi" demiyor.
 - Meta AI (issue 1122): Meta AI yanıtları, başka bir adı olan persona sohbetlerinde (örneğin "Muse") da hâlâ cümlenin ortasında kesiliyordu. WinZapp artık yanıtın en eksiksiz metnini kullanıyor ve bu türden her yanıtı yeniden okuyor; bu yanıtlar hiçbir zaman "Düzenlendi" olarak görünmez.
 - Meta AI (issue 1122): ileti listesinde metinsiz görünen eski Meta AI yanıtlarının ("desteklenmeyen ileti") metni, sohbet eşitlendikten sonra tek tek yeniden okunuyor.
-- Neonize'da Meta AI (issue 1122): WhatsApp'ın parça parça, düzenleme olarak gönderdiği Meta AI yanıtları güncellenmiyordu: yanıt ilk sözcüklerle kalıyor ya da boş kalıyordu ("Uyumsuz ileti"). Artık her düzenleme yanıtın metnini değiştiriyor. Eksik olarak zaten kaydedilmiş yanıtlar bununla kurtarılmaz.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Neonize: apply Meta AI streamed edits to the stored reply (#1141)
+- Neonize'da Meta AI (issue 1122): WhatsApp'ın parça parça, düzenleme olarak gönderdiği Meta AI yanıtları güncellenmiyordu: yanıt ilk sözcüklerle kalıyor ya da boş kalıyordu ("Uyumsuz ileti"). Artık her düzenleme yanıtın metnini değiştiriyor. Eksik olarak zaten kaydedilmiş yanıtlar bununla kurtarılmaz.
+- Kendime mesajlar: önceki bir sürümün yanlışlıkla bu sohbete kattığı eski bir grubun (adresinde tire bulunan) mesajları, WinZapp başlarken kendi grubuna geri döner. Önceden kendi sohbetinizde kalıyor ve o grubun yüzlerce mesajını gösterebiliyordu.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1333,8 +1339,9 @@ CORECTĂRI
 - Fereastra de scriere rapidă a bufferului virtual: trimiterea unui mesaj imediat după o sincronizare în fundal nu mai spune „Mesajul nu a fost trimis” când conversația este aceeași.
 - Meta AI (issue 1122): răspunsurile Meta AI rămâneau tăiate la mijlocul propoziției, inclusiv în conversațiile cu personaje care au alt nume (precum „Muse”). WinZapp folosește acum textul cel mai complet al răspunsului și citește din nou orice răspuns de acest fel, iar aceste răspunsuri nu mai apar niciodată ca „Editat”.
 - Meta AI (issue 1122): răspunsurile mai vechi ale Meta AI care apăreau fără text în lista de mesaje („mesaj neacceptat”) sunt acum citite din nou, pe rând, după sincronizarea conversației.
-- Meta AI în Neonize (issue 1122): răspunsurile Meta AI pe care WhatsApp le trimite bucată cu bucată, ca editări, nu erau actualizate: răspunsul rămânea cu primele cuvinte sau gol („Mesaj incompatibil”). Acum fiecare editare înlocuiește textul răspunsului. Răspunsurile deja salvate incomplet nu sunt recuperate prin aceasta.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Neonize: apply Meta AI streamed edits to the stored reply (#1141)
+- Meta AI în Neonize (issue 1122): răspunsurile Meta AI pe care WhatsApp le trimite bucată cu bucată, ca editări, nu erau actualizate: răspunsul rămânea cu primele cuvinte sau gol („Mesaj incompatibil”). Acum fiecare editare înlocuiește textul răspunsului. Răspunsurile deja salvate incomplet nu sunt recuperate prin aceasta.
+- Mesaje către mine: mesajele unui grup vechi (a cărui adresă conține o cratimă) pe care o versiune anterioară le amestecase din greșeală în această conversație se întorc la grupul lor când pornește WinZapp. Înainte rămâneau în propria ta conversație, care putea arăta sute de mesaje ale acelui grup.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1522,8 +1529,9 @@ FIXES
 - نافذة الكتابة السريعة في المخزن الافتراضي: إرسال رسالة بعد المزامنة في الخلفية مباشرة لم يعد يقول «لم يتم إرسال الرسالة» عندما تبقى المحادثة نفسها.
 - Meta AI (issue 1122): كانت ردود Meta AI ما زالت تظهر مقطوعة في منتصف الجملة، حتى في محادثات الشخصيات ذات الأسماء الأخرى (مثل «Muse»). يستخدم WinZapp الآن النص الأكمل للرد ويعيد قراءة أي رد من هذا النوع، ولا تظهر هذه الردود أبدًا بأنها «معدّلة».
 - Meta AI (issue 1122): ردود Meta AI القديمة التي كانت تظهر بلا نص في قائمة الرسائل («رسالة غير مدعومة») تُقرأ الآن من جديد واحدة واحدة بعد مزامنة المحادثة.
-- Meta AI في Neonize (issue 1122): ردود Meta AI التي يرسلها واتساب على دفعات على شكل تعديلات لم تكن تُحدَّث: كان الرد يبقى بأولى كلماته أو فارغًا («رسالة غير متوافقة»). الآن يستبدل كل تعديل نص الرد. الردود المحفوظة ناقصة من قبل لا تُستعاد بهذا الإصلاح.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Neonize: apply Meta AI streamed edits to the stored reply (#1141)
+- Meta AI في Neonize (issue 1122): ردود Meta AI التي يرسلها واتساب على دفعات على شكل تعديلات لم تكن تُحدَّث: كان الرد يبقى بأولى كلماته أو فارغًا («رسالة غير متوافقة»). الآن يستبدل كل تعديل نص الرد. الردود المحفوظة ناقصة من قبل لا تُستعاد بهذا الإصلاح.
+- رسائل لنفسي: رسائل مجموعة قديمة (يحتوي عنوانها على شرطة) كانت نسخة سابقة قد دمجتها بالخطأ في هذه المحادثة تعود إلى مجموعتها عند بدء تشغيل WinZapp. كانت تبقى سابقًا في محادثتك الشخصية، وقد تعرض مئات الرسائل من تلك المجموعة.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1711,8 +1719,9 @@ FIXES
 - Finestra di scrittura rapida del buffer virtuale: inviare un messaggio subito dopo una sincronizzazione in background non dice più "Messaggio non inviato" quando la chat è sempre la stessa.
 - Meta AI (issue 1122): le risposte di Meta AI risultavano ancora tagliate a metà frase, anche nelle chat dei personaggi con un altro nome (come "Muse"). WinZapp ora usa il testo più completo della risposta e rilegge ogni risposta di questo tipo, e queste risposte non risultano mai "Modificato".
 - Meta AI (issue 1122): le vecchie risposte di Meta AI che comparivano senza testo nell'elenco dei messaggi («messaggio non supportato») ora vengono rilette una per una dopo la sincronizzazione della chat.
-- Meta AI su Neonize (issue 1122): le risposte di Meta AI che WhatsApp invia a pezzi, come modifiche, non venivano aggiornate: la risposta restava con le prime parole o vuota («Messaggio incompatibile»). Ora ogni modifica sostituisce il testo della risposta. Le risposte già salvate incomplete non vengono recuperate da questa correzione.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Neonize: apply Meta AI streamed edits to the stored reply (#1141)
+- Meta AI su Neonize (issue 1122): le risposte di Meta AI che WhatsApp invia a pezzi, come modifiche, non venivano aggiornate: la risposta restava con le prime parole o vuota («Messaggio incompatibile»). Ora ogni modifica sostituisce il testo della risposta. Le risposte già salvate incomplete non vengono recuperate da questa correzione.
+- Messaggi a me stesso: i messaggi di un vecchio gruppo (il cui indirizzo contiene un trattino) che una versione precedente aveva unito per errore a questa chat tornano al loro gruppo all'avvio di WinZapp. Prima restavano nella tua chat personale, che poteva mostrare centinaia di messaggi di quel gruppo.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Give back to old groups the messages the self-chat merge took (#976) (#1143)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1900,7 +1909,17 @@ OPRAVY
 - Okno rychlého psaní virtuálního bufferu: odeslání zprávy hned po synchronizaci na pozadí už neřekne „Zpráva nebyla odeslána“, pokud je chat stále stejný.
 - Meta AI (issue 1122): odpovědi Meta AI byly stále useknuté uprostřed věty, i v konverzacích person s jiným názvem (například „Muse“). WinZapp nyní používá úplnější text odpovědi a každou takovou odpověď načte znovu a tyto odpovědi nikdy nejsou označeny jako „Upraveno“.
 - Meta AI (issue 1122): starší odpovědi Meta AI, které se v seznamu zpráv zobrazovaly bez textu („nepodporovaná zpráva“), se po synchronizaci konverzace nyní jednotlivě načtou znovu.
-- Meta AI v Neonize (issue 1122): odpovědi Meta AI, které WhatsApp posílá po částech jako úpravy, se neaktualizovaly: odpověď zůstala s prvními slovy nebo prázdná („Nekompatibilní zpráva“). Nyní každá úprava nahradí text odpovědi. Již uložené neúplné odpovědi se tím neobnoví.</description>
+- Meta AI v Neonize (issue 1122): odpovědi Meta AI, které WhatsApp posílá po částech jako úpravy, se neaktualizovaly: odpověď zůstala s prvními slovy nebo prázdná („Nekompatibilní zpráva“). Nyní každá úprava nahradí text odpovědi. Již uložené neúplné odpovědi se tím neobnoví.
+- Zprávy sobě: zprávy staré skupiny (jejíž adresa obsahuje pomlčku), které dřívější verze omylem sloučila s tímto chatem, se při spuštění WinZappu vrátí do své skupiny. Dříve zůstávaly ve vašem vlastním chatu, který mohl ukazovat stovky zpráv této skupiny.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6202alpha/WinZapp-macOS-x86_64.zip" length="395233265" type="application/octet-stream" sparkle:edSignature="9zz1I4WhmbE29jo83GQBEuJnHpDmLGZpZO8J8vvvYED8YzbLDdeoMpKG/hlcdOnrXXej9u/KqMpDW6RWgMQ8Cw=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6201alpha</title>
+      <pubDate>Tue, 08 Dec 2026 17:14:11 +0000</pubDate>
+      <sparkle:version>3.1.0.62011</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6201alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6201alpha/WinZapp-macOS-x86_64.zip" length="395434447" type="application/octet-stream" sparkle:edSignature="D2l+hDKvnEbOC4859cE+HUZN+dNqSD2ggFcd8AnxCeJI7oQfXczEEEloxLbhdS7LtTxtCsg/slOX3Nld1DGKAA=="></enclosure>
     </item>
     <item>
@@ -1929,15 +1948,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6198alpha/WinZapp-macOS-x86_64.zip" length="395629482" type="application/octet-stream" sparkle:edSignature="lJ29DA++o/OwhE/aqrK13X8v19OsLPA7363xZIKOOlMXLfAXOUJPNa6q43mCv2IGZbaW2xh/qmGAF/bSm5+lCw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6196alpha</title>
-      <pubDate>Tue, 08 Dec 2026 01:04:24 +0000</pubDate>
-      <sparkle:version>3.1.0.61961</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6196alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6196alpha/WinZapp-macOS-x86_64.zip" length="395625608" type="application/octet-stream" sparkle:edSignature="qkgraessDI8gsVoh83ckffkPXM7ge6YoR6Hp9m2ZpEGUF4XAgsIuiymdgXe4rFccC82YiObX8FYn/jodWdUkBQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3055,6 +3065,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: nAitb75ESm8a3VdqNzC1iTjhQXMStzz3+pKQYVR0ATl9eOcltXbEUs/w514XykexOJMIMMCEfoLEVUSwUvOQBQ==
-length: 809531
+edSignature: 9TuKPO/dY1OYkSim9GIC157/AiN2KQusVP6FLFVap8thDYAzxliHPptOUqP/HYYxBEnyqv6KJ3UwOyH+4r4rDA==
+length: 812672
 -->
