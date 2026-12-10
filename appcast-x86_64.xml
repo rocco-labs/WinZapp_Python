@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6203alpha</title>
-      <pubDate>Wed, 09 Dec 2026 17:32:24 +0000</pubDate>
-      <sparkle:version>3.1.0.62031</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6203alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6204alpha</title>
+      <pubDate>Thu, 10 Dec 2026 01:23:49 +0000</pubDate>
+      <sparkle:version>3.1.0.62041</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6204alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
+      <description xml:lang="en" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -201,8 +201,9 @@ FIXES
 - Meta AI (issue 1122): older Meta AI replies that came without text in the message list ("Incompatible message") now have their text read again, one by one, after the chat syncs.
 - Meta AI on Neonize (issue 1122): Meta AI replies that WhatsApp sends piece by piece, as edits, were not updated: the reply kept its first words or stayed empty ("Incompatible message"). Each edit now replaces the reply's text. Replies already stored incomplete are not recovered by this.
 - Messages to myself: the messages of an old group (one whose address contains a hyphen) that an earlier version had wrongly merged into this chat go back to their group when WinZapp starts. Before, they stayed in your own chat, which could show hundreds of messages of that group.
+- Forwarding messages with a caption (Neonize): when you forwarded a photo, video or document with a caption, the copy reached the destination but only showed in the chat after resyncing it (Shift+F5), and anyone who thought the forward had failed forwarded it again. Now the copy appears in the destination chat as soon as it is sent.
 - Calls: the microphone and speaker lists in the call audio window now show devices with the same names as Settings &gt; Audio, one per device, instead of repeated, truncated or code-like names. A saved device that is not connected stays in the list.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -392,8 +393,9 @@ CORREÇÕES
 - Meta AI (issue 1122): respostas antigas da Meta AI que vinham sem texto na lista de mensagens ("Mensagem incompatível") agora têm o texto lido de novo, uma a uma, depois de sincronizar a conversa.
 - Meta AI no Neonize (issue 1122): as respostas da Meta AI que o WhatsApp envia aos poucos, como edições, não eram atualizadas: a resposta ficava com as primeiras palavras ou vazia ("Mensagem incompatível"). Agora cada edição substitui o texto da resposta. Respostas já guardadas incompletas não são recuperadas por isso.
 - Mensagens para mim: as mensagens de um grupo antigo (cujo endereço contém um hífen) que uma versão anterior misturou por engano nesta conversa voltam para o grupo quando o WinZapp inicia. Antes, elas ficavam na sua própria conversa, que podia mostrar centenas de mensagens desse grupo.
+- Encaminhar mensagens com legenda (Neonize): ao encaminhar uma foto, vídeo ou documento com legenda, a cópia chegava ao destino mas só aparecia na conversa depois de ressincronizá-la (Shift+F5), e quem achava que o encaminhamento tinha falhado encaminhava de novo. Agora a cópia aparece na conversa de destino assim que é enviada.
 - Chamadas: as listas de microfone e alto-falante da janela de áudio da chamada agora mostram os dispositivos com os mesmos nomes de Configurações &gt; Áudio, um por dispositivo, em vez de nomes repetidos, cortados ou com códigos. Um dispositivo salvo que não está conectado continua na lista.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -583,8 +585,9 @@ CORREÇÕES
 - Meta AI (issue 1122): as respostas antigas da Meta AI que vinham sem texto na lista de mensagens ("mensagem não suportada") passam a ter o texto lido de novo, uma a uma, depois de sincronizar a conversa.
 - Meta AI no Neonize (issue 1122): as respostas da Meta AI que o WhatsApp envia aos poucos, como edições, não eram atualizadas: a resposta ficava com as primeiras palavras ou vazia («Mensagem incompatível»). Agora cada edição substitui o texto da resposta. As respostas já guardadas incompletas não são recuperadas por isto.
 - Mensagens para mim: as mensagens de um grupo antigo (cujo endereço contém um hífen) que uma versão anterior misturou por engano nesta conversa voltam para o grupo quando o WinZapp arranca. Antes, ficavam na sua própria conversa, que podia mostrar centenas de mensagens desse grupo.
+- Reencaminhar mensagens com legenda (Neonize): ao reencaminhar uma foto, vídeo ou documento com legenda, a cópia chegava ao destino mas só aparecia na conversa depois de a voltar a sincronizar (Shift+F5), e quem achava que o reencaminhamento tinha falhado reencaminhava outra vez. Agora a cópia aparece na conversa de destino assim que é enviada.
 - Chamadas: as listas de microfone e altifalante da janela de áudio da chamada passam a mostrar os dispositivos com os mesmos nomes de Definições &gt; Áudio, um por dispositivo, em vez de nomes repetidos, cortados ou com códigos. Um dispositivo guardado que não está ligado continua na lista.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
+      <description xml:lang="es" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -774,8 +777,9 @@ CORRECCIONES
 - Meta AI (issue 1122): las respuestas antiguas de Meta AI que llegaban sin texto en la lista de mensajes («mensaje no compatible») ahora vuelven a leerse una a una después de sincronizar el chat.
 - Meta AI en Neonize (issue 1122): las respuestas de Meta AI que WhatsApp envía poco a poco, como ediciones, no se actualizaban: la respuesta se quedaba con las primeras palabras o vacía («Mensaje incompatible»). Ahora cada edición reemplaza el texto de la respuesta. Las respuestas ya guardadas incompletas no se recuperan con esto.
 - Mensajes para mí: los mensajes de un grupo antiguo (cuya dirección contiene un guion) que una versión anterior había mezclado por error en este chat vuelven a su grupo al iniciar WinZapp. Antes se quedaban en tu propio chat, que podía mostrar cientos de mensajes de ese grupo.
+- Reenviar mensajes con pie de foto (Neonize): al reenviar una foto, un vídeo o un documento con pie de foto, la copia llegaba al destino pero solo aparecía en la conversación tras volver a sincronizarla (Shift+F5), y quien creía que el reenvío había fallado lo reenviaba otra vez. Ahora la copia aparece en la conversación de destino en cuanto se envía.
 - Llamadas: las listas de micrófono y altavoz de la ventana de audio de la llamada ahora muestran los dispositivos con los mismos nombres que Configuración &gt; Audio, uno por dispositivo, en lugar de nombres repetidos, cortados o con códigos. Un dispositivo guardado que no está conectado sigue en la lista.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
+      <description xml:lang="pl" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -965,8 +969,9 @@ POPRAWKI
 - Meta AI (issue 1122): starsze odpowiedzi Meta AI, które na liście wiadomości pojawiały się bez tekstu („nieobsługiwana wiadomość”), są teraz odczytywane ponownie, pojedynczo, po synchronizacji czatu.
 - Meta AI w Neonize (issue 1122): odpowiedzi Meta AI, które WhatsApp wysyła po kawałku jako edycje, nie były aktualizowane: odpowiedź zostawała z pierwszymi słowami lub pusta („Niezgodna wiadomość”). Teraz każda edycja zastępuje tekst odpowiedzi. Odpowiedzi już zapisane jako niepełne nie są tym odzyskiwane.
 - Wiadomości do siebie: wiadomości starej grupy (której adres zawiera myślnik), które wcześniejsza wersja omyłkowo włączyła do tego czatu, wracają do swojej grupy przy uruchomieniu WinZapp. Wcześniej zostawały w Twoim własnym czacie, który mógł pokazywać setki wiadomości tej grupy.
+- Przekazywanie wiadomości z podpisem (Neonize): po przekazaniu zdjęcia, filmu lub dokumentu z podpisem kopia docierała do celu, ale pojawiała się w rozmowie dopiero po ponownej synchronizacji (Shift+F5), a ktoś, kto sądził, że przekazanie się nie udało, przekazywał ją jeszcze raz. Teraz kopia pojawia się w rozmowie docelowej od razu po wysłaniu.
 - Połączenia: listy mikrofonu i głośnika w oknie dźwięku połączenia pokazują teraz urządzenia pod tymi samymi nazwami co w Ustawieniach &gt; Dźwięk, po jednym na urządzenie, zamiast powtórzonych, ściętych lub zakodowanych nazw. Zapisane urządzenie, które nie jest podłączone, zostaje na liście.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
+      <description xml:lang="tr" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1156,8 +1161,9 @@ DÜZELTMELER
 - Meta AI (issue 1122): ileti listesinde metinsiz görünen eski Meta AI yanıtlarının ("desteklenmeyen ileti") metni, sohbet eşitlendikten sonra tek tek yeniden okunuyor.
 - Neonize'da Meta AI (issue 1122): WhatsApp'ın parça parça, düzenleme olarak gönderdiği Meta AI yanıtları güncellenmiyordu: yanıt ilk sözcüklerle kalıyor ya da boş kalıyordu ("Uyumsuz ileti"). Artık her düzenleme yanıtın metnini değiştiriyor. Eksik olarak zaten kaydedilmiş yanıtlar bununla kurtarılmaz.
 - Kendime mesajlar: önceki bir sürümün yanlışlıkla bu sohbete kattığı eski bir grubun (adresinde tire bulunan) mesajları, WinZapp başlarken kendi grubuna geri döner. Önceden kendi sohbetinizde kalıyor ve o grubun yüzlerce mesajını gösterebiliyordu.
+- Açıklamalı mesajları iletme (Neonize): açıklamalı bir fotoğraf, video veya belge iletildiğinde kopya hedefe ulaşıyordu ancak sohbet yeniden eşitlenene kadar (Shift+F5) sohbette görünmüyordu; iletmenin başarısız olduğunu düşünenler tekrar iletiyordu. Artık kopya gönderilir gönderilmez hedef sohbette görünüyor.
 - Aramalar: arama ses penceresindeki mikrofon ve hoparlör listeleri artık aygıtları Ayarlar &gt; Ses ile aynı adlarla, aygıt başına bir tane olarak gösteriyor; tekrarlanan, kısaltılmış veya kodlu adlar yok. Kayıtlı ama bağlı olmayan bir aygıt listede kalır.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
+      <description xml:lang="ro" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1347,8 +1353,9 @@ CORECTĂRI
 - Meta AI (issue 1122): răspunsurile mai vechi ale Meta AI care apăreau fără text în lista de mesaje („mesaj neacceptat”) sunt acum citite din nou, pe rând, după sincronizarea conversației.
 - Meta AI în Neonize (issue 1122): răspunsurile Meta AI pe care WhatsApp le trimite bucată cu bucată, ca editări, nu erau actualizate: răspunsul rămânea cu primele cuvinte sau gol („Mesaj incompatibil”). Acum fiecare editare înlocuiește textul răspunsului. Răspunsurile deja salvate incomplet nu sunt recuperate prin aceasta.
 - Mesaje către mine: mesajele unui grup vechi (a cărui adresă conține o cratimă) pe care o versiune anterioară le amestecase din greșeală în această conversație se întorc la grupul lor când pornește WinZapp. Înainte rămâneau în propria ta conversație, care putea arăta sute de mesaje ale acelui grup.
+- Redirecționarea mesajelor cu descriere (Neonize): la redirecționarea unei fotografii, a unui videoclip sau a unui document cu descriere, copia ajungea la destinație, dar apărea în conversație abia după resincronizarea ei (Shift+F5), iar cine credea că redirecționarea eșuase o redirecționa din nou. Acum copia apare în conversația de destinație imediat ce este trimisă.
 - Apeluri: listele de microfon și difuzor din fereastra audio a apelului arată acum dispozitivele cu aceleași nume ca în Setări &gt; Audio, câte unul pe dispozitiv, în loc de nume repetate, tăiate sau cu coduri. Un dispozitiv salvat care nu este conectat rămâne în listă.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
+      <description xml:lang="ar" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1538,8 +1545,9 @@ FIXES
 - Meta AI (issue 1122): ردود Meta AI القديمة التي كانت تظهر بلا نص في قائمة الرسائل («رسالة غير مدعومة») تُقرأ الآن من جديد واحدة واحدة بعد مزامنة المحادثة.
 - Meta AI في Neonize (issue 1122): ردود Meta AI التي يرسلها واتساب على دفعات على شكل تعديلات لم تكن تُحدَّث: كان الرد يبقى بأولى كلماته أو فارغًا («رسالة غير متوافقة»). الآن يستبدل كل تعديل نص الرد. الردود المحفوظة ناقصة من قبل لا تُستعاد بهذا الإصلاح.
 - رسائل لنفسي: رسائل مجموعة قديمة (يحتوي عنوانها على شرطة) كانت نسخة سابقة قد دمجتها بالخطأ في هذه المحادثة تعود إلى مجموعتها عند بدء تشغيل WinZapp. كانت تبقى سابقًا في محادثتك الشخصية، وقد تعرض مئات الرسائل من تلك المجموعة.
+- إعادة توجيه الرسائل ذات التعليق (Neonize): عند إعادة توجيه صورة أو فيديو أو مستند مع تعليق، كانت النسخة تصل إلى الوجهة لكنها لا تظهر في المحادثة إلا بعد إعادة مزامنتها (Shift+F5)، فكان من يظن أن إعادة التوجيه فشلت يعيد توجيهها مرة أخرى. الآن تظهر النسخة في محادثة الوجهة فور إرسالها.
 - المكالمات: تعرض قائمتا الميكروفون والسماعة في نافذة صوت المكالمة الآن الأجهزة بالأسماء نفسها في الإعدادات &gt; الصوت، جهازًا واحدًا لكل جهاز، بدلًا من أسماء مكررة أو مقطوعة أو برموز. يبقى الجهاز المحفوظ غير المتصل في القائمة.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
+      <description xml:lang="it" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1729,8 +1737,9 @@ FIXES
 - Meta AI (issue 1122): le vecchie risposte di Meta AI che comparivano senza testo nell'elenco dei messaggi («messaggio non supportato») ora vengono rilette una per una dopo la sincronizzazione della chat.
 - Meta AI su Neonize (issue 1122): le risposte di Meta AI che WhatsApp invia a pezzi, come modifiche, non venivano aggiornate: la risposta restava con le prime parole o vuota («Messaggio incompatibile»). Ora ogni modifica sostituisce il testo della risposta. Le risposte già salvate incomplete non vengono recuperate da questa correzione.
 - Messaggi a me stesso: i messaggi di un vecchio gruppo (il cui indirizzo contiene un trattino) che una versione precedente aveva unito per errore a questa chat tornano al loro gruppo all'avvio di WinZapp. Prima restavano nella tua chat personale, che poteva mostrare centinaia di messaggi di quel gruppo.
+- Inoltro di messaggi con didascalia (Neonize): inoltrando una foto, un video o un documento con didascalia, la copia arrivava a destinazione ma compariva nella conversazione solo dopo averla risincronizzata (Maiusc+F5), e chi pensava che l'inoltro fosse fallito lo inoltrava di nuovo. Ora la copia compare nella conversazione di destinazione appena viene inviata.
 - Chiamate: gli elenchi di microfono e altoparlante nella finestra audio della chiamata ora mostrano i dispositivi con gli stessi nomi di Impostazioni &gt; Audio, uno per dispositivo, invece di nomi ripetuti, troncati o con codici. Un dispositivo salvato non collegato resta nell'elenco.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Calls: list audio devices with the same names as Settings (#1144)
+      <description xml:lang="cs" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1920,7 +1929,17 @@ OPRAVY
 - Meta AI (issue 1122): starší odpovědi Meta AI, které se v seznamu zpráv zobrazovaly bez textu („nepodporovaná zpráva“), se po synchronizaci konverzace nyní jednotlivě načtou znovu.
 - Meta AI v Neonize (issue 1122): odpovědi Meta AI, které WhatsApp posílá po částech jako úpravy, se neaktualizovaly: odpověď zůstala s prvními slovy nebo prázdná („Nekompatibilní zpráva“). Nyní každá úprava nahradí text odpovědi. Již uložené neúplné odpovědi se tím neobnoví.
 - Zprávy sobě: zprávy staré skupiny (jejíž adresa obsahuje pomlčku), které dřívější verze omylem sloučila s tímto chatem, se při spuštění WinZappu vrátí do své skupiny. Dříve zůstávaly ve vašem vlastním chatu, který mohl ukazovat stovky zpráv této skupiny.
+- Přeposílání zpráv s popiskem (Neonize): při přeposlání fotky, videa nebo dokumentu s popiskem kopie dorazila do cíle, ale v konverzaci se objevila až po jejím opětovném synchronizování (Shift+F5) a kdo si myslel, že přeposlání selhalo, přeposlal ji znovu. Nyní se kopie v cílové konverzaci objeví hned po odeslání.
 - Hovory: seznamy mikrofonu a reproduktoru v okně zvuku hovoru nyní ukazují zařízení pod stejnými názvy jako Nastavení &gt; Zvuk, jedno na zařízení, místo opakovaných, zkrácených nebo kódových názvů. Uložené zařízení, které není připojeno, zůstává v seznamu.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6204alpha/WinZapp-macOS-x86_64.zip" length="395275117" type="application/octet-stream" sparkle:edSignature="F1jkdJtN3x2/zKUdJ6XVMyvE3T1Z/bHhcYkLiGt4yXHP7Hm4l+FjMDMStPNcKBAp7/jHrVv5vsIZ/2RXESnaCQ=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6203alpha</title>
+      <pubDate>Wed, 09 Dec 2026 17:32:24 +0000</pubDate>
+      <sparkle:version>3.1.0.62031</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6203alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6203alpha/WinZapp-macOS-x86_64.zip" length="395244128" type="application/octet-stream" sparkle:edSignature="Oi/giX9d1uqaJXgD2mqLSF8A6j+LTH78kILQMYyM9oKRYPkGOQUKXrgWMxu3GqPti0viL5xXIyAv9jelw/v9BA=="></enclosure>
     </item>
     <item>
@@ -1949,15 +1968,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6200alpha/WinZapp-macOS-x86_64.zip" length="395631753" type="application/octet-stream" sparkle:edSignature="4tSXa8/6lGLyhQVhAQkchSUolEgTPEXK+MR4jM3P+o5cYjEv8lIAkGQUFUgMtTpiiLJAop4c6vzJKleteq+yDQ=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6199alpha</title>
-      <pubDate>Tue, 08 Dec 2026 03:07:19 +0000</pubDate>
-      <sparkle:version>3.1.0.61991</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6199alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6199alpha/WinZapp-macOS-x86_64.zip" length="395631569" type="application/octet-stream" sparkle:edSignature="AZeEruHZ+KLgNa0FwqLMg/eki+G/4S7s8wCQo7tYl/0UsTXYJCw6moxEbyCNvKFpzZaAPaP290pUXQO0FgrfDQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3075,6 +3085,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 7C2EHcYLldREYKA8lMdovwucJbq3TUslTcO3NrRN44rQAEp4vktRuZ8dZJdsQ8k9yoiXrfFz0XNYJh+NbVg8Cg==
-length: 815593
+edSignature: 81thGRtPWNgMu45K18B2qenWxTRJo0w1jnYAtMN350GRLcQnlSZLxOjnEM9RK3JmzvPG8ejAyEJ50PsRqS3ZDQ==
+length: 819502
 -->
