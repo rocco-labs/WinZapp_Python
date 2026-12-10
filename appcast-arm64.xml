@@ -5,13 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6204alpha</title>
-      <pubDate>Thu, 10 Dec 2026 01:23:48 +0000</pubDate>
-      <sparkle:version>3.1.0.62041</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6204alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6207alpha</title>
+      <pubDate>Thu, 10 Dec 2026 14:20:10 +0000</pubDate>
+      <sparkle:version>3.1.0.62071</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6207alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
+      <description xml:lang="en" sparkle:format="plain-text">- Search in chat: find every stored message, not only the loaded rows (#1151)
+- Stop an incoming call's ring when it ends on another device (#1145) (#1150)
+- Fix: uma chave Pix não aparece mais como atualização de pedido (#1152)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -119,6 +121,8 @@ WHAT'S NEW
 
 - Virtual buffer with several accounts (issue 1037): when two or more open accounts have the virtual buffer on, a third buffer, Accounts, lists them; it comes first, and the move keys reorder it like the others. Only one account at a time holds the system-wide keys. Put the Accounts buffer's cursor on another account and switch to Chats or Messages: every key passes to that account, which says its name and then the buffer, so no separate key is needed to change account. If that account cannot take them (no key is set there, or it was closed), WinZapp says "Could not switch to" and its name, and the keys stay where they were. When the account holding the keys closes or turns the virtual buffer off, another account with it on takes them over. The keys follow the "Use the same shortcuts in every account" check box in Settings: checked (the default), every account uses the same keys; unchecked, each account keeps its own.
 
+- Search in chat (requested in issue 1147): searching inside a chat (Ctrl+Shift+F) now finds every matching message stored on this computer, including older ones not yet loaded into the list. When you go to an old result, WinZapp brings it into the list and the screen reader announces its position among all the results.
+
 FIXES
 
 - Virtual buffer: the quick composer (Send message and Reply keys) now suggests @mentions in group chats, like the message field. Typing @ lists the participants and @all, Down moves into the list, Enter inserts the pick, and the message goes out with real WhatsApp mentions (issue 1130).
@@ -202,8 +206,12 @@ FIXES
 - Meta AI on Neonize (issue 1122): Meta AI replies that WhatsApp sends piece by piece, as edits, were not updated: the reply kept its first words or stayed empty ("Incompatible message"). Each edit now replaces the reply's text. Replies already stored incomplete are not recovered by this.
 - Messages to myself: the messages of an old group (one whose address contains a hyphen) that an earlier version had wrongly merged into this chat go back to their group when WinZapp starts. Before, they stayed in your own chat, which could show hundreds of messages of that group.
 - Forwarding messages with a caption (Neonize): when you forwarded a photo, video or document with a caption, the copy reached the destination but only showed in the chat after resyncing it (Shift+F5), and anyone who thought the forward had failed forwarded it again. Now the copy appears in the destination chat as soon as it is sent.
-- Calls: the microphone and speaker lists in the call audio window now show devices with the same names as Settings &gt; Audio, one per device, instead of repeated, truncated or code-like names. A saved device that is not connected stays in the list.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
+- Calls: the microphone and speaker lists in the call audio window now show devices with the same names as Settings &gt; Audio, one per device, instead of repeated, truncated or code-like names. A saved device that is not connected stays in the list.
+- Pix keys: a Pix key sent in a chat or group showed up as "Order update, reference ...: Payment requested, total R$ 0.00", as if it were an order. The row now says "Pix key received" or "Pix key sent", with the key type and the name it is registered to, and no amount. Enter on the message, or "View Pix key..." in its context menu, opens a window with the key and its instructions, and the "Copy Pix key" button copies the key (groups included). Pix keys already saved keep showing as they did.
+- Incoming calls: a call that was declined or answered on your phone, or that the caller hung up, no longer keeps ringing in WinZapp. The ring, the call window and the in-window call bar stop, and the screen reader says "Call ended" (issue 1145).</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Search in chat: find every stored message, not only the loaded rows (#1151)
+- Stop an incoming call's ring when it ends on another device (#1145) (#1150)
+- Fix: uma chave Pix não aparece mais como atualização de pedido (#1152)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -311,6 +319,8 @@ NOVIDADES
 
 - Buffer virtual com várias contas (issue 1037): quando duas ou mais contas abertas têm o buffer virtual ativado, um terceiro buffer, Contas, lista essas contas; ele vem primeiro, e as teclas de mover o buffer mudam a posição dele como a dos outros. Só uma conta de cada vez fica com as teclas globais. Ponha o cursor do buffer Contas em outra conta e passe para Conversas ou Mensagens: todas as teclas passam para essa conta, que diz o nome dela e depois o buffer, então não é preciso uma tecla separada para trocar de conta. Se essa conta não puder recebê-las (nenhuma tecla definida nela, ou ela foi fechada), o WinZapp diz "Não foi possível alternar para" e o nome dela, e as teclas ficam onde estavam. Quando a conta com as teclas é fechada ou desativa o buffer virtual, outra conta com ele ativado fica com elas. As teclas seguem a caixa "Usar os mesmos atalhos em todas as contas" nas Configurações: marcada (o padrão), todas as contas usam as mesmas teclas; desmarcada, cada conta mantém as suas.
 
+- Pesquisa na conversa (pedido na issue 1147): a pesquisa dentro de uma conversa (Ctrl+Shift+F) agora encontra todas as mensagens guardadas neste computador que combinam, mesmo as mais antigas que ainda não foram carregadas na lista. Ao ir para um resultado antigo, o WinZapp o traz para a lista, e o leitor de tela anuncia a posição entre todos os resultados.
+
 CORREÇÕES
 
 - Buffer virtual: o compositor rápido (teclas Enviar mensagem e Responder) agora sugere @menções em grupos, como o campo de mensagem. Ao digitar @ aparece a lista de participantes e @todos, a seta para baixo entra na lista, Enter insere a escolha, e a mensagem sai com menções reais do WhatsApp (issue 1130).
@@ -394,8 +404,12 @@ CORREÇÕES
 - Meta AI no Neonize (issue 1122): as respostas da Meta AI que o WhatsApp envia aos poucos, como edições, não eram atualizadas: a resposta ficava com as primeiras palavras ou vazia ("Mensagem incompatível"). Agora cada edição substitui o texto da resposta. Respostas já guardadas incompletas não são recuperadas por isso.
 - Mensagens para mim: as mensagens de um grupo antigo (cujo endereço contém um hífen) que uma versão anterior misturou por engano nesta conversa voltam para o grupo quando o WinZapp inicia. Antes, elas ficavam na sua própria conversa, que podia mostrar centenas de mensagens desse grupo.
 - Encaminhar mensagens com legenda (Neonize): ao encaminhar uma foto, vídeo ou documento com legenda, a cópia chegava ao destino mas só aparecia na conversa depois de ressincronizá-la (Shift+F5), e quem achava que o encaminhamento tinha falhado encaminhava de novo. Agora a cópia aparece na conversa de destino assim que é enviada.
-- Chamadas: as listas de microfone e alto-falante da janela de áudio da chamada agora mostram os dispositivos com os mesmos nomes de Configurações &gt; Áudio, um por dispositivo, em vez de nomes repetidos, cortados ou com códigos. Um dispositivo salvo que não está conectado continua na lista.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
+- Chamadas: as listas de microfone e alto-falante da janela de áudio da chamada agora mostram os dispositivos com os mesmos nomes de Configurações &gt; Áudio, um por dispositivo, em vez de nomes repetidos, cortados ou com códigos. Um dispositivo salvo que não está conectado continua na lista.
+- Chave Pix: uma chave Pix enviada numa conversa ou num grupo aparecia como "Atualização de pedido, referência ...: Pagamento solicitado, total R$ 0,00", como se fosse um pedido. Agora a linha diz "Chave Pix recebida" ou "Chave Pix enviada", com o tipo da chave e o nome em que ela está registrada, sem valor nenhum. Enter na mensagem, ou "Ver chave Pix..." no menu de contexto, abre uma janela com a chave e as instruções, e o botão "Copiar chave Pix" copia a chave (também em grupos). As chaves Pix que já estavam guardadas continuam aparecendo como antes.
+- Ligações recebidas: uma ligação recusada ou atendida no celular, ou que a pessoa que ligou desligou, não continua mais tocando no WinZapp. O toque, a janela da ligação e a barra da ligação na janela param, e o leitor de tela diz "Ligação encerrada" (issue 1145).</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Search in chat: find every stored message, not only the loaded rows (#1151)
+- Stop an incoming call's ring when it ends on another device (#1145) (#1150)
+- Fix: uma chave Pix não aparece mais como atualização de pedido (#1152)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -503,6 +517,8 @@ NOVIDADES
 
 - Buffer virtual com várias contas (issue 1037): quando duas ou mais contas abertas têm o buffer virtual ativado, um terceiro buffer, Contas, lista essas contas; aparece em primeiro lugar, e as teclas de mover o buffer mudam a sua posição como a dos outros. Só uma conta de cada vez fica com as teclas globais. Coloque o cursor do buffer Contas noutra conta e passe para Conversas ou Mensagens: todas as teclas passam para essa conta, que diz o nome dela e depois o buffer, pelo que não é precisa uma tecla à parte para mudar de conta. Se essa conta não as puder receber (nenhuma tecla definida nela, ou foi fechada), o WinZapp diz "Não foi possível mudar para" e o nome dela, e as teclas ficam onde estavam. Quando a conta com as teclas é fechada ou desativa o buffer virtual, outra conta com ele ativado fica com elas. As teclas seguem a caixa "Usar os mesmos atalhos em todas as contas" nas Definições: assinalada (a predefinição), todas as contas usam as mesmas teclas; desassinalada, cada conta mantém as suas.
 
+- Pesquisa na conversa (pedido na issue 1147): a pesquisa dentro de uma conversa (Ctrl+Shift+F) passa a encontrar todas as mensagens guardadas neste computador que correspondem, mesmo as mais antigas que ainda não foram carregadas na lista. Ao ir para um resultado antigo, o WinZapp traz-o para a lista, e o leitor de ecrã anuncia a posição entre todos os resultados.
+
 CORREÇÕES
 
 - Buffer virtual: o compositor rápido (teclas Enviar mensagem e Responder) passa a sugerir @menções em grupos, como o campo de mensagem. Ao escrever @ aparece a lista de participantes e @todos, a seta para baixo entra na lista, Enter insere a escolha, e a mensagem sai com menções reais do WhatsApp (issue 1130).
@@ -586,8 +602,12 @@ CORREÇÕES
 - Meta AI no Neonize (issue 1122): as respostas da Meta AI que o WhatsApp envia aos poucos, como edições, não eram atualizadas: a resposta ficava com as primeiras palavras ou vazia («Mensagem incompatível»). Agora cada edição substitui o texto da resposta. As respostas já guardadas incompletas não são recuperadas por isto.
 - Mensagens para mim: as mensagens de um grupo antigo (cujo endereço contém um hífen) que uma versão anterior misturou por engano nesta conversa voltam para o grupo quando o WinZapp arranca. Antes, ficavam na sua própria conversa, que podia mostrar centenas de mensagens desse grupo.
 - Reencaminhar mensagens com legenda (Neonize): ao reencaminhar uma foto, vídeo ou documento com legenda, a cópia chegava ao destino mas só aparecia na conversa depois de a voltar a sincronizar (Shift+F5), e quem achava que o reencaminhamento tinha falhado reencaminhava outra vez. Agora a cópia aparece na conversa de destino assim que é enviada.
-- Chamadas: as listas de microfone e altifalante da janela de áudio da chamada passam a mostrar os dispositivos com os mesmos nomes de Definições &gt; Áudio, um por dispositivo, em vez de nomes repetidos, cortados ou com códigos. Um dispositivo guardado que não está ligado continua na lista.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
+- Chamadas: as listas de microfone e altifalante da janela de áudio da chamada passam a mostrar os dispositivos com os mesmos nomes de Definições &gt; Áudio, um por dispositivo, em vez de nomes repetidos, cortados ou com códigos. Um dispositivo guardado que não está ligado continua na lista.
+- Chave Pix: uma chave Pix enviada numa conversa ou num grupo aparecia como "Atualização de encomenda, referência ...: Pagamento pedido, total R$ 0.00", como se fosse uma encomenda. Agora a linha diz "Chave Pix recebida" ou "Chave Pix enviada", com o tipo da chave e o nome em que está registada, sem qualquer valor. Enter na mensagem, ou "Ver chave Pix..." no menu de contexto, abre uma janela com a chave e as instruções, e o botão "Copiar chave Pix" copia a chave (também nos grupos). As chaves Pix que já estavam guardadas continuam a aparecer como antes.
+- Chamadas recebidas: uma chamada recusada ou atendida no telemóvel, ou que quem ligou desligou, deixa de continuar a tocar no WinZapp. O toque, a janela da chamada e a barra da chamada na janela param, e o leitor de ecrã diz "Chamada terminada" (issue 1145).</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Search in chat: find every stored message, not only the loaded rows (#1151)
+- Stop an incoming call's ring when it ends on another device (#1145) (#1150)
+- Fix: uma chave Pix não aparece mais como atualização de pedido (#1152)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -695,6 +715,8 @@ NOVEDADES
 
 - Búfer virtual con varias cuentas (issue 1037): cuando dos o más cuentas abiertas tienen el búfer virtual activado, un tercer búfer, Cuentas, las enumera; va primero, y las teclas de mover el búfer cambian su posición como la de los demás. Solo una cuenta a la vez tiene las teclas globales. Pon el cursor del búfer Cuentas en otra cuenta y pasa a Chats o Mensajes: todas las teclas pasan a esa cuenta, que dice su nombre y luego el búfer, así que no hace falta una tecla aparte para cambiar de cuenta. Si esa cuenta no puede recibirlas (no tiene ninguna tecla asignada o se cerró), WinZapp dice "No se pudo cambiar a" y su nombre, y las teclas se quedan donde estaban. Cuando la cuenta que tiene las teclas se cierra o desactiva el búfer virtual, otra cuenta que lo tenga activado se queda con ellas. Las teclas siguen la casilla "Usar los mismos atajos en todas las cuentas" de la Configuración: marcada (lo predeterminado), todas las cuentas usan las mismas teclas; desmarcada, cada cuenta conserva las suyas.
 
+- Búsqueda en el chat (pedido en la issue 1147): la búsqueda dentro de un chat (Ctrl+Shift+F) ahora encuentra todos los mensajes guardados en este equipo que coinciden, incluso los más antiguos que aún no se han cargado en la lista. Al ir a un resultado antiguo, WinZapp lo trae a la lista y el lector de pantalla anuncia su posición entre todos los resultados.
+
 CORRECCIONES
 
 - Búfer virtual: el compositor rápido (teclas Enviar mensaje y Responder) ahora sugiere @menciones en los grupos, como el campo de mensaje. Al escribir @ aparece la lista de participantes y @todos, la flecha abajo entra en la lista, Intro inserta la elección y el mensaje sale con menciones reales de WhatsApp (issue 1130).
@@ -778,8 +800,12 @@ CORRECCIONES
 - Meta AI en Neonize (issue 1122): las respuestas de Meta AI que WhatsApp envía poco a poco, como ediciones, no se actualizaban: la respuesta se quedaba con las primeras palabras o vacía («Mensaje incompatible»). Ahora cada edición reemplaza el texto de la respuesta. Las respuestas ya guardadas incompletas no se recuperan con esto.
 - Mensajes para mí: los mensajes de un grupo antiguo (cuya dirección contiene un guion) que una versión anterior había mezclado por error en este chat vuelven a su grupo al iniciar WinZapp. Antes se quedaban en tu propio chat, que podía mostrar cientos de mensajes de ese grupo.
 - Reenviar mensajes con pie de foto (Neonize): al reenviar una foto, un vídeo o un documento con pie de foto, la copia llegaba al destino pero solo aparecía en la conversación tras volver a sincronizarla (Shift+F5), y quien creía que el reenvío había fallado lo reenviaba otra vez. Ahora la copia aparece en la conversación de destino en cuanto se envía.
-- Llamadas: las listas de micrófono y altavoz de la ventana de audio de la llamada ahora muestran los dispositivos con los mismos nombres que Configuración &gt; Audio, uno por dispositivo, en lugar de nombres repetidos, cortados o con códigos. Un dispositivo guardado que no está conectado sigue en la lista.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
+- Llamadas: las listas de micrófono y altavoz de la ventana de audio de la llamada ahora muestran los dispositivos con los mismos nombres que Configuración &gt; Audio, uno por dispositivo, en lugar de nombres repetidos, cortados o con códigos. Un dispositivo guardado que no está conectado sigue en la lista.
+- Clave Pix: una clave Pix enviada en una conversación o en un grupo aparecía como "Actualización de pedido, referencia ...: Pago solicitado, total R$ 0,00", como si fuera un pedido. Ahora la fila dice "Clave Pix recibida" o "Clave Pix enviada", con el tipo de clave y el nombre al que está registrada, sin ningún importe. Enter sobre el mensaje, o "Ver clave Pix..." en su menú contextual, abre una ventana con la clave y las instrucciones, y el botón "Copiar clave Pix" copia la clave (también en grupos). Las claves Pix que ya estaban guardadas siguen apareciendo como antes.
+- Llamadas entrantes: una llamada rechazada o contestada en el móvil, o que quien llamaba ha colgado, ya no sigue sonando en WinZapp. El tono, la ventana de la llamada y la barra de llamada de la ventana se detienen, y el lector de pantalla dice "Llamada finalizada" (issue 1145).</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Search in chat: find every stored message, not only the loaded rows (#1151)
+- Stop an incoming call's ring when it ends on another device (#1145) (#1150)
+- Fix: uma chave Pix não aparece mais como atualização de pedido (#1152)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -887,6 +913,8 @@ NOWOŚCI
 
 - Bufor wirtualny z kilkoma kontami (issue 1037): gdy co najmniej dwa otwarte konta mają włączony bufor wirtualny, trzeci bufor, Konta, wyświetla je; jest pierwszy, a skróty przenoszenia bufora zmieniają jego pozycję tak jak pozostałych. Globalne skróty ma naraz tylko jedno konto. Ustaw kursor bufora Konta na innym koncie i przejdź do Czatów lub Wiadomości: wszystkie skróty przechodzą do tego konta, które mówi swoją nazwę, a potem nazwę bufora, więc do przełączenia konta nie trzeba osobnego skrótu. Jeśli to konto nie może ich przejąć (nie ma przypisanego żadnego skrótu albo zostało zamknięte), WinZapp mówi „Nie można przełączyć na” i jego nazwę, a skróty zostają tam, gdzie były. Gdy konto ze skrótami zostanie zamknięte albo wyłączy bufor wirtualny, przejmuje je inne konto z włączonym buforem. Skróty zależą od pola wyboru „Używaj tych samych skrótów na wszystkich kontach” w Ustawieniach: gdy jest zaznaczone (domyślnie), wszystkie konta używają tych samych skrótów; gdy nie, każde konto zachowuje własne.
 
+- Wyszukiwanie w czacie (prośba w issue 1147): wyszukiwanie wewnątrz czatu (Ctrl+Shift+F) znajduje teraz wszystkie pasujące wiadomości zapisane na tym komputerze, także starsze, które nie zostały jeszcze wczytane do listy. Po przejściu do starego wyniku WinZapp wczytuje go do listy, a czytnik ekranu ogłasza jego pozycję wśród wszystkich wyników.
+
 POPRAWKI
 
 - Bufor wirtualny: szybki edytor (klawisze Wyślij wiadomość i Odpowiedz) podpowiada teraz @wzmianki w grupach, tak jak pole wiadomości. Wpisanie @ pokazuje listę uczestników i @wszyscy, strzałka w dół przechodzi do listy, Enter wstawia wybraną pozycję, a wiadomość wychodzi z prawdziwymi wzmiankami WhatsApp (issue 1130).
@@ -970,8 +998,12 @@ POPRAWKI
 - Meta AI w Neonize (issue 1122): odpowiedzi Meta AI, które WhatsApp wysyła po kawałku jako edycje, nie były aktualizowane: odpowiedź zostawała z pierwszymi słowami lub pusta („Niezgodna wiadomość”). Teraz każda edycja zastępuje tekst odpowiedzi. Odpowiedzi już zapisane jako niepełne nie są tym odzyskiwane.
 - Wiadomości do siebie: wiadomości starej grupy (której adres zawiera myślnik), które wcześniejsza wersja omyłkowo włączyła do tego czatu, wracają do swojej grupy przy uruchomieniu WinZapp. Wcześniej zostawały w Twoim własnym czacie, który mógł pokazywać setki wiadomości tej grupy.
 - Przekazywanie wiadomości z podpisem (Neonize): po przekazaniu zdjęcia, filmu lub dokumentu z podpisem kopia docierała do celu, ale pojawiała się w rozmowie dopiero po ponownej synchronizacji (Shift+F5), a ktoś, kto sądził, że przekazanie się nie udało, przekazywał ją jeszcze raz. Teraz kopia pojawia się w rozmowie docelowej od razu po wysłaniu.
-- Połączenia: listy mikrofonu i głośnika w oknie dźwięku połączenia pokazują teraz urządzenia pod tymi samymi nazwami co w Ustawieniach &gt; Dźwięk, po jednym na urządzenie, zamiast powtórzonych, ściętych lub zakodowanych nazw. Zapisane urządzenie, które nie jest podłączone, zostaje na liście.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
+- Połączenia: listy mikrofonu i głośnika w oknie dźwięku połączenia pokazują teraz urządzenia pod tymi samymi nazwami co w Ustawieniach &gt; Dźwięk, po jednym na urządzenie, zamiast powtórzonych, ściętych lub zakodowanych nazw. Zapisane urządzenie, które nie jest podłączone, zostaje na liście.
+- Klucz Pix: klucz Pix wysłany na czacie lub w grupie wyświetlał się jako „Aktualizacja zamówienia, numer ...: Poproszono o płatność, suma R$ 0,00”, tak jakby było to zamówienie. Teraz wiersz mówi „Otrzymany klucz Pix” albo „Wysłany klucz Pix”, z typem klucza i nazwą, na którą jest zarejestrowany, bez żadnej kwoty. Enter na wiadomości lub „Pokaż klucz Pix...” w menu kontekstowym otwiera okno z kluczem i instrukcjami, a przycisk „Kopiuj klucz Pix” kopiuje klucz (także w grupach). Klucze Pix zapisane wcześniej wyświetlają się tak jak dotąd.
+- Połączenia przychodzące: połączenie odrzucone lub odebrane na telefonie albo zakończone przez dzwoniącego nie dzwoni już dalej w WinZapp. Dzwonek, okno połączenia i pasek połączenia w oknie zatrzymują się, a czytnik ekranu mówi „Połączenie zakończone” (issue 1145).</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Search in chat: find every stored message, not only the loaded rows (#1151)
+- Stop an incoming call's ring when it ends on another device (#1145) (#1150)
+- Fix: uma chave Pix não aparece mais como atualização de pedido (#1152)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1079,6 +1111,8 @@ YENİLİKLER
 
 - Birden çok hesapla sanal arabellek (issue 1037): açık iki veya daha fazla hesapta sanal arabellek etkin olduğunda, üçüncü bir arabellek olan Hesaplar bu hesapları listeler; ilk sırada gelir ve arabelleği taşıma tuşları diğerleri gibi onun da sırasını değiştirir. Sistem genelindeki tuşları aynı anda yalnızca bir hesap tutar. Hesaplar arabelleğinin imlecini başka bir hesaba getirip Sohbetler veya Mesajlar arabelleğine geçin: tüm tuşlar o hesaba geçer, hesap önce adını sonra arabelleği söyler; bu yüzden hesap değiştirmek için ayrı bir tuşa gerek yoktur. O hesap tuşları alamazsa (hiçbir tuş atanmamışsa veya kapatılmışsa) WinZapp "&lt;hesap adı&gt; hesabına geçilemedi" der ve tuşlar olduğu yerde kalır. Tuşları tutan hesap kapanır veya sanal arabelleği kapatırsa, sanal arabelleği açık olan başka bir hesap tuşları devralır. Tuşlar, Ayarlar'daki "Tüm hesaplarda aynı kısayolları kullan" onay kutusunu izler: işaretliyse (varsayılan) tüm hesaplar aynı tuşları kullanır; işaretli değilse her hesap kendi tuşlarını korur.
 
+- Sohbette arama (issue 1147'de istendi): bir sohbetin içinde arama (Ctrl+Shift+F) artık bu bilgisayarda saklanan ve eşleşen tüm iletileri bulur; henüz listeye yüklenmemiş eski iletiler de dahil. Eski bir sonuca gittiğinizde WinZapp onu listeye getirir ve ekran okuyucu sonucun tüm sonuçlar arasındaki konumunu duyurur.
+
 DÜZELTMELER
 
 - Sanal arabellek: hızlı yazıcı (Mesaj gönder ve Yanıtla tuşları) artık gruplarda mesaj alanı gibi @bahsetmeler öneriyor. @ yazınca katılımcıların ve @herkes listesi açılır, aşağı ok listeye girer, Enter seçimi ekler ve mesaj gerçek WhatsApp bahsetmeleriyle gönderilir (issue 1130).
@@ -1162,8 +1196,12 @@ DÜZELTMELER
 - Neonize'da Meta AI (issue 1122): WhatsApp'ın parça parça, düzenleme olarak gönderdiği Meta AI yanıtları güncellenmiyordu: yanıt ilk sözcüklerle kalıyor ya da boş kalıyordu ("Uyumsuz ileti"). Artık her düzenleme yanıtın metnini değiştiriyor. Eksik olarak zaten kaydedilmiş yanıtlar bununla kurtarılmaz.
 - Kendime mesajlar: önceki bir sürümün yanlışlıkla bu sohbete kattığı eski bir grubun (adresinde tire bulunan) mesajları, WinZapp başlarken kendi grubuna geri döner. Önceden kendi sohbetinizde kalıyor ve o grubun yüzlerce mesajını gösterebiliyordu.
 - Açıklamalı mesajları iletme (Neonize): açıklamalı bir fotoğraf, video veya belge iletildiğinde kopya hedefe ulaşıyordu ancak sohbet yeniden eşitlenene kadar (Shift+F5) sohbette görünmüyordu; iletmenin başarısız olduğunu düşünenler tekrar iletiyordu. Artık kopya gönderilir gönderilmez hedef sohbette görünüyor.
-- Aramalar: arama ses penceresindeki mikrofon ve hoparlör listeleri artık aygıtları Ayarlar &gt; Ses ile aynı adlarla, aygıt başına bir tane olarak gösteriyor; tekrarlanan, kısaltılmış veya kodlu adlar yok. Kayıtlı ama bağlı olmayan bir aygıt listede kalır.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
+- Aramalar: arama ses penceresindeki mikrofon ve hoparlör listeleri artık aygıtları Ayarlar &gt; Ses ile aynı adlarla, aygıt başına bir tane olarak gösteriyor; tekrarlanan, kısaltılmış veya kodlu adlar yok. Kayıtlı ama bağlı olmayan bir aygıt listede kalır.
+- Pix anahtarı: bir sohbette veya grupta gönderilen Pix anahtarı "Sipariş güncellemesi, referans ...: Ödeme istendi, toplam R$ 0,00" olarak görünüyordu, sanki bir siparişmiş gibi. Artık satırda "Alınan Pix anahtarı" veya "Gönderilen Pix anahtarı", anahtarın türü ve kayıtlı olduğu ad yazıyor, tutar yok. Mesajda Enter'a basmak ya da bağlam menüsünden "Pix anahtarını görüntüle..." seçmek anahtarı ve talimatları içeren bir pencere açar; "Pix anahtarını kopyala" düğmesi anahtarı kopyalar (gruplarda da). Daha önce kaydedilmiş Pix anahtarları eskisi gibi görünmeye devam eder.
+- Gelen aramalar: telefonda reddedilen veya yanıtlanan ya da arayanın kapattığı bir arama artık WinZapp'ta çalmaya devam etmez. Zil sesi, arama penceresi ve penceredeki arama çubuğu durur ve ekran okuyucu "Arama sona erdi" der (issue 1145).</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Search in chat: find every stored message, not only the loaded rows (#1151)
+- Stop an incoming call's ring when it ends on another device (#1145) (#1150)
+- Fix: uma chave Pix não aparece mais como atualização de pedido (#1152)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1271,6 +1309,8 @@ NOUTĂȚI
 
 - Buffer virtual cu mai multe conturi (issue 1037): când două sau mai multe conturi deschise au bufferul virtual activat, un al treilea buffer, Conturi, le afișează; este primul, iar tastele de mutare a bufferului îi schimbă poziția ca pentru celelalte. Un singur cont odată deține tastele globale. Puneți cursorul bufferului Conturi pe alt cont și treceți la Conversații sau Mesaje: toate tastele trec la acel cont, care își spune numele și apoi bufferul, deci nu este nevoie de o tastă separată pentru a schimba contul. Dacă acel cont nu le poate prelua (nu are nicio tastă atribuită sau a fost închis), WinZapp spune "Nu se poate comuta la" și numele lui, iar tastele rămân unde erau. Când contul care deține tastele se închide sau dezactivează bufferul virtual, le preia alt cont care îl are activat. Tastele urmează caseta "Folosește aceleași comenzi rapide în toate conturile" din Setări: bifată (implicit), toate conturile folosesc aceleași taste; debifată, fiecare cont își păstrează propriile taste.
 
+- Căutare în conversație (cerută în issue 1147): căutarea în interiorul unei conversații (Ctrl+Shift+F) găsește acum toate mesajele potrivite salvate pe acest computer, inclusiv cele mai vechi, care nu sunt încă încărcate în listă. Când mergi la un rezultat vechi, WinZapp îl aduce în listă, iar cititorul de ecran anunță poziția lui printre toate rezultatele.
+
 CORECTĂRI
 
 - Buffer virtual: compozitorul rapid (tastele Trimite mesaj și Răspunde) sugerează acum @mențiuni în grupuri, ca și câmpul de mesaj. La tastarea @ apare lista participanților și @toți, săgeata în jos intră în listă, Enter inserează alegerea, iar mesajul pleacă cu mențiuni WhatsApp reale (issue 1130).
@@ -1354,8 +1394,12 @@ CORECTĂRI
 - Meta AI în Neonize (issue 1122): răspunsurile Meta AI pe care WhatsApp le trimite bucată cu bucată, ca editări, nu erau actualizate: răspunsul rămânea cu primele cuvinte sau gol („Mesaj incompatibil”). Acum fiecare editare înlocuiește textul răspunsului. Răspunsurile deja salvate incomplet nu sunt recuperate prin aceasta.
 - Mesaje către mine: mesajele unui grup vechi (a cărui adresă conține o cratimă) pe care o versiune anterioară le amestecase din greșeală în această conversație se întorc la grupul lor când pornește WinZapp. Înainte rămâneau în propria ta conversație, care putea arăta sute de mesaje ale acelui grup.
 - Redirecționarea mesajelor cu descriere (Neonize): la redirecționarea unei fotografii, a unui videoclip sau a unui document cu descriere, copia ajungea la destinație, dar apărea în conversație abia după resincronizarea ei (Shift+F5), iar cine credea că redirecționarea eșuase o redirecționa din nou. Acum copia apare în conversația de destinație imediat ce este trimisă.
-- Apeluri: listele de microfon și difuzor din fereastra audio a apelului arată acum dispozitivele cu aceleași nume ca în Setări &gt; Audio, câte unul pe dispozitiv, în loc de nume repetate, tăiate sau cu coduri. Un dispozitiv salvat care nu este conectat rămâne în listă.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
+- Apeluri: listele de microfon și difuzor din fereastra audio a apelului arată acum dispozitivele cu aceleași nume ca în Setări &gt; Audio, câte unul pe dispozitiv, în loc de nume repetate, tăiate sau cu coduri. Un dispozitiv salvat care nu este conectat rămâne în listă.
+- Cheie Pix: o cheie Pix trimisă într-un chat sau într-un grup apărea ca „Actualizare de comandă, referință ...: Plată solicitată, total R$ 0,00”, ca și cum ar fi fost o comandă. Acum rândul spune „Cheie Pix primită” sau „Cheie Pix trimisă”, cu tipul cheii și numele pe care este înregistrată, fără nicio sumă. Enter pe mesaj, sau „Vedeți cheia Pix...” în meniul contextual, deschide o fereastră cu cheia și instrucțiunile, iar butonul „Copiază cheia Pix” copiază cheia (și în grupuri). Cheile Pix deja salvate continuă să apară ca înainte.
+- Apeluri primite: un apel refuzat sau preluat pe telefon, ori închis de cel care a sunat, nu mai continuă să sune în WinZapp. Sunetul, fereastra apelului și bara apelului din fereastră se opresc, iar cititorul de ecran spune „Apel încheiat” (issue 1145).</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Search in chat: find every stored message, not only the loaded rows (#1151)
+- Stop an incoming call's ring when it ends on another device (#1145) (#1150)
+- Fix: uma chave Pix não aparece mais como atualização de pedido (#1152)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1463,6 +1507,8 @@ WHAT'S NEW
 
 - المخزن المؤقت الافتراضي مع عدة حسابات (issue 1037): عندما يكون المخزن المؤقت الافتراضي مفعّلًا في حسابين مفتوحين أو أكثر، يعرضها مخزن مؤقت ثالث هو الحسابات؛ يأتي أولًا، وتغيّر مفاتيح نقل المخزن المؤقت موضعه كما تغيّر مواضع البقية. يحتفظ حساب واحد فقط في كل مرة بمفاتيح الاختصار العامة. ضع مؤشر مخزن الحسابات على حساب آخر وانتقل إلى الدردشات أو الرسائل: تنتقل كل المفاتيح إلى ذلك الحساب، فينطق اسمه ثم اسم المخزن المؤقت، ولذلك لا حاجة إلى مفتاح منفصل لتبديل الحساب. إذا تعذّر على ذلك الحساب استلامها (لا مفتاح معيّن فيه، أو أُغلق)، ينطق WinZapp "تعذّر التبديل إلى" واسمه، وتبقى المفاتيح حيث كانت. عندما يُغلق الحساب الذي يحتفظ بالمفاتيح أو يعطّل المخزن المؤقت الافتراضي، يتسلّمها حساب آخر مفعّل فيه. تتبع المفاتيح خانة الاختيار "استخدام نفس الاختصارات في جميع الحسابات" في الإعدادات: عند تحديدها (الافتراضي) تستخدم جميع الحسابات المفاتيح نفسها، وعند إلغاء تحديدها يحتفظ كل حساب بمفاتيحه.
 
+- البحث في المحادثة (طُلب في المسألة 1147): أصبح البحث داخل المحادثة (Ctrl+Shift+F) يعثر على كل الرسائل المطابقة المحفوظة على هذا الكمبيوتر، حتى الأقدم منها التي لم تُحمَّل بعد في القائمة. عند الانتقال إلى نتيجة قديمة يضيفها WinZapp إلى القائمة، ويعلن قارئ الشاشة موضعها بين كل النتائج.
+
 FIXES
 
 - المخزن المؤقت الافتراضي: أصبح المحرر السريع (مفتاحا إرسال رسالة والرد) يقترح الإشارات @ في المجموعات مثل حقل الرسالة. عند كتابة @ تظهر قائمة المشاركين و@الجميع، ويدخل السهم لأسفل إلى القائمة، ويُدرج Enter الاختيار، وتُرسل الرسالة بإشارات واتساب حقيقية (issue 1130).
@@ -1546,8 +1592,12 @@ FIXES
 - Meta AI في Neonize (issue 1122): ردود Meta AI التي يرسلها واتساب على دفعات على شكل تعديلات لم تكن تُحدَّث: كان الرد يبقى بأولى كلماته أو فارغًا («رسالة غير متوافقة»). الآن يستبدل كل تعديل نص الرد. الردود المحفوظة ناقصة من قبل لا تُستعاد بهذا الإصلاح.
 - رسائل لنفسي: رسائل مجموعة قديمة (يحتوي عنوانها على شرطة) كانت نسخة سابقة قد دمجتها بالخطأ في هذه المحادثة تعود إلى مجموعتها عند بدء تشغيل WinZapp. كانت تبقى سابقًا في محادثتك الشخصية، وقد تعرض مئات الرسائل من تلك المجموعة.
 - إعادة توجيه الرسائل ذات التعليق (Neonize): عند إعادة توجيه صورة أو فيديو أو مستند مع تعليق، كانت النسخة تصل إلى الوجهة لكنها لا تظهر في المحادثة إلا بعد إعادة مزامنتها (Shift+F5)، فكان من يظن أن إعادة التوجيه فشلت يعيد توجيهها مرة أخرى. الآن تظهر النسخة في محادثة الوجهة فور إرسالها.
-- المكالمات: تعرض قائمتا الميكروفون والسماعة في نافذة صوت المكالمة الآن الأجهزة بالأسماء نفسها في الإعدادات &gt; الصوت، جهازًا واحدًا لكل جهاز، بدلًا من أسماء مكررة أو مقطوعة أو برموز. يبقى الجهاز المحفوظ غير المتصل في القائمة.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
+- المكالمات: تعرض قائمتا الميكروفون والسماعة في نافذة صوت المكالمة الآن الأجهزة بالأسماء نفسها في الإعدادات &gt; الصوت، جهازًا واحدًا لكل جهاز، بدلًا من أسماء مكررة أو مقطوعة أو برموز. يبقى الجهاز المحفوظ غير المتصل في القائمة.
+- مفتاح Pix: كان مفتاح Pix المرسل في محادثة أو مجموعة يظهر على أنه "تحديث الطلب، المرجع ...: تم طلب الدفع، المجموع R$ 0.00" كأنه طلب. الآن يقول السطر "تم استلام مفتاح Pix" أو "تم إرسال مفتاح Pix"، مع نوع المفتاح والاسم المسجَّل عليه، ودون أي مبلغ. الضغط على Enter على الرسالة، أو اختيار "عرض مفتاح Pix…" من قائمة السياق، يفتح نافذة فيها المفتاح والتعليمات، وزر "نسخ مفتاح Pix" ينسخ المفتاح (في المجموعات أيضًا). تبقى مفاتيح Pix المحفوظة سابقًا كما كانت.
+- المكالمات الواردة: المكالمة التي رُفضت أو أُجيبت على الهاتف، أو التي أغلقها المتصل، لم تعد تستمر في الرنين في WinZapp. يتوقف الرنين ونافذة المكالمة وشريط المكالمة في النافذة، ويقول قارئ الشاشة "انتهت المكالمة" (issue 1145).</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Search in chat: find every stored message, not only the loaded rows (#1151)
+- Stop an incoming call's ring when it ends on another device (#1145) (#1150)
+- Fix: uma chave Pix não aparece mais como atualização de pedido (#1152)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1655,6 +1705,8 @@ WHAT'S NEW
 
 - Buffer virtuale con più account (issue 1037): quando due o più account aperti hanno il buffer virtuale attivo, un terzo buffer, Account, li elenca; viene per primo, e i tasti per spostare il buffer ne cambiano la posizione come per gli altri. Un solo account alla volta tiene i tasti globali. Porta il cursore del buffer Account su un altro account e passa a Chat o Messaggi: tutti i tasti passano a quell'account, che dice il suo nome e poi il buffer, quindi non serve un tasto a parte per cambiare account. Se quell'account non può riceverli (nessun tasto impostato, oppure è stato chiuso), WinZapp dice "Impossibile passare a" e il suo nome, e i tasti restano dov'erano. Quando l'account che tiene i tasti viene chiuso o disattiva il buffer virtuale, un altro account con il buffer attivo li prende. I tasti seguono la casella "Usa le stesse scorciatoie in tutti gli account" nelle Impostazioni: selezionata (il valore predefinito), tutti gli account usano gli stessi tasti; deselezionata, ogni account mantiene i propri.
 
+- Ricerca nella chat (richiesta nella issue 1147): la ricerca all'interno di una chat (Ctrl+Shift+F) ora trova tutti i messaggi corrispondenti salvati su questo computer, anche quelli più vecchi non ancora caricati nell'elenco. Quando vai a un risultato vecchio, WinZapp lo porta nell'elenco e il lettore di schermo annuncia la sua posizione tra tutti i risultati.
+
 FIXES
 
 - Buffer virtuale: il compositore rapido (tasti Invia messaggio e Rispondi) ora suggerisce le @menzioni nei gruppi, come il campo del messaggio. Scrivendo @ compare l'elenco dei partecipanti e @tutti, la freccia giù entra nell'elenco, Invio inserisce la scelta e il messaggio parte con vere menzioni di WhatsApp (issue 1130).
@@ -1738,8 +1790,12 @@ FIXES
 - Meta AI su Neonize (issue 1122): le risposte di Meta AI che WhatsApp invia a pezzi, come modifiche, non venivano aggiornate: la risposta restava con le prime parole o vuota («Messaggio incompatibile»). Ora ogni modifica sostituisce il testo della risposta. Le risposte già salvate incomplete non vengono recuperate da questa correzione.
 - Messaggi a me stesso: i messaggi di un vecchio gruppo (il cui indirizzo contiene un trattino) che una versione precedente aveva unito per errore a questa chat tornano al loro gruppo all'avvio di WinZapp. Prima restavano nella tua chat personale, che poteva mostrare centinaia di messaggi di quel gruppo.
 - Inoltro di messaggi con didascalia (Neonize): inoltrando una foto, un video o un documento con didascalia, la copia arrivava a destinazione ma compariva nella conversazione solo dopo averla risincronizzata (Maiusc+F5), e chi pensava che l'inoltro fosse fallito lo inoltrava di nuovo. Ora la copia compare nella conversazione di destinazione appena viene inviata.
-- Chiamate: gli elenchi di microfono e altoparlante nella finestra audio della chiamata ora mostrano i dispositivi con gli stessi nomi di Impostazioni &gt; Audio, uno per dispositivo, invece di nomi ripetuti, troncati o con codici. Un dispositivo salvato non collegato resta nell'elenco.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Show a forwarded file with caption in the destination chat right away (Neonize) (#1146)
+- Chiamate: gli elenchi di microfono e altoparlante nella finestra audio della chiamata ora mostrano i dispositivi con gli stessi nomi di Impostazioni &gt; Audio, uno per dispositivo, invece di nomi ripetuti, troncati o con codici. Un dispositivo salvato non collegato resta nell'elenco.
+- Chiave Pix: una chiave Pix inviata in una chat o in un gruppo compariva come "Aggiornamento ordine, riferimento ...: Pagamento richiesto, totale R$ 0.00.", come se fosse un ordine. Ora la riga dice "Chiave Pix ricevuta" o "Chiave Pix inviata", con il tipo di chiave e il nome a cui è intestata, senza alcun importo. Invio sul messaggio, o "Visualizza chiave Pix..." nel menu contestuale, apre una finestra con la chiave e le istruzioni, e il pulsante "Copia chiave Pix" copia la chiave (anche nei gruppi). Le chiavi Pix già salvate continuano a comparire come prima.
+- Chiamate in arrivo: una chiamata rifiutata o accettata sul telefono, o chiusa da chi chiamava, non continua più a squillare in WinZapp. La suoneria, la finestra della chiamata e la barra della chiamata nella finestra si fermano, e lo screen reader dice "Chiamata terminata" (issue 1145).</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Search in chat: find every stored message, not only the loaded rows (#1151)
+- Stop an incoming call's ring when it ends on another device (#1145) (#1150)
+- Fix: uma chave Pix não aparece mais como atualização de pedido (#1152)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1847,6 +1903,8 @@ NOVINKY
 
 - Virtuální buffer s více účty (issue 1037): když mají dva nebo více otevřených účtů zapnutý virtuální buffer, třetí buffer, Účty, je vypíše; je první a klávesy pro přesun bufferu mění jeho pořadí jako u ostatních. Globální klávesy má vždy jen jeden účet. Přesuňte kurzor bufferu Účty na jiný účet a přejděte na Chaty nebo Zprávy: všechny klávesy přejdou na tento účet, který řekne svůj název a pak buffer, takže k přepnutí účtu není potřeba samostatná klávesa. Pokud je tento účet nemůže převzít (nemá přiřazenou žádnou klávesu nebo byl zavřen), WinZapp řekne "Nelze přepnout na" a jeho název a klávesy zůstanou, kde byly. Když se účet, který klávesy drží, zavře nebo virtuální buffer vypne, převezme je jiný účet, který ho má zapnutý. Klávesy se řídí zaškrtávacím políčkem "Používat stejné zkratky ve všech účtech" v Nastavení: když je zaškrtnuté (výchozí), všechny účty používají stejné klávesy; když ne, každý účet si ponechá své vlastní.
 
+- Hledání v chatu (požadavek v issue 1147): hledání uvnitř chatu (Ctrl+Shift+F) nyní najde všechny odpovídající zprávy uložené v tomto počítači, i starší, které ještě nejsou načtené v seznamu. Když přejdete na starý výsledek, WinZapp ho přidá do seznamu a čtečka obrazovky oznámí jeho pozici mezi všemi výsledky.
+
 OPRAVY
 
 - Virtuální vyrovnávací paměť: rychlý editor (klávesy Odeslat zprávu a Odpovědět) nyní ve skupinách nabízí @zmínky, stejně jako pole zprávy. Po napsání @ se zobrazí seznam účastníků a @všichni, šipka dolů přejde do seznamu, Enter vloží vybranou položku a zpráva odejde se skutečnými zmínkami WhatsAppu (issue 1130).
@@ -1930,7 +1988,18 @@ OPRAVY
 - Meta AI v Neonize (issue 1122): odpovědi Meta AI, které WhatsApp posílá po částech jako úpravy, se neaktualizovaly: odpověď zůstala s prvními slovy nebo prázdná („Nekompatibilní zpráva“). Nyní každá úprava nahradí text odpovědi. Již uložené neúplné odpovědi se tím neobnoví.
 - Zprávy sobě: zprávy staré skupiny (jejíž adresa obsahuje pomlčku), které dřívější verze omylem sloučila s tímto chatem, se při spuštění WinZappu vrátí do své skupiny. Dříve zůstávaly ve vašem vlastním chatu, který mohl ukazovat stovky zpráv této skupiny.
 - Přeposílání zpráv s popiskem (Neonize): při přeposlání fotky, videa nebo dokumentu s popiskem kopie dorazila do cíle, ale v konverzaci se objevila až po jejím opětovném synchronizování (Shift+F5) a kdo si myslel, že přeposlání selhalo, přeposlal ji znovu. Nyní se kopie v cílové konverzaci objeví hned po odeslání.
-- Hovory: seznamy mikrofonu a reproduktoru v okně zvuku hovoru nyní ukazují zařízení pod stejnými názvy jako Nastavení &gt; Zvuk, jedno na zařízení, místo opakovaných, zkrácených nebo kódových názvů. Uložené zařízení, které není připojeno, zůstává v seznamu.</description>
+- Hovory: seznamy mikrofonu a reproduktoru v okně zvuku hovoru nyní ukazují zařízení pod stejnými názvy jako Nastavení &gt; Zvuk, jedno na zařízení, místo opakovaných, zkrácených nebo kódových názvů. Uložené zařízení, které není připojeno, zůstává v seznamu.
+- Klíč Pix: klíč Pix odeslaný v konverzaci nebo ve skupině se zobrazoval jako „Aktualizace objednávky, referenční číslo ...: Požadována platba, celkem R$ 0,00“, jako by šlo o objednávku. Řádek nyní říká „Klíč Pix přijat“ nebo „Klíč Pix odeslán“, s typem klíče a jménem, na které je registrován, bez jakékoli částky. Enter na zprávě nebo „Zobrazit klíč Pix...“ v kontextové nabídce otevře okno s klíčem a pokyny a tlačítko „Kopírovat klíč Pix“ klíč zkopíruje (i ve skupinách). Již uložené klíče Pix se zobrazují jako dříve.
+- Příchozí hovory: hovor odmítnutý nebo přijatý v telefonu, případně ukončený volajícím, už ve WinZappu nepokračuje v vyzvánění. Vyzvánění, okno hovoru i lišta hovoru v okně se zastaví a čtečka obrazovky řekne „Hovor skončil“ (issue 1145).</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6207alpha/WinZapp-macOS-arm64.zip" length="353996422" type="application/octet-stream" sparkle:edSignature="SMkthY5dPm32ythY/8fQRM6e3ldRiGVR4By0bTVLYsWk/PTtGILdmJTf0E2rBbpcRo/oQAnDeUE99hvXSR/hAw=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6204alpha</title>
+      <pubDate>Thu, 10 Dec 2026 01:23:48 +0000</pubDate>
+      <sparkle:version>3.1.0.62041</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6204alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6204alpha/WinZapp-macOS-arm64.zip" length="354087151" type="application/octet-stream" sparkle:edSignature="xOoSXmCfeupYdnZ11Gyem6SlOnKf77SaWy8YeYGU4Pta/sl9b5KMCs/pyjMkUVkX/Ekl8MtgepqaVbdaW6bZAw=="></enclosure>
     </item>
     <item>
@@ -1959,15 +2028,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6201alpha/WinZapp-macOS-arm64.zip" length="354258310" type="application/octet-stream" sparkle:edSignature="If/JbGfSs9o/MQuHqrNI3axuWvCXg5NCChN5p4/ZQ1+mS1h3t6Pq+IV2zHQnioeOuXYxJoK9C2QIMLwRSUbTDA=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6200alpha</title>
-      <pubDate>Tue, 08 Dec 2026 04:47:11 +0000</pubDate>
-      <sparkle:version>3.1.0.62001</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6200alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6200alpha/WinZapp-macOS-arm64.zip" length="354455334" type="application/octet-stream" sparkle:edSignature="XpU35vmRSlEUzqYWbqqHGs33UVArpEh3EQW8SMxHm72mVl9ogXc3OGcwy5+T//t27+xRikeggKgSHndglid1Bg=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3085,6 +3145,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 1TmYvs7LXEaz+/0xNsIND2B1CKPJ2EKqtjoDoDw0N1sKUoJBvoOjEWLeqKrKEFdnNcJvzyzj/L7KBSeXlBe2DQ==
-length: 819493
+edSignature: FoW2RgqWGEbnlwzrUaog1MUd6FnGsvLhDccao4heRfzCVQfg1L00fn6GsRGv3JIOaXPrc5vBWyg7wmDpsRj7DQ==
+length: 833442
 -->
