@@ -5,14 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6209alpha</title>
-      <pubDate>Thu, 10 Dec 2026 23:44:22 +0000</pubDate>
-      <sparkle:version>3.1.0.62091</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6209alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6210alpha</title>
+      <pubDate>Fri, 11 Dec 2026 00:28:11 +0000</pubDate>
+      <sparkle:version>3.1.0.62101</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6210alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Sound events: the spelling error gets its own cue, not NVDA's textError (#1154)
-- Update Polish translation (recreated from #1149) (#1155)
+      <description xml:lang="en" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -121,6 +120,7 @@ WHAT'S NEW
 - Virtual buffer with several accounts (issue 1037): when two or more open accounts have the virtual buffer on, a third buffer, Accounts, lists them; it comes first, and the move keys reorder it like the others. Only one account at a time holds the system-wide keys. Put the Accounts buffer's cursor on another account and switch to Chats or Messages: every key passes to that account, which says its name and then the buffer, so no separate key is needed to change account. If that account cannot take them (no key is set there, or it was closed), WinZapp says "Could not switch to" and its name, and the keys stay where they were. When the account holding the keys closes or turns the virtual buffer off, another account with it on takes them over. The keys follow the "Use the same shortcuts in every account" check box in Settings: checked (the default), every account uses the same keys; unchecked, each account keeps its own.
 
 - Search in chat (requested in issue 1147): searching inside a chat (Ctrl+Shift+F) now finds every matching message stored on this computer, including older ones not yet loaded into the list. When you go to an old result, WinZapp brings it into the list and the screen reader announces its position among all the results.
+- Message list reading order: Opens a window where you put the five parts of a message line (message, name, reply to a message, time, status) in the order you want to hear them, with Move up and Move down or Alt+Up and Alt+Down. Until you change it, the order stays as before. Only the message list changes; spoken announcements of new messages and toast notifications do not change.
 
 FIXES
 
@@ -209,8 +209,7 @@ FIXES
 - Pix keys: a Pix key sent in a chat or group showed up as "Order update, reference ...: Payment requested, total R$ 0.00", as if it were an order. The row now says "Pix key received" or "Pix key sent", with the key type and the name it is registered to, and no amount. Enter on the message, or "View Pix key..." in its context menu, opens a window with the key and its instructions, and the "Copy Pix key" button copies the key (groups included). Pix keys already saved keep showing as they did.
 - Incoming calls: a call that was declined or answered on your phone, or that the caller hung up, no longer keeps ringing in WinZapp. The ring, the call window and the in-window call bar stop, and the screen reader says "Call ended" (issue 1145).
 - The spelling error sound is now a short two-note cue of its own instead of the one NVDA plays, so with NVDA's spelling error alert on, the two no longer overlap.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Sound events: the spelling error gets its own cue, not NVDA's textError (#1154)
-- Update Polish translation (recreated from #1149) (#1155)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -319,6 +318,7 @@ NOVIDADES
 - Buffer virtual com várias contas (issue 1037): quando duas ou mais contas abertas têm o buffer virtual ativado, um terceiro buffer, Contas, lista essas contas; ele vem primeiro, e as teclas de mover o buffer mudam a posição dele como a dos outros. Só uma conta de cada vez fica com as teclas globais. Ponha o cursor do buffer Contas em outra conta e passe para Conversas ou Mensagens: todas as teclas passam para essa conta, que diz o nome dela e depois o buffer, então não é preciso uma tecla separada para trocar de conta. Se essa conta não puder recebê-las (nenhuma tecla definida nela, ou ela foi fechada), o WinZapp diz "Não foi possível alternar para" e o nome dela, e as teclas ficam onde estavam. Quando a conta com as teclas é fechada ou desativa o buffer virtual, outra conta com ele ativado fica com elas. As teclas seguem a caixa "Usar os mesmos atalhos em todas as contas" nas Configurações: marcada (o padrão), todas as contas usam as mesmas teclas; desmarcada, cada conta mantém as suas.
 
 - Pesquisa na conversa (pedido na issue 1147): a pesquisa dentro de uma conversa (Ctrl+Shift+F) agora encontra todas as mensagens guardadas neste computador que combinam, mesmo as mais antigas que ainda não foram carregadas na lista. Ao ir para um resultado antigo, o WinZapp o traz para a lista, e o leitor de tela anuncia a posição entre todos os resultados.
+- Ordem de leitura da lista de mensagens: Abre uma janela onde você coloca as cinco partes da linha de uma mensagem (mensagem, nome, resposta a uma mensagem, hora, status) na ordem em que quer ouvi-las, com Mover para cima e Mover para baixo ou Alt+Seta para cima e Alt+Seta para baixo. Enquanto você não mudar, a ordem continua como antes. Só a lista de mensagens muda; os anúncios falados de novas mensagens e as notificações não mudam.
 
 CORREÇÕES
 
@@ -407,8 +407,7 @@ CORREÇÕES
 - Chave Pix: uma chave Pix enviada numa conversa ou num grupo aparecia como "Atualização de pedido, referência ...: Pagamento solicitado, total R$ 0,00", como se fosse um pedido. Agora a linha diz "Chave Pix recebida" ou "Chave Pix enviada", com o tipo da chave e o nome em que ela está registrada, sem valor nenhum. Enter na mensagem, ou "Ver chave Pix..." no menu de contexto, abre uma janela com a chave e as instruções, e o botão "Copiar chave Pix" copia a chave (também em grupos). As chaves Pix que já estavam guardadas continuam aparecendo como antes.
 - Ligações recebidas: uma ligação recusada ou atendida no celular, ou que a pessoa que ligou desligou, não continua mais tocando no WinZapp. O toque, a janela da ligação e a barra da ligação na janela param, e o leitor de tela diz "Ligação encerrada" (issue 1145).
 - O som de erro de ortografia agora é um aviso próprio de duas notas curtas, em vez do que o NVDA reproduz, então, com o aviso de ortografia do NVDA ativado, os dois não se sobrepõem mais.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Sound events: the spelling error gets its own cue, not NVDA's textError (#1154)
-- Update Polish translation (recreated from #1149) (#1155)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -517,6 +516,7 @@ NOVIDADES
 - Buffer virtual com várias contas (issue 1037): quando duas ou mais contas abertas têm o buffer virtual ativado, um terceiro buffer, Contas, lista essas contas; aparece em primeiro lugar, e as teclas de mover o buffer mudam a sua posição como a dos outros. Só uma conta de cada vez fica com as teclas globais. Coloque o cursor do buffer Contas noutra conta e passe para Conversas ou Mensagens: todas as teclas passam para essa conta, que diz o nome dela e depois o buffer, pelo que não é precisa uma tecla à parte para mudar de conta. Se essa conta não as puder receber (nenhuma tecla definida nela, ou foi fechada), o WinZapp diz "Não foi possível mudar para" e o nome dela, e as teclas ficam onde estavam. Quando a conta com as teclas é fechada ou desativa o buffer virtual, outra conta com ele ativado fica com elas. As teclas seguem a caixa "Usar os mesmos atalhos em todas as contas" nas Definições: assinalada (a predefinição), todas as contas usam as mesmas teclas; desassinalada, cada conta mantém as suas.
 
 - Pesquisa na conversa (pedido na issue 1147): a pesquisa dentro de uma conversa (Ctrl+Shift+F) passa a encontrar todas as mensagens guardadas neste computador que correspondem, mesmo as mais antigas que ainda não foram carregadas na lista. Ao ir para um resultado antigo, o WinZapp traz-o para a lista, e o leitor de ecrã anuncia a posição entre todos os resultados.
+- Ordem de leitura da lista de mensagens: Abre uma janela onde coloca as cinco partes da linha de uma mensagem (mensagem, nome, resposta a uma mensagem, hora, estado) pela ordem em que quer ouvi-las, com Mover para cima e Mover para baixo ou Alt+Seta para cima e Alt+Seta para baixo. Enquanto não a mudar, a ordem fica como antes. Só a lista de mensagens muda; os anúncios falados de novas mensagens e as notificações não mudam.
 
 CORREÇÕES
 
@@ -605,8 +605,7 @@ CORREÇÕES
 - Chave Pix: uma chave Pix enviada numa conversa ou num grupo aparecia como "Atualização de encomenda, referência ...: Pagamento pedido, total R$ 0.00", como se fosse uma encomenda. Agora a linha diz "Chave Pix recebida" ou "Chave Pix enviada", com o tipo da chave e o nome em que está registada, sem qualquer valor. Enter na mensagem, ou "Ver chave Pix..." no menu de contexto, abre uma janela com a chave e as instruções, e o botão "Copiar chave Pix" copia a chave (também nos grupos). As chaves Pix que já estavam guardadas continuam a aparecer como antes.
 - Chamadas recebidas: uma chamada recusada ou atendida no telemóvel, ou que quem ligou desligou, deixa de continuar a tocar no WinZapp. O toque, a janela da chamada e a barra da chamada na janela param, e o leitor de ecrã diz "Chamada terminada" (issue 1145).
 - O som de erro ortográfico agora é um aviso próprio de duas notas curtas, em vez do que o NVDA reproduz, por isso, com o aviso de ortografia do NVDA ativado, os dois já não se sobrepõem.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Sound events: the spelling error gets its own cue, not NVDA's textError (#1154)
-- Update Polish translation (recreated from #1149) (#1155)
+      <description xml:lang="es" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -715,6 +714,7 @@ NOVEDADES
 - Búfer virtual con varias cuentas (issue 1037): cuando dos o más cuentas abiertas tienen el búfer virtual activado, un tercer búfer, Cuentas, las enumera; va primero, y las teclas de mover el búfer cambian su posición como la de los demás. Solo una cuenta a la vez tiene las teclas globales. Pon el cursor del búfer Cuentas en otra cuenta y pasa a Chats o Mensajes: todas las teclas pasan a esa cuenta, que dice su nombre y luego el búfer, así que no hace falta una tecla aparte para cambiar de cuenta. Si esa cuenta no puede recibirlas (no tiene ninguna tecla asignada o se cerró), WinZapp dice "No se pudo cambiar a" y su nombre, y las teclas se quedan donde estaban. Cuando la cuenta que tiene las teclas se cierra o desactiva el búfer virtual, otra cuenta que lo tenga activado se queda con ellas. Las teclas siguen la casilla "Usar los mismos atajos en todas las cuentas" de la Configuración: marcada (lo predeterminado), todas las cuentas usan las mismas teclas; desmarcada, cada cuenta conserva las suyas.
 
 - Búsqueda en el chat (pedido en la issue 1147): la búsqueda dentro de un chat (Ctrl+Shift+F) ahora encuentra todos los mensajes guardados en este equipo que coinciden, incluso los más antiguos que aún no se han cargado en la lista. Al ir a un resultado antiguo, WinZapp lo trae a la lista y el lector de pantalla anuncia su posición entre todos los resultados.
+- Orden de lectura de la lista de mensajes: Abre una ventana donde pones las cinco partes de la línea de un mensaje (mensaje, nombre, respuesta a un mensaje, hora, estado) en el orden en que quieres oírlas, con Subir y Bajar o Alt+Arriba y Alt+Abajo. Mientras no lo cambies, el orden sigue como antes. Solo cambia la lista de mensajes; los anuncios hablados de mensajes nuevos y las notificaciones emergentes no cambian.
 
 CORRECCIONES
 
@@ -803,8 +803,7 @@ CORRECCIONES
 - Clave Pix: una clave Pix enviada en una conversación o en un grupo aparecía como "Actualización de pedido, referencia ...: Pago solicitado, total R$ 0,00", como si fuera un pedido. Ahora la fila dice "Clave Pix recibida" o "Clave Pix enviada", con el tipo de clave y el nombre al que está registrada, sin ningún importe. Enter sobre el mensaje, o "Ver clave Pix..." en su menú contextual, abre una ventana con la clave y las instrucciones, y el botón "Copiar clave Pix" copia la clave (también en grupos). Las claves Pix que ya estaban guardadas siguen apareciendo como antes.
 - Llamadas entrantes: una llamada rechazada o contestada en el móvil, o que quien llamaba ha colgado, ya no sigue sonando en WinZapp. El tono, la ventana de la llamada y la barra de llamada de la ventana se detienen, y el lector de pantalla dice "Llamada finalizada" (issue 1145).
 - El sonido de error de ortografía ahora es un aviso propio de dos notas cortas en lugar del que reproduce NVDA, así que, con el aviso de ortografía de NVDA activado, los dos ya no se superponen.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Sound events: the spelling error gets its own cue, not NVDA's textError (#1154)
-- Update Polish translation (recreated from #1149) (#1155)
+      <description xml:lang="pl" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -913,6 +912,7 @@ NOWOŚCI
 - Bufor wirtualny z kilkoma kontami (issue 1037): gdy co najmniej dwa otwarte konta mają włączony bufor wirtualny, trzeci bufor, Konta, wyświetla je; jest pierwszy, a skróty przenoszenia bufora zmieniają jego pozycję tak jak pozostałych. Globalne skróty bufora obsługuje w danej chwili jedno konto. Ustaw kursor bufora Konta na innym koncie i przejdź do Czatów lub Wiadomości: skróty bufora przechodzą do wybranego konta, a WinZapp odczytuje nazwę konta, a potem nazwę bufora, więc do przełączenia konta nie trzeba osobnego skrótu. Jeśli to konto nie może ich przejąć (nie ma przypisanego żadnego skrótu albo zostało zamknięte), WinZapp mówi „Nie można przełączyć na” i jego nazwę, a skróty zostają tam, gdzie były. Gdy konto ze skrótami zostanie zamknięte albo wyłączy bufor wirtualny, przejmuje je inne konto z włączonym buforem. Skróty zależą od pola wyboru „Używaj tych samych skrótów na wszystkich kontach” w Ustawieniach: gdy jest zaznaczone (domyślnie), wszystkie konta używają tych samych skrótów; gdy nie, każde konto zachowuje własne.
 
 - Wyszukiwanie w czacie (prośba w issue 1147): wyszukiwanie wewnątrz czatu (Ctrl+Shift+F) znajduje teraz wszystkie pasujące wiadomości zapisane na tym komputerze, także starsze, które nie zostały jeszcze wczytane do listy. Po przejściu do starego wyniku WinZapp wczytuje go do listy, a czytnik ekranu ogłasza jego pozycję wśród wszystkich wyników.
+- Kolejność czytania listy wiadomości: Otwiera okno, w którym ustawiasz pięć części wiersza wiadomości (wiadomość, nazwa, odpowiedź na wiadomość, godzina, stan) w kolejności, w jakiej chcesz je słyszeć, przyciskami Przesuń w górę i Przesuń w dół albo Alt+strzałka w górę i Alt+strzałka w dół. Dopóki tego nie zmienisz, kolejność zostaje jak dotychczas. Zmienia się tylko lista wiadomości; głosowe powiadomienia o nowych wiadomościach i powiadomienia toast się nie zmieniają.
 
 POPRAWKI
 
@@ -1001,8 +1001,7 @@ POPRAWKI
 - Klucz Pix: klucz Pix wysłany na czacie lub w grupie wyświetlał się jako „Aktualizacja zamówienia, numer ...: Poproszono o płatność, suma R$ 0,00”, tak jakby było to zamówienie. Teraz wiersz mówi „Otrzymany klucz Pix” albo „Wysłany klucz Pix”, z typem klucza i nazwą, na którą jest zarejestrowany, bez żadnej kwoty. Enter na wiadomości lub „Pokaż klucz Pix...” w menu kontekstowym otwiera okno z kluczem i instrukcjami, a przycisk „Kopiuj klucz Pix” kopiuje klucz (także w grupach). Klucze Pix zapisane wcześniej wyświetlają się tak jak dotąd.
 - Połączenia przychodzące: połączenie odrzucone lub odebrane na telefonie albo zakończone przez dzwoniącego nie dzwoni już dalej w WinZapp. Dzwonek, okno połączenia i pasek połączenia w oknie zatrzymują się, a czytnik ekranu mówi „Połączenie zakończone” (issue 1145).
 - Dźwięk błędu pisowni to teraz własny, krótki sygnał z dwóch nut, a nie ten odtwarzany przez NVDA, więc przy włączonym ostrzeżeniu o błędach pisowni w NVDA oba dźwięki już się nie nakładają.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Sound events: the spelling error gets its own cue, not NVDA's textError (#1154)
-- Update Polish translation (recreated from #1149) (#1155)
+      <description xml:lang="tr" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1111,6 +1110,7 @@ YENİLİKLER
 - Birden çok hesapla sanal arabellek (issue 1037): açık iki veya daha fazla hesapta sanal arabellek etkin olduğunda, üçüncü bir arabellek olan Hesaplar bu hesapları listeler; ilk sırada gelir ve arabelleği taşıma tuşları diğerleri gibi onun da sırasını değiştirir. Sistem genelindeki tuşları aynı anda yalnızca bir hesap tutar. Hesaplar arabelleğinin imlecini başka bir hesaba getirip Sohbetler veya Mesajlar arabelleğine geçin: tüm tuşlar o hesaba geçer, hesap önce adını sonra arabelleği söyler; bu yüzden hesap değiştirmek için ayrı bir tuşa gerek yoktur. O hesap tuşları alamazsa (hiçbir tuş atanmamışsa veya kapatılmışsa) WinZapp "&lt;hesap adı&gt; hesabına geçilemedi" der ve tuşlar olduğu yerde kalır. Tuşları tutan hesap kapanır veya sanal arabelleği kapatırsa, sanal arabelleği açık olan başka bir hesap tuşları devralır. Tuşlar, Ayarlar'daki "Tüm hesaplarda aynı kısayolları kullan" onay kutusunu izler: işaretliyse (varsayılan) tüm hesaplar aynı tuşları kullanır; işaretli değilse her hesap kendi tuşlarını korur.
 
 - Sohbette arama (issue 1147'de istendi): bir sohbetin içinde arama (Ctrl+Shift+F) artık bu bilgisayarda saklanan ve eşleşen tüm iletileri bulur; henüz listeye yüklenmemiş eski iletiler de dahil. Eski bir sonuca gittiğinizde WinZapp onu listeye getirir ve ekran okuyucu sonucun tüm sonuçlar arasındaki konumunu duyurur.
+- Mesaj listesi okuma sırası: Bir mesaj satırının beş parçasını (mesaj, ad, bir mesaja yanıt, saat, durum) duymak istediğiniz sıraya koyduğunuz bir pencere açar; Yukarı taşı ve Aşağı taşı düğmeleri ya da Alt+Yukarı ok ve Alt+Aşağı ok kullanılır. Siz değiştirene kadar sıra eskisi gibi kalır. Yalnızca mesaj listesi değişir; yeni mesajların sesli duyuruları ve bildirimler değişmez.
 
 DÜZELTMELER
 
@@ -1199,8 +1199,7 @@ DÜZELTMELER
 - Pix anahtarı: bir sohbette veya grupta gönderilen Pix anahtarı "Sipariş güncellemesi, referans ...: Ödeme istendi, toplam R$ 0,00" olarak görünüyordu, sanki bir siparişmiş gibi. Artık satırda "Alınan Pix anahtarı" veya "Gönderilen Pix anahtarı", anahtarın türü ve kayıtlı olduğu ad yazıyor, tutar yok. Mesajda Enter'a basmak ya da bağlam menüsünden "Pix anahtarını görüntüle..." seçmek anahtarı ve talimatları içeren bir pencere açar; "Pix anahtarını kopyala" düğmesi anahtarı kopyalar (gruplarda da). Daha önce kaydedilmiş Pix anahtarları eskisi gibi görünmeye devam eder.
 - Gelen aramalar: telefonda reddedilen veya yanıtlanan ya da arayanın kapattığı bir arama artık WinZapp'ta çalmaya devam etmez. Zil sesi, arama penceresi ve penceredeki arama çubuğu durur ve ekran okuyucu "Arama sona erdi" der (issue 1145).
 - Yazım hatası sesi artık NVDA'nın çıkardığı ses yerine kendi kısa, iki notalı uyarısı; böylece NVDA'da yazım hatası uyarısı açıkken ikisi artık üst üste binmiyor.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Sound events: the spelling error gets its own cue, not NVDA's textError (#1154)
-- Update Polish translation (recreated from #1149) (#1155)
+      <description xml:lang="ro" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1309,6 +1308,7 @@ NOUTĂȚI
 - Buffer virtual cu mai multe conturi (issue 1037): când două sau mai multe conturi deschise au bufferul virtual activat, un al treilea buffer, Conturi, le afișează; este primul, iar tastele de mutare a bufferului îi schimbă poziția ca pentru celelalte. Un singur cont odată deține tastele globale. Puneți cursorul bufferului Conturi pe alt cont și treceți la Conversații sau Mesaje: toate tastele trec la acel cont, care își spune numele și apoi bufferul, deci nu este nevoie de o tastă separată pentru a schimba contul. Dacă acel cont nu le poate prelua (nu are nicio tastă atribuită sau a fost închis), WinZapp spune "Nu se poate comuta la" și numele lui, iar tastele rămân unde erau. Când contul care deține tastele se închide sau dezactivează bufferul virtual, le preia alt cont care îl are activat. Tastele urmează caseta "Folosește aceleași comenzi rapide în toate conturile" din Setări: bifată (implicit), toate conturile folosesc aceleași taste; debifată, fiecare cont își păstrează propriile taste.
 
 - Căutare în conversație (cerută în issue 1147): căutarea în interiorul unei conversații (Ctrl+Shift+F) găsește acum toate mesajele potrivite salvate pe acest computer, inclusiv cele mai vechi, care nu sunt încă încărcate în listă. Când mergi la un rezultat vechi, WinZapp îl aduce în listă, iar cititorul de ecran anunță poziția lui printre toate rezultatele.
+- Ordinea de citire a listei de mesaje: Deschide o fereastră în care așezi cele cinci părți ale rândului unui mesaj (mesaj, nume, răspuns la un mesaj, oră, stare) în ordinea în care vrei să le auzi, cu Mută în sus și Mută în jos sau Alt+săgeată sus și Alt+săgeată jos. Până nu o schimbi, ordinea rămâne ca până acum. Se schimbă doar lista de mesaje; anunțurile vocale ale mesajelor noi și notificările toast nu se schimbă.
 
 CORECTĂRI
 
@@ -1397,8 +1397,7 @@ CORECTĂRI
 - Cheie Pix: o cheie Pix trimisă într-un chat sau într-un grup apărea ca „Actualizare de comandă, referință ...: Plată solicitată, total R$ 0,00”, ca și cum ar fi fost o comandă. Acum rândul spune „Cheie Pix primită” sau „Cheie Pix trimisă”, cu tipul cheii și numele pe care este înregistrată, fără nicio sumă. Enter pe mesaj, sau „Vedeți cheia Pix...” în meniul contextual, deschide o fereastră cu cheia și instrucțiunile, iar butonul „Copiază cheia Pix” copiază cheia (și în grupuri). Cheile Pix deja salvate continuă să apară ca înainte.
 - Apeluri primite: un apel refuzat sau preluat pe telefon, ori închis de cel care a sunat, nu mai continuă să sune în WinZapp. Sunetul, fereastra apelului și bara apelului din fereastră se opresc, iar cititorul de ecran spune „Apel încheiat” (issue 1145).
 - Sunetul pentru eroare de ortografie este acum un semnal propriu, scurt, din două note, în loc de cel redat de NVDA, așa că, atunci când alerta de ortografie din NVDA este activată, cele două nu se mai suprapun.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Sound events: the spelling error gets its own cue, not NVDA's textError (#1154)
-- Update Polish translation (recreated from #1149) (#1155)
+      <description xml:lang="ar" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1507,6 +1506,7 @@ WHAT'S NEW
 - المخزن المؤقت الافتراضي مع عدة حسابات (issue 1037): عندما يكون المخزن المؤقت الافتراضي مفعّلًا في حسابين مفتوحين أو أكثر، يعرضها مخزن مؤقت ثالث هو الحسابات؛ يأتي أولًا، وتغيّر مفاتيح نقل المخزن المؤقت موضعه كما تغيّر مواضع البقية. يحتفظ حساب واحد فقط في كل مرة بمفاتيح الاختصار العامة. ضع مؤشر مخزن الحسابات على حساب آخر وانتقل إلى الدردشات أو الرسائل: تنتقل كل المفاتيح إلى ذلك الحساب، فينطق اسمه ثم اسم المخزن المؤقت، ولذلك لا حاجة إلى مفتاح منفصل لتبديل الحساب. إذا تعذّر على ذلك الحساب استلامها (لا مفتاح معيّن فيه، أو أُغلق)، ينطق WinZapp "تعذّر التبديل إلى" واسمه، وتبقى المفاتيح حيث كانت. عندما يُغلق الحساب الذي يحتفظ بالمفاتيح أو يعطّل المخزن المؤقت الافتراضي، يتسلّمها حساب آخر مفعّل فيه. تتبع المفاتيح خانة الاختيار "استخدام نفس الاختصارات في جميع الحسابات" في الإعدادات: عند تحديدها (الافتراضي) تستخدم جميع الحسابات المفاتيح نفسها، وعند إلغاء تحديدها يحتفظ كل حساب بمفاتيحه.
 
 - البحث في المحادثة (طُلب في المسألة 1147): أصبح البحث داخل المحادثة (Ctrl+Shift+F) يعثر على كل الرسائل المطابقة المحفوظة على هذا الكمبيوتر، حتى الأقدم منها التي لم تُحمَّل بعد في القائمة. عند الانتقال إلى نتيجة قديمة يضيفها WinZapp إلى القائمة، ويعلن قارئ الشاشة موضعها بين كل النتائج.
+- ترتيب قراءة قائمة الرسائل: يفتح نافذة ترتّب فيها الأجزاء الخمسة لسطر الرسالة (الرسالة، الاسم، الرد على رسالة، الوقت، الحالة) بالترتيب الذي تريد سماعها به، بالزرين نقل لأعلى ونقل لأسفل أو Alt+السهم لأعلى وAlt+السهم لأسفل. ما لم تغيّره يبقى الترتيب كما كان. لا تتغير إلا قائمة الرسائل؛ أما الإعلانات الصوتية للرسائل الجديدة والإشعارات المنبثقة فلا تتغير
 
 FIXES
 
@@ -1595,8 +1595,7 @@ FIXES
 - مفتاح Pix: كان مفتاح Pix المرسل في محادثة أو مجموعة يظهر على أنه "تحديث الطلب، المرجع ...: تم طلب الدفع، المجموع R$ 0.00" كأنه طلب. الآن يقول السطر "تم استلام مفتاح Pix" أو "تم إرسال مفتاح Pix"، مع نوع المفتاح والاسم المسجَّل عليه، ودون أي مبلغ. الضغط على Enter على الرسالة، أو اختيار "عرض مفتاح Pix…" من قائمة السياق، يفتح نافذة فيها المفتاح والتعليمات، وزر "نسخ مفتاح Pix" ينسخ المفتاح (في المجموعات أيضًا). تبقى مفاتيح Pix المحفوظة سابقًا كما كانت.
 - المكالمات الواردة: المكالمة التي رُفضت أو أُجيبت على الهاتف، أو التي أغلقها المتصل، لم تعد تستمر في الرنين في WinZapp. يتوقف الرنين ونافذة المكالمة وشريط المكالمة في النافذة، ويقول قارئ الشاشة "انتهت المكالمة" (issue 1145).
 - أصبح صوت الخطأ الإملائي الآن نغمة قصيرة من نوتتين خاصة به بدلًا من الصوت الذي يشغّله NVDA، فعند تفعيل تنبيه الخطأ الإملائي في NVDA لم يعد الصوتان يتداخلان.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Sound events: the spelling error gets its own cue, not NVDA's textError (#1154)
-- Update Polish translation (recreated from #1149) (#1155)
+      <description xml:lang="it" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1705,6 +1704,7 @@ WHAT'S NEW
 - Buffer virtuale con più account (issue 1037): quando due o più account aperti hanno il buffer virtuale attivo, un terzo buffer, Account, li elenca; viene per primo, e i tasti per spostare il buffer ne cambiano la posizione come per gli altri. Un solo account alla volta tiene i tasti globali. Porta il cursore del buffer Account su un altro account e passa a Chat o Messaggi: tutti i tasti passano a quell'account, che dice il suo nome e poi il buffer, quindi non serve un tasto a parte per cambiare account. Se quell'account non può riceverli (nessun tasto impostato, oppure è stato chiuso), WinZapp dice "Impossibile passare a" e il suo nome, e i tasti restano dov'erano. Quando l'account che tiene i tasti viene chiuso o disattiva il buffer virtuale, un altro account con il buffer attivo li prende. I tasti seguono la casella "Usa le stesse scorciatoie in tutti gli account" nelle Impostazioni: selezionata (il valore predefinito), tutti gli account usano gli stessi tasti; deselezionata, ogni account mantiene i propri.
 
 - Ricerca nella chat (richiesta nella issue 1147): la ricerca all'interno di una chat (Ctrl+Shift+F) ora trova tutti i messaggi corrispondenti salvati su questo computer, anche quelli più vecchi non ancora caricati nell'elenco. Quando vai a un risultato vecchio, WinZapp lo porta nell'elenco e il lettore di schermo annuncia la sua posizione tra tutti i risultati.
+- Ordine di lettura dell'elenco dei messaggi: Apre una finestra in cui metti le cinque parti della riga di un messaggio (messaggio, nome, risposta a un messaggio, ora, stato) nell'ordine in cui vuoi sentirle, con Sposta su e Sposta giù oppure Alt+Su e Alt+Giù. Finché non lo cambi, l'ordine resta com'era. Cambia solo l'elenco dei messaggi; gli annunci vocali dei nuovi messaggi e le notifiche popup non cambiano.
 
 FIXES
 
@@ -1793,8 +1793,7 @@ FIXES
 - Chiave Pix: una chiave Pix inviata in una chat o in un gruppo compariva come "Aggiornamento ordine, riferimento ...: Pagamento richiesto, totale R$ 0.00.", come se fosse un ordine. Ora la riga dice "Chiave Pix ricevuta" o "Chiave Pix inviata", con il tipo di chiave e il nome a cui è intestata, senza alcun importo. Invio sul messaggio, o "Visualizza chiave Pix..." nel menu contestuale, apre una finestra con la chiave e le istruzioni, e il pulsante "Copia chiave Pix" copia la chiave (anche nei gruppi). Le chiavi Pix già salvate continuano a comparire come prima.
 - Chiamate in arrivo: una chiamata rifiutata o accettata sul telefono, o chiusa da chi chiamava, non continua più a squillare in WinZapp. La suoneria, la finestra della chiamata e la barra della chiamata nella finestra si fermano, e lo screen reader dice "Chiamata terminata" (issue 1145).
 - Il suono di errore ortografico ora è un avviso suo, di due note brevi, invece di quello che riproduce NVDA, così con l'avviso di ortografia di NVDA attivo i due non si sovrappongono più.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Sound events: the spelling error gets its own cue, not NVDA's textError (#1154)
-- Update Polish translation (recreated from #1149) (#1155)
+      <description xml:lang="cs" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1903,6 +1902,7 @@ NOVINKY
 - Virtuální buffer s více účty (issue 1037): když mají dva nebo více otevřených účtů zapnutý virtuální buffer, třetí buffer, Účty, je vypíše; je první a klávesy pro přesun bufferu mění jeho pořadí jako u ostatních. Globální klávesy má vždy jen jeden účet. Přesuňte kurzor bufferu Účty na jiný účet a přejděte na Chaty nebo Zprávy: všechny klávesy přejdou na tento účet, který řekne svůj název a pak buffer, takže k přepnutí účtu není potřeba samostatná klávesa. Pokud je tento účet nemůže převzít (nemá přiřazenou žádnou klávesu nebo byl zavřen), WinZapp řekne "Nelze přepnout na" a jeho název a klávesy zůstanou, kde byly. Když se účet, který klávesy drží, zavře nebo virtuální buffer vypne, převezme je jiný účet, který ho má zapnutý. Klávesy se řídí zaškrtávacím políčkem "Používat stejné zkratky ve všech účtech" v Nastavení: když je zaškrtnuté (výchozí), všechny účty používají stejné klávesy; když ne, každý účet si ponechá své vlastní.
 
 - Hledání v chatu (požadavek v issue 1147): hledání uvnitř chatu (Ctrl+Shift+F) nyní najde všechny odpovídající zprávy uložené v tomto počítači, i starší, které ještě nejsou načtené v seznamu. Když přejdete na starý výsledek, WinZapp ho přidá do seznamu a čtečka obrazovky oznámí jeho pozici mezi všemi výsledky.
+- Pořadí čtení seznamu zpráv: Otevře okno, ve kterém seřadíte pět částí řádku zprávy (zpráva, jméno, odpověď na zprávu, čas, stav) do pořadí, v jakém je chcete slyšet, tlačítky Posunout nahoru a Posunout dolů nebo Alt+šipka nahoru a Alt+šipka dolů. Dokud to nezměníte, pořadí zůstává jako dosud. Mění se jen seznam zpráv; hlasová oznámení nových zpráv a vyskakovací oznámení se nemění.
 
 OPRAVY
 
@@ -1991,6 +1991,15 @@ OPRAVY
 - Klíč Pix: klíč Pix odeslaný v konverzaci nebo ve skupině se zobrazoval jako „Aktualizace objednávky, referenční číslo ...: Požadována platba, celkem R$ 0,00“, jako by šlo o objednávku. Řádek nyní říká „Klíč Pix přijat“ nebo „Klíč Pix odeslán“, s typem klíče a jménem, na které je registrován, bez jakékoli částky. Enter na zprávě nebo „Zobrazit klíč Pix...“ v kontextové nabídce otevře okno s klíčem a pokyny a tlačítko „Kopírovat klíč Pix“ klíč zkopíruje (i ve skupinách). Již uložené klíče Pix se zobrazují jako dříve.
 - Příchozí hovory: hovor odmítnutý nebo přijatý v telefonu, případně ukončený volajícím, už ve WinZappu nepokračuje v vyzvánění. Vyzvánění, okno hovoru i lišta hovoru v okně se zastaví a čtečka obrazovky řekne „Hovor skončil“ (issue 1145).
 - Zvuk pravopisné chyby je nyní vlastní krátký tón ze dvou not místo toho, který přehrává NVDA, takže při zapnutém upozornění na pravopisné chyby v NVDA se oba už nepřekrývají.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6210alpha/WinZapp-macOS-x86_64.zip" length="395194455" type="application/octet-stream" sparkle:edSignature="KBwSB+3LZ468ekuRt/sdXlOdm9qQXZ0pB8AQvWJ/G4DxG9BF1VfXdxcaAE17JWzVX7Pl+4ZxpEM8PVitMMs8Dg=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6209alpha</title>
+      <pubDate>Thu, 10 Dec 2026 23:44:22 +0000</pubDate>
+      <sparkle:version>3.1.0.62091</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6209alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6209alpha/WinZapp-macOS-x86_64.zip" length="396313644" type="application/octet-stream" sparkle:edSignature="e3y6ZAMeXOw9U8fm0QQcGXC9kB3cYIynqYwMiSm4GkLSII1PzIh3JxORw1FagrRLxTIVB4YCimOsuk1GL1HsCA=="></enclosure>
     </item>
     <item>
@@ -2019,15 +2028,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6203alpha/WinZapp-macOS-x86_64.zip" length="395244128" type="application/octet-stream" sparkle:edSignature="Oi/giX9d1uqaJXgD2mqLSF8A6j+LTH78kILQMYyM9oKRYPkGOQUKXrgWMxu3GqPti0viL5xXIyAv9jelw/v9BA=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6202alpha</title>
-      <pubDate>Wed, 09 Dec 2026 14:42:10 +0000</pubDate>
-      <sparkle:version>3.1.0.62021</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6202alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6202alpha/WinZapp-macOS-x86_64.zip" length="395233265" type="application/octet-stream" sparkle:edSignature="9zz1I4WhmbE29jo83GQBEuJnHpDmLGZpZO8J8vvvYED8YzbLDdeoMpKG/hlcdOnrXXej9u/KqMpDW6RWgMQ8Cw=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3145,6 +3145,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: uVaOg1HSYlcGHDLFVVzziq4W3E5vF2aIQu8LwVd/EQgoVmL6BHXXUOAhnndu1cLsdZmsPCbiex/Yo/OPNmsmBg==
-length: 834453
+edSignature: rqirSQ6MF6M983i1hI4Rw88jN/8l+jJHcwT4I5jMzuXHMz1sIOnPFXij8A1oxxNfbE2U8yyx6MrRpfI3JageBw==
+length: 838246
 -->
