@@ -5,13 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6210alpha</title>
-      <pubDate>Fri, 11 Dec 2026 00:28:10 +0000</pubDate>
-      <sparkle:version>3.1.0.62101</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6210alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6216alpha</title>
+      <pubDate>Sat, 12 Dec 2026 04:15:21 +0000</pubDate>
+      <sparkle:version>3.1.0.62161</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6216alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
+      <description xml:lang="en" sparkle:format="plain-text">- Quick composer: keep all paragraphs when pasting text (#1165)
+- Stay online: mark incoming messages read in every chat while the computer is active (#1159)
+- Fix skin tone change announced twice in the reaction picker (#1163) (#1166)
+- Configurable link preview position and verbosity (#1161) (#1169)
+- Add a customizable status bar to the main window (#1162) (#1172)
+- Show group invitations in chats and let the user join from them (#1168)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -33,6 +38,7 @@ WHAT'S NEW
 - Sound events: new option "Use old WhatsApp sounds (2016)" in Settings &gt; Event sounds. Checked, messages arriving in the open chat play WhatsApp's 2016 incoming-message tone (notifications keep their sounds), starting a voice message recording plays the 2016 start sound, sending the voice message plays the 2016 stop sound, discarding a voice message plays the 2016 error sound, and a recording that fails to start plays it too. Checking the box offers to download the 2016 sounds into the sounds folder, and if the download fails the current sounds stay in use; on an install that keeps only the original WhatsApp sounds, the option appears disabled with the reason next to it.
 - Portable: the offer to use the installed WinZapp's accounts now speaks the installed copy's language when the portable has not chosen one yet, instead of always appearing in English.
 - Message field (requested in issue 1083): in Settings &gt; Interface &gt; Messages, the new option "Make Up and Down in the message box move by line instead of by paragraph" is off by default. Off, the arrow keys move by paragraph, as they always have. On, long lines wrap at the width of the field and the arrows move and read line by line, which makes long messages easier to review. It applies the next time WinZapp starts.
+- Link previews (requested in issue 1161): in Settings &gt; Interface &gt; Messages, the new drop-down "Customize how link previews are read:" chooses whether the preview of a link is read before or after the message text, and how much it says: detailed (title, domain and description) or brief (title and domain only). Anything the preview or the message text already says is read once. "Show link previews in the message list" still switches the preview off, and the link itself always stays in the message text. By default the preview stays before the text, now with the domain too.
 
 - AI chat summaries: the text sent for a summary now includes the AI description already saved with photos, stickers and videos, the options of polls (and their votes, when known) and a short excerpt of the message each reply quotes. When something asks you a question, a request, a date or a link, the summary ends with a short list of those items.
 
@@ -84,6 +90,8 @@ WHAT'S NEW
 
 - Away mode: its two options, "Consider me away after a period without using WinZapp" and the minutes without using WinZapp, are now directly in Settings &gt; General, no longer inside the Notifications window.
 
+- With Away mode on, WinZapp marks new messages in the open chat as read until the inactivity timer expires, even while you use another app.
+
 - Downloaded update waiting: when a newer release of the selected channel comes out while WinZapp stays open, the downloaded update that waits for you to exit (Settings &gt; General, install on exit) or that you left for later is replaced by it, without asking and without installing anything. WinZapp downloads and checks the new version and only then swaps the package; if the download or the check fails, the last verified package keeps waiting. The channel and the integrity checks do not change.
 
 - Settings &gt; General, "When a WinZapp update finishes downloading in the background": "Ask whether to install it now" opens the install question as soon as the download finishes; "Only tell me it is ready, and I install it from the Help menu" only tells you, and you install whenever you want from Help &gt; Install downloaded update. Neither choice requires turning on installation on exit.
@@ -94,7 +102,7 @@ WHAT'S NEW
 
 - Playing a sticker's sound: Enter or Space on a sticker with sound plays its sound, like a voice message, with the same pause and speed controls.
 
-- In Settings &gt; General, the new "Stay online even when WinZapp is closed (prevents phone notifications while WinZapp runs in the background)" option keeps the account online while you are using the computer, even with the WinZapp window in the background, minimized or hidden in the tray. It is off by default. When you leave the computer untouched for the time set in the away option, the account goes offline, unless a call, a recording or audio is playing.
+- In Settings &gt; General, the new "Stay online even when WinZapp is closed (mark messages in all chats as read while I use the computer)" option keeps the account online while you are using the computer, even with the WinZapp window in the background, minimized or hidden in the tray. It is off by default. When you leave the computer untouched for the time set in the away option, the account goes offline, unless a call, a recording or audio is playing. With Stay online on, each new message marks its chat read, including earlier unread messages, even if you never opened the chat. Keyboard or mouse input in any app restarts the timer. Automatic reads stop at the Away timeout.
 
 - In Settings &gt; Storage, the new "Retain disappearing messages of groups (otherwise they are deleted, with their media files, when they expire)" option is off by default. While it is off, WinZapp automatically deletes the disappearing messages of groups, and their media files, once the time set in the group has run out, with both engines (WPPConnect and Neonize). Starred messages, and messages from before the timer was turned on, are kept. Only the copy on this computer is deleted; nothing is deleted from WhatsApp. Tick the option to keep them all, as before.
 
@@ -121,6 +129,7 @@ WHAT'S NEW
 
 - Search in chat (requested in issue 1147): searching inside a chat (Ctrl+Shift+F) now finds every matching message stored on this computer, including older ones not yet loaded into the list. When you go to an old result, WinZapp brings it into the list and the screen reader announces its position among all the results.
 - Message list reading order: Opens a window where you put the five parts of a message line (message, name, reply to a message, time, status) in the order you want to hear them, with Move up and Move down or Alt+Up and Alt+Down. Until you change it, the order stays as before. Only the message list changes; spoken announcements of new messages and toast notifications do not change.
+- Status bar (requested in issue 1162): a status bar at the bottom of the main window shows, one field per item, the connection status, synchronization and the time of the last one, the active account, the number of chats, unread messages and chats, messages waiting to be sent, messages that failed to send, active uploads and downloads and their real progress, and the current background operation. With a chat open it also shows the messages loaded, unread and selected, the participants of a group, the search results, the voice message recording time and the elapsed and total playback time. Screen readers read it on request (NVDA+End) without the focus moving, and a change never speaks. Settings &gt; Interface &gt; "Status bar..." turns the bar on or off, shows or hides each item, reorders them with Alt+Shift+Up and Alt+Shift+Down and restores the defaults. WinZapp shows only what it knows: an item with nothing to say is left out, never estimated.
 
 FIXES
 
@@ -208,8 +217,15 @@ FIXES
 - Calls: the microphone and speaker lists in the call audio window now show devices with the same names as Settings &gt; Audio, one per device, instead of repeated, truncated or code-like names. A saved device that is not connected stays in the list.
 - Pix keys: a Pix key sent in a chat or group showed up as "Order update, reference ...: Payment requested, total R$ 0.00", as if it were an order. The row now says "Pix key received" or "Pix key sent", with the key type and the name it is registered to, and no amount. Enter on the message, or "View Pix key..." in its context menu, opens a window with the key and its instructions, and the "Copy Pix key" button copies the key (groups included). Pix keys already saved keep showing as they did.
 - Incoming calls: a call that was declined or answered on your phone, or that the caller hung up, no longer keeps ringing in WinZapp. The ring, the call window and the in-window call bar stop, and the screen reader says "Call ended" (issue 1145).
-- The spelling error sound is now a short two-note cue of its own instead of the one NVDA plays, so with NVDA's spelling error alert on, the two no longer overlap.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
+- The spelling error sound is now a short two-note cue of its own instead of the one NVDA plays, so with NVDA's spelling error alert on, the two no longer overlap.
+- Group invitations (issue 1160): an invitation to join a group sent in a chat now appears in the message list ("Invitation to join the group ...", with the inviter's words), in the chat list preview and in the notification, instead of leaving the chat empty. Press Enter on the invitation to open the Join group by link window, which shows the group and joins only when you press the button; closing the window declines the invitation.
+- Reaction picker (issue 1163): changing an emoji's skin tone with the Left and Right arrows no longer makes the screen reader announce the new emoji twice.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Quick composer: keep all paragraphs when pasting text (#1165)
+- Stay online: mark incoming messages read in every chat while the computer is active (#1159)
+- Fix skin tone change announced twice in the reaction picker (#1163) (#1166)
+- Configurable link preview position and verbosity (#1161) (#1169)
+- Add a customizable status bar to the main window (#1162) (#1172)
+- Show group invitations in chats and let the user join from them (#1168)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -231,6 +247,7 @@ NOVIDADES
 - Sons de eventos: nova opção "Usar sons antigos do WhatsApp (2016)" em Configurações &gt; Sons de eventos. Marcada, as mensagens que chegam à conversa aberta tocam o tom de mensagem recebida do WhatsApp de 2016 (as notificações mantêm seus sons), ao começar a gravar uma mensagem de voz toca o som de início de 2016, ao enviá-la toca o som de parada de 2016; ao cancelar uma mensagem de voz toca o som de erro de 2016, e uma gravação que não consegue começar também toca esse som. Ao marcar a caixa, é oferecido baixar os sons de 2016 para a pasta de sons, e se o download falhar os sons atuais continuam em uso; em uma instalação que mantém apenas os sons originais do WhatsApp, a opção aparece desabilitada com o motivo ao lado.
 - Portátil: a oferta para usar as contas do WinZapp instalado agora aparece no idioma da cópia instalada quando o portátil ainda não escolheu um idioma, em vez de aparecer sempre em inglês.
 - Campo de mensagem (pedido na issue 1083): em Configurações &gt; Interface &gt; Mensagens, a nova opção "Fazer as setas para cima e para baixo no campo de mensagem andarem por linha, e não por parágrafo" vem desmarcada. Desmarcada, as setas andam por parágrafo, como sempre foi. Marcada, as linhas longas passam a quebrar na largura do campo e as setas andam e leem linha a linha, o que facilita revisar mensagens longas. Vale na próxima vez que o WinZapp iniciar.
+- Prévias de links (pedido na issue 1161): em Configurações &gt; Interface &gt; Mensagens, a nova lista "Personalizar a leitura das prévias de links:" escolhe se a prévia de um link é lida antes ou depois do texto da mensagem e quanto ela diz: detalhada (título, domínio e descrição) ou resumida (só título e domínio). O que a prévia ou o texto da mensagem já dizem é lido uma vez só. "Mostrar prévias de links na lista de mensagens" continua desligando a prévia, e o link em si sempre fica no texto da mensagem. Por padrão a prévia continua antes do texto, agora também com o domínio.
 
 - Resumo de mensagens com IA: o texto enviado para o resumo agora inclui a descrição por IA já salva de fotos, figurinhas e vídeos, as opções das enquetes (e os votos, quando conhecidos) e um trecho da mensagem que cada resposta cita. Quando algo pede de você uma resposta, um pedido, uma data ou um link, o resumo termina com uma lista curta desses itens.
 
@@ -282,6 +299,8 @@ NOVIDADES
 
 - Modo ausente: as duas opções, "Considerar-me ausente depois de um tempo sem usar o WinZapp" e os minutos sem usar o WinZapp, agora ficam direto em Configurações &gt; Geral, e não mais dentro da janela Notificações.
 
+- Com o modo ausente ativado, o WinZapp marca como lidas as novas mensagens da conversa aberta até acabar o tempo de inatividade, mesmo enquanto você usa outro aplicativo.
+
 - Atualização baixada à espera: se um lançamento mais novo do canal escolhido sai enquanto o WinZapp continua aberto, a atualização já baixada que aguarda a saída (Configurações &gt; Geral, instalar ao sair) ou que você deixou para depois é substituída por ele, sem perguntar e sem instalar nada. O WinZapp baixa e confere a versão nova e só então troca o pacote; se o download ou a conferência falhar, o último pacote verificado continua à espera. O canal e as verificações de integridade não mudam.
 
 - Configurações &gt; Geral, "Quando uma atualização do WinZapp terminar de baixar em segundo plano": "Perguntar se quero instalar agora" abre a pergunta de instalar assim que o download termina; "Só avisar que está pronta, e eu instalo pelo menu Ajuda" só avisa, e você instala quando quiser em Ajuda &gt; Instalar atualização baixada. Nenhuma das duas escolhas exige ligar a instalação ao sair.
@@ -292,7 +311,7 @@ NOVIDADES
 
 - Som da figurinha: Enter ou Espaço numa figurinha com som toca o som dela, como numa mensagem de voz, com os mesmos controles de pausa e velocidade.
 
-- Em Configurações &gt; Geral, a nova opção "Permanecer online mesmo com o WinZapp fechado (evita notificações do celular enquanto o WinZapp está rodando em segundo plano)" mantém a conta online enquanto você está usando o computador, mesmo com a janela do WinZapp em segundo plano, minimizada ou escondida na bandeja. Ela vem desativada. Quando você fica sem usar o computador pelo tempo da opção de ausência, a conta fica offline, a menos que haja uma ligação, uma gravação ou um áudio tocando.
+- Em Configurações &gt; Geral, a nova opção "Permanecer online mesmo com o WinZapp fechado (marcar mensagens de todas as conversas como lidas enquanto uso o computador)" mantém a conta online enquanto você está usando o computador, mesmo com a janela do WinZapp em segundo plano, minimizada ou escondida na bandeja. Ela vem desativada. Quando você fica sem usar o computador pelo tempo da opção de ausência, a conta fica offline, a menos que haja uma ligação, uma gravação ou um áudio tocando. Com a opção de permanecer online ativada, cada nova mensagem marca a conversa como lida, inclusive as mensagens anteriores, mesmo que você nunca a tenha aberto. O uso do teclado ou mouse em qualquer aplicativo reinicia a contagem. A leitura automática para quando termina o tempo de ausência.
 
 - Em Configurações &gt; Armazenamento, a nova opção "Reter mensagens temporárias dos grupos (desmarcado, elas são apagadas com seus arquivos de mídia quando expiram)" vem desmarcada. Desmarcada, o WinZapp apaga sozinho as mensagens temporárias dos grupos, e os arquivos de mídia delas, quando passa o tempo definido no grupo, nos dois motores (WPPConnect e Neonize). Mensagens favoritas e mensagens de antes de o tempo ser ativado ficam. Só a cópia deste computador é apagada; nada é apagado do WhatsApp. Marque a opção para guardar tudo, como antes.
 
@@ -319,6 +338,7 @@ NOVIDADES
 
 - Pesquisa na conversa (pedido na issue 1147): a pesquisa dentro de uma conversa (Ctrl+Shift+F) agora encontra todas as mensagens guardadas neste computador que combinam, mesmo as mais antigas que ainda não foram carregadas na lista. Ao ir para um resultado antigo, o WinZapp o traz para a lista, e o leitor de tela anuncia a posição entre todos os resultados.
 - Ordem de leitura da lista de mensagens: Abre uma janela onde você coloca as cinco partes da linha de uma mensagem (mensagem, nome, resposta a uma mensagem, hora, status) na ordem em que quer ouvi-las, com Mover para cima e Mover para baixo ou Alt+Seta para cima e Alt+Seta para baixo. Enquanto você não mudar, a ordem continua como antes. Só a lista de mensagens muda; os anúncios falados de novas mensagens e as notificações não mudam.
+- Barra de status (pedido na issue 1162): uma barra de status na parte de baixo da janela principal mostra, um campo por item, o estado da conexão, a sincronização e a hora da última, a conta ativa, o número de conversas, as mensagens e conversas não lidas, as mensagens aguardando envio, as mensagens que falharam ao enviar, os envios e downloads ativos com o progresso real e a operação em segundo plano atual. Com uma conversa aberta, mostra também as mensagens carregadas, não lidas e selecionadas, os participantes de um grupo, os resultados da busca, o tempo de gravação da mensagem de voz e o tempo decorrido e total da reprodução. Os leitores de tela leem a barra sob demanda (NVDA+End) sem mover o foco, e uma mudança nunca fala. Em Configurações &gt; Interface &gt; "Barra de status..." você liga ou desliga a barra, mostra ou oculta cada item, muda a ordem com Alt+Shift+Seta para cima e Alt+Shift+Seta para baixo e restaura o padrão. O WinZapp mostra só o que sabe: um item sem nada a dizer fica de fora, nunca estimado.
 
 CORREÇÕES
 
@@ -406,8 +426,15 @@ CORREÇÕES
 - Chamadas: as listas de microfone e alto-falante da janela de áudio da chamada agora mostram os dispositivos com os mesmos nomes de Configurações &gt; Áudio, um por dispositivo, em vez de nomes repetidos, cortados ou com códigos. Um dispositivo salvo que não está conectado continua na lista.
 - Chave Pix: uma chave Pix enviada numa conversa ou num grupo aparecia como "Atualização de pedido, referência ...: Pagamento solicitado, total R$ 0,00", como se fosse um pedido. Agora a linha diz "Chave Pix recebida" ou "Chave Pix enviada", com o tipo da chave e o nome em que ela está registrada, sem valor nenhum. Enter na mensagem, ou "Ver chave Pix..." no menu de contexto, abre uma janela com a chave e as instruções, e o botão "Copiar chave Pix" copia a chave (também em grupos). As chaves Pix que já estavam guardadas continuam aparecendo como antes.
 - Ligações recebidas: uma ligação recusada ou atendida no celular, ou que a pessoa que ligou desligou, não continua mais tocando no WinZapp. O toque, a janela da ligação e a barra da ligação na janela param, e o leitor de tela diz "Ligação encerrada" (issue 1145).
-- O som de erro de ortografia agora é um aviso próprio de duas notas curtas, em vez do que o NVDA reproduz, então, com o aviso de ortografia do NVDA ativado, os dois não se sobrepõem mais.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
+- O som de erro de ortografia agora é um aviso próprio de duas notas curtas, em vez do que o NVDA reproduz, então, com o aviso de ortografia do NVDA ativado, os dois não se sobrepõem mais.
+- Convites de grupo (issue 1160): um convite para entrar num grupo enviado numa conversa agora aparece na lista de mensagens ("Convite para entrar no grupo ...", com o texto de quem convidou), na prévia da lista de conversas e na notificação, em vez de deixar a conversa vazia. Pressione Enter no convite para abrir a janela Entrar no grupo por link, que mostra o grupo e só entra quando você aperta o botão; fechar a janela recusa o convite.
+- Seletor de reações (issue 1163): ao mudar o tom de pele de um emoji com as setas para a esquerda e para a direita, o leitor de tela não anuncia mais o novo emoji duas vezes.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Quick composer: keep all paragraphs when pasting text (#1165)
+- Stay online: mark incoming messages read in every chat while the computer is active (#1159)
+- Fix skin tone change announced twice in the reaction picker (#1163) (#1166)
+- Configurable link preview position and verbosity (#1161) (#1169)
+- Add a customizable status bar to the main window (#1162) (#1172)
+- Show group invitations in chats and let the user join from them (#1168)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -429,6 +456,7 @@ NOVIDADES
 - Sons de eventos: nova opção "Utilizar sons antigos do WhatsApp (2016)" em Definições &gt; Sons de eventos. Ativada, as mensagens que chegam à conversa aberta tocam o tom de mensagem recebida do WhatsApp de 2016 (as notificações mantêm os seus sons), ao começar a gravar uma mensagem de voz toca o som de início de 2016, ao enviá-la toca o som de paragem de 2016; ao cancelar uma mensagem de voz toca o som de erro de 2016, e uma gravação que não consegue começar também toca esse som. Ao marcar a caixa, é oferecida a transferência dos sons de 2016 para a pasta de sons, e se a transferência falhar os sons atuais continuam em uso; numa instalação que mantém apenas os sons originais do WhatsApp, a opção aparece indisponível com o motivo ao lado.
 - Portátil: a oferta para utilizar as contas do WinZapp instalado aparece agora no idioma da cópia instalada quando o portátil ainda não escolheu um idioma, em vez de aparecer sempre em inglês.
 - Campo de mensagem (pedido na issue 1083): em Definições &gt; Interface &gt; Mensagens, a nova opção "Mover por linha, e não por parágrafo, com as setas para cima e para baixo no campo de mensagem" vem desmarcada. Desmarcada, as setas movem-se por parágrafo, como sempre foi. Marcada, as linhas longas passam a quebrar na largura do campo e as setas movem-se e leem linha a linha, o que facilita rever mensagens longas. Aplica-se na próxima vez que o WinZapp iniciar.
+- Pré-visualizações de links (pedido na issue 1161): em Definições &gt; Interface &gt; Mensagens, a nova lista "Como ler as pré-visualizações de links:" escolhe se a pré-visualização de uma ligação é lida antes ou depois do texto da mensagem e quanto diz: detalhada (título, domínio e descrição) ou resumida (só título e domínio). O que a pré-visualização ou o texto da mensagem já dizem é lido uma só vez. "Mostrar pré-visualizações de links na lista de mensagens" continua a desligar a pré-visualização, e a ligação em si fica sempre no texto da mensagem. Por predefinição a pré-visualização continua antes do texto, agora também com o domínio.
 
 - Resumo de mensagens com IA: o texto enviado para o resumo passa a incluir a descrição por IA já guardada de fotos, autocolantes e vídeos, as opções das sondagens (e os votos, quando conhecidos) e um excerto da mensagem que cada resposta cita. Quando algo lhe pede uma resposta, um pedido, uma data ou uma ligação, o resumo termina com uma lista curta desses itens.
 
@@ -480,6 +508,8 @@ NOVIDADES
 
 - Modo ausente: as duas opções, "Considerar-me ausente após algum tempo sem utilizar o WinZapp" e os minutos sem utilizar o WinZapp, passam a estar diretamente em Definições &gt; Geral, e já não dentro da janela Notificações.
 
+- Com o modo ausente ativo, o WinZapp marca como lidas as novas mensagens da conversa aberta até terminar o período de inatividade, mesmo enquanto utiliza outra aplicação.
+
 - Atualização descarregada à espera: se sair uma versão mais recente do canal escolhido enquanto o WinZapp continua aberto, a atualização já descarregada que aguarda a saída (Configurações &gt; Geral, instalar ao sair) ou que deixou para depois é substituída por ela, sem perguntar e sem instalar nada. O WinZapp descarrega e verifica a versão nova e só então troca o pacote; se a transferência ou a verificação falhar, o último pacote verificado continua à espera. O canal e as verificações de integridade não mudam.
 
 - Configurações &gt; Geral, "Quando uma atualização do WinZapp terminar de ser descarregada em segundo plano": "Perguntar se quero instalar agora" abre a pergunta de instalação assim que a transferência termina; "Apenas avisar que está pronta; instalo-a a partir do menu Ajuda" apenas avisa, e instala quando quiser em Ajuda &gt; Instalar atualização transferida. Nenhuma das duas escolhas exige ativar a instalação ao sair.
@@ -490,7 +520,7 @@ NOVIDADES
 
 - Som do sticker: Enter ou Espaço num sticker com som toca o seu som, como numa mensagem de voz, com os mesmos controlos de pausa e velocidade.
 
-- Em Definições &gt; Geral, a nova opção "Permanecer online mesmo com o WinZapp fechado (evita notificações do telemóvel enquanto o WinZapp está a funcionar em segundo plano)" mantém a conta online enquanto está a utilizar o computador, mesmo com a janela do WinZapp em segundo plano, minimizada ou escondida no tabuleiro. Vem desativada. Quando fica sem utilizar o computador durante o tempo da opção de ausência, a conta fica offline, a menos que haja uma chamada, uma gravação ou um áudio a tocar.
+- Em Definições &gt; Geral, a nova opção "Permanecer online mesmo com o WinZapp fechado (marcar as mensagens de todas as conversas como lidas enquanto utilizo o computador)" mantém a conta online enquanto está a utilizar o computador, mesmo com a janela do WinZapp em segundo plano, minimizada ou escondida no tabuleiro. Vem desativada. Quando fica sem utilizar o computador durante o tempo da opção de ausência, a conta fica offline, a menos que haja uma chamada, uma gravação ou um áudio a tocar. Com a opção de permanecer online ativa, cada nova mensagem marca a conversa como lida, incluindo as mensagens anteriores, mesmo que nunca a tenha aberto. O uso do teclado ou do rato em qualquer aplicação reinicia a contagem. A leitura automática para no fim do período de inatividade.
 
 - Em Definições &gt; Armazenamento, a nova opção "Reter as mensagens temporárias dos grupos (desmarcado, são apagadas com os respetivos ficheiros multimédia quando expiram)" vem desmarcada. Desmarcada, o WinZapp apaga automaticamente as mensagens temporárias dos grupos, e os ficheiros multimédia respetivos, quando passa o tempo definido no grupo, nos dois motores (WPPConnect e Neonize). As mensagens favoritas e as de antes de o tempo ser ativado ficam. Só a cópia deste computador é apagada; nada é apagado do WhatsApp. Marque a opção para guardar tudo, como antes.
 
@@ -517,6 +547,7 @@ NOVIDADES
 
 - Pesquisa na conversa (pedido na issue 1147): a pesquisa dentro de uma conversa (Ctrl+Shift+F) passa a encontrar todas as mensagens guardadas neste computador que correspondem, mesmo as mais antigas que ainda não foram carregadas na lista. Ao ir para um resultado antigo, o WinZapp traz-o para a lista, e o leitor de ecrã anuncia a posição entre todos os resultados.
 - Ordem de leitura da lista de mensagens: Abre uma janela onde coloca as cinco partes da linha de uma mensagem (mensagem, nome, resposta a uma mensagem, hora, estado) pela ordem em que quer ouvi-las, com Mover para cima e Mover para baixo ou Alt+Seta para cima e Alt+Seta para baixo. Enquanto não a mudar, a ordem fica como antes. Só a lista de mensagens muda; os anúncios falados de novas mensagens e as notificações não mudam.
+- Barra de estado (pedido na issue 1162): uma barra de estado na parte de baixo da janela principal mostra, um campo por item, o estado da ligação, a sincronização e a hora da última, a conta ativa, o número de conversas, as mensagens e conversas não lidas, as mensagens a aguardar envio, as mensagens que falharam ao enviar, os envios e transferências ativos com o progresso real e a operação em segundo plano atual. Com uma conversa aberta, mostra também as mensagens carregadas, não lidas e selecionadas, os participantes de um grupo, os resultados da pesquisa, o tempo de gravação da mensagem de voz e o tempo decorrido e total da reprodução. Os leitores de ecrã leem a barra a pedido (NVDA+End) sem mover o foco, e uma alteração nunca fala. Em Configurações &gt; Interface &gt; "Barra de estado..." liga ou desliga a barra, mostra ou oculta cada item, muda a ordem com Alt+Shift+Seta para cima e Alt+Shift+Seta para baixo e repõe as predefinições. O WinZapp mostra só o que sabe: um item sem nada a dizer fica de fora, nunca estimado.
 
 CORREÇÕES
 
@@ -604,8 +635,15 @@ CORREÇÕES
 - Chamadas: as listas de microfone e altifalante da janela de áudio da chamada passam a mostrar os dispositivos com os mesmos nomes de Definições &gt; Áudio, um por dispositivo, em vez de nomes repetidos, cortados ou com códigos. Um dispositivo guardado que não está ligado continua na lista.
 - Chave Pix: uma chave Pix enviada numa conversa ou num grupo aparecia como "Atualização de encomenda, referência ...: Pagamento pedido, total R$ 0.00", como se fosse uma encomenda. Agora a linha diz "Chave Pix recebida" ou "Chave Pix enviada", com o tipo da chave e o nome em que está registada, sem qualquer valor. Enter na mensagem, ou "Ver chave Pix..." no menu de contexto, abre uma janela com a chave e as instruções, e o botão "Copiar chave Pix" copia a chave (também nos grupos). As chaves Pix que já estavam guardadas continuam a aparecer como antes.
 - Chamadas recebidas: uma chamada recusada ou atendida no telemóvel, ou que quem ligou desligou, deixa de continuar a tocar no WinZapp. O toque, a janela da chamada e a barra da chamada na janela param, e o leitor de ecrã diz "Chamada terminada" (issue 1145).
-- O som de erro ortográfico agora é um aviso próprio de duas notas curtas, em vez do que o NVDA reproduz, por isso, com o aviso de ortografia do NVDA ativado, os dois já não se sobrepõem.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
+- O som de erro ortográfico agora é um aviso próprio de duas notas curtas, em vez do que o NVDA reproduz, por isso, com o aviso de ortografia do NVDA ativado, os dois já não se sobrepõem.
+- Convites de grupo (issue 1160): um convite para entrar num grupo enviado numa conversa passa a aparecer na lista de mensagens ("Convite para entrar no grupo ...", com o texto de quem convidou), na pré-visualização da lista de conversas e na notificação, em vez de deixar a conversa vazia. Prima Enter no convite para abrir a janela Entrar no grupo por ligação, que mostra o grupo e só entra quando prime o botão; fechar a janela recusa o convite.
+- Seletor de reações (issue 1163): ao mudar o tom de pele de um emoji com as setas esquerda e direita, o leitor de ecrã deixa de anunciar o novo emoji duas vezes.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Quick composer: keep all paragraphs when pasting text (#1165)
+- Stay online: mark incoming messages read in every chat while the computer is active (#1159)
+- Fix skin tone change announced twice in the reaction picker (#1163) (#1166)
+- Configurable link preview position and verbosity (#1161) (#1169)
+- Add a customizable status bar to the main window (#1162) (#1172)
+- Show group invitations in chats and let the user join from them (#1168)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -627,6 +665,7 @@ NOVEDADES
 - Sonidos de eventos: nueva opción "Utilizar sonidos antiguos de WhatsApp (2016)" en Configuración &gt; Sonidos de eventos. Activada, los mensajes que llegan al chat abierto suenan con el tono de mensaje entrante de WhatsApp de 2016 (las notificaciones conservan sus sonidos), al empezar a grabar una nota de voz suena el sonido de inicio de 2016, al enviarla suena el sonido de detención de 2016; al cancelar una nota de voz suena el sonido de error de 2016, y una grabación que no puede empezar también suena con ese sonido. Al marcar la casilla se ofrece descargar los sonidos de 2016 a la carpeta de sonidos, y si la descarga falla se siguen usando los sonidos actuales; en una instalación que conserva solo los sonidos originales de WhatsApp, la opción aparece desactivada con el motivo al lado.
 - Portable: la oferta para usar las cuentas del WinZapp instalado ahora aparece en el idioma de la copia instalada cuando el portable aún no eligió idioma, en lugar de aparecer siempre en inglés.
 - Campo de mensaje (pedido en la issue 1083): en Configuración &gt; Interfaz &gt; Mensajes, la nueva opción "Mover por línea, y no por párrafo, con las flechas arriba y abajo en el campo de mensaje" viene desmarcada. Desmarcada, las flechas se mueven por párrafo, como siempre. Marcada, las líneas largas se ajustan al ancho del campo y las flechas se mueven y leen línea a línea, lo que facilita revisar mensajes largos. Se aplica la próxima vez que se inicie WinZapp.
+- Vistas previas de enlaces (pedido en la issue 1161): en Configuración &gt; Interfaz &gt; Mensajes, la nueva lista "Cómo se leen las vistas previas de enlaces:" elige si la vista previa de un enlace se lee antes o después del texto del mensaje y cuánto dice: detallada (título, dominio y descripción) o breve (solo título y dominio). Lo que la vista previa o el texto del mensaje ya dicen se lee una sola vez. "Mostrar vistas previas de enlaces en la lista de mensajes" sigue desactivando la vista previa, y el enlace siempre queda en el texto del mensaje. Por defecto la vista previa sigue yendo antes del texto, ahora también con el dominio.
 
 - Resumen de mensajes con IA: el texto que se envía para el resumen ahora incluye la descripción por IA ya guardada de fotos, stickers y vídeos, las opciones de las encuestas (y sus votos, cuando se conocen) y un extracto del mensaje que cita cada respuesta. Cuando algo te pide una respuesta, una petición, una fecha o un enlace, el resumen termina con una lista breve de esos elementos.
 
@@ -678,6 +717,8 @@ NOVEDADES
 
 - Modo ausente: sus dos opciones, "Considerarme ausente tras un tiempo sin usar WinZapp" y los minutos sin usar WinZapp, ahora están directamente en Configuración &gt; General, y ya no dentro de la ventana Notificaciones.
 
+- Con el modo ausente activado, WinZapp marca como leídos los mensajes nuevos del chat abierto hasta que se agota el tiempo de inactividad, aunque uses otra aplicación.
+
 - Actualización descargada en espera: si sale una versión más reciente del canal elegido mientras WinZapp sigue abierto, la actualización ya descargada que espera a que salgas (Configuración &gt; General, instalar al salir) o que dejaste para después se sustituye por ella, sin preguntar y sin instalar nada. WinZapp descarga y comprueba la versión nueva y solo entonces cambia el paquete; si la descarga o la comprobación falla, el último paquete verificado sigue esperando. El canal y las comprobaciones de integridad no cambian.
 
 - Configuración &gt; General, "Cuando se haya descargado en segundo plano una actualización de WinZapp": "Preguntar si quiero instalarla ahora" abre la pregunta de instalación en cuanto termina la descarga; "Solo avisar de que está lista, y la instalo desde el menú Ayuda" solo avisa, y la instalas cuando quieras desde Ayuda &gt; Instalar actualización descargada. Ninguna de las dos opciones exige activar la instalación al salir.
@@ -688,7 +729,7 @@ NOVEDADES
 
 - Sonido del sticker: Enter o Espacio en un sticker con sonido reproduce su sonido, como en un mensaje de voz, con los mismos controles de pausa y velocidad.
 
-- En Ajustes &gt; General, la nueva opción "Permanecer en línea aunque WinZapp esté cerrado (evita las notificaciones del móvil mientras WinZapp se ejecuta en segundo plano)" mantiene la cuenta en línea mientras usas el ordenador, aunque la ventana de WinZapp esté en segundo plano, minimizada u oculta en la bandeja. Viene desactivada. Cuando dejas el ordenador sin usar durante el tiempo de la opción de ausencia, la cuenta pasa a desconectada, salvo que haya una llamada, una grabación o un audio en reproducción.
+- En Ajustes &gt; General, la nueva opción "Permanecer en línea aunque WinZapp esté cerrado (marcar como leídos los mensajes de todos los chats mientras uso el ordenador)" mantiene la cuenta en línea mientras usas el ordenador, aunque la ventana de WinZapp esté en segundo plano, minimizada u oculta en la bandeja. Viene desactivada. Cuando dejas el ordenador sin usar durante el tiempo de la opción de ausencia, la cuenta pasa a desconectada, salvo que haya una llamada, una grabación o un audio en reproducción. Si activas la opción de permanecer en línea, cada mensaje nuevo marca su chat como leído, incluidos los mensajes anteriores, aunque nunca lo hayas abierto. Usar el teclado o el ratón en cualquier aplicación reinicia la cuenta. La lectura automática se detiene al agotarse el tiempo de inactividad.
 
 - En Ajustes &gt; Almacenamiento, la nueva opción "Conservar los mensajes temporales de los grupos (si no, se eliminan con sus archivos multimedia al caducar)" viene desmarcada. Mientras está desmarcada, WinZapp elimina automáticamente los mensajes temporales de los grupos, y sus archivos multimedia, cuando pasa el tiempo definido en el grupo, con los dos motores (WPPConnect y Neonize). Los mensajes destacados y los anteriores a la activación del temporizador se conservan. Solo se elimina la copia de este equipo; no se elimina nada de WhatsApp. Marca la opción para conservarlo todo, como antes.
 
@@ -715,6 +756,7 @@ NOVEDADES
 
 - Búsqueda en el chat (pedido en la issue 1147): la búsqueda dentro de un chat (Ctrl+Shift+F) ahora encuentra todos los mensajes guardados en este equipo que coinciden, incluso los más antiguos que aún no se han cargado en la lista. Al ir a un resultado antiguo, WinZapp lo trae a la lista y el lector de pantalla anuncia su posición entre todos los resultados.
 - Orden de lectura de la lista de mensajes: Abre una ventana donde pones las cinco partes de la línea de un mensaje (mensaje, nombre, respuesta a un mensaje, hora, estado) en el orden en que quieres oírlas, con Subir y Bajar o Alt+Arriba y Alt+Abajo. Mientras no lo cambies, el orden sigue como antes. Solo cambia la lista de mensajes; los anuncios hablados de mensajes nuevos y las notificaciones emergentes no cambian.
+- Barra de estado (petición de la issue 1162): una barra de estado en la parte inferior de la ventana principal muestra, un campo por elemento, el estado de la conexión, la sincronización y la hora de la última, la cuenta activa, el número de chats, los mensajes y chats sin leer, los mensajes pendientes de enviar, los mensajes que no se pudieron enviar, las subidas y descargas activas con su progreso real y la operación en segundo plano actual. Con un chat abierto, muestra además los mensajes cargados, sin leer y seleccionados, los participantes de un grupo, los resultados de búsqueda, el tiempo de grabación del mensaje de voz y el tiempo transcurrido y total de reproducción. Los lectores de pantalla la leen a petición (NVDA+End) sin mover el foco, y un cambio nunca habla. En Configuración &gt; Interfaz &gt; "Barra de estado..." activas o desactivas la barra, muestras u ocultas cada elemento, cambias el orden con Alt+Mayús+Flecha arriba y Alt+Mayús+Flecha abajo y restauras los valores predeterminados. WinZapp muestra solo lo que sabe: un elemento sin nada que decir queda fuera, nunca estimado.
 
 CORRECCIONES
 
@@ -802,8 +844,15 @@ CORRECCIONES
 - Llamadas: las listas de micrófono y altavoz de la ventana de audio de la llamada ahora muestran los dispositivos con los mismos nombres que Configuración &gt; Audio, uno por dispositivo, en lugar de nombres repetidos, cortados o con códigos. Un dispositivo guardado que no está conectado sigue en la lista.
 - Clave Pix: una clave Pix enviada en una conversación o en un grupo aparecía como "Actualización de pedido, referencia ...: Pago solicitado, total R$ 0,00", como si fuera un pedido. Ahora la fila dice "Clave Pix recibida" o "Clave Pix enviada", con el tipo de clave y el nombre al que está registrada, sin ningún importe. Enter sobre el mensaje, o "Ver clave Pix..." en su menú contextual, abre una ventana con la clave y las instrucciones, y el botón "Copiar clave Pix" copia la clave (también en grupos). Las claves Pix que ya estaban guardadas siguen apareciendo como antes.
 - Llamadas entrantes: una llamada rechazada o contestada en el móvil, o que quien llamaba ha colgado, ya no sigue sonando en WinZapp. El tono, la ventana de la llamada y la barra de llamada de la ventana se detienen, y el lector de pantalla dice "Llamada finalizada" (issue 1145).
-- El sonido de error de ortografía ahora es un aviso propio de dos notas cortas en lugar del que reproduce NVDA, así que, con el aviso de ortografía de NVDA activado, los dos ya no se superponen.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
+- El sonido de error de ortografía ahora es un aviso propio de dos notas cortas en lugar del que reproduce NVDA, así que, con el aviso de ortografía de NVDA activado, los dos ya no se superponen.
+- Invitaciones a grupos (issue 1160): una invitación para unirse a un grupo enviada en un chat ahora aparece en la lista de mensajes ("Invitación para unirse al grupo ...", con el texto de quien invita), en la vista previa de la lista de chats y en la notificación, en lugar de dejar el chat vacío. Pulsa Intro en la invitación para abrir la ventana de unirse al grupo por enlace, que muestra el grupo y solo entra cuando pulsas el botón; cerrar la ventana rechaza la invitación.
+- Selector de reacciones (issue 1163): al cambiar el tono de piel de un emoji con las flechas izquierda y derecha, el lector de pantalla ya no anuncia el nuevo emoji dos veces.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Quick composer: keep all paragraphs when pasting text (#1165)
+- Stay online: mark incoming messages read in every chat while the computer is active (#1159)
+- Fix skin tone change announced twice in the reaction picker (#1163) (#1166)
+- Configurable link preview position and verbosity (#1161) (#1169)
+- Add a customizable status bar to the main window (#1162) (#1172)
+- Show group invitations in chats and let the user join from them (#1168)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -825,6 +874,7 @@ NOWOŚCI
 - Dźwięki zdarzeń: nowa opcja "Używaj starych dźwięków WhatsAppa (2016)" w Ustawieniach &gt; Dźwięki zdarzeń. Gdy jest zaznaczona, wiadomości przychodzące do otwartego czatu odtwarzają ton wiadomości przychodzącej WhatsApp z 2016 roku (powiadomienia zachowują swoje dźwięki), rozpoczęcie nagrywania wiadomości głosowej odtwarza dźwięk rozpoczęcia z 2016 roku, wysłanie jej odtwarza dźwięk zatrzymania z 2016 roku, odrzucenie nagrania wiadomości głosowej odtwarza dźwięk błędu z 2016 roku, a nagranie, które nie może się rozpocząć, odtwarza ten sam dźwięk. Zaznaczenie pola proponuje pobranie dźwięków z 2016 roku do folderu dźwięków, a jeśli pobieranie się nie powiedzie, nadal używane są obecne dźwięki; w instalacji zachowującej tylko oryginalne dźwięki WhatsAppa opcja jest niedostępna, a powód widnieje obok.
 - Wersja przenośna: oferta użycia kont zainstalowanego WinZappa pojawia się teraz w języku zainstalowanej kopii, gdy wersja przenośna nie wybrała jeszcze języka, zamiast zawsze pojawiać się po angielsku.
 - Pole wiadomości (zgłoszenie #1083): w Ustawienia &gt; Interfejs &gt; Wiadomości opcja „W polu wiadomości strzałki w górę i w dół przesuwają kursor o jeden wiersz (po ponownym uruchomieniu)” jest domyślnie wyłączona. Domyślnie strzałki przesuwają kursor o akapit. Po włączeniu opcji WinZapp zawija tekst na szerokość pola, a strzałki przechodzą między widocznymi wierszami. Zmiana działa po ponownym uruchomieniu WinZappa.
+- Podglądy linków (zgłoszenie #1161): w Ustawienia &gt; Interfejs &gt; Wiadomości nowa lista „Sposób odczytu podglądów linków:” wybiera, czy podgląd linku jest czytany przed tekstem wiadomości, czy po nim, oraz jak dużo mówi: szczegółowo (tytuł, domena i opis) albo krótko (tylko tytuł i domena). To, co podgląd lub tekst wiadomości już mówi, jest czytane tylko raz. Opcja pokazywania podglądów linków nadal je wyłącza, a sam link zawsze zostaje w tekście wiadomości. Domyślnie podgląd jest przed tekstem, teraz także z domeną.
 
 - Podsumowania czatów przez AI: tekst przekazywany do podsumowania obejmuje też zapisane opisy zdjęć, naklejek i filmów, odpowiedzi w ankietach wraz z liczbą głosów, jeśli jest znana, oraz krótkie fragmenty cytowanych wiadomości. Na końcu podsumowania AI wymienia istotne pytania, prośby, terminy i linki, jeśli pojawiają się w wiadomościach.
 
@@ -876,6 +926,8 @@ NOWOŚCI
 
 - Tryb nieobecności: przełącznik ustawiania statusu offline i pole czasu bezczynności w WinZappie są teraz bezpośrednio w kategorii „Ogólne” w ustawieniach. Dotychczas znajdowały się w oknie „Powiadomienia”.
 
+- Gdy tryb nieobecności jest włączony, WinZapp oznacza nowe wiadomości w otwartym czacie jako przeczytane do upływu czasu bezczynności, nawet gdy korzystasz z innego programu.
+
 - Oczekująca aktualizacja: gdy podczas pracy WinZappa pojawi się nowsze wydanie w wybranym kanale, zastąpi ono pobraną aktualizację odłożoną na później lub czekającą na zamknięcie programu. WinZapp pobiera i weryfikuje nowszą paczkę przed wymianą. Jeśli pobieranie lub weryfikacja się nie powiedzie, ostatni sprawdzony pakiet pozostanie gotowy. Sama wymiana pakietu odbywa się bez pytania i bez instalacji. Ustawienie kanału i zasady weryfikacji pozostają takie same.
 
 - W kategorii „Ogólne” w ustawieniach opcja „Gdy pobieranie aktualizacji WinZappa w tle dobiegnie końca” pozwala wybrać „Pytaj, czy zainstalować ją od razu” albo „Tylko powiadamiaj o gotowej aktualizacji. Zainstaluję ją z menu Pomoc”. W drugim przypadku samodzielnie wybierasz Pomoc &gt; Zainstaluj pobraną aktualizację. Oba ustawienia działają także przy wyłączonej instalacji przy zakończeniu pracy.
@@ -886,7 +938,7 @@ NOWOŚCI
 
 - Dźwięk naklejki: Enter lub Spacja na naklejce z dźwiękiem uruchamia odtwarzanie. Można je wstrzymać i zmienić jego szybkość, tak jak przy wiadomości głosowej.
 
-- W Ustawieniach &gt; Ogólne nowa opcja „Pozostań online, gdy WinZapp działa w tle (może ograniczyć powiadomienia na telefonie)” utrzymuje konto online, gdy korzystasz z komputera, nawet gdy okno WinZappa jest w tle, zminimalizowane lub ukryte w zasobniku. Domyślnie jest wyłączona. Gdy nie używasz komputera przez czas ustawiony w opcji nieobecności, konto przechodzi w tryb offline, chyba że trwa połączenie, nagrywanie lub odtwarzanie dźwięku.
+- W Ustawieniach &gt; Ogólne nowa opcja „Pozostań online, gdy WinZapp działa w tle (oznaczaj wiadomości we wszystkich czatach jako przeczytane, gdy korzystam z komputera)” utrzymuje konto online, gdy korzystasz z komputera, nawet gdy okno WinZappa jest w tle, zminimalizowane lub ukryte w zasobniku. Domyślnie jest wyłączona. Gdy nie używasz komputera przez czas ustawiony w opcji nieobecności, konto przechodzi w tryb offline, chyba że trwa połączenie, nagrywanie lub odtwarzanie dźwięku. Gdy opcja pozostawania online jest włączona, każda nowa wiadomość oznacza cały czat jako przeczytany, łącznie z wcześniejszymi wiadomościami, nawet jeśli czat nigdy nie był otwierany. Użycie klawiatury lub myszy w dowolnym programie uruchamia odliczanie od nowa. Po upływie czasu bezczynności automatyczne oznaczanie ustaje.
 
 - W Ustawienia &gt; Pamięć nowa opcja "Zachowuj znikające wiadomości w grupach (w przeciwnym razie są usuwane razem z plikami multimedialnymi po wygaśnięciu)" jest domyślnie wyłączona. Gdy jest wyłączona, WinZapp automatycznie usuwa znikające wiadomości w grupach i ich pliki multimedialne, gdy minie czas ustawiony w grupie, w obu silnikach (WPPConnect i Neonize). Wiadomości z gwiazdką i wiadomości sprzed włączenia czasomierza zostają. Usuwana jest tylko kopia na tym komputerze; z WhatsApp nic nie jest usuwane. Zaznacz opcję, aby zachować wszystko, jak dawniej.
 
@@ -913,6 +965,7 @@ NOWOŚCI
 
 - Wyszukiwanie w czacie (prośba w issue 1147): wyszukiwanie wewnątrz czatu (Ctrl+Shift+F) znajduje teraz wszystkie pasujące wiadomości zapisane na tym komputerze, także starsze, które nie zostały jeszcze wczytane do listy. Po przejściu do starego wyniku WinZapp wczytuje go do listy, a czytnik ekranu ogłasza jego pozycję wśród wszystkich wyników.
 - Kolejność czytania listy wiadomości: Otwiera okno, w którym ustawiasz pięć części wiersza wiadomości (wiadomość, nazwa, odpowiedź na wiadomość, godzina, stan) w kolejności, w jakiej chcesz je słyszeć, przyciskami Przesuń w górę i Przesuń w dół albo Alt+strzałka w górę i Alt+strzałka w dół. Dopóki tego nie zmienisz, kolejność zostaje jak dotychczas. Zmienia się tylko lista wiadomości; głosowe powiadomienia o nowych wiadomościach i powiadomienia toast się nie zmieniają.
+- Pasek stanu (prośba z zgłoszenia 1162): pasek stanu u dołu głównego okna pokazuje, po jednym polu na element, stan połączenia, synchronizację i czas ostatniej, aktywne konto, liczbę czatów, nieprzeczytane wiadomości i czaty, wiadomości oczekujące na wysłanie, wiadomości, których nie udało się wysłać, aktywne wysyłanie i pobieranie plików z rzeczywistym postępem oraz bieżącą operację w tle. Przy otwartym czacie pokazuje też wczytane, nieprzeczytane i zaznaczone wiadomości, uczestników grupy, wyniki wyszukiwania, czas nagrywania wiadomości głosowej oraz czas odtwarzania, który upłynął, i całkowity. Czytniki ekranu czytają pasek na żądanie (NVDA+End) bez przenoszenia fokusu, a zmiana nigdy nie jest wypowiadana. W Ustawienia &gt; Interfejs &gt; "Pasek stanu..." włączasz lub wyłączasz pasek, pokazujesz lub ukrywasz każdy element, zmieniasz kolejność skrótami Alt+Shift+Strzałka w górę i Alt+Shift+Strzałka w dół oraz przywracasz domyślne. WinZapp pokazuje tylko to, co wie: element bez niczego do powiedzenia jest pomijany, nigdy szacowany.
 
 POPRAWKI
 
@@ -1000,8 +1053,15 @@ POPRAWKI
 - Połączenia: w ustawieniach dźwięku połączeń urządzenia nagrywające i odtwarzające mają te same nazwy co w Ustawienia &gt; Dźwięk. Na każdej liście urządzenie pojawia się raz, z pełną, czytelną nazwą. Zapisane urządzenie pozostaje na liście także po odłączeniu.
 - Klucz Pix: klucz Pix wysłany na czacie lub w grupie wyświetlał się jako „Aktualizacja zamówienia, numer ...: Poproszono o płatność, suma R$ 0,00”, tak jakby było to zamówienie. Teraz wiersz mówi „Otrzymany klucz Pix” albo „Wysłany klucz Pix”, z typem klucza i nazwą, na którą jest zarejestrowany, bez żadnej kwoty. Enter na wiadomości lub „Pokaż klucz Pix...” w menu kontekstowym otwiera okno z kluczem i instrukcjami, a przycisk „Kopiuj klucz Pix” kopiuje klucz (także w grupach). Klucze Pix zapisane wcześniej wyświetlają się tak jak dotąd.
 - Połączenia przychodzące: połączenie odrzucone lub odebrane na telefonie albo zakończone przez dzwoniącego nie dzwoni już dalej w WinZapp. Dzwonek, okno połączenia i pasek połączenia w oknie zatrzymują się, a czytnik ekranu mówi „Połączenie zakończone” (issue 1145).
-- Dźwięk błędu pisowni to teraz własny, krótki sygnał z dwóch nut, a nie ten odtwarzany przez NVDA, więc przy włączonym ostrzeżeniu o błędach pisowni w NVDA oba dźwięki już się nie nakładają.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
+- Dźwięk błędu pisowni to teraz własny, krótki sygnał z dwóch nut, a nie ten odtwarzany przez NVDA, więc przy włączonym ostrzeżeniu o błędach pisowni w NVDA oba dźwięki już się nie nakładają.
+- Zaproszenia do grup (issue 1160): zaproszenie do dołączenia do grupy wysłane w czacie pojawia się teraz na liście wiadomości („Zaproszenie do grupy ...”, z tekstem zapraszającego), w podglądzie listy czatów i w powiadomieniu, zamiast pozostawiać pusty czat. Naciśnij Enter na zaproszeniu, aby otworzyć okno dołączania do grupy przez link, które pokazuje grupę i dołącza dopiero po naciśnięciu przycisku; zamknięcie okna odrzuca zaproszenie.
+- Wybór reakcji (issue 1163): zmiana odcienia skóry emoji strzałkami w lewo i w prawo nie powoduje już dwukrotnego odczytania nowego emoji przez czytnik ekranu.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Quick composer: keep all paragraphs when pasting text (#1165)
+- Stay online: mark incoming messages read in every chat while the computer is active (#1159)
+- Fix skin tone change announced twice in the reaction picker (#1163) (#1166)
+- Configurable link preview position and verbosity (#1161) (#1169)
+- Add a customizable status bar to the main window (#1162) (#1172)
+- Show group invitations in chats and let the user join from them (#1168)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1023,6 +1083,7 @@ YENİLİKLER
 - Olay sesleri: Ayarlar &gt; Olay sesleri bölümünde yeni "Eski WhatsApp seslerini kullan (2016)" seçeneği. İşaretliyken açık sohbete gelen mesajlar WhatsApp'ın 2016 gelen mesaj tonunu çalar (bildirimler kendi seslerini korur), sesli mesaj kaydı başlarken 2016 başlangıç sesi, sesli mesaj gönderilirken 2016 durdurma sesi çalar; sesli mesaj iptal edildiğinde 2016 hata sesi çalar ve başlatılamayan bir kayıt da aynı sesi çalar. Kutu işaretlendiğinde 2016 seslerinin ses klasörüne indirilmesi önerilir ve indirme başarısız olursa mevcut sesler kullanılmaya devam eder; yalnızca özgün WhatsApp seslerini tutan bir kurulumda seçenek, yanında nedeniyle birlikte devre dışı görünür.
 - Taşınabilir: kurulu WinZapp'in hesaplarını kullanma teklifi, taşınabilir sürüm henüz dil seçmediyse artık her zaman İngilizce görünmek yerine kurulu kopyanın dilinde görünür.
 - Mesaj kutusu (issue 1083 isteği): Ayarlar &gt; Arayüz &gt; Mesajlar bölümündeki yeni "Mesaj kutusunda yukarı ve aşağı oklar paragraf yerine satır satır gezinsin" seçeneği varsayılan olarak kapalıdır. Kapalıyken oklar her zamanki gibi paragraf paragraf gezinir. Açıkken uzun satırlar kutunun genişliğinde alt satıra kayar, oklar satır satır gezinir ve okur; bu, uzun mesajları gözden geçirmeyi kolaylaştırır. WinZapp'ın bir sonraki başlatılışında geçerli olur.
+- Bağlantı önizlemeleri (issue 1161 isteği): Ayarlar &gt; Arayüz &gt; Mesajlar bölümündeki yeni "Bağlantı önizlemelerinin okunma biçimi:" listesi, bir bağlantının önizlemesinin mesaj metninden önce mi sonra mı okunacağını ve ne kadar şey söyleyeceğini seçer: ayrıntılı (başlık, alan adı ve açıklama) ya da kısa (yalnızca başlık ve alan adı). Önizlemenin ya da mesaj metninin zaten söylediği şey bir kez okunur. Bağlantı önizlemelerini gösterme seçeneği önizlemeyi yine kapatır ve bağlantının kendisi her zaman mesaj metninde kalır. Varsayılan olarak önizleme metnin önünde kalır, artık alan adıyla birlikte.
 
 - Yapay zeka ile ileti özeti: özet için gönderilen metin artık fotoğraf, çıkartma ve videolar için önceden kaydedilmiş yapay zeka açıklamasını, anketlerin seçeneklerini (biliniyorsa oylarını) ve her yanıtın alıntıladığı iletiden kısa bir bölümü içerir. Bir şey sizden yanıt, rica, tarih veya bağlantı istiyorsa özet bu öğelerin kısa bir listesiyle biter.
 
@@ -1074,6 +1135,8 @@ YENİLİKLER
 
 - Uzakta kipi: iki seçeneği, "WinZapp kullanılmadan belirli bir süre geçtikten sonra beni uzakta say" ve WinZapp kullanılmayan dakika, artık Bildirimler penceresinde değil, doğrudan Ayarlar &gt; Genel içinde.
 
+- Uzakta kipi açıkken WinZapp, başka bir uygulama kullanıyor olsanız bile hareketsizlik süresi dolana kadar açık sohbete gelen yeni iletileri okundu olarak işaretler.
+
 - Bekleyen indirilmiş güncelleme: WinZapp açıkken seçili kanalda daha yeni bir sürüm çıkarsa, çıkışı bekleyen (Ayarlar &gt; Genel, çıkışta yükle) ya da sonraya bıraktığınız indirilmiş güncelleme, sormadan ve hiçbir şey yüklemeden onunla değiştirilir. WinZapp yeni sürümü indirip denetler ve paketi ancak ondan sonra değiştirir; indirme veya denetim başarısız olursa son doğrulanmış paket beklemeye devam eder. Kanal ve bütünlük denetimleri değişmez.
 
 - Ayarlar &gt; Genel, "Bir WinZapp güncellemesinin indirilmesi arka planda bittiğinde": "Şimdi yüklemek isteyip istemediğimi sor" indirme biter bitmez yükleme sorusunu açar; "Yalnızca hazır olduğunu söyle, Yardım menüsünden ben yüklerim" yalnızca haber verir, siz istediğiniz zaman Yardım &gt; İndirilen güncellemeyi yükle ile yüklersiniz. Hiçbir seçim çıkışta yüklemenin açılmasını gerektirmez.
@@ -1084,7 +1147,7 @@ YENİLİKLER
 
 - Çıkartma sesi: Sesli bir çıkartmada Enter veya Boşluk tuşu, sesli mesajdaki gibi, aynı duraklatma ve hız denetimleriyle sesini çalar.
 
-- Ayarlar &gt; Genel bölümündeki yeni "WinZapp kapalıyken bile çevrimiçi kal (WinZapp arka planda çalışırken telefon bildirimlerini önler)" seçeneği, WinZapp penceresi arka planda, simge durumunda ya da tepsiye gizlenmiş olsa bile bilgisayarı kullandığınız sürece hesabı çevrimiçi tutar. Varsayılan olarak kapalıdır. Bilgisayarı uzaklık seçeneğinde ayarlanan süre boyunca kullanmazsanız, bir arama, kayıt ya da çalan ses yoksa hesap çevrimdışı olur.
+- Ayarlar &gt; Genel bölümündeki yeni "WinZapp kapalıyken bile çevrimiçi kal (bilgisayarı kullanırken tüm sohbetlerdeki iletileri okundu olarak işaretle)" seçeneği, WinZapp penceresi arka planda, simge durumunda ya da tepsiye gizlenmiş olsa bile bilgisayarı kullandığınız sürece hesabı çevrimiçi tutar. Varsayılan olarak kapalıdır. Bilgisayarı uzaklık seçeneğinde ayarlanan süre boyunca kullanmazsanız, bir arama, kayıt ya da çalan ses yoksa hesap çevrimdışı olur. Çevrimiçi kalma seçeneği açıkken her yeni ileti, hiç açmadığınız bir sohbete gelse bile önceki iletiler dahil tüm sohbeti okundu olarak işaretler. Herhangi bir uygulamada klavye veya fare kullanmak süreyi yeniden başlatır. Hareketsizlik süresi dolunca otomatik işaretleme durur.
 
 - Ayarlar &gt; Depolama içindeki yeni "Gruplardaki kaybolan mesajları sakla (aksi halde süreleri dolunca medya dosyalarıyla birlikte silinir)" seçeneği varsayılan olarak kapalıdır. Kapalıyken WinZapp, grupta ayarlanan süre dolunca gruplardaki kaybolan mesajları ve medya dosyalarını iki motorda da (WPPConnect ve Neonize) kendiliğinden siler. Yıldızlı mesajlar ve zamanlayıcı açılmadan önceki mesajlar kalır. Yalnızca bu bilgisayardaki kopya silinir; WhatsApp'tan hiçbir şey silinmez. Her şeyi eskisi gibi saklamak için seçeneği işaretleyin.
 
@@ -1111,6 +1174,7 @@ YENİLİKLER
 
 - Sohbette arama (issue 1147'de istendi): bir sohbetin içinde arama (Ctrl+Shift+F) artık bu bilgisayarda saklanan ve eşleşen tüm iletileri bulur; henüz listeye yüklenmemiş eski iletiler de dahil. Eski bir sonuca gittiğinizde WinZapp onu listeye getirir ve ekran okuyucu sonucun tüm sonuçlar arasındaki konumunu duyurur.
 - Mesaj listesi okuma sırası: Bir mesaj satırının beş parçasını (mesaj, ad, bir mesaja yanıt, saat, durum) duymak istediğiniz sıraya koyduğunuz bir pencere açar; Yukarı taşı ve Aşağı taşı düğmeleri ya da Alt+Yukarı ok ve Alt+Aşağı ok kullanılır. Siz değiştirene kadar sıra eskisi gibi kalır. Yalnızca mesaj listesi değişir; yeni mesajların sesli duyuruları ve bildirimler değişmez.
+- Durum çubuğu (1162 numaralı issue'daki istek): ana pencerenin altındaki bir durum çubuğu, her öğe için bir alanla bağlantı durumunu, eşitlemeyi ve sonuncusunun saatini, etkin hesabı, sohbet sayısını, okunmamış mesajları ve sohbetleri, gönderilmeyi bekleyen mesajları, gönderilemeyen mesajları, etkin yüklemeleri ve indirmeleri gerçek ilerlemeleriyle ve geçerli arka plan işlemini gösterir. Bir sohbet açıkken ayrıca yüklenen, okunmamış ve seçili mesajları, bir grubun katılımcılarını, arama sonuçlarını, sesli mesaj kayıt süresini ve geçen ile toplam oynatma süresini de gösterir. Ekran okuyucular çubuğu istek üzerine okur (NVDA+End), odak hareket etmez ve bir değişiklik asla konuşulmaz. Ayarlar &gt; Arayüz &gt; "Durum çubuğu..." ile çubuğu açar veya kapatır, her öğeyi gösterir veya gizler, sırayı Alt+Shift+Yukarı ok ve Alt+Shift+Aşağı ok ile değiştirir ve varsayılanları geri yüklersiniz. WinZapp yalnızca bildiğini gösterir: söyleyecek bir şeyi olmayan öğe dışarıda bırakılır, asla tahmin edilmez.
 
 DÜZELTMELER
 
@@ -1198,8 +1262,15 @@ DÜZELTMELER
 - Aramalar: arama ses penceresindeki mikrofon ve hoparlör listeleri artık aygıtları Ayarlar &gt; Ses ile aynı adlarla, aygıt başına bir tane olarak gösteriyor; tekrarlanan, kısaltılmış veya kodlu adlar yok. Kayıtlı ama bağlı olmayan bir aygıt listede kalır.
 - Pix anahtarı: bir sohbette veya grupta gönderilen Pix anahtarı "Sipariş güncellemesi, referans ...: Ödeme istendi, toplam R$ 0,00" olarak görünüyordu, sanki bir siparişmiş gibi. Artık satırda "Alınan Pix anahtarı" veya "Gönderilen Pix anahtarı", anahtarın türü ve kayıtlı olduğu ad yazıyor, tutar yok. Mesajda Enter'a basmak ya da bağlam menüsünden "Pix anahtarını görüntüle..." seçmek anahtarı ve talimatları içeren bir pencere açar; "Pix anahtarını kopyala" düğmesi anahtarı kopyalar (gruplarda da). Daha önce kaydedilmiş Pix anahtarları eskisi gibi görünmeye devam eder.
 - Gelen aramalar: telefonda reddedilen veya yanıtlanan ya da arayanın kapattığı bir arama artık WinZapp'ta çalmaya devam etmez. Zil sesi, arama penceresi ve penceredeki arama çubuğu durur ve ekran okuyucu "Arama sona erdi" der (issue 1145).
-- Yazım hatası sesi artık NVDA'nın çıkardığı ses yerine kendi kısa, iki notalı uyarısı; böylece NVDA'da yazım hatası uyarısı açıkken ikisi artık üst üste binmiyor.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
+- Yazım hatası sesi artık NVDA'nın çıkardığı ses yerine kendi kısa, iki notalı uyarısı; böylece NVDA'da yazım hatası uyarısı açıkken ikisi artık üst üste binmiyor.
+- Grup davetleri (issue 1160): bir sohbette gönderilen gruba katılma daveti artık mesaj listesinde ("... grubuna katılma daveti", davet edenin yazdığı metinle), sohbet listesi önizlemesinde ve bildirimde görünür; sohbet boş kalmaz. Davette Enter'a basarak bağlantıyla gruba katıl penceresini açın; pencere grubu gösterir ve yalnızca düğmeye bastığınızda katılır, pencereyi kapatmak daveti reddeder.
+- Tepki seçici (issue 1163): bir emojinin ten rengini Sol ve Sağ ok tuşlarıyla değiştirirken ekran okuyucu artık yeni emojiyi iki kez okumuyor.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Quick composer: keep all paragraphs when pasting text (#1165)
+- Stay online: mark incoming messages read in every chat while the computer is active (#1159)
+- Fix skin tone change announced twice in the reaction picker (#1163) (#1166)
+- Configurable link preview position and verbosity (#1161) (#1169)
+- Add a customizable status bar to the main window (#1162) (#1172)
+- Show group invitations in chats and let the user join from them (#1168)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1221,6 +1292,7 @@ NOUTĂȚI
 - Sunete de evenimente: opțiune nouă "Folosește sunetele vechi de WhatsApp (2016)" în Setări &gt; Sunete de evenimente. Bifată, mesajele care ajung în conversația deschisă redau tonul de mesaj primit al WhatsApp din 2016 (notificările își păstrează sunetele), la începerea înregistrării unui mesaj vocal se aude sunetul de început din 2016, la trimiterea lui se aude sunetul de oprire din 2016, anularea unui mesaj vocal redă sunetul de eroare din 2016, iar o înregistrare care nu poate începe redă același sunet. Bifarea casetei oferă descărcarea sunetelor din 2016 în folderul de sunete, iar dacă descărcarea eșuează se folosesc în continuare sunetele actuale; într-o instalare care păstrează doar sunetele originale WhatsApp, opțiunea apare dezactivată cu motivul alături.
 - Portabil: oferta de a folosi conturile WinZapp-ului instalat apare acum în limba copiei instalate atunci când versiunea portabilă nu și-a ales încă limba, în loc să apară mereu în engleză.
 - Câmpul de mesaj (cerut în issue 1083): în Setări &gt; Interfață &gt; Mesaje, noua opțiune "Săgețile sus și jos din câmpul de mesaj se mută pe rând, nu pe paragraf" este dezactivată implicit. Dezactivată, săgețile se mută pe paragraf, ca până acum. Activată, rândurile lungi se frâng la lățimea câmpului, iar săgețile se mută și citesc rând cu rând, ceea ce ușurează recitirea mesajelor lungi. Se aplică la următoarea pornire a WinZapp.
+- Previzualizări de linkuri (cerut în issue 1161): în Setări &gt; Interfață &gt; Mesaje, noua listă "Modul de citire a previzualizărilor linkurilor:" alege dacă previzualizarea unui link este citită înaintea textului mesajului sau după el și cât spune: detaliat (titlu, domeniu și descriere) sau scurt (doar titlu și domeniu). Ce spun deja previzualizarea sau textul mesajului se citește o singură dată. Opțiunea de afișare a previzualizărilor linkurilor le dezactivează în continuare, iar linkul rămâne mereu în textul mesajului. Implicit previzualizarea rămâne înaintea textului, acum și cu domeniul.
 
 - Rezumatul mesajelor cu IA: textul trimis pentru rezumat include acum descrierea IA deja salvată a fotografiilor, stickerelor și videoclipurilor, opțiunile sondajelor (și voturile, când sunt cunoscute) și un fragment din mesajul citat de fiecare răspuns. Când ceva îți cere un răspuns, o solicitare, o dată sau un link, rezumatul se încheie cu o listă scurtă a acestor elemente.
 
@@ -1272,6 +1344,8 @@ NOUTĂȚI
 
 - Modul absent: cele două opțiuni ale sale, „Consideră-mă absent după o perioadă fără să folosesc WinZapp” și minutele fără să folosesc WinZapp, sunt acum direct în Setări &gt; Generale, nu în fereastra Notificări.
 
+- Cu modul absent activat, WinZapp marchează ca citite mesajele noi din conversația deschisă până la expirarea perioadei de inactivitate, chiar dacă folosești altă aplicație.
+
 - Actualizare descărcată în așteptare: dacă apare o versiune mai nouă a canalului ales cât timp WinZapp rămâne deschis, actualizarea deja descărcată care așteaptă ieșirea (Setări &gt; Generale, instalare la ieșire) sau pe care ați lăsat-o pentru mai târziu este înlocuită de ea, fără întrebare și fără a instala nimic. WinZapp descarcă și verifică versiunea nouă și abia apoi schimbă pachetul; dacă descărcarea sau verificarea eșuează, ultimul pachet verificat rămâne în așteptare. Canalul și verificările de integritate nu se schimbă.
 
 - Setări &gt; Generale, "Când o actualizare WinZapp termină de descărcat în fundal": "Întrebați-mă dacă doresc să o instalez acum" deschide întrebarea de instalare imediat ce se termină descărcarea; "Anunțați-mă doar că este gata; o instalez din meniul Ajutor" doar vă anunță, iar instalați când doriți din Ajutor &gt; Instalează actualizarea descărcată. Niciuna dintre alegeri nu cere activarea instalării la ieșire.
@@ -1282,7 +1356,7 @@ NOUTĂȚI
 
 - Sunetul autocolantului: Enter sau Spațiu pe un autocolant cu sunet îi redă sunetul, ca pe un mesaj vocal, cu aceleași comenzi de pauză și viteză.
 
-- În Setări &gt; General, noua opțiune "Rămâi online chiar și cu WinZapp închis (evită notificările de pe telefon cât timp WinZapp rulează în fundal)" ține contul online cât timp folosești calculatorul, chiar dacă fereastra WinZapp este în fundal, minimizată sau ascunsă în bara de sistem. Este dezactivată implicit. Când nu folosești calculatorul timpul stabilit în opțiunea de absență, contul trece offline, cu excepția cazului în care are loc un apel, o înregistrare sau se redă un sunet.
+- În Setări &gt; General, noua opțiune "Rămâi online chiar și cu WinZapp închis (marchează mesajele din toate conversațiile ca citite cât timp folosesc computerul)" ține contul online cât timp folosești calculatorul, chiar dacă fereastra WinZapp este în fundal, minimizată sau ascunsă în bara de sistem. Este dezactivată implicit. Când nu folosești calculatorul timpul stabilit în opțiunea de absență, contul trece offline, cu excepția cazului în care are loc un apel, o înregistrare sau se redă un sunet. Dacă alegi să rămâi online, fiecare mesaj nou marchează toată conversația ca citită, inclusiv mesajele anterioare, chiar dacă nu ai deschis-o niciodată. Folosirea tastaturii sau a mouse-ului în orice aplicație repornește cronometrul. Marcarea automată se oprește la expirarea perioadei de inactivitate.
 
 - În Setări &gt; Stocare, noua opțiune "Păstrează mesajele care dispar din grupuri (altfel sunt șterse, împreună cu fișierele media, când expiră)" este dezactivată implicit. Cât timp este dezactivată, WinZapp șterge automat mesajele care dispar din grupuri și fișierele lor media când trece timpul setat în grup, cu ambele motoare (WPPConnect și Neonize). Mesajele cu stea și cele de dinainte de pornirea temporizatorului rămân. Se șterge doar copia de pe acest computer; nimic nu se șterge din WhatsApp. Bifează opțiunea pentru a păstra tot, ca înainte.
 
@@ -1309,6 +1383,7 @@ NOUTĂȚI
 
 - Căutare în conversație (cerută în issue 1147): căutarea în interiorul unei conversații (Ctrl+Shift+F) găsește acum toate mesajele potrivite salvate pe acest computer, inclusiv cele mai vechi, care nu sunt încă încărcate în listă. Când mergi la un rezultat vechi, WinZapp îl aduce în listă, iar cititorul de ecran anunță poziția lui printre toate rezultatele.
 - Ordinea de citire a listei de mesaje: Deschide o fereastră în care așezi cele cinci părți ale rândului unui mesaj (mesaj, nume, răspuns la un mesaj, oră, stare) în ordinea în care vrei să le auzi, cu Mută în sus și Mută în jos sau Alt+săgeată sus și Alt+săgeată jos. Până nu o schimbi, ordinea rămâne ca până acum. Se schimbă doar lista de mesaje; anunțurile vocale ale mesajelor noi și notificările toast nu se schimbă.
+- Bara de stare (cerere din issue 1162): o bară de stare în partea de jos a ferestrei principale afișează, câte un câmp pentru fiecare element, starea conexiunii, sincronizarea și ora ultimei, contul activ, numărul de conversații, mesajele și conversațiile necitite, mesajele în așteptarea trimiterii, mesajele care nu au putut fi trimise, încărcările și descărcările active cu progresul real și operațiunea curentă din fundal. Cu o conversație deschisă, afișează și mesajele încărcate, necitite și selectate, participanții unui grup, rezultatele căutării, durata înregistrării mesajului vocal și timpul scurs și durata totală a redării. Cititoarele de ecran o citesc la cerere (NVDA+End) fără a muta focalizarea, iar o schimbare nu vorbește niciodată. În Setări &gt; Interfață &gt; "Bara de stare..." activați sau dezactivați bara, afișați sau ascundeți fiecare element, schimbați ordinea cu Alt+Shift+Săgeată sus și Alt+Shift+Săgeată jos și restabiliți valorile implicite. WinZapp afișează doar ce știe: un element fără nimic de spus rămâne în afară, niciodată estimat.
 
 CORECTĂRI
 
@@ -1396,8 +1471,15 @@ CORECTĂRI
 - Apeluri: listele de microfon și difuzor din fereastra audio a apelului arată acum dispozitivele cu aceleași nume ca în Setări &gt; Audio, câte unul pe dispozitiv, în loc de nume repetate, tăiate sau cu coduri. Un dispozitiv salvat care nu este conectat rămâne în listă.
 - Cheie Pix: o cheie Pix trimisă într-un chat sau într-un grup apărea ca „Actualizare de comandă, referință ...: Plată solicitată, total R$ 0,00”, ca și cum ar fi fost o comandă. Acum rândul spune „Cheie Pix primită” sau „Cheie Pix trimisă”, cu tipul cheii și numele pe care este înregistrată, fără nicio sumă. Enter pe mesaj, sau „Vedeți cheia Pix...” în meniul contextual, deschide o fereastră cu cheia și instrucțiunile, iar butonul „Copiază cheia Pix” copiază cheia (și în grupuri). Cheile Pix deja salvate continuă să apară ca înainte.
 - Apeluri primite: un apel refuzat sau preluat pe telefon, ori închis de cel care a sunat, nu mai continuă să sune în WinZapp. Sunetul, fereastra apelului și bara apelului din fereastră se opresc, iar cititorul de ecran spune „Apel încheiat” (issue 1145).
-- Sunetul pentru eroare de ortografie este acum un semnal propriu, scurt, din două note, în loc de cel redat de NVDA, așa că, atunci când alerta de ortografie din NVDA este activată, cele două nu se mai suprapun.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
+- Sunetul pentru eroare de ortografie este acum un semnal propriu, scurt, din două note, în loc de cel redat de NVDA, așa că, atunci când alerta de ortografie din NVDA este activată, cele două nu se mai suprapun.
+- Invitații la grupuri (issue 1160): o invitație de a te alătura unui grup, trimisă într-o conversație, apare acum în lista de mesaje („Invitație în grupul ...”, cu textul celui care invită), în previzualizarea listei de conversații și în notificare, în loc să lase conversația goală. Apasă Enter pe invitație pentru a deschide fereastra de alăturare la grup prin link, care arată grupul și intră doar când apeși butonul; închiderea ferestrei refuză invitația.
+- Selectorul de reacții (issue 1163): când schimbi nuanța pielii unui emoji cu săgețile stânga și dreapta, cititorul de ecran nu mai anunță de două ori noul emoji.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Quick composer: keep all paragraphs when pasting text (#1165)
+- Stay online: mark incoming messages read in every chat while the computer is active (#1159)
+- Fix skin tone change announced twice in the reaction picker (#1163) (#1166)
+- Configurable link preview position and verbosity (#1161) (#1169)
+- Add a customizable status bar to the main window (#1162) (#1172)
+- Show group invitations in chats and let the user join from them (#1168)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1419,6 +1501,7 @@ WHAT'S NEW
 - أحداث الصوت: خيار جديد "استخدام أصوات WhatsApp القديمة (2016)" في الإعدادات &gt; أحداث الصوت. عند تفعيله تُشغِّل الرسائل الواردة إلى المحادثة المفتوحة نغمة الرسائل الواردة في WhatsApp لعام 2016 (تحتفظ الإشعارات بأصواتها)، وعند بدء تسجيل رسالة صوتية يُسمع صوت البدء لعام 2016، وعند إرسالها يُسمع صوت الإيقاف لعام 2016، وعند إلغاء رسالة صوتية يُسمع صوت الخطأ لعام 2016، والتسجيل الذي يتعذر بدؤه يُشغِّل الصوت نفسه. عند تحديد الخانة يُعرض تنزيل أصوات 2016 إلى مجلد الأصوات، وإذا فشل التنزيل تبقى الأصوات الحالية قيد الاستخدام؛ أما في التثبيت الذي يحتفظ بأصوات WhatsApp الأصلية فقط فتظهر الخانة معطّلة ومعها السبب بجانبها.
 - النسخة المحمولة: يظهر عرض استخدام حسابات WinZapp المثبّت الآن بلغة النسخة المثبّتة عندما لم تختر النسخة المحمولة لغةً بعد، بدلاً من الظهور دائمًا بالإنجليزية.
 - حقل الرسالة (بناءً على طلب في issue 1083): في الإعدادات &gt; الواجهة &gt; الرسائل، الخيار الجديد "تحريك السهمين لأعلى ولأسفل في مربع الرسالة بسطر بدل فقرة بفقرة" معطّل افتراضيًا. وهو معطّل، يتنقّل السهمان فقرةً فقرة كما كان دائمًا. وعند تفعيله تلتف الأسطر الطويلة بعرض الحقل ويتنقّل السهمان ويقرآن سطرًا سطرًا، مما يسهّل مراجعة الرسائل الطويلة. يسري عند التشغيل التالي لـ WinZapp.
+- معاينات الروابط (بناءً على طلب في issue 1161): في الإعدادات &gt; الواجهة &gt; الرسائل، تحدد القائمة الجديدة "طريقة قراءة معاينات الروابط:" ما إذا كانت معاينة الرابط تُقرأ قبل نص الرسالة أم بعده، وكم تقول: مفصّلة (العنوان والنطاق والوصف) أو موجزة (العنوان والنطاق فقط). ما تقوله المعاينة أو نص الرسالة بالفعل يُقرأ مرة واحدة فقط. ويظل خيار إظهار معاينات الروابط يُعطّل المعاينة، ويبقى الرابط نفسه دائمًا في نص الرسالة. افتراضيًا تبقى المعاينة قبل النص، والآن مع النطاق أيضًا.
 
 - تلخيص الرسائل بالذكاء الاصطناعي: يتضمن النص المرسل للتلخيص الآن وصف الذكاء الاصطناعي المحفوظ مسبقًا للصور والملصقات ومقاطع الفيديو، وخيارات الاستطلاعات (وأصواتها عند معرفتها)، ومقتطفًا قصيرًا من الرسالة التي يقتبسها كل رد. وعندما يطلب منك شيء ما إجابة أو طلبًا أو تاريخًا أو رابطًا، ينتهي الملخص بقائمة قصيرة بهذه العناصر.
 
@@ -1470,6 +1553,8 @@ WHAT'S NEW
 
 - Away mode: its two options, "Consider me away after a period without using WinZapp" and the minutes without using WinZapp, are now directly in Settings &gt; General, no longer inside the Notifications window.
 
+- عند تفعيل وضع الغياب، يضع WinZapp علامة مقروءة على الرسائل الجديدة في الدردشة المفتوحة حتى تنتهي مهلة الخمول، حتى أثناء استخدام تطبيق آخر.
+
 - تحديث منزَّل في الانتظار: إذا صدر إصدار أحدث في القناة المختارة بينما WinZapp مفتوح، يُستبدل به التحديث المنزَّل الذي ينتظر إنهاء البرنامج (الإعدادات &gt; عام، التثبيت عند الإنهاء) أو الذي أجّلته، دون سؤال ودون تثبيت أي شيء. ينزّل WinZapp الإصدار الجديد ويتحقق منه ثم يبدّل الحزمة فقط؛ وإذا فشل التنزيل أو التحقق تبقى آخر حزمة تم التحقق منها في الانتظار. لا تتغير القناة ولا فحوص السلامة.
 
 - الإعدادات &gt; عام، «عند انتهاء تنزيل تحديث WinZapp في الخلفية»: «اسألني إن كنت أريد تثبيته الآن» يفتح سؤال التثبيت فور انتهاء التنزيل؛ و«أخبرني فقط أنه جاهز، وسأثبّته من قائمة المساعدة» يخبرك فقط، وتثبّت متى شئت من مساعدة &gt; تثبيت التحديث المنزَّل. لا يتطلب أي من الخيارين تفعيل التثبيت عند الإنهاء.
@@ -1480,7 +1565,7 @@ WHAT'S NEW
 
 - تشغيل صوت الملصق: يؤدي الضغط على Enter أو المسافة على ملصق بصوت إلى تشغيل صوته، مثل الرسالة الصوتية، بنفس أدوات الإيقاف المؤقت والسرعة.
 
-- في الإعدادات &gt; عام، يُبقي الخيار الجديد «البقاء متصلًا بالإنترنت حتى عند إغلاق WinZapp (يمنع إشعارات الهاتف أثناء تشغيل WinZapp في الخلفية)» الحساب متصلًا ما دمت تستخدم الحاسوب، حتى لو كانت نافذة WinZapp في الخلفية أو مصغّرة أو مخفية في الصينية. وهو معطّل افتراضيًا. وعندما لا تستخدم الحاسوب طوال المدة المحددة في خيار الغياب، يصبح الحساب غير متصل، ما لم تكن هناك مكالمة أو تسجيل أو صوت قيد التشغيل.
+- في الإعدادات &gt; عام، يُبقي الخيار الجديد «البقاء متصلًا بالإنترنت حتى عند إغلاق WinZapp (وضع علامة مقروءة على رسائل جميع الدردشات أثناء استخدام الكمبيوتر)» الحساب متصلًا ما دمت تستخدم الحاسوب، حتى لو كانت نافذة WinZapp في الخلفية أو مصغّرة أو مخفية في الصينية. وهو معطّل افتراضيًا. وعندما لا تستخدم الحاسوب طوال المدة المحددة في خيار الغياب، يصبح الحساب غير متصل، ما لم تكن هناك مكالمة أو تسجيل أو صوت قيد التشغيل. عند تفعيل خيار البقاء متصلًا، تؤدي كل رسالة جديدة إلى وضع علامة مقروءة على الدردشة بأكملها بما فيها الرسائل السابقة، حتى لو لم تفتحها من قبل. يعيد استخدام لوحة المفاتيح أو الفأرة في أي تطبيق بدء العد التنازلي. يتوقف وضع العلامة تلقائيًا عند انتهاء مهلة الخمول.
 
 - في الإعدادات &gt; التخزين، خيار "الاحتفاظ برسائل الاختفاء في المجموعات (وإلا تُحذف مع ملفات الوسائط الخاصة بها عند انتهاء صلاحيتها)" الجديد غير مفعّل افتراضيًا. وما دام غير مفعّل، يحذف WinZapp تلقائيًا رسائل الاختفاء في المجموعات وملفات الوسائط الخاصة بها عند انتهاء المدة المحددة في المجموعة، مع المحركين (WPPConnect وNeonize). تبقى الرسائل المميزة بنجمة والرسائل السابقة لتفعيل المؤقت. يُحذف فقط النسخة الموجودة على هذا الكمبيوتر، ولا يُحذف شيء من واتساب. فعّل الخيار للاحتفاظ بكل شيء كما كان.
 
@@ -1507,6 +1592,7 @@ WHAT'S NEW
 
 - البحث في المحادثة (طُلب في المسألة 1147): أصبح البحث داخل المحادثة (Ctrl+Shift+F) يعثر على كل الرسائل المطابقة المحفوظة على هذا الكمبيوتر، حتى الأقدم منها التي لم تُحمَّل بعد في القائمة. عند الانتقال إلى نتيجة قديمة يضيفها WinZapp إلى القائمة، ويعلن قارئ الشاشة موضعها بين كل النتائج.
 - ترتيب قراءة قائمة الرسائل: يفتح نافذة ترتّب فيها الأجزاء الخمسة لسطر الرسالة (الرسالة، الاسم، الرد على رسالة، الوقت، الحالة) بالترتيب الذي تريد سماعها به، بالزرين نقل لأعلى ونقل لأسفل أو Alt+السهم لأعلى وAlt+السهم لأسفل. ما لم تغيّره يبقى الترتيب كما كان. لا تتغير إلا قائمة الرسائل؛ أما الإعلانات الصوتية للرسائل الجديدة والإشعارات المنبثقة فلا تتغير
+- شريط الحالة (بناءً على طلب في المسألة 1162): يعرض شريط حالة في أسفل النافذة الرئيسية، بحقل لكل عنصر، حالة الاتصال والمزامنة ووقت آخر مزامنة والحساب النشط وعدد الدردشات والرسائل والدردشات غير المقروءة والرسائل في انتظار الإرسال والرسائل التي فشل إرسالها وعمليات الرفع والتنزيل النشطة مع تقدمها الفعلي وعملية الخلفية الحالية. وعند فتح دردشة يعرض أيضًا الرسائل المحمّلة وغير المقروءة والمحددة ومشاركي المجموعة ونتائج البحث ومدة تسجيل الرسالة الصوتية والوقت المنقضي والمدة الكلية للتشغيل. تقرأ قارئات الشاشة الشريط عند الطلب (NVDA+End) دون نقل التركيز، ولا يُنطق أي تغيير أبدًا. من الإعدادات &gt; واجهة المستخدم &gt; "شريط الحالة..." يمكنك تشغيل الشريط أو إيقافه وإظهار كل عنصر أو إخفاءه وتغيير الترتيب بالاختصارين Alt+Shift+السهم لأعلى وAlt+Shift+السهم لأسفل واستعادة الإعدادات الافتراضية. يعرض WinZapp ما يعرفه فقط: العنصر الذي لا يملك ما يقوله يُترك خارج الشريط ولا يُقدَّر أبدًا.
 
 FIXES
 
@@ -1594,8 +1680,15 @@ FIXES
 - المكالمات: تعرض قائمتا الميكروفون والسماعة في نافذة صوت المكالمة الآن الأجهزة بالأسماء نفسها في الإعدادات &gt; الصوت، جهازًا واحدًا لكل جهاز، بدلًا من أسماء مكررة أو مقطوعة أو برموز. يبقى الجهاز المحفوظ غير المتصل في القائمة.
 - مفتاح Pix: كان مفتاح Pix المرسل في محادثة أو مجموعة يظهر على أنه "تحديث الطلب، المرجع ...: تم طلب الدفع، المجموع R$ 0.00" كأنه طلب. الآن يقول السطر "تم استلام مفتاح Pix" أو "تم إرسال مفتاح Pix"، مع نوع المفتاح والاسم المسجَّل عليه، ودون أي مبلغ. الضغط على Enter على الرسالة، أو اختيار "عرض مفتاح Pix…" من قائمة السياق، يفتح نافذة فيها المفتاح والتعليمات، وزر "نسخ مفتاح Pix" ينسخ المفتاح (في المجموعات أيضًا). تبقى مفاتيح Pix المحفوظة سابقًا كما كانت.
 - المكالمات الواردة: المكالمة التي رُفضت أو أُجيبت على الهاتف، أو التي أغلقها المتصل، لم تعد تستمر في الرنين في WinZapp. يتوقف الرنين ونافذة المكالمة وشريط المكالمة في النافذة، ويقول قارئ الشاشة "انتهت المكالمة" (issue 1145).
-- أصبح صوت الخطأ الإملائي الآن نغمة قصيرة من نوتتين خاصة به بدلًا من الصوت الذي يشغّله NVDA، فعند تفعيل تنبيه الخطأ الإملائي في NVDA لم يعد الصوتان يتداخلان.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
+- أصبح صوت الخطأ الإملائي الآن نغمة قصيرة من نوتتين خاصة به بدلًا من الصوت الذي يشغّله NVDA، فعند تفعيل تنبيه الخطأ الإملائي في NVDA لم يعد الصوتان يتداخلان.
+- دعوات المجموعات (issue 1160): تظهر الآن دعوة الانضمام إلى مجموعة المرسلة في محادثة في قائمة الرسائل ("دعوة للانضمام إلى المجموعة ..." مع نص صاحب الدعوة) وفي معاينة قائمة المحادثات وفي الإشعار، بدل ترك المحادثة فارغة. اضغط Enter على الدعوة لفتح نافذة الانضمام إلى المجموعة عبر رابط، وهي تعرض المجموعة ولا تنضم إلا عند الضغط على الزر؛ وإغلاق النافذة يرفض الدعوة.
+- منتقي التفاعلات (issue 1163): عند تغيير لون بشرة الرمز التعبيري بالسهمين الأيسر والأيمن، لم يعد قارئ الشاشة ينطق الرمز الجديد مرتين.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Quick composer: keep all paragraphs when pasting text (#1165)
+- Stay online: mark incoming messages read in every chat while the computer is active (#1159)
+- Fix skin tone change announced twice in the reaction picker (#1163) (#1166)
+- Configurable link preview position and verbosity (#1161) (#1169)
+- Add a customizable status bar to the main window (#1162) (#1172)
+- Show group invitations in chats and let the user join from them (#1168)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1617,6 +1710,7 @@ WHAT'S NEW
 - Suoni eventi: nuova opzione "Usa i vecchi suoni di WhatsApp (2016)" in Impostazioni &gt; Suoni eventi. Se attivata, i messaggi in arrivo nella chat aperta riproducono il tono di messaggio in arrivo di WhatsApp del 2016 (le notifiche mantengono i loro suoni), all'avvio della registrazione di un messaggio vocale si sente il suono di inizio del 2016, all'invio si sente il suono di arresto del 2016, l'annullamento di un messaggio vocale riproduce il suono di errore del 2016, e anche una registrazione che non riesce ad avviarsi riproduce lo stesso suono. Selezionando la casella viene proposto di scaricare i suoni del 2016 nella cartella dei suoni e, se il download fallisce, restano in uso i suoni attuali; in un'installazione che mantiene solo i suoni originali di WhatsApp, l'opzione appare disabilitata con il motivo accanto.
 - Portatile: l'offerta di usare gli account del WinZapp installato ora appare nella lingua della copia installata quando il portatile non ha ancora scelto una lingua, invece di apparire sempre in inglese.
 - Message field (requested in issue 1083): in Settings &gt; Interface &gt; Messages, the new option "Make Up and Down in the message box move by line instead of by paragraph" is off by default. Off, the arrow keys move by paragraph, as they always have. On, long lines wrap at the width of the field and the arrows move and read line by line, which makes long messages easier to review. It applies the next time WinZapp starts.
+- Anteprime dei link (richiesta nella issue 1161): in Impostazioni &gt; Interfaccia &gt; Messaggi, il nuovo elenco "Come leggere le anteprime dei link:" sceglie se l'anteprima di un link viene letta prima o dopo il testo del messaggio e quanto dice: dettagliata (titolo, dominio e descrizione) o breve (solo titolo e dominio). Ciò che l'anteprima o il testo del messaggio dicono già viene letto una volta sola. "Mostra anteprime dei link nell'elenco dei messaggi" continua a disattivare l'anteprima e il link resta sempre nel testo del messaggio. Per impostazione predefinita l'anteprima resta prima del testo, ora anche con il dominio.
 
 - Riassunto dei messaggi con IA: il testo inviato per il riassunto ora include la descrizione IA già salvata di foto, adesivi e video, le opzioni dei sondaggi (e i voti, quando noti) e un estratto del messaggio che ogni risposta cita. Quando qualcosa ti chiede una risposta, una richiesta, una data o un link, il riassunto termina con un breve elenco di questi elementi.
 
@@ -1668,6 +1762,8 @@ WHAT'S NEW
 
 - Away mode: its two options, "Consider me away after a period without using WinZapp" and the minutes without using WinZapp, are now directly in Settings &gt; General, no longer inside the Notifications window.
 
+- Con la modalità assente attiva, WinZapp segna come letti i nuovi messaggi nella chat aperta fino allo scadere del tempo di inattività, anche mentre usi un’altra app.
+
 - Aggiornamento scaricato in attesa: se esce una versione più recente del canale scelto mentre WinZapp resta aperto, l'aggiornamento già scaricato che aspetta l'uscita (Impostazioni &gt; Generale, installa all'uscita) o che hai lasciato per dopo viene sostituito da essa, senza chiedere e senza installare nulla. WinZapp scarica e controlla la nuova versione e solo allora cambia il pacchetto; se il download o il controllo fallisce, l'ultimo pacchetto verificato resta in attesa. Il canale e i controlli di integrità non cambiano.
 
 - Impostazioni &gt; Generale, "Quando un aggiornamento di WinZapp finisce di scaricarsi in background": "Chiedi se installarlo adesso" apre la domanda di installazione appena il download termina; "Avvisami soltanto che è pronto, lo installo dal menu Guida" avvisa soltanto, e lo installi quando vuoi da Guida &gt; Installa l'aggiornamento scaricato. Nessuna delle due scelte richiede di attivare l'installazione all'uscita.
@@ -1678,7 +1774,7 @@ WHAT'S NEW
 
 - Suono dell'adesivo: Invio o Spazio su un adesivo con suono ne riproduce il suono, come in un messaggio vocale, con gli stessi controlli di pausa e velocità.
 
-- In Impostazioni &gt; Generale, la nuova opzione "Rimani online anche con WinZapp chiuso (evita le notifiche sul telefono mentre WinZapp è in esecuzione in background)" mantiene l'account online mentre usi il computer, anche con la finestra di WinZapp in background, ridotta a icona o nascosta nell'area di notifica. È disattivata per impostazione predefinita. Quando non usi il computer per il tempo indicato nell'opzione di assenza, l'account passa offline, a meno che non ci sia una chiamata, una registrazione o un audio in riproduzione.
+- In Impostazioni &gt; Generale, la nuova opzione "Rimani online anche con WinZapp chiuso (segna come letti i messaggi di tutte le chat mentre uso il computer)" mantiene l'account online mentre usi il computer, anche con la finestra di WinZapp in background, ridotta a icona o nascosta nell'area di notifica. È disattivata per impostazione predefinita. Quando non usi il computer per il tempo indicato nell'opzione di assenza, l'account passa offline, a meno che non ci sia una chiamata, una registrazione o un audio in riproduzione. Se scegli di rimanere online, ogni nuovo messaggio segna come letta tutta la chat, compresi i messaggi precedenti, anche se non l’hai mai aperta. Usare la tastiera o il mouse in qualsiasi app fa ripartire il timer. La lettura automatica si interrompe allo scadere del tempo di inattività.
 
 - In Impostazioni &gt; Conservazione, la nuova opzione "Conserva i messaggi effimeri dei gruppi (altrimenti vengono eliminati, con i loro file multimediali, alla scadenza)" è disattivata di default. Finché è disattivata, WinZapp elimina automaticamente i messaggi effimeri dei gruppi, e i loro file multimediali, quando scade il tempo impostato nel gruppo, con entrambi i motori (WPPConnect e Neonize). I messaggi preferiti e quelli precedenti all'attivazione del timer restano. Viene eliminata solo la copia su questo computer; da WhatsApp non si elimina nulla. Attiva l'opzione per conservarli tutti, come prima.
 
@@ -1705,6 +1801,7 @@ WHAT'S NEW
 
 - Ricerca nella chat (richiesta nella issue 1147): la ricerca all'interno di una chat (Ctrl+Shift+F) ora trova tutti i messaggi corrispondenti salvati su questo computer, anche quelli più vecchi non ancora caricati nell'elenco. Quando vai a un risultato vecchio, WinZapp lo porta nell'elenco e il lettore di schermo annuncia la sua posizione tra tutti i risultati.
 - Ordine di lettura dell'elenco dei messaggi: Apre una finestra in cui metti le cinque parti della riga di un messaggio (messaggio, nome, risposta a un messaggio, ora, stato) nell'ordine in cui vuoi sentirle, con Sposta su e Sposta giù oppure Alt+Su e Alt+Giù. Finché non lo cambi, l'ordine resta com'era. Cambia solo l'elenco dei messaggi; gli annunci vocali dei nuovi messaggi e le notifiche popup non cambiano.
+- Barra di stato (richiesta della issue 1162): una barra di stato in fondo alla finestra principale mostra, un campo per elemento, lo stato della connessione, la sincronizzazione e l'ora dell'ultima, l'account attivo, il numero di chat, i messaggi e le chat non letti, i messaggi in attesa di invio, i messaggi non inviati, i caricamenti e i download attivi con il loro avanzamento reale e l'operazione in background corrente. Con una chat aperta mostra anche i messaggi caricati, non letti e selezionati, i partecipanti di un gruppo, i risultati della ricerca, la durata della registrazione del messaggio vocale e il tempo trascorso e totale della riproduzione. Gli screen reader la leggono a richiesta (NVDA+End) senza spostare il focus, e una modifica non parla mai. In Impostazioni &gt; Interfaccia &gt; "Barra di stato..." attivi o disattivi la barra, mostri o nascondi ogni elemento, ne cambi l'ordine con Alt+Maiusc+Freccia su e Alt+Maiusc+Freccia giù e ripristini i valori predefiniti. WinZapp mostra solo ciò che sa: un elemento senza nulla da dire resta fuori, mai stimato.
 
 FIXES
 
@@ -1792,8 +1889,15 @@ FIXES
 - Chiamate: gli elenchi di microfono e altoparlante nella finestra audio della chiamata ora mostrano i dispositivi con gli stessi nomi di Impostazioni &gt; Audio, uno per dispositivo, invece di nomi ripetuti, troncati o con codici. Un dispositivo salvato non collegato resta nell'elenco.
 - Chiave Pix: una chiave Pix inviata in una chat o in un gruppo compariva come "Aggiornamento ordine, riferimento ...: Pagamento richiesto, totale R$ 0.00.", come se fosse un ordine. Ora la riga dice "Chiave Pix ricevuta" o "Chiave Pix inviata", con il tipo di chiave e il nome a cui è intestata, senza alcun importo. Invio sul messaggio, o "Visualizza chiave Pix..." nel menu contestuale, apre una finestra con la chiave e le istruzioni, e il pulsante "Copia chiave Pix" copia la chiave (anche nei gruppi). Le chiavi Pix già salvate continuano a comparire come prima.
 - Chiamate in arrivo: una chiamata rifiutata o accettata sul telefono, o chiusa da chi chiamava, non continua più a squillare in WinZapp. La suoneria, la finestra della chiamata e la barra della chiamata nella finestra si fermano, e lo screen reader dice "Chiamata terminata" (issue 1145).
-- Il suono di errore ortografico ora è un avviso suo, di due note brevi, invece di quello che riproduce NVDA, così con l'avviso di ortografia di NVDA attivo i due non si sovrappongono più.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Message list: let the row parts be read in any order (#1156)
+- Il suono di errore ortografico ora è un avviso suo, di due note brevi, invece di quello che riproduce NVDA, così con l'avviso di ortografia di NVDA attivo i due non si sovrappongono più.
+- Inviti ai gruppi (issue 1160): un invito a unirsi a un gruppo inviato in una chat ora compare nell'elenco dei messaggi ("Invito a unirsi al gruppo ...", con le parole di chi invita), nell'anteprima dell'elenco delle chat e nella notifica, invece di lasciare la chat vuota. Premi Invio sull'invito per aprire la finestra per unirsi al gruppo tramite link, che mostra il gruppo e vi entra solo quando premi il pulsante; chiudere la finestra rifiuta l'invito.
+- Selettore delle reazioni (issue 1163): cambiando il tono della pelle di un emoji con le frecce sinistra e destra, lo screen reader non annuncia più due volte il nuovo emoji.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Quick composer: keep all paragraphs when pasting text (#1165)
+- Stay online: mark incoming messages read in every chat while the computer is active (#1159)
+- Fix skin tone change announced twice in the reaction picker (#1163) (#1166)
+- Configurable link preview position and verbosity (#1161) (#1169)
+- Add a customizable status bar to the main window (#1162) (#1172)
+- Show group invitations in chats and let the user join from them (#1168)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -1815,6 +1919,7 @@ NOVINKY
 - Zvuky událostí: nová možnost "Používat staré zvuky WhatsAppu (2016)" v Nastavení &gt; Zvuky událostí. Je-li zaškrtnuta, zprávy příchozí do otevřeného chatu přehrávají tón příchozí zprávy WhatsAppu z roku 2016 (oznámení si ponechávají své zvuky), zahájení nahrávání hlasové zprávy přehraje úvodní zvuk z roku 2016, odeslání zprávy přehraje zvuk zastavení z roku 2016, zrušení hlasové zprávy přehraje chybový zvuk z roku 2016 a nahrávání, které se nepodaří spustit, přehraje týž zvuk. Zaškrtnutí políčka nabídne stažení zvuků z roku 2016 do složky se zvuky a pokud stahování selže, nadále se používají stávající zvuky; v instalaci, která si ponechává pouze původní zvuky WhatsAppu, je možnost nedostupná a důvod je uveden vedle ní.
 - Přenosná verze: nabídka použít účty nainstalovaného WinZappu se nyní zobrazí v jazyce nainstalované kopie, pokud si přenosná verze ještě nevybrala jazyk, místo aby se vždy zobrazovala anglicky.
 - Pole zprávy (požadavek z issue 1083): v Nastavení &gt; Rozhraní &gt; Zprávy je nová volba "Šipky nahoru a dolů v poli zprávy posouvají po řádcích, ne po odstavcích", ve výchozím stavu vypnutá. Vypnutá: šipky se pohybují po odstavcích, jako dosud. Zapnutá: dlouhé řádky se zalamují na šířku pole a šipky se pohybují a čtou řádek po řádku, což usnadňuje kontrolu dlouhých zpráv. Platí od příštího spuštění WinZappu.
+- Náhledy odkazů (požadavek z issue 1161): v Nastavení &gt; Rozhraní &gt; Zprávy nový seznam „Způsob čtení náhledů odkazů:“ určuje, zda se náhled odkazu čte před textem zprávy, nebo za ním, a kolik toho říká: podrobně (název, doména a popis) nebo stručně (jen název a doména). Co náhled nebo text zprávy už říká, se čte jen jednou. Volba zobrazování náhledů odkazů je dál vypíná a samotný odkaz vždy zůstává v textu zprávy. Ve výchozím stavu je náhled před textem, nově i s doménou.
 
 - Souhrn chatu pomocí AI: text odesílaný k souhrnu nyní zahrnuje popis AI už uložený u fotek, nálepek a videí, možnosti anket (a jejich hlasy, pokud jsou známé) a krátký úryvek zprávy, kterou každá odpověď cituje. Pokud něco vyžaduje odpověď, požadavek, datum nebo odkaz, souhrn končí krátkým seznamem těchto položek.
 
@@ -1866,6 +1971,8 @@ NOVINKY
 
 - Režim nepřítomnosti: jeho dvě volby, „Považovat mě za nepřítomného po určité době bez používání WinZapp“ a počet minut bez používání WinZapp, jsou nyní přímo v Nastavení &gt; Obecné, už ne v okně Oznámení.
 
+- V režimu nepřítomnosti označuje WinZapp nové zprávy v otevřeném chatu jako přečtené až do uplynutí nastavené doby nečinnosti, i když používáte jinou aplikaci.
+
 - Stažená aktualizace čeká: pokud ve zvoleném kanálu vyjde novější verze, zatímco je WinZapp otevřený, již stažená aktualizace, která čeká na ukončení (Nastavení &gt; Obecné, instalace při ukončení) nebo kterou jste odložili, se jí nahradí, bez ptaní a bez instalace. WinZapp novou verzi stáhne a zkontroluje a teprve pak balíček vymění; pokud stažení nebo kontrola selže, poslední ověřený balíček dál čeká. Kanál a kontroly integrity se nemění.
 
 - Nastavení &gt; Obecné, "Když se aktualizace WinZappu dokončí stahování na pozadí": "Zeptat se, zda ji nainstalovat hned" otevře otázku na instalaci hned po dokončení stahování; "Jen mi oznámit, že je připravená, a nainstaluji ji z nabídky Nápověda" jen oznámí, a nainstalujete, kdy chcete, v Nápověda &gt; Nainstalovat staženou aktualizaci. Žádná z voleb nevyžaduje zapnout instalaci při ukončení.
@@ -1876,7 +1983,7 @@ NOVINKY
 
 - Zvuk samolepky: Enter nebo mezerník na samolepce se zvukem přehraje její zvuk jako hlasovou zprávu, se stejným ovládáním pauzy a rychlosti.
 
-- V Nastavení &gt; Obecné nová volba "Zůstat online, i když je WinZapp zavřený (zabrání upozorněním v telefonu, zatímco WinZapp běží na pozadí)" udržuje účet online, dokud používáte počítač, i když je okno WinZappu na pozadí, minimalizované nebo skryté v oznamovací oblasti. Ve výchozím stavu je vypnutá. Když počítač nepoužíváte po dobu nastavenou ve volbě nepřítomnosti, účet přejde do offline, pokud neprobíhá hovor, nahrávání nebo přehrávání zvuku.
+- V Nastavení &gt; Obecné nová volba "Zůstat online, i když je WinZapp zavřený (označovat zprávy ve všech chatech jako přečtené, když používám počítač)" udržuje účet online, dokud používáte počítač, i když je okno WinZappu na pozadí, minimalizované nebo skryté v oznamovací oblasti. Ve výchozím stavu je vypnutá. Když počítač nepoužíváte po dobu nastavenou ve volbě nepřítomnosti, účet přejde do offline, pokud neprobíhá hovor, nahrávání nebo přehrávání zvuku. Pokud zvolíte možnost zůstat online, každá nová zpráva označí celý chat jako přečtený včetně starších zpráv, i když jste ho nikdy neotevřeli. Použitím klávesnice nebo myši v libovolné aplikaci spustíte odpočet znovu. Po uplynutí doby nečinnosti se automatické označování zastaví.
 
 - V Nastavení &gt; Úložiště je nová volba "Ponechat mizející zprávy ve skupinách (jinak se po vypršení smažou i s mediálními soubory)" ve výchozím stavu vypnutá. Dokud je vypnutá, WinZapp automaticky maže mizející zprávy ve skupinách a jejich mediální soubory, jakmile uplyne čas nastavený ve skupině, u obou motorů (WPPConnect i Neonize). Zprávy s hvězdičkou a zprávy z doby před zapnutím časovače zůstanou. Smaže se jen kopie v tomto počítači; z WhatsAppu se nesmaže nic. Zaškrtněte volbu, pokud chcete vše ponechat jako dřív.
 
@@ -1903,6 +2010,7 @@ NOVINKY
 
 - Hledání v chatu (požadavek v issue 1147): hledání uvnitř chatu (Ctrl+Shift+F) nyní najde všechny odpovídající zprávy uložené v tomto počítači, i starší, které ještě nejsou načtené v seznamu. Když přejdete na starý výsledek, WinZapp ho přidá do seznamu a čtečka obrazovky oznámí jeho pozici mezi všemi výsledky.
 - Pořadí čtení seznamu zpráv: Otevře okno, ve kterém seřadíte pět částí řádku zprávy (zpráva, jméno, odpověď na zprávu, čas, stav) do pořadí, v jakém je chcete slyšet, tlačítky Posunout nahoru a Posunout dolů nebo Alt+šipka nahoru a Alt+šipka dolů. Dokud to nezměníte, pořadí zůstává jako dosud. Mění se jen seznam zpráv; hlasová oznámení nových zpráv a vyskakovací oznámení se nemění.
+- Stavový řádek (požadavek z issue 1162): stavový řádek ve spodní části hlavního okna zobrazuje, jedno pole na položku, stav připojení, synchronizaci a čas poslední, aktivní účet, počet chatů, nepřečtené zprávy a chaty, zprávy čekající na odeslání, zprávy, které se nepodařilo odeslat, aktivní odesílání a stahování se skutečným průběhem a aktuální operaci na pozadí. S otevřeným chatem zobrazuje také načtené, nepřečtené a vybrané zprávy, účastníky skupiny, výsledky hledání, dobu nahrávání hlasové zprávy a uplynulou i celkovou dobu přehrávání. Čtečky obrazovky ho čtou na požádání (NVDA+End) bez přesunu fokusu a změna nikdy nemluví. V Nastavení &gt; Rozhraní &gt; "Stavový řádek..." řádek zapnete nebo vypnete, zobrazíte či skryjete každou položku, změníte pořadí pomocí Alt+Shift+šipka nahoru a Alt+Shift+šipka dolů a obnovíte výchozí nastavení. WinZapp zobrazuje jen to, co ví: položka, která nemá co říct, se vynechá, nikdy se neodhaduje.
 
 OPRAVY
 
@@ -1990,7 +2098,18 @@ OPRAVY
 - Hovory: seznamy mikrofonu a reproduktoru v okně zvuku hovoru nyní ukazují zařízení pod stejnými názvy jako Nastavení &gt; Zvuk, jedno na zařízení, místo opakovaných, zkrácených nebo kódových názvů. Uložené zařízení, které není připojeno, zůstává v seznamu.
 - Klíč Pix: klíč Pix odeslaný v konverzaci nebo ve skupině se zobrazoval jako „Aktualizace objednávky, referenční číslo ...: Požadována platba, celkem R$ 0,00“, jako by šlo o objednávku. Řádek nyní říká „Klíč Pix přijat“ nebo „Klíč Pix odeslán“, s typem klíče a jménem, na které je registrován, bez jakékoli částky. Enter na zprávě nebo „Zobrazit klíč Pix...“ v kontextové nabídce otevře okno s klíčem a pokyny a tlačítko „Kopírovat klíč Pix“ klíč zkopíruje (i ve skupinách). Již uložené klíče Pix se zobrazují jako dříve.
 - Příchozí hovory: hovor odmítnutý nebo přijatý v telefonu, případně ukončený volajícím, už ve WinZappu nepokračuje v vyzvánění. Vyzvánění, okno hovoru i lišta hovoru v okně se zastaví a čtečka obrazovky řekne „Hovor skončil“ (issue 1145).
-- Zvuk pravopisné chyby je nyní vlastní krátký tón ze dvou not místo toho, který přehrává NVDA, takže při zapnutém upozornění na pravopisné chyby v NVDA se oba už nepřekrývají.</description>
+- Zvuk pravopisné chyby je nyní vlastní krátký tón ze dvou not místo toho, který přehrává NVDA, takže při zapnutém upozornění na pravopisné chyby v NVDA se oba už nepřekrývají.
+- Pozvánky do skupin (issue 1160): pozvánka do skupiny odeslaná v konverzaci se nyní zobrazuje v seznamu zpráv („Pozvánka do skupiny ...“, s textem pozývajícího), v náhledu seznamu konverzací a v oznámení, místo aby konverzace zůstala prázdná. Stisknutím Enter na pozvánce otevřete okno připojení ke skupině přes odkaz, které skupinu zobrazí a připojí vás až po stisknutí tlačítka; zavřením okna pozvánku odmítnete.
+- Výběr reakcí (issue 1163): při změně odstínu pleti emoji šipkami doleva a doprava čtečka obrazovky už nové emoji neoznamuje dvakrát.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6216alpha/WinZapp-macOS-arm64.zip" length="353403426" type="application/octet-stream" sparkle:edSignature="VAqoGHm3TgIxnK+hxZC4IHAxe0sjHOufe8Ok7Lf0cA204pIkKHCZQhdznw3N31m1f5JHhkMcZ5ucht0yT1l0Ag=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6210alpha</title>
+      <pubDate>Fri, 11 Dec 2026 00:28:10 +0000</pubDate>
+      <sparkle:version>3.1.0.62101</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6210alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6210alpha/WinZapp-macOS-arm64.zip" length="354009295" type="application/octet-stream" sparkle:edSignature="oajbi96HFX0sjzdy1KXVbK6govQZh5YPd47tLRuRt0JvMg0jBZZYYPEI3n7qONvFoLtvOy6NuSRn0zbpsMxDDw=="></enclosure>
     </item>
     <item>
@@ -2019,15 +2138,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6204alpha/WinZapp-macOS-arm64.zip" length="354087151" type="application/octet-stream" sparkle:edSignature="xOoSXmCfeupYdnZ11Gyem6SlOnKf77SaWy8YeYGU4Pta/sl9b5KMCs/pyjMkUVkX/Ekl8MtgepqaVbdaW6bZAw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6203alpha</title>
-      <pubDate>Wed, 09 Dec 2026 17:32:23 +0000</pubDate>
-      <sparkle:version>3.1.0.62031</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6203alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6203alpha/WinZapp-macOS-arm64.zip" length="354056951" type="application/octet-stream" sparkle:edSignature="uLPZErQcWbqU9yHb4m5PQBY2JJxVvQw8UrMNSJ3dCfzyVM7AQIhNzpSlrUCaxe8XH3fiutpw5b2G4VN8txKTAA=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3145,6 +3255,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: jT19lUeUDYvgf6nFMD09+CA60Eif6Gi7eRaqRcRRQf0zoeo5QT4Pq4QAAxvNMgeBKDA9B8QyHfF9RHkEb6NMBg==
-length: 838237
+edSignature: bitg3Rq2cDwWY87bOWfrDA7DbK1nunLh0YXqxcUPAo6LsKVjCNF0BFCk16pZTBdmlBh67WGbh+fzRaoq4H1ZCA==
+length: 871286
 -->
