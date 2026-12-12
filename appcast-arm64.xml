@@ -5,13 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6224alpha</title>
-      <pubDate>Sat, 12 Dec 2026 05:08:33 +0000</pubDate>
-      <sparkle:version>3.1.0.62241</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6224alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6229alpha</title>
+      <pubDate>Sat, 12 Dec 2026 15:28:58 +0000</pubDate>
+      <sparkle:version>3.1.0.62291</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6229alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Scheduled messages: photos and videos on both engines (#1174)
+      <description xml:lang="en" sparkle:format="plain-text">- Message list: speed up chat switching in both Windows display modes (#1175)
+- Neonize: announce a chat deleted on the phone even without a message range (#1176) (#1177)
+- Changelog entry for faster chat switching (#1175) (#1179)
+- Dark mode: keep check boxes and radio buttons as check boxes for screen readers (#1180)
+- Debounce Settings and message search (#1171) (#1181)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -216,8 +220,15 @@ FIXES
 - Incoming calls: a call that was declined or answered on your phone, or that the caller hung up, no longer keeps ringing in WinZapp. The ring, the call window and the in-window call bar stop, and the screen reader says "Call ended" (issue 1145).
 - The spelling error sound is now a short two-note cue of its own instead of the one NVDA plays, so with NVDA's spelling error alert on, the two no longer overlap.
 - Group invitations (issue 1160): an invitation to join a group sent in a chat now appears in the message list ("Invitation to join the group ...", with the inviter's words), in the chat list preview and in the notification, instead of leaving the chat empty. Press Enter on the invitation to open the Join group by link window, which shows the group and joins only when you press the button; closing the window declines the invitation.
-- Reaction picker (issue 1163): changing an emoji's skin tone with the Left and Right arrows no longer makes the screen reader announce the new emoji twice.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Scheduled messages: photos and videos on both engines (#1174)
+- Reaction picker (issue 1163): changing an emoji's skin tone with the Left and Right arrows no longer makes the screen reader announce the new emoji twice.
+- Switching chats (PR 1175, by nibarAhmed): opening a different chat on Windows is faster, in both the main window and the virtual buffer. The message list now replaces all rows at once instead of deleting them one by one; refreshes of the same chat still keep their place for the screen reader.
+- Neonize: deleting a conversation on the phone now removes it from the chat list in WinZapp too, even when the phone does not say which messages the deletion covered (issue 1176).
+- Search (issue 1171): typing in Settings search and in the in-chat message search no longer freezes the screen reader. The search waits for a short pause in typing and runs once; Enter and Down arrow always use the latest result.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Message list: speed up chat switching in both Windows display modes (#1175)
+- Neonize: announce a chat deleted on the phone even without a message range (#1176) (#1177)
+- Changelog entry for faster chat switching (#1175) (#1179)
+- Dark mode: keep check boxes and radio buttons as check boxes for screen readers (#1180)
+- Debounce Settings and message search (#1171) (#1181)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -422,8 +433,15 @@ CORREÇÕES
 - Ligações recebidas: uma ligação recusada ou atendida no celular, ou que a pessoa que ligou desligou, não continua mais tocando no WinZapp. O toque, a janela da ligação e a barra da ligação na janela param, e o leitor de tela diz "Ligação encerrada" (issue 1145).
 - O som de erro de ortografia agora é um aviso próprio de duas notas curtas, em vez do que o NVDA reproduz, então, com o aviso de ortografia do NVDA ativado, os dois não se sobrepõem mais.
 - Convites de grupo (issue 1160): um convite para entrar num grupo enviado numa conversa agora aparece na lista de mensagens ("Convite para entrar no grupo ...", com o texto de quem convidou), na prévia da lista de conversas e na notificação, em vez de deixar a conversa vazia. Pressione Enter no convite para abrir a janela Entrar no grupo por link, que mostra o grupo e só entra quando você aperta o botão; fechar a janela recusa o convite.
-- Seletor de reações (issue 1163): ao mudar o tom de pele de um emoji com as setas para a esquerda e para a direita, o leitor de tela não anuncia mais o novo emoji duas vezes.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Scheduled messages: photos and videos on both engines (#1174)
+- Seletor de reações (issue 1163): ao mudar o tom de pele de um emoji com as setas para a esquerda e para a direita, o leitor de tela não anuncia mais o novo emoji duas vezes.
+- Troca de conversa (PR 1175, de nibarAhmed): abrir outra conversa no Windows ficou mais rápida, tanto na janela principal quanto no buffer virtual. A lista de mensagens agora troca todas as linhas de uma vez em vez de apagá-las uma a uma; as atualizações da mesma conversa continuam preservando a posição para o leitor de tela.
+- Neonize: apagar uma conversa no celular agora a remove também da lista de conversas do WinZapp, mesmo quando o celular não informa até qual mensagem a exclusão vale (issue 1176).
+- Busca (issue 1171): digitar nas Configurações e na busca dentro da conversa não trava mais o leitor de tela. A busca espera uma pausa curta na digitação e roda uma vez só; Enter e a seta para baixo usam sempre o resultado mais recente.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Message list: speed up chat switching in both Windows display modes (#1175)
+- Neonize: announce a chat deleted on the phone even without a message range (#1176) (#1177)
+- Changelog entry for faster chat switching (#1175) (#1179)
+- Dark mode: keep check boxes and radio buttons as check boxes for screen readers (#1180)
+- Debounce Settings and message search (#1171) (#1181)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -628,8 +646,15 @@ CORREÇÕES
 - Chamadas recebidas: uma chamada recusada ou atendida no telemóvel, ou que quem ligou desligou, deixa de continuar a tocar no WinZapp. O toque, a janela da chamada e a barra da chamada na janela param, e o leitor de ecrã diz "Chamada terminada" (issue 1145).
 - O som de erro ortográfico agora é um aviso próprio de duas notas curtas, em vez do que o NVDA reproduz, por isso, com o aviso de ortografia do NVDA ativado, os dois já não se sobrepõem.
 - Convites de grupo (issue 1160): um convite para entrar num grupo enviado numa conversa passa a aparecer na lista de mensagens ("Convite para entrar no grupo ...", com o texto de quem convidou), na pré-visualização da lista de conversas e na notificação, em vez de deixar a conversa vazia. Prima Enter no convite para abrir a janela Entrar no grupo por ligação, que mostra o grupo e só entra quando prime o botão; fechar a janela recusa o convite.
-- Seletor de reações (issue 1163): ao mudar o tom de pele de um emoji com as setas esquerda e direita, o leitor de ecrã deixa de anunciar o novo emoji duas vezes.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Scheduled messages: photos and videos on both engines (#1174)
+- Seletor de reações (issue 1163): ao mudar o tom de pele de um emoji com as setas esquerda e direita, o leitor de ecrã deixa de anunciar o novo emoji duas vezes.
+- Mudança de conversa (PR 1175, de nibarAhmed): abrir outra conversa no Windows ficou mais rápido, tanto na janela principal como no buffer virtual. A lista de mensagens passa a trocar todas as linhas de uma só vez em vez de as apagar uma a uma; as atualizações da mesma conversa continuam a preservar a posição para o leitor de ecrã.
+- Neonize: apagar uma conversa no telemóvel passa a removê-la também da lista de conversas do WinZapp, mesmo quando o telemóvel não indica até que mensagem a eliminação se aplica (issue 1176).
+- Pesquisa (issue 1171): escrever nas Definições e na pesquisa dentro da conversa já não bloqueia o leitor de ecrã. A pesquisa espera uma pausa curta na escrita e corre uma só vez; Enter e a seta para baixo usam sempre o resultado mais recente.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Message list: speed up chat switching in both Windows display modes (#1175)
+- Neonize: announce a chat deleted on the phone even without a message range (#1176) (#1177)
+- Changelog entry for faster chat switching (#1175) (#1179)
+- Dark mode: keep check boxes and radio buttons as check boxes for screen readers (#1180)
+- Debounce Settings and message search (#1171) (#1181)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -834,8 +859,15 @@ CORRECCIONES
 - Llamadas entrantes: una llamada rechazada o contestada en el móvil, o que quien llamaba ha colgado, ya no sigue sonando en WinZapp. El tono, la ventana de la llamada y la barra de llamada de la ventana se detienen, y el lector de pantalla dice "Llamada finalizada" (issue 1145).
 - El sonido de error de ortografía ahora es un aviso propio de dos notas cortas en lugar del que reproduce NVDA, así que, con el aviso de ortografía de NVDA activado, los dos ya no se superponen.
 - Invitaciones a grupos (issue 1160): una invitación para unirse a un grupo enviada en un chat ahora aparece en la lista de mensajes ("Invitación para unirse al grupo ...", con el texto de quien invita), en la vista previa de la lista de chats y en la notificación, en lugar de dejar el chat vacío. Pulsa Intro en la invitación para abrir la ventana de unirse al grupo por enlace, que muestra el grupo y solo entra cuando pulsas el botón; cerrar la ventana rechaza la invitación.
-- Selector de reacciones (issue 1163): al cambiar el tono de piel de un emoji con las flechas izquierda y derecha, el lector de pantalla ya no anuncia el nuevo emoji dos veces.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Scheduled messages: photos and videos on both engines (#1174)
+- Selector de reacciones (issue 1163): al cambiar el tono de piel de un emoji con las flechas izquierda y derecha, el lector de pantalla ya no anuncia el nuevo emoji dos veces.
+- Cambio de chat (PR 1175, de nibarAhmed): abrir otro chat en Windows es más rápido, tanto en la ventana principal como en el búfer virtual. La lista de mensajes ahora sustituye todas las filas de una vez en lugar de borrarlas una a una; las actualizaciones del mismo chat siguen conservando la posición para el lector de pantalla.
+- Neonize: borrar una conversación en el teléfono ahora también la quita de la lista de chats de WinZapp, incluso cuando el teléfono no indica hasta qué mensaje llega el borrado (issue 1176).
+- Búsqueda (issue 1171): escribir en la búsqueda de Configuración y en la búsqueda dentro de la conversación ya no bloquea el lector de pantalla. La búsqueda espera una breve pausa al escribir y se ejecuta una sola vez; Enter y la flecha abajo usan siempre el resultado más reciente.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Message list: speed up chat switching in both Windows display modes (#1175)
+- Neonize: announce a chat deleted on the phone even without a message range (#1176) (#1177)
+- Changelog entry for faster chat switching (#1175) (#1179)
+- Dark mode: keep check boxes and radio buttons as check boxes for screen readers (#1180)
+- Debounce Settings and message search (#1171) (#1181)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1040,8 +1072,15 @@ POPRAWKI
 - Połączenia przychodzące: połączenie odrzucone lub odebrane na telefonie albo zakończone przez dzwoniącego nie dzwoni już dalej w WinZapp. Dzwonek, okno połączenia i pasek połączenia w oknie zatrzymują się, a czytnik ekranu mówi „Połączenie zakończone” (issue 1145).
 - Dźwięk błędu pisowni to teraz własny, krótki sygnał z dwóch nut, a nie ten odtwarzany przez NVDA, więc przy włączonym ostrzeżeniu o błędach pisowni w NVDA oba dźwięki już się nie nakładają.
 - Zaproszenia do grup (issue 1160): zaproszenie do dołączenia do grupy wysłane w czacie pojawia się teraz na liście wiadomości („Zaproszenie do grupy ...”, z tekstem zapraszającego), w podglądzie listy czatów i w powiadomieniu, zamiast pozostawiać pusty czat. Naciśnij Enter na zaproszeniu, aby otworzyć okno dołączania do grupy przez link, które pokazuje grupę i dołącza dopiero po naciśnięciu przycisku; zamknięcie okna odrzuca zaproszenie.
-- Wybór reakcji (issue 1163): zmiana odcienia skóry emoji strzałkami w lewo i w prawo nie powoduje już dwukrotnego odczytania nowego emoji przez czytnik ekranu.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Scheduled messages: photos and videos on both engines (#1174)
+- Wybór reakcji (issue 1163): zmiana odcienia skóry emoji strzałkami w lewo i w prawo nie powoduje już dwukrotnego odczytania nowego emoji przez czytnik ekranu.
+- Przełączanie czatów (PR 1175, autor: nibarAhmed): otwieranie innego czatu w systemie Windows jest szybsze, zarówno w oknie głównym, jak i w buforze wirtualnym. Lista wiadomości zastępuje teraz wszystkie wiersze naraz zamiast usuwać je po jednym; odświeżenia tego samego czatu nadal zachowują pozycję dla czytnika ekranu.
+- Neonize: usunięcie rozmowy na telefonie usuwa ją teraz także z listy czatów w WinZapp, nawet gdy telefon nie podaje, do której wiadomości sięga usunięcie (issue 1176).
+- Wyszukiwanie (issue 1171): pisanie w wyszukiwarce Ustawień i w wyszukiwarce wiadomości w rozmowie nie zawiesza już czytnika ekranu. Wyszukiwanie czeka na krótką przerwę w pisaniu i uruchamia się raz; Enter i strzałka w dół zawsze używają najnowszego wyniku.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Message list: speed up chat switching in both Windows display modes (#1175)
+- Neonize: announce a chat deleted on the phone even without a message range (#1176) (#1177)
+- Changelog entry for faster chat switching (#1175) (#1179)
+- Dark mode: keep check boxes and radio buttons as check boxes for screen readers (#1180)
+- Debounce Settings and message search (#1171) (#1181)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1246,8 +1285,15 @@ DÜZELTMELER
 - Gelen aramalar: telefonda reddedilen veya yanıtlanan ya da arayanın kapattığı bir arama artık WinZapp'ta çalmaya devam etmez. Zil sesi, arama penceresi ve penceredeki arama çubuğu durur ve ekran okuyucu "Arama sona erdi" der (issue 1145).
 - Yazım hatası sesi artık NVDA'nın çıkardığı ses yerine kendi kısa, iki notalı uyarısı; böylece NVDA'da yazım hatası uyarısı açıkken ikisi artık üst üste binmiyor.
 - Grup davetleri (issue 1160): bir sohbette gönderilen gruba katılma daveti artık mesaj listesinde ("... grubuna katılma daveti", davet edenin yazdığı metinle), sohbet listesi önizlemesinde ve bildirimde görünür; sohbet boş kalmaz. Davette Enter'a basarak bağlantıyla gruba katıl penceresini açın; pencere grubu gösterir ve yalnızca düğmeye bastığınızda katılır, pencereyi kapatmak daveti reddeder.
-- Tepki seçici (issue 1163): bir emojinin ten rengini Sol ve Sağ ok tuşlarıyla değiştirirken ekran okuyucu artık yeni emojiyi iki kez okumuyor.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Scheduled messages: photos and videos on both engines (#1174)
+- Tepki seçici (issue 1163): bir emojinin ten rengini Sol ve Sağ ok tuşlarıyla değiştirirken ekran okuyucu artık yeni emojiyi iki kez okumuyor.
+- Sohbet değiştirme (PR 1175, nibarAhmed tarafından): Windows'ta başka bir sohbeti açmak hem ana pencerede hem de sanal arabellekte daha hızlı. Mesaj listesi artık satırları tek tek silmek yerine hepsini bir seferde değiştiriyor; aynı sohbetin yenilemeleri ekran okuyucu için konumu korumaya devam ediyor.
+- Neonize: telefonda bir sohbeti silmek, telefon silmenin hangi mesaja kadar geçerli olduğunu bildirmese bile, sohbeti WinZapp'ın sohbet listesinden de kaldırır (issue 1176).
+- Arama (issue 1171): Ayarlar aramasında ve sohbet içi mesaj aramasında yazmak artık ekran okuyucuyu dondurmuyor. Arama, yazmada kısa bir duraklamayı bekler ve bir kez çalışır; Enter ve Aşağı ok her zaman en son sonucu kullanır.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Message list: speed up chat switching in both Windows display modes (#1175)
+- Neonize: announce a chat deleted on the phone even without a message range (#1176) (#1177)
+- Changelog entry for faster chat switching (#1175) (#1179)
+- Dark mode: keep check boxes and radio buttons as check boxes for screen readers (#1180)
+- Debounce Settings and message search (#1171) (#1181)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1452,8 +1498,15 @@ CORECTĂRI
 - Apeluri primite: un apel refuzat sau preluat pe telefon, ori închis de cel care a sunat, nu mai continuă să sune în WinZapp. Sunetul, fereastra apelului și bara apelului din fereastră se opresc, iar cititorul de ecran spune „Apel încheiat” (issue 1145).
 - Sunetul pentru eroare de ortografie este acum un semnal propriu, scurt, din două note, în loc de cel redat de NVDA, așa că, atunci când alerta de ortografie din NVDA este activată, cele două nu se mai suprapun.
 - Invitații la grupuri (issue 1160): o invitație de a te alătura unui grup, trimisă într-o conversație, apare acum în lista de mesaje („Invitație în grupul ...”, cu textul celui care invită), în previzualizarea listei de conversații și în notificare, în loc să lase conversația goală. Apasă Enter pe invitație pentru a deschide fereastra de alăturare la grup prin link, care arată grupul și intră doar când apeși butonul; închiderea ferestrei refuză invitația.
-- Selectorul de reacții (issue 1163): când schimbi nuanța pielii unui emoji cu săgețile stânga și dreapta, cititorul de ecran nu mai anunță de două ori noul emoji.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Scheduled messages: photos and videos on both engines (#1174)
+- Selectorul de reacții (issue 1163): când schimbi nuanța pielii unui emoji cu săgețile stânga și dreapta, cititorul de ecran nu mai anunță de două ori noul emoji.
+- Schimbarea conversației (PR 1175, de nibarAhmed): deschiderea altei conversații în Windows este mai rapidă, atât în fereastra principală, cât și în bufferul virtual. Lista de mesaje înlocuiește acum toate rândurile deodată, în loc să le șteargă una câte una; reîmprospătările aceleiași conversații păstrează în continuare poziția pentru cititorul de ecran.
+- Neonize: ștergerea unei conversații pe telefon o elimină acum și din lista de conversații din WinZapp, chiar și atunci când telefonul nu spune până la ce mesaj se aplică ștergerea (issue 1176).
+- Căutare (issue 1171): scrierea în căutarea din Setări și în căutarea din conversație nu mai blochează cititorul de ecran. Căutarea așteaptă o scurtă pauză în scriere și rulează o singură dată; Enter și săgeata în jos folosesc mereu cel mai recent rezultat.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Message list: speed up chat switching in both Windows display modes (#1175)
+- Neonize: announce a chat deleted on the phone even without a message range (#1176) (#1177)
+- Changelog entry for faster chat switching (#1175) (#1179)
+- Dark mode: keep check boxes and radio buttons as check boxes for screen readers (#1180)
+- Debounce Settings and message search (#1171) (#1181)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1658,8 +1711,15 @@ FIXES
 - المكالمات الواردة: المكالمة التي رُفضت أو أُجيبت على الهاتف، أو التي أغلقها المتصل، لم تعد تستمر في الرنين في WinZapp. يتوقف الرنين ونافذة المكالمة وشريط المكالمة في النافذة، ويقول قارئ الشاشة "انتهت المكالمة" (issue 1145).
 - أصبح صوت الخطأ الإملائي الآن نغمة قصيرة من نوتتين خاصة به بدلًا من الصوت الذي يشغّله NVDA، فعند تفعيل تنبيه الخطأ الإملائي في NVDA لم يعد الصوتان يتداخلان.
 - دعوات المجموعات (issue 1160): تظهر الآن دعوة الانضمام إلى مجموعة المرسلة في محادثة في قائمة الرسائل ("دعوة للانضمام إلى المجموعة ..." مع نص صاحب الدعوة) وفي معاينة قائمة المحادثات وفي الإشعار، بدل ترك المحادثة فارغة. اضغط Enter على الدعوة لفتح نافذة الانضمام إلى المجموعة عبر رابط، وهي تعرض المجموعة ولا تنضم إلا عند الضغط على الزر؛ وإغلاق النافذة يرفض الدعوة.
-- منتقي التفاعلات (issue 1163): عند تغيير لون بشرة الرمز التعبيري بالسهمين الأيسر والأيمن، لم يعد قارئ الشاشة ينطق الرمز الجديد مرتين.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Scheduled messages: photos and videos on both engines (#1174)
+- منتقي التفاعلات (issue 1163): عند تغيير لون بشرة الرمز التعبيري بالسهمين الأيسر والأيمن، لم يعد قارئ الشاشة ينطق الرمز الجديد مرتين.
+- التبديل بين المحادثات (PR 1175، من nibarAhmed): فتح محادثة أخرى في ويندوز أصبح أسرع، في النافذة الرئيسية وفي المخزن المؤقت الافتراضي. تستبدل قائمة الرسائل الآن كل الصفوف دفعة واحدة بدل حذفها واحدًا تلو الآخر، وتظل تحديثات المحادثة نفسها تحافظ على الموضع لقارئ الشاشة.
+- Neonize: حذف محادثة على الهاتف يزيلها الآن أيضًا من قائمة المحادثات في WinZapp، حتى عندما لا يحدد الهاتف إلى أي رسالة يمتد الحذف (issue 1176).
+- البحث (issue 1171): لم يعد الكتابة في بحث الإعدادات وفي البحث داخل المحادثة يجمّد قارئ الشاشة. ينتظر البحث توقفًا قصيرًا في الكتابة ثم يعمل مرة واحدة؛ ويستخدم Enter والسهم لأسفل دائمًا أحدث نتيجة.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Message list: speed up chat switching in both Windows display modes (#1175)
+- Neonize: announce a chat deleted on the phone even without a message range (#1176) (#1177)
+- Changelog entry for faster chat switching (#1175) (#1179)
+- Dark mode: keep check boxes and radio buttons as check boxes for screen readers (#1180)
+- Debounce Settings and message search (#1171) (#1181)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1864,8 +1924,15 @@ FIXES
 - Chiamate in arrivo: una chiamata rifiutata o accettata sul telefono, o chiusa da chi chiamava, non continua più a squillare in WinZapp. La suoneria, la finestra della chiamata e la barra della chiamata nella finestra si fermano, e lo screen reader dice "Chiamata terminata" (issue 1145).
 - Il suono di errore ortografico ora è un avviso suo, di due note brevi, invece di quello che riproduce NVDA, così con l'avviso di ortografia di NVDA attivo i due non si sovrappongono più.
 - Inviti ai gruppi (issue 1160): un invito a unirsi a un gruppo inviato in una chat ora compare nell'elenco dei messaggi ("Invito a unirsi al gruppo ...", con le parole di chi invita), nell'anteprima dell'elenco delle chat e nella notifica, invece di lasciare la chat vuota. Premi Invio sull'invito per aprire la finestra per unirsi al gruppo tramite link, che mostra il gruppo e vi entra solo quando premi il pulsante; chiudere la finestra rifiuta l'invito.
-- Selettore delle reazioni (issue 1163): cambiando il tono della pelle di un emoji con le frecce sinistra e destra, lo screen reader non annuncia più due volte il nuovo emoji.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Scheduled messages: photos and videos on both engines (#1174)
+- Selettore delle reazioni (issue 1163): cambiando il tono della pelle di un emoji con le frecce sinistra e destra, lo screen reader non annuncia più due volte il nuovo emoji.
+- Cambio di chat (PR 1175, di nibarAhmed): aprire un'altra chat su Windows è più veloce, sia nella finestra principale sia nel buffer virtuale. L'elenco dei messaggi ora sostituisce tutte le righe in una volta invece di eliminarle una per una; gli aggiornamenti della stessa chat continuano a mantenere la posizione per lo screen reader.
+- Neonize: eliminare una conversazione sul telefono ora la rimuove anche dall'elenco delle chat di WinZapp, anche quando il telefono non indica fino a quale messaggio vale l'eliminazione (issue 1176).
+- Ricerca (issue 1171): scrivere nella ricerca delle Impostazioni e in quella dentro la conversazione non blocca più lo screen reader. La ricerca attende una breve pausa nella digitazione e viene eseguita una sola volta; Invio e freccia giù usano sempre il risultato più recente.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Message list: speed up chat switching in both Windows display modes (#1175)
+- Neonize: announce a chat deleted on the phone even without a message range (#1176) (#1177)
+- Changelog entry for faster chat switching (#1175) (#1179)
+- Dark mode: keep check boxes and radio buttons as check boxes for screen readers (#1180)
+- Debounce Settings and message search (#1171) (#1181)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -2070,7 +2137,19 @@ OPRAVY
 - Příchozí hovory: hovor odmítnutý nebo přijatý v telefonu, případně ukončený volajícím, už ve WinZappu nepokračuje v vyzvánění. Vyzvánění, okno hovoru i lišta hovoru v okně se zastaví a čtečka obrazovky řekne „Hovor skončil“ (issue 1145).
 - Zvuk pravopisné chyby je nyní vlastní krátký tón ze dvou not místo toho, který přehrává NVDA, takže při zapnutém upozornění na pravopisné chyby v NVDA se oba už nepřekrývají.
 - Pozvánky do skupin (issue 1160): pozvánka do skupiny odeslaná v konverzaci se nyní zobrazuje v seznamu zpráv („Pozvánka do skupiny ...“, s textem pozývajícího), v náhledu seznamu konverzací a v oznámení, místo aby konverzace zůstala prázdná. Stisknutím Enter na pozvánce otevřete okno připojení ke skupině přes odkaz, které skupinu zobrazí a připojí vás až po stisknutí tlačítka; zavřením okna pozvánku odmítnete.
-- Výběr reakcí (issue 1163): při změně odstínu pleti emoji šipkami doleva a doprava čtečka obrazovky už nové emoji neoznamuje dvakrát.</description>
+- Výběr reakcí (issue 1163): při změně odstínu pleti emoji šipkami doleva a doprava čtečka obrazovky už nové emoji neoznamuje dvakrát.
+- Přepínání chatů (PR 1175, autor nibarAhmed): otevření jiného chatu ve Windows je rychlejší, v hlavním okně i ve virtuálním bufferu. Seznam zpráv teď nahradí všechny řádky najednou místo jejich mazání jednoho po druhém; obnovení téhož chatu dál zachovává pozici pro čtečku obrazovky.
+- Neonize: smazání konverzace v telefonu ji nyní odstraní i ze seznamu chatů ve WinZapp, i když telefon neuvede, do které zprávy smazání sahá (issue 1176).
+- Hledání (issue 1171): psaní do hledání v Nastavení a do hledání zpráv v konverzaci už nezasekává čtečku obrazovky. Hledání počká na krátkou pauzu v psaní a proběhne jen jednou; Enter a šipka dolů vždy použijí nejnovější výsledek.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6229alpha/WinZapp-macOS-arm64.zip" length="353421052" type="application/octet-stream" sparkle:edSignature="Evy7mmZjNDGf6YBs/RgXpbhRoc+H9ojGIEewv5mfKnK3YxLiPyf3UhWqL8Tv3FHUHklTGhuV9dw0979c0wdMCw=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6224alpha</title>
+      <pubDate>Sat, 12 Dec 2026 05:08:33 +0000</pubDate>
+      <sparkle:version>3.1.0.62241</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6224alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6224alpha/WinZapp-macOS-arm64.zip" length="353428189" type="application/octet-stream" sparkle:edSignature="q4EkRukWPFqm2vslLoyLouNQyb+bLgSgj8IpQnCD9Vt/HcJ4w4VpCGw9kN9PsDGfbmrYYECyJHcy0R2IdGm0DA=="></enclosure>
     </item>
     <item>
@@ -2099,15 +2178,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6209alpha/WinZapp-macOS-arm64.zip" length="353996179" type="application/octet-stream" sparkle:edSignature="prZFR24KMjcpi6sGhijk69+8aoZGd87dWG5eM4osT26um8jKLFJF9uLNMGmBpVyzPeHXCymvcTnpZUJdU9KQBw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6207alpha</title>
-      <pubDate>Thu, 10 Dec 2026 14:20:10 +0000</pubDate>
-      <sparkle:version>3.1.0.62071</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6207alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6207alpha/WinZapp-macOS-arm64.zip" length="353996422" type="application/octet-stream" sparkle:edSignature="SMkthY5dPm32ythY/8fQRM6e3ldRiGVR4By0bTVLYsWk/PTtGILdmJTf0E2rBbpcRo/oQAnDeUE99hvXSR/hAw=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3225,6 +3295,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 1lmNYxQeYxJlGyFinta965OtWWwrmUFXuz/i/J8uO7YWmnRAYJerUFPM4/s/LGJsT/UZoP7hvx8ppgDOrQC3Aw==
-length: 878290
+edSignature: PlaN4vEzQ3oJ+fbx2a0HH1ku3viv/ObshN/P/RLNMxhFU4SxQA+Kxku/Nu0cRSeYCPRv8D24V0aSyafZpi3zDA==
+length: 889529
 -->
