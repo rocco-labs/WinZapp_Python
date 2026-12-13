@@ -5,13 +5,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6240alpha</title>
-      <pubDate>Sun, 13 Dec 2026 16:15:30 +0000</pubDate>
-      <sparkle:version>3.1.0.62401</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6240alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6242alpha</title>
+      <pubDate>Sun, 13 Dec 2026 17:35:46 +0000</pubDate>
+      <sparkle:version>3.1.0.62421</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6242alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Neonize: log the range of a clear/delete chat notice (#1185) (#1199)
+      <description xml:lang="en" sparkle:format="plain-text">- Add changelog entry for #1195 (#1201)
+- Add changelog entry for the Chats buffer resync fix (#1191) (#1200)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -225,8 +226,11 @@ FIXES
 - Lists: typing several letters quickly in the list of chats to forward to, and in other lists and drop-down lists, now goes to the item that starts with them, instead of jumping by each letter separately.
 - Search (issue 1171): the chat list, archived and locked chats, contacts, new conversation, forwarding and the status audience picker also wait for a pause in typing before filtering, so the screen reader no longer freezes. Down arrow always shows the latest result.
 - Neonize: a group you were just added to now shows its name from the first message, instead of staying unnamed until the second one. The conversation also starts with the notice of who added you, or that you created the group.
-- Long codes sent on their own now appear in chats, previews, notifications and quoted messages.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Neonize: log the range of a clear/delete chat notice (#1185) (#1199)
+- Contact identity (PR 1195, by nibarAhmed): an unnamed chat no longer shows another contact's profile name after sync when a phone or linked ID changes hands; the old links are dropped in both directions, and history messages only fill gaps without replacing a known pair.
+- Long codes sent on their own now appear in chats, previews, notifications and quoted messages.
+- Chats: after a background sync, the Chats buffer could repeat a name, stop early or open a different conversation from the one announced. It now stays aligned with the list even while the window is hidden.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Add changelog entry for #1195 (#1201)
+- Add changelog entry for the Chats buffer resync fix (#1191) (#1200)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -440,8 +444,11 @@ CORREÇÕES
 - Listas: digitar várias letras em sequência na lista de conversas para encaminhar, e em outras listas e caixas de combinação, agora leva ao item que começa com elas, em vez de pular a cada letra.
 - Busca (issue 1171): a lista de conversas, as conversas arquivadas e trancadas, os contatos, a nova conversa, o encaminhamento e a escolha de contatos do status também esperam uma pausa na digitação antes de filtrar, sem travar o leitor de tela. A seta para baixo mostra sempre o resultado mais recente.
 - Neonize: um grupo em que você acabou de ser adicionado agora aparece com o nome já na primeira mensagem, em vez de ficar sem nome até a segunda. A conversa também passa a começar com o aviso de quem adicionou você ou de que você criou o grupo.
-- Códigos longos enviados sem texto adicional agora aparecem nas conversas, nas prévias, nas notificações e nas mensagens citadas.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Neonize: log the range of a clear/delete chat notice (#1185) (#1199)
+- Identificação de contatos (PR 1195, de nibarAhmed): uma conversa sem nome não mostra mais o nome do perfil de outro contato depois da sincronização quando um telefone ou ID vinculado muda de dono; os vínculos antigos são desfeitos nos dois sentidos, e mensagens do histórico só preenchem lacunas, sem trocar um par já conhecido.
+- Códigos longos enviados sem texto adicional agora aparecem nas conversas, nas prévias, nas notificações e nas mensagens citadas.
+- Conversas: depois de uma sincronização em segundo plano, o buffer de conversas podia repetir um nome, parar antes da hora ou abrir uma conversa diferente da anunciada. Agora ele continua alinhado com a lista mesmo com a janela oculta.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Add changelog entry for #1195 (#1201)
+- Add changelog entry for the Chats buffer resync fix (#1191) (#1200)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -655,8 +662,11 @@ CORREÇÕES
 - Listas: escrever várias letras de seguida na lista de conversas para reencaminhar, e noutras listas e caixas de combinação, leva agora ao item que começa por elas, em vez de saltar a cada letra.
 - Pesquisa (issue 1171): a lista de conversas, as conversas arquivadas e bloqueadas, os contactos, a nova conversa, o reencaminhamento e a escolha de contactos do estado também esperam uma pausa na escrita antes de filtrar, sem bloquear o leitor de ecrã. A seta para baixo mostra sempre o resultado mais recente.
 - Neonize: um grupo a que acabou de ser adicionado passa a aparecer com o nome logo na primeira mensagem, em vez de ficar sem nome até à segunda. A conversa também passa a começar com o aviso de quem o adicionou ou de que criou o grupo.
-- Os códigos longos enviados sem texto adicional aparecem agora nas conversas, nas pré-visualizações, nas notificações e nas mensagens citadas.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Neonize: log the range of a clear/delete chat notice (#1185) (#1199)
+- Identificação de contactos (PR 1195, de nibarAhmed): uma conversa sem nome deixa de mostrar o nome do perfil de outro contacto depois da sincronização quando um telefone ou ID associado muda de dono; as ligações antigas são desfeitas nos dois sentidos, e as mensagens do histórico só preenchem lacunas, sem trocar um par já conhecido.
+- Os códigos longos enviados sem texto adicional aparecem agora nas conversas, nas pré-visualizações, nas notificações e nas mensagens citadas.
+- Conversas: depois de uma sincronização em segundo plano, o buffer de conversas podia repetir um nome, parar antes do tempo ou abrir uma conversa diferente da anunciada. Agora mantém-se alinhado com a lista mesmo com a janela oculta.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Add changelog entry for #1195 (#1201)
+- Add changelog entry for the Chats buffer resync fix (#1191) (#1200)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -870,8 +880,11 @@ CORRECCIONES
 - Listas: al escribir varias letras seguidas en la lista de chats a los que reenviar, y en otras listas y cuadros combinados, ahora se va al elemento que empieza por ellas, en lugar de saltar con cada letra.
 - Búsqueda (issue 1171): la lista de conversaciones, las conversaciones archivadas y bloqueadas, los contactos, la nueva conversación, el reenvío y la selección de contactos del estado también esperan una pausa al escribir antes de filtrar, sin bloquear el lector de pantalla. La flecha abajo muestra siempre el resultado más reciente.
 - Neonize: un grupo al que acabas de ser añadido ahora aparece con su nombre desde el primer mensaje, en lugar de quedarse sin nombre hasta el segundo. La conversación también empieza con el aviso de quién te añadió o de que creaste el grupo.
-- Los códigos largos enviados solos ahora se muestran en los chats, las vistas previas, las notificaciones y los mensajes citados.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Neonize: log the range of a clear/delete chat notice (#1185) (#1199)
+- Identificación de contactos (PR 1195, de nibarAhmed): un chat sin nombre ya no muestra el nombre de perfil de otro contacto tras la sincronización cuando un teléfono o ID vinculado cambia de dueño; los vínculos antiguos se eliminan en ambos sentidos, y los mensajes del historial solo rellenan huecos sin reemplazar un par ya conocido.
+- Los códigos largos enviados solos ahora se muestran en los chats, las vistas previas, las notificaciones y los mensajes citados.
+- Chats: tras una sincronización en segundo plano, el búfer de chats podía repetir un nombre, detenerse antes de tiempo o abrir una conversación distinta de la anunciada. Ahora se mantiene alineado con la lista incluso con la ventana oculta.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Add changelog entry for #1195 (#1201)
+- Add changelog entry for the Chats buffer resync fix (#1191) (#1200)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1085,8 +1098,11 @@ POPRAWKI
 - Listy: szybkie wpisanie kilku liter na liście czatów do przekazania oraz na innych listach i listach rozwijanych przenosi teraz do pozycji, która się od nich zaczyna, zamiast przeskakiwać przy każdej literze.
 - Wyszukiwanie (issue 1171): lista rozmów, rozmowy zarchiwizowane i zablokowane, kontakty, nowa rozmowa, przekazywanie i wybór kontaktów statusu również czekają na przerwę w pisaniu przed filtrowaniem, więc czytnik ekranu się nie zawiesza. Strzałka w dół zawsze pokazuje najnowszy wynik.
 - Neonize: grupa, do której właśnie dodano Ciebie, pokazuje teraz nazwę już od pierwszej wiadomości, zamiast pozostawać bez nazwy do drugiej. Rozmowa zaczyna się też powiadomieniem o tym, kto Cię dodał albo że utworzyłeś grupę.
-- Długie kody wysłane bez dodatkowego tekstu są teraz widoczne w rozmowach, podglądach, powiadomieniach i cytowanych wiadomościach.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Neonize: log the range of a clear/delete chat notice (#1185) (#1199)
+- Tożsamość kontaktów (PR 1195, od nibarAhmed): rozmowa bez nazwy nie pokazuje już po synchronizacji nazwy profilu innego kontaktu, gdy telefon lub powiązany identyfikator zmienia właściciela; stare powiązania są usuwane w obu kierunkach, a wiadomości z historii tylko uzupełniają luki, nie zastępując znanej pary.
+- Długie kody wysłane bez dodatkowego tekstu są teraz widoczne w rozmowach, podglądach, powiadomieniach i cytowanych wiadomościach.
+- Czaty: po synchronizacji w tle bufor czatów mógł powtórzyć nazwę, zatrzymać się za wcześnie lub otworzyć inną rozmowę niż ogłoszona. Teraz pozostaje zgodny z listą także przy ukrytym oknie.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Add changelog entry for #1195 (#1201)
+- Add changelog entry for the Chats buffer resync fix (#1191) (#1200)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1300,8 +1316,11 @@ DÜZELTMELER
 - Listeler: iletilecek sohbetler listesinde ve diğer listelerde ve açılır listelerde art arda birkaç harf yazmak, artık her harfte ayrı ayrı atlamak yerine bu harflerle başlayan öğeye götürüyor.
 - Arama (issue 1171): sohbet listesi, arşivlenmiş ve kilitli sohbetler, kişiler, yeni sohbet, iletme ve durum kişi seçimi de filtrelemeden önce yazmada kısa bir duraklamayı bekler; ekran okuyucu artık donmaz. Aşağı ok her zaman en son sonucu gösterir.
 - Neonize: yeni eklendiğiniz bir grup artık adını ikinci mesajı beklemeden ilk mesajdan itibaren gösteriyor. Konuşma ayrıca sizi kimin eklediğini ya da grubu sizin oluşturduğunuzu belirten bildirimle başlıyor.
-- Tek başına gönderilen uzun kodlar artık sohbetlerde, önizlemelerde, bildirimlerde ve alıntılanan mesajlarda görünüyor.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Neonize: log the range of a clear/delete chat notice (#1185) (#1199)
+- Kişi kimliği (PR 1195, nibarAhmed'den): bir telefon veya bağlı kimlik başka birine geçtiğinde adı olmayan bir sohbet artık eşitlemeden sonra başka bir kişinin profil adını göstermez; eski bağlantılar iki yönde de kaldırılır ve geçmiş mesajları yalnızca boşlukları doldurur, bilinen bir çifti değiştirmez.
+- Tek başına gönderilen uzun kodlar artık sohbetlerde, önizlemelerde, bildirimlerde ve alıntılanan mesajlarda görünüyor.
+- Sohbetler: arka planda bir eşitlemeden sonra sohbet arabelleği bir adı tekrarlayabiliyor, erken durabiliyor veya duyurulandan farklı bir sohbeti açabiliyordu. Artık pencere gizliyken bile listeyle uyumlu kalıyor.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Add changelog entry for #1195 (#1201)
+- Add changelog entry for the Chats buffer resync fix (#1191) (#1200)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1515,8 +1534,11 @@ CORECTĂRI
 - Liste: tastarea rapidă a mai multor litere în lista de conversații pentru redirecționare, precum și în alte liste și liste derulante, duce acum la elementul care începe cu ele, în loc să sară la fiecare literă.
 - Căutare (issue 1171): lista de conversații, conversațiile arhivate și blocate, contactele, conversația nouă, redirecționarea și alegerea contactelor pentru status așteaptă acum o pauză în scriere înainte de a filtra, fără să blocheze cititorul de ecran. Săgeata în jos arată mereu cel mai recent rezultat.
 - Neonize: un grup în care tocmai ai fost adăugat își arată acum numele de la primul mesaj, în loc să rămână fără nume până la al doilea. Conversația începe acum și cu anunțul cine te-a adăugat sau că ai creat grupul.
-- Codurile lungi trimise fără alt text apar acum în conversații, previzualizări, notificări și mesaje citate.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Neonize: log the range of a clear/delete chat notice (#1185) (#1199)
+- Identitatea contactelor (PR 1195, de nibarAhmed): o conversație fără nume nu mai arată după sincronizare numele de profil al altui contact atunci când un telefon sau un ID asociat trece la altcineva; legăturile vechi sunt eliminate în ambele sensuri, iar mesajele din istoric doar completează golurile, fără să înlocuiască o pereche cunoscută.
+- Codurile lungi trimise fără alt text apar acum în conversații, previzualizări, notificări și mesaje citate.
+- Conversații: după o sincronizare în fundal, bufferul de conversații putea repeta un nume, se putea opri prea devreme sau deschidea altă conversație decât cea anunțată. Acum rămâne aliniat cu lista chiar și cu fereastra ascunsă.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Add changelog entry for #1195 (#1201)
+- Add changelog entry for the Chats buffer resync fix (#1191) (#1200)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1730,8 +1752,11 @@ FIXES
 - القوائم: كتابة عدة أحرف بسرعة في قائمة المحادثات المراد إعادة التوجيه إليها، وفي القوائم الأخرى والقوائم المنسدلة، تنقلك الآن إلى العنصر الذي يبدأ بها، بدلًا من القفز مع كل حرف على حدة.
 - البحث (issue 1171): قائمة المحادثات والمحادثات المؤرشفة والمقفلة وجهات الاتصال والمحادثة الجديدة وإعادة التوجيه واختيار جهات اتصال الحالة تنتظر الآن توقفًا قصيرًا في الكتابة قبل التصفية، فلا يتجمد قارئ الشاشة. ويعرض السهم لأسفل دائمًا أحدث نتيجة.
 - Neonize: المجموعة التي أُضيفت إليها للتو تظهر الآن باسمها منذ الرسالة الأولى بدلاً من أن تبقى بلا اسم حتى الرسالة الثانية. وتبدأ المحادثة أيضاً بإشعار يبيّن من أضافك أو أنك أنشأت المجموعة.
-- تظهر الآن الرموز الطويلة المرسلة وحدها في المحادثات والمعاينات والإشعارات والرسائل المقتبسة.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Neonize: log the range of a clear/delete chat notice (#1185) (#1199)
+- هوية جهات الاتصال (PR 1195، من nibarAhmed): لم تعد المحادثة بلا اسم تعرض اسم ملف شخصي لجهة اتصال أخرى بعد المزامنة عندما ينتقل هاتف أو معرّف مرتبط إلى شخص آخر؛ تُزال الروابط القديمة في الاتجاهين، ورسائل السجل تملأ الفراغات فقط دون استبدال زوج معروف.
+- تظهر الآن الرموز الطويلة المرسلة وحدها في المحادثات والمعاينات والإشعارات والرسائل المقتبسة.
+- المحادثات: بعد المزامنة في الخلفية، كان مخزن المحادثات المؤقت قد يكرر اسماً أو يتوقف مبكراً أو يفتح محادثة غير التي أُعلن عنها. صار يبقى متوافقاً مع القائمة حتى والنافذة مخفية.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Add changelog entry for #1195 (#1201)
+- Add changelog entry for the Chats buffer resync fix (#1191) (#1200)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1945,8 +1970,11 @@ FIXES
 - Elenchi: digitando rapidamente più lettere nell'elenco delle chat a cui inoltrare, e in altri elenchi e caselle combinate, ora si va alla voce che inizia con quelle lettere, invece di saltare a ogni singola lettera.
 - Ricerca (issue 1171): l'elenco delle conversazioni, le conversazioni archiviate e bloccate, i contatti, la nuova conversazione, l'inoltro e la scelta dei contatti dello stato attendono ora una pausa nella digitazione prima di filtrare, senza bloccare lo screen reader. La freccia giù mostra sempre il risultato più recente.
 - Neonize: un gruppo a cui sei appena stato aggiunto ora mostra il nome già dal primo messaggio, invece di restare senza nome fino al secondo. La conversazione inizia anche con l'avviso di chi ti ha aggiunto o che hai creato il gruppo.
-- I codici lunghi inviati da soli ora appaiono nelle chat, nelle anteprime, nelle notifiche e nei messaggi citati.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Neonize: log the range of a clear/delete chat notice (#1185) (#1199)
+- Identità dei contatti (PR 1195, di nibarAhmed): una chat senza nome non mostra più il nome del profilo di un altro contatto dopo la sincronizzazione quando un telefono o un ID collegato cambia proprietario; i vecchi collegamenti vengono rimossi in entrambe le direzioni e i messaggi della cronologia riempiono solo i vuoti, senza sostituire una coppia già nota.
+- I codici lunghi inviati da soli ora appaiono nelle chat, nelle anteprime, nelle notifiche e nei messaggi citati.
+- Chat: dopo una sincronizzazione in background, il buffer delle chat poteva ripetere un nome, fermarsi prima o aprire una conversazione diversa da quella annunciata. Ora resta allineato all'elenco anche con la finestra nascosta.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Add changelog entry for #1195 (#1201)
+- Add changelog entry for the Chats buffer resync fix (#1191) (#1200)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -2160,7 +2188,18 @@ OPRAVY
 - Seznamy: rychlé napsání několika písmen v seznamu chatů pro přeposlání i v dalších seznamech a rozbalovacích seznamech nyní přejde na položku, která jimi začíná, místo aby se přeskakovalo po každém písmenu.
 - Hledání (issue 1171): seznam konverzací, archivované a zamčené konverzace, kontakty, nová konverzace, přeposílání a výběr kontaktů pro stav teď před filtrováním také počkají na pauzu v psaní, takže se čtečka obrazovky nezasekává. Šipka dolů vždy ukáže nejnovější výsledek.
 - Neonize: skupina, do které jste byli právě přidáni, nyní zobrazuje název už od první zprávy, místo aby zůstala bez názvu do druhé. Konverzace také začíná oznámením, kdo vás přidal, nebo že jste skupinu vytvořili.
-- Dlouhé kódy odeslané samostatně se teď zobrazují v chatech, náhledech, oznámeních a citovaných zprávách.</description>
+- Identita kontaktů (PR 1195, od nibarAhmed): konverzace bez názvu po synchronizaci už nezobrazuje profilové jméno jiného kontaktu, když telefon nebo propojené ID přejde na někoho jiného; staré vazby se ruší v obou směrech a zprávy z historie jen doplňují mezery, aniž by nahradily známou dvojici.
+- Dlouhé kódy odeslané samostatně se teď zobrazují v chatech, náhledech, oznámeních a citovaných zprávách.
+- Chaty: po synchronizaci na pozadí mohl vyrovnávací paměť chatů zopakovat jméno, skončit dříve nebo otevřít jinou konverzaci, než byla oznámena. Nyní zůstává v souladu se seznamem i při skrytém okně.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6242alpha/WinZapp-macOS-x86_64.zip" length="395500435" type="application/octet-stream" sparkle:edSignature="9yjM9RJz2jsgcg8o0lz/UYfTrdpoGWad7hv+6jUT1gKFZrIhfRR8b6AR+NQ4DnzN4tiC+PXWF8sVOayXCjXQCg=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6240alpha</title>
+      <pubDate>Sun, 13 Dec 2026 16:15:30 +0000</pubDate>
+      <sparkle:version>3.1.0.62401</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6240alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6240alpha/WinZapp-macOS-x86_64.zip" length="395496829" type="application/octet-stream" sparkle:edSignature="aA5F5e3ZCu102JeQQvJ228JhN3QYsFTC4Z7MGqELeCBjcw7xnW/5zkYS4UlDk4+rOvQrUXi9jMTJhYixjU7ODw=="></enclosure>
     </item>
     <item>
@@ -2189,15 +2228,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6232alpha/WinZapp-macOS-x86_64.zip" length="395736330" type="application/octet-stream" sparkle:edSignature="uTC2mkZ9SUNa+Y95+zMM33IBE9nmE/E4E5XvbS0YtfGSVRonj4Ihgub45fPefSuYkgwTHjYZUr1a08CPoL5SBQ=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6231alpha</title>
-      <pubDate>Sat, 12 Dec 2026 22:41:22 +0000</pubDate>
-      <sparkle:version>3.1.0.62311</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6231alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6231alpha/WinZapp-macOS-x86_64.zip" length="395732436" type="application/octet-stream" sparkle:edSignature="Coe1yniH9IruVl0ZzVw09rsjoP/VJ6sdrCgBzBTfEXgAd0SBgYFVKPWyAc3elCPJq3h1EQ79xv4GcrmsgfnkBw=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3315,6 +3345,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: D4JQ5yqeSFyNfzEfvkOOL3aSsno7lLgeauoiPL+fGXmDQhnjJDE2lXrfbI8a8z9FVo/uyIpaeFdSehhtBfhYBw==
-length: 904328
+edSignature: ovQTSpopFPba2yA4rRaNLISiQk2pZ0sTBz+PmDr9E3Iukg8ZF+AIqnQq+NEKxydVOwLrLhu5xyBtbctPNOSnDg==
+length: 910553
 -->
