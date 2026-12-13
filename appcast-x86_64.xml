@@ -5,13 +5,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6232alpha</title>
-      <pubDate>Sun, 13 Dec 2026 01:47:53 +0000</pubDate>
-      <sparkle:version>3.1.0.62321</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6232alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6234alpha</title>
+      <pubDate>Sun, 13 Dec 2026 02:42:41 +0000</pubDate>
+      <sparkle:version>3.1.0.62341</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6234alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Debounce the remaining search fields (#1171) (#1184)
+      <description xml:lang="en" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
+- Show a just-added group's name and who added you (Neonize) (#1189)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -219,11 +220,14 @@ FIXES
 - Reaction picker (issue 1163): changing an emoji's skin tone with the Left and Right arrows no longer makes the screen reader announce the new emoji twice.
 - Switching chats (PR 1175, by nibarAhmed): opening a different chat on Windows is faster, in both the main window and the virtual buffer. The message list now replaces all rows at once instead of deleting them one by one; refreshes of the same chat still keep their place for the screen reader.
 - Neonize: deleting a conversation on the phone now removes it from the chat list in WinZapp too, even when the phone does not say which messages the deletion covered (issue 1176).
+- Neonize: deleting a conversation in WinZapp now removes it from the phone too, including on Android: the notice sent to the phone now carries the time it was made, as WhatsApp Web does. Deleting a group also takes it off the phone's chat list, without leaving the group (issue 1176, issue 1185).
 - Settings: the whole-number fields (messages per page, Page Up and Page Down jump, port, media limits and profile backup hours) are now spin boxes with a set range: type a number or use the Up and Down arrows. A value above the maximum is corrected as you type (10000 becomes 1000), and one below the minimum, an empty field or text that is not a number is corrected when you leave the field, so no error window appears when you save (issue 1170).
 - Search (issue 1171): typing in Settings search and in the in-chat message search no longer freezes the screen reader. The search waits for a short pause in typing and runs once; Enter and Down arrow always use the latest result.
 - Lists: typing several letters quickly in the list of chats to forward to, and in other lists and drop-down lists, now goes to the item that starts with them, instead of jumping by each letter separately.
-- Search (issue 1171): the chat list, archived and locked chats, contacts, new conversation, forwarding and the status audience picker also wait for a pause in typing before filtering, so the screen reader no longer freezes. Down arrow always shows the latest result.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Debounce the remaining search fields (#1171) (#1184)
+- Search (issue 1171): the chat list, archived and locked chats, contacts, new conversation, forwarding and the status audience picker also wait for a pause in typing before filtering, so the screen reader no longer freezes. Down arrow always shows the latest result.
+- Neonize: a group you were just added to now shows its name from the first message, instead of staying unnamed until the second one. The conversation also starts with the notice of who added you, or that you created the group.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
+- Show a just-added group's name and who added you (Neonize) (#1189)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -431,11 +435,14 @@ CORREÇÕES
 - Seletor de reações (issue 1163): ao mudar o tom de pele de um emoji com as setas para a esquerda e para a direita, o leitor de tela não anuncia mais o novo emoji duas vezes.
 - Troca de conversa (PR 1175, de nibarAhmed): abrir outra conversa no Windows ficou mais rápida, tanto na janela principal quanto no buffer virtual. A lista de mensagens agora troca todas as linhas de uma vez em vez de apagá-las uma a uma; as atualizações da mesma conversa continuam preservando a posição para o leitor de tela.
 - Neonize: apagar uma conversa no celular agora a remove também da lista de conversas do WinZapp, mesmo quando o celular não informa até qual mensagem a exclusão vale (issue 1176).
+- Neonize: apagar uma conversa no WinZapp agora a remove também do celular, inclusive no Android: o aviso enviado ao celular passou a levar a hora em que foi feito, como o WhatsApp Web faz. Apagar um grupo também o tira da lista de conversas do celular, sem sair do grupo (issue 1176, issue 1185).
 - Configurações: os campos de número inteiro (mensagens por página, salto do Page Up e Page Down, porta, limites de mídia e horas do backup do perfil) agora são caixas de rotação com faixa definida: digite um número ou use as setas para cima e para baixo. Um valor acima do máximo é corrigido enquanto você digita (10000 vira 1000), e um abaixo do mínimo, um campo vazio ou um texto que não é número é corrigido ao sair do campo, então nenhuma janela de erro aparece ao salvar (issue 1170).
 - Busca (issue 1171): digitar nas Configurações e na busca dentro da conversa não trava mais o leitor de tela. A busca espera uma pausa curta na digitação e roda uma vez só; Enter e a seta para baixo usam sempre o resultado mais recente.
 - Listas: digitar várias letras em sequência na lista de conversas para encaminhar, e em outras listas e caixas de combinação, agora leva ao item que começa com elas, em vez de pular a cada letra.
-- Busca (issue 1171): a lista de conversas, as conversas arquivadas e trancadas, os contatos, a nova conversa, o encaminhamento e a escolha de contatos do status também esperam uma pausa na digitação antes de filtrar, sem travar o leitor de tela. A seta para baixo mostra sempre o resultado mais recente.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Debounce the remaining search fields (#1171) (#1184)
+- Busca (issue 1171): a lista de conversas, as conversas arquivadas e trancadas, os contatos, a nova conversa, o encaminhamento e a escolha de contatos do status também esperam uma pausa na digitação antes de filtrar, sem travar o leitor de tela. A seta para baixo mostra sempre o resultado mais recente.
+- Neonize: um grupo em que você acabou de ser adicionado agora aparece com o nome já na primeira mensagem, em vez de ficar sem nome até a segunda. A conversa também passa a começar com o aviso de quem adicionou você ou de que você criou o grupo.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
+- Show a just-added group's name and who added you (Neonize) (#1189)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -643,11 +650,14 @@ CORREÇÕES
 - Seletor de reações (issue 1163): ao mudar o tom de pele de um emoji com as setas esquerda e direita, o leitor de ecrã deixa de anunciar o novo emoji duas vezes.
 - Mudança de conversa (PR 1175, de nibarAhmed): abrir outra conversa no Windows ficou mais rápido, tanto na janela principal como no buffer virtual. A lista de mensagens passa a trocar todas as linhas de uma só vez em vez de as apagar uma a uma; as atualizações da mesma conversa continuam a preservar a posição para o leitor de ecrã.
 - Neonize: apagar uma conversa no telemóvel passa a removê-la também da lista de conversas do WinZapp, mesmo quando o telemóvel não indica até que mensagem a eliminação se aplica (issue 1176).
+- Neonize: apagar uma conversa no WinZapp passa a removê-la também do telemóvel, incluindo no Android: o aviso enviado ao telemóvel passou a levar a hora a que foi feito, como o WhatsApp Web faz. Apagar um grupo também o tira da lista de conversas do telemóvel, sem sair do grupo (issue 1176, issue 1185).
 - Definições: os campos de número inteiro (mensagens por página, salto do Page Up e Page Down, porta, limites de multimédia e horas da cópia de segurança do perfil) passam a ser caixas de rotação com intervalo definido: escreva um número ou use as setas para cima e para baixo. Um valor acima do máximo é corrigido enquanto escreve (10000 passa a 1000), e um abaixo do mínimo, um campo vazio ou um texto que não é número é corrigido ao sair do campo, pelo que não aparece nenhuma janela de erro ao guardar (issue 1170).
 - Pesquisa (issue 1171): escrever nas Definições e na pesquisa dentro da conversa já não bloqueia o leitor de ecrã. A pesquisa espera uma pausa curta na escrita e corre uma só vez; Enter e a seta para baixo usam sempre o resultado mais recente.
 - Listas: escrever várias letras de seguida na lista de conversas para reencaminhar, e noutras listas e caixas de combinação, leva agora ao item que começa por elas, em vez de saltar a cada letra.
-- Pesquisa (issue 1171): a lista de conversas, as conversas arquivadas e bloqueadas, os contactos, a nova conversa, o reencaminhamento e a escolha de contactos do estado também esperam uma pausa na escrita antes de filtrar, sem bloquear o leitor de ecrã. A seta para baixo mostra sempre o resultado mais recente.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Debounce the remaining search fields (#1171) (#1184)
+- Pesquisa (issue 1171): a lista de conversas, as conversas arquivadas e bloqueadas, os contactos, a nova conversa, o reencaminhamento e a escolha de contactos do estado também esperam uma pausa na escrita antes de filtrar, sem bloquear o leitor de ecrã. A seta para baixo mostra sempre o resultado mais recente.
+- Neonize: um grupo a que acabou de ser adicionado passa a aparecer com o nome logo na primeira mensagem, em vez de ficar sem nome até à segunda. A conversa também passa a começar com o aviso de quem o adicionou ou de que criou o grupo.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
+- Show a just-added group's name and who added you (Neonize) (#1189)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -855,11 +865,14 @@ CORRECCIONES
 - Selector de reacciones (issue 1163): al cambiar el tono de piel de un emoji con las flechas izquierda y derecha, el lector de pantalla ya no anuncia el nuevo emoji dos veces.
 - Cambio de chat (PR 1175, de nibarAhmed): abrir otro chat en Windows es más rápido, tanto en la ventana principal como en el búfer virtual. La lista de mensajes ahora sustituye todas las filas de una vez en lugar de borrarlas una a una; las actualizaciones del mismo chat siguen conservando la posición para el lector de pantalla.
 - Neonize: borrar una conversación en el teléfono ahora también la quita de la lista de chats de WinZapp, incluso cuando el teléfono no indica hasta qué mensaje llega el borrado (issue 1176).
+- Neonize: borrar una conversación en WinZapp ahora también la quita del teléfono, incluido Android: el aviso enviado al teléfono ahora lleva la hora en que se hizo, como hace WhatsApp Web. Borrar un grupo también lo quita de la lista de chats del teléfono, sin salir del grupo (issue 1176, issue 1185).
 - Configuración: los campos de número entero (mensajes por página, salto de Re Pág y Av Pág, puerto, límites de multimedia y horas de la copia del perfil) ahora son cuadros de número con un rango definido: escribe un número o usa las flechas arriba y abajo. Un valor por encima del máximo se corrige mientras escribes (10000 pasa a 1000), y uno por debajo del mínimo, un campo vacío o un texto que no es un número se corrige al salir del campo, así que no aparece ninguna ventana de error al guardar (issue 1170).
 - Búsqueda (issue 1171): escribir en la búsqueda de Configuración y en la búsqueda dentro de la conversación ya no bloquea el lector de pantalla. La búsqueda espera una breve pausa al escribir y se ejecuta una sola vez; Enter y la flecha abajo usan siempre el resultado más reciente.
 - Listas: al escribir varias letras seguidas en la lista de chats a los que reenviar, y en otras listas y cuadros combinados, ahora se va al elemento que empieza por ellas, en lugar de saltar con cada letra.
-- Búsqueda (issue 1171): la lista de conversaciones, las conversaciones archivadas y bloqueadas, los contactos, la nueva conversación, el reenvío y la selección de contactos del estado también esperan una pausa al escribir antes de filtrar, sin bloquear el lector de pantalla. La flecha abajo muestra siempre el resultado más reciente.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Debounce the remaining search fields (#1171) (#1184)
+- Búsqueda (issue 1171): la lista de conversaciones, las conversaciones archivadas y bloqueadas, los contactos, la nueva conversación, el reenvío y la selección de contactos del estado también esperan una pausa al escribir antes de filtrar, sin bloquear el lector de pantalla. La flecha abajo muestra siempre el resultado más reciente.
+- Neonize: un grupo al que acabas de ser añadido ahora aparece con su nombre desde el primer mensaje, en lugar de quedarse sin nombre hasta el segundo. La conversación también empieza con el aviso de quién te añadió o de que creaste el grupo.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
+- Show a just-added group's name and who added you (Neonize) (#1189)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1067,11 +1080,14 @@ POPRAWKI
 - Wybór reakcji (issue 1163): zmiana odcienia skóry emoji strzałkami w lewo i w prawo nie powoduje już dwukrotnego odczytania nowego emoji przez czytnik ekranu.
 - Przełączanie czatów (PR 1175, autor: nibarAhmed): otwieranie innego czatu w systemie Windows jest szybsze, zarówno w oknie głównym, jak i w buforze wirtualnym. Lista wiadomości zastępuje teraz wszystkie wiersze naraz zamiast usuwać je po jednym; odświeżenia tego samego czatu nadal zachowują pozycję dla czytnika ekranu.
 - Neonize: usunięcie rozmowy na telefonie usuwa ją teraz także z listy czatów w WinZapp, nawet gdy telefon nie podaje, do której wiadomości sięga usunięcie (issue 1176).
+- Neonize: usunięcie rozmowy w WinZapp usuwa ją teraz także z telefonu, również z Androida: powiadomienie wysyłane do telefonu zawiera teraz czas jego utworzenia, tak jak robi to WhatsApp Web. Usunięcie grupy także zdejmuje ją z listy czatów telefonu, bez opuszczania grupy (issue 1176, issue 1185).
 - Ustawienia: pola z liczbami całkowitymi (wiadomości na stronę, skok klawiszy Page Up i Page Down, port, limity multimediów i godziny kopii zapasowej profilu) są teraz polami liczbowymi z ustalonym zakresem: wpisz liczbę albo użyj strzałek w górę i w dół. Wartość powyżej maksimum jest poprawiana podczas pisania (10000 zmienia się w 1000), a wartość poniżej minimum, puste pole lub tekst niebędący liczbą są poprawiane po opuszczeniu pola, więc przy zapisie nie pojawia się okno błędu (issue 1170).
 - Wyszukiwanie (issue 1171): pisanie w wyszukiwarce Ustawień i w wyszukiwarce wiadomości w rozmowie nie zawiesza już czytnika ekranu. Wyszukiwanie czeka na krótką przerwę w pisaniu i uruchamia się raz; Enter i strzałka w dół zawsze używają najnowszego wyniku.
 - Listy: szybkie wpisanie kilku liter na liście czatów do przekazania oraz na innych listach i listach rozwijanych przenosi teraz do pozycji, która się od nich zaczyna, zamiast przeskakiwać przy każdej literze.
-- Wyszukiwanie (issue 1171): lista rozmów, rozmowy zarchiwizowane i zablokowane, kontakty, nowa rozmowa, przekazywanie i wybór kontaktów statusu również czekają na przerwę w pisaniu przed filtrowaniem, więc czytnik ekranu się nie zawiesza. Strzałka w dół zawsze pokazuje najnowszy wynik.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Debounce the remaining search fields (#1171) (#1184)
+- Wyszukiwanie (issue 1171): lista rozmów, rozmowy zarchiwizowane i zablokowane, kontakty, nowa rozmowa, przekazywanie i wybór kontaktów statusu również czekają na przerwę w pisaniu przed filtrowaniem, więc czytnik ekranu się nie zawiesza. Strzałka w dół zawsze pokazuje najnowszy wynik.
+- Neonize: grupa, do której właśnie dodano Ciebie, pokazuje teraz nazwę już od pierwszej wiadomości, zamiast pozostawać bez nazwy do drugiej. Rozmowa zaczyna się też powiadomieniem o tym, kto Cię dodał albo że utworzyłeś grupę.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
+- Show a just-added group's name and who added you (Neonize) (#1189)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1279,11 +1295,14 @@ DÜZELTMELER
 - Tepki seçici (issue 1163): bir emojinin ten rengini Sol ve Sağ ok tuşlarıyla değiştirirken ekran okuyucu artık yeni emojiyi iki kez okumuyor.
 - Sohbet değiştirme (PR 1175, nibarAhmed tarafından): Windows'ta başka bir sohbeti açmak hem ana pencerede hem de sanal arabellekte daha hızlı. Mesaj listesi artık satırları tek tek silmek yerine hepsini bir seferde değiştiriyor; aynı sohbetin yenilemeleri ekran okuyucu için konumu korumaya devam ediyor.
 - Neonize: telefonda bir sohbeti silmek, telefon silmenin hangi mesaja kadar geçerli olduğunu bildirmese bile, sohbeti WinZapp'ın sohbet listesinden de kaldırır (issue 1176).
+- Neonize: WinZapp'ta bir sohbeti silmek artık sohbeti telefondan da kaldırır, Android dahil: telefona gönderilen bildirim artık WhatsApp Web gibi oluşturulma zamanını taşır. Bir grubu silmek de grubu telefonun sohbet listesinden kaldırır, gruptan ayrılmadan (issue 1176, issue 1185).
 - Ayarlar: tam sayı alanları (sayfa başına ileti, Page Up ve Page Down atlama miktarı, bağlantı noktası, medya sınırları ve profil yedeği saatleri) artık aralığı belirlenmiş sayı kutularıdır: bir sayı yazın ya da Yukarı ve Aşağı ok tuşlarını kullanın. Üst sınırı aşan değer yazarken düzeltilir (10000, 1000 olur); alt sınırın altındaki bir değer, boş bir alan ya da sayı olmayan bir metin ise alandan çıkarken düzeltilir, bu yüzden kaydederken hata penceresi çıkmaz (issue 1170).
 - Arama (issue 1171): Ayarlar aramasında ve sohbet içi mesaj aramasında yazmak artık ekran okuyucuyu dondurmuyor. Arama, yazmada kısa bir duraklamayı bekler ve bir kez çalışır; Enter ve Aşağı ok her zaman en son sonucu kullanır.
 - Listeler: iletilecek sohbetler listesinde ve diğer listelerde ve açılır listelerde art arda birkaç harf yazmak, artık her harfte ayrı ayrı atlamak yerine bu harflerle başlayan öğeye götürüyor.
-- Arama (issue 1171): sohbet listesi, arşivlenmiş ve kilitli sohbetler, kişiler, yeni sohbet, iletme ve durum kişi seçimi de filtrelemeden önce yazmada kısa bir duraklamayı bekler; ekran okuyucu artık donmaz. Aşağı ok her zaman en son sonucu gösterir.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Debounce the remaining search fields (#1171) (#1184)
+- Arama (issue 1171): sohbet listesi, arşivlenmiş ve kilitli sohbetler, kişiler, yeni sohbet, iletme ve durum kişi seçimi de filtrelemeden önce yazmada kısa bir duraklamayı bekler; ekran okuyucu artık donmaz. Aşağı ok her zaman en son sonucu gösterir.
+- Neonize: yeni eklendiğiniz bir grup artık adını ikinci mesajı beklemeden ilk mesajdan itibaren gösteriyor. Konuşma ayrıca sizi kimin eklediğini ya da grubu sizin oluşturduğunuzu belirten bildirimle başlıyor.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
+- Show a just-added group's name and who added you (Neonize) (#1189)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1491,11 +1510,14 @@ CORECTĂRI
 - Selectorul de reacții (issue 1163): când schimbi nuanța pielii unui emoji cu săgețile stânga și dreapta, cititorul de ecran nu mai anunță de două ori noul emoji.
 - Schimbarea conversației (PR 1175, de nibarAhmed): deschiderea altei conversații în Windows este mai rapidă, atât în fereastra principală, cât și în bufferul virtual. Lista de mesaje înlocuiește acum toate rândurile deodată, în loc să le șteargă una câte una; reîmprospătările aceleiași conversații păstrează în continuare poziția pentru cititorul de ecran.
 - Neonize: ștergerea unei conversații pe telefon o elimină acum și din lista de conversații din WinZapp, chiar și atunci când telefonul nu spune până la ce mesaj se aplică ștergerea (issue 1176).
+- Neonize: ștergerea unei conversații în WinZapp o elimină acum și de pe telefon, inclusiv pe Android: notificarea trimisă telefonului poartă acum ora la care a fost făcută, ca în WhatsApp Web. Ștergerea unui grup îl scoate și din lista de conversații a telefonului, fără a ieși din grup (issue 1176, issue 1185).
 - Setări: câmpurile cu număr întreg (mesaje pe pagină, saltul tastelor Page Up și Page Down, portul, limitele pentru conținutul media și orele copiei de siguranță a profilului) sunt acum casete numerice cu interval stabilit: scrie un număr sau folosește săgețile sus și jos. O valoare peste maxim este corectată în timp ce scrii (10000 devine 1000), iar una sub minim, un câmp gol sau un text care nu este număr este corectat când părăsești câmpul, deci la salvare nu apare nicio fereastră de eroare (issue 1170).
 - Căutare (issue 1171): scrierea în căutarea din Setări și în căutarea din conversație nu mai blochează cititorul de ecran. Căutarea așteaptă o scurtă pauză în scriere și rulează o singură dată; Enter și săgeata în jos folosesc mereu cel mai recent rezultat.
 - Liste: tastarea rapidă a mai multor litere în lista de conversații pentru redirecționare, precum și în alte liste și liste derulante, duce acum la elementul care începe cu ele, în loc să sară la fiecare literă.
-- Căutare (issue 1171): lista de conversații, conversațiile arhivate și blocate, contactele, conversația nouă, redirecționarea și alegerea contactelor pentru status așteaptă acum o pauză în scriere înainte de a filtra, fără să blocheze cititorul de ecran. Săgeata în jos arată mereu cel mai recent rezultat.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Debounce the remaining search fields (#1171) (#1184)
+- Căutare (issue 1171): lista de conversații, conversațiile arhivate și blocate, contactele, conversația nouă, redirecționarea și alegerea contactelor pentru status așteaptă acum o pauză în scriere înainte de a filtra, fără să blocheze cititorul de ecran. Săgeata în jos arată mereu cel mai recent rezultat.
+- Neonize: un grup în care tocmai ai fost adăugat își arată acum numele de la primul mesaj, în loc să rămână fără nume până la al doilea. Conversația începe acum și cu anunțul cine te-a adăugat sau că ai creat grupul.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
+- Show a just-added group's name and who added you (Neonize) (#1189)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1703,11 +1725,14 @@ FIXES
 - منتقي التفاعلات (issue 1163): عند تغيير لون بشرة الرمز التعبيري بالسهمين الأيسر والأيمن، لم يعد قارئ الشاشة ينطق الرمز الجديد مرتين.
 - التبديل بين المحادثات (PR 1175، من nibarAhmed): فتح محادثة أخرى في ويندوز أصبح أسرع، في النافذة الرئيسية وفي المخزن المؤقت الافتراضي. تستبدل قائمة الرسائل الآن كل الصفوف دفعة واحدة بدل حذفها واحدًا تلو الآخر، وتظل تحديثات المحادثة نفسها تحافظ على الموضع لقارئ الشاشة.
 - Neonize: حذف محادثة على الهاتف يزيلها الآن أيضًا من قائمة المحادثات في WinZapp، حتى عندما لا يحدد الهاتف إلى أي رسالة يمتد الحذف (issue 1176).
+- Neonize: حذف محادثة في WinZapp يزيلها الآن من الهاتف أيضًا، بما في ذلك أندرويد: الإشعار المرسل إلى الهاتف يحمل الآن وقت إنشائه كما يفعل WhatsApp Web. حذف مجموعة يزيلها أيضًا من قائمة محادثات الهاتف دون مغادرة المجموعة (issue 1176، issue 1185).
 - الإعدادات: حقول الأعداد الصحيحة (عدد الرسائل في الصفحة، قفزة مفتاحي Page Up وPage Down، المنفذ، حدود الوسائط وساعات النسخ الاحتياطي للملف الشخصي) أصبحت الآن مربعات أرقام بنطاق محدد: اكتب رقمًا أو استخدم السهمين لأعلى ولأسفل. تُصحَّح القيمة التي تتجاوز الحد الأقصى أثناء الكتابة (10000 تصبح 1000)، وتُصحَّح القيمة الأقل من الحد الأدنى أو الحقل الفارغ أو النص الذي ليس رقمًا عند مغادرة الحقل، لذلك لا تظهر نافذة خطأ عند الحفظ (issue 1170).
 - البحث (issue 1171): لم يعد الكتابة في بحث الإعدادات وفي البحث داخل المحادثة يجمّد قارئ الشاشة. ينتظر البحث توقفًا قصيرًا في الكتابة ثم يعمل مرة واحدة؛ ويستخدم Enter والسهم لأسفل دائمًا أحدث نتيجة.
 - القوائم: كتابة عدة أحرف بسرعة في قائمة المحادثات المراد إعادة التوجيه إليها، وفي القوائم الأخرى والقوائم المنسدلة، تنقلك الآن إلى العنصر الذي يبدأ بها، بدلًا من القفز مع كل حرف على حدة.
-- البحث (issue 1171): قائمة المحادثات والمحادثات المؤرشفة والمقفلة وجهات الاتصال والمحادثة الجديدة وإعادة التوجيه واختيار جهات اتصال الحالة تنتظر الآن توقفًا قصيرًا في الكتابة قبل التصفية، فلا يتجمد قارئ الشاشة. ويعرض السهم لأسفل دائمًا أحدث نتيجة.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Debounce the remaining search fields (#1171) (#1184)
+- البحث (issue 1171): قائمة المحادثات والمحادثات المؤرشفة والمقفلة وجهات الاتصال والمحادثة الجديدة وإعادة التوجيه واختيار جهات اتصال الحالة تنتظر الآن توقفًا قصيرًا في الكتابة قبل التصفية، فلا يتجمد قارئ الشاشة. ويعرض السهم لأسفل دائمًا أحدث نتيجة.
+- Neonize: المجموعة التي أُضيفت إليها للتو تظهر الآن باسمها منذ الرسالة الأولى بدلاً من أن تبقى بلا اسم حتى الرسالة الثانية. وتبدأ المحادثة أيضاً بإشعار يبيّن من أضافك أو أنك أنشأت المجموعة.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
+- Show a just-added group's name and who added you (Neonize) (#1189)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1915,11 +1940,14 @@ FIXES
 - Selettore delle reazioni (issue 1163): cambiando il tono della pelle di un emoji con le frecce sinistra e destra, lo screen reader non annuncia più due volte il nuovo emoji.
 - Cambio di chat (PR 1175, di nibarAhmed): aprire un'altra chat su Windows è più veloce, sia nella finestra principale sia nel buffer virtuale. L'elenco dei messaggi ora sostituisce tutte le righe in una volta invece di eliminarle una per una; gli aggiornamenti della stessa chat continuano a mantenere la posizione per lo screen reader.
 - Neonize: eliminare una conversazione sul telefono ora la rimuove anche dall'elenco delle chat di WinZapp, anche quando il telefono non indica fino a quale messaggio vale l'eliminazione (issue 1176).
+- Neonize: eliminare una conversazione in WinZapp ora la rimuove anche dal telefono, compreso Android: l'avviso inviato al telefono ora riporta l'ora in cui è stato creato, come fa WhatsApp Web. Eliminare un gruppo lo toglie anche dall'elenco delle chat del telefono, senza uscire dal gruppo (issue 1176, issue 1185).
 - Impostazioni: i campi a numero intero (messaggi per pagina, salto di Pag su e Pag giù, porta, limiti dei contenuti multimediali e ore del backup del profilo) sono ora caselle numeriche con un intervallo definito: scrivi un numero o usa le frecce su e giù. Un valore sopra il massimo viene corretto mentre scrivi (10000 diventa 1000), mentre uno sotto il minimo, un campo vuoto o un testo che non è un numero viene corretto quando esci dal campo, quindi al salvataggio non compare nessuna finestra di errore (issue 1170).
 - Ricerca (issue 1171): scrivere nella ricerca delle Impostazioni e in quella dentro la conversazione non blocca più lo screen reader. La ricerca attende una breve pausa nella digitazione e viene eseguita una sola volta; Invio e freccia giù usano sempre il risultato più recente.
 - Elenchi: digitando rapidamente più lettere nell'elenco delle chat a cui inoltrare, e in altri elenchi e caselle combinate, ora si va alla voce che inizia con quelle lettere, invece di saltare a ogni singola lettera.
-- Ricerca (issue 1171): l'elenco delle conversazioni, le conversazioni archiviate e bloccate, i contatti, la nuova conversazione, l'inoltro e la scelta dei contatti dello stato attendono ora una pausa nella digitazione prima di filtrare, senza bloccare lo screen reader. La freccia giù mostra sempre il risultato più recente.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Debounce the remaining search fields (#1171) (#1184)
+- Ricerca (issue 1171): l'elenco delle conversazioni, le conversazioni archiviate e bloccate, i contatti, la nuova conversazione, l'inoltro e la scelta dei contatti dello stato attendono ora una pausa nella digitazione prima di filtrare, senza bloccare lo screen reader. La freccia giù mostra sempre il risultato più recente.
+- Neonize: un gruppo a cui sei appena stato aggiunto ora mostra il nome già dal primo messaggio, invece di restare senza nome fino al secondo. La conversazione inizia anche con l'avviso di chi ti ha aggiunto o che hai creato il gruppo.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
+- Show a just-added group's name and who added you (Neonize) (#1189)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -2127,10 +2155,21 @@ OPRAVY
 - Výběr reakcí (issue 1163): při změně odstínu pleti emoji šipkami doleva a doprava čtečka obrazovky už nové emoji neoznamuje dvakrát.
 - Přepínání chatů (PR 1175, autor nibarAhmed): otevření jiného chatu ve Windows je rychlejší, v hlavním okně i ve virtuálním bufferu. Seznam zpráv teď nahradí všechny řádky najednou místo jejich mazání jednoho po druhém; obnovení téhož chatu dál zachovává pozici pro čtečku obrazovky.
 - Neonize: smazání konverzace v telefonu ji nyní odstraní i ze seznamu chatů ve WinZapp, i když telefon neuvede, do které zprávy smazání sahá (issue 1176).
+- Neonize: smazání konverzace ve WinZapp ji nyní odstraní i z telefonu, včetně Androidu: oznámení odeslané telefonu nyní nese čas svého vzniku, jako to dělá WhatsApp Web. Smazání skupiny ji také odstraní ze seznamu chatů v telefonu, bez opuštění skupiny (issue 1176, issue 1185).
 - Nastavení: pole s celými čísly (zprávy na stránku, skok kláves Page Up a Page Down, port, limity médií a hodiny zálohy profilu) jsou nyní číselná pole s pevným rozsahem: zadejte číslo nebo použijte šipky nahoru a dolů. Hodnota nad maximem se opraví během psaní (10000 se změní na 1000), hodnota pod minimem, prázdné pole nebo text, který není číslo, se opraví při opuštění pole, takže se při ukládání nezobrazí chybové okno (issue 1170).
 - Hledání (issue 1171): psaní do hledání v Nastavení a do hledání zpráv v konverzaci už nezasekává čtečku obrazovky. Hledání počká na krátkou pauzu v psaní a proběhne jen jednou; Enter a šipka dolů vždy použijí nejnovější výsledek.
 - Seznamy: rychlé napsání několika písmen v seznamu chatů pro přeposlání i v dalších seznamech a rozbalovacích seznamech nyní přejde na položku, která jimi začíná, místo aby se přeskakovalo po každém písmenu.
-- Hledání (issue 1171): seznam konverzací, archivované a zamčené konverzace, kontakty, nová konverzace, přeposílání a výběr kontaktů pro stav teď před filtrováním také počkají na pauzu v psaní, takže se čtečka obrazovky nezasekává. Šipka dolů vždy ukáže nejnovější výsledek.</description>
+- Hledání (issue 1171): seznam konverzací, archivované a zamčené konverzace, kontakty, nová konverzace, přeposílání a výběr kontaktů pro stav teď před filtrováním také počkají na pauzu v psaní, takže se čtečka obrazovky nezasekává. Šipka dolů vždy ukáže nejnovější výsledek.
+- Neonize: skupina, do které jste byli právě přidáni, nyní zobrazuje název už od první zprávy, místo aby zůstala bez názvu do druhé. Konverzace také začíná oznámením, kdo vás přidal, nebo že jste skupinu vytvořili.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6234alpha/WinZapp-macOS-x86_64.zip" length="395738861" type="application/octet-stream" sparkle:edSignature="C5pOIYDHHO4PtY0XDBgrrfYv/uc+c9wYYLYHV1VTvhxup7Qbi/eQJNnp/WY+1J2GwgiX5DQCmveZK1UJPWnBDw=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6232alpha</title>
+      <pubDate>Sun, 13 Dec 2026 01:47:53 +0000</pubDate>
+      <sparkle:version>3.1.0.62321</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6232alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6232alpha/WinZapp-macOS-x86_64.zip" length="395736330" type="application/octet-stream" sparkle:edSignature="uTC2mkZ9SUNa+Y95+zMM33IBE9nmE/E4E5XvbS0YtfGSVRonj4Ihgub45fPefSuYkgwTHjYZUr1a08CPoL5SBQ=="></enclosure>
     </item>
     <item>
@@ -2159,15 +2198,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6229alpha/WinZapp-macOS-x86_64.zip" length="395737974" type="application/octet-stream" sparkle:edSignature="JQEuA1XYwanOtxj03SIsFa+rNscrKGsKalf2tHbSp5sQaMlOwCMMaqpuFdyzPfb3o9RwEEQpswH7mD1yFlwaCw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6224alpha</title>
-      <pubDate>Sat, 12 Dec 2026 05:08:34 +0000</pubDate>
-      <sparkle:version>3.1.0.62241</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6224alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6224alpha/WinZapp-macOS-x86_64.zip" length="395747172" type="application/octet-stream" sparkle:edSignature="YH7NTn/1m0G6UtXSNARNd34yomMJh/vFlqRBGRkuM/DRDgvPgqQRHDKYVuoZhQFf/JiEYH179eV/rvqdlK7qCA=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3285,6 +3315,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 6cqQEDf2l+u335CiY1qWzRSXJTUtCEalD8yPPxmaYNm+/WfMIGMmXm/bZm35dkdRpENidERVK2geraO5PokBBg==
-length: 897191
+edSignature: 9l+Lc2Vy7sDRuR338KtPkKcHxF/3B6ocFyaFWWkhM8/VVvugy0oH5S/WHFkS9MQtJdggM264de4gcKndeALMBQ==
+length: 903810
 -->
