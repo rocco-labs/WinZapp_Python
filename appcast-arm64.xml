@@ -5,14 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6234alpha</title>
-      <pubDate>Sun, 13 Dec 2026 02:42:40 +0000</pubDate>
-      <sparkle:version>3.1.0.62341</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6234alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6239alpha</title>
+      <pubDate>Sun, 13 Dec 2026 15:28:33 +0000</pubDate>
+      <sparkle:version>3.1.0.62391</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6239alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
-- Show a just-added group's name and who added you (Neonize) (#1189)
+      <description xml:lang="en" sparkle:format="plain-text">- Keep the Chats buffer aligned when a sync reorders hidden conversations (#1191)
+- Prevent two chats from sharing a name after a phone or LID reassignment (#1195)
+- Show long standalone codes in messages and previews (#1193)
+- Approve WPPConnect Server 2.10.107 to 2.10.110 (#1197)
+- Neonize: group delete confirmation matches the phone delete (#1187, #1185) (#1198)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -225,9 +228,13 @@ FIXES
 - Search (issue 1171): typing in Settings search and in the in-chat message search no longer freezes the screen reader. The search waits for a short pause in typing and runs once; Enter and Down arrow always use the latest result.
 - Lists: typing several letters quickly in the list of chats to forward to, and in other lists and drop-down lists, now goes to the item that starts with them, instead of jumping by each letter separately.
 - Search (issue 1171): the chat list, archived and locked chats, contacts, new conversation, forwarding and the status audience picker also wait for a pause in typing before filtering, so the screen reader no longer freezes. Down arrow always shows the latest result.
-- Neonize: a group you were just added to now shows its name from the first message, instead of staying unnamed until the second one. The conversation also starts with the notice of who added you, or that you created the group.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
-- Show a just-added group's name and who added you (Neonize) (#1189)
+- Neonize: a group you were just added to now shows its name from the first message, instead of staying unnamed until the second one. The conversation also starts with the notice of who added you, or that you created the group.
+- Long codes sent on their own now appear in chats, previews, notifications and quoted messages.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Keep the Chats buffer aligned when a sync reorders hidden conversations (#1191)
+- Prevent two chats from sharing a name after a phone or LID reassignment (#1195)
+- Show long standalone codes in messages and previews (#1193)
+- Approve WPPConnect Server 2.10.107 to 2.10.110 (#1197)
+- Neonize: group delete confirmation matches the phone delete (#1187, #1185) (#1198)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -440,9 +447,13 @@ CORREÇÕES
 - Busca (issue 1171): digitar nas Configurações e na busca dentro da conversa não trava mais o leitor de tela. A busca espera uma pausa curta na digitação e roda uma vez só; Enter e a seta para baixo usam sempre o resultado mais recente.
 - Listas: digitar várias letras em sequência na lista de conversas para encaminhar, e em outras listas e caixas de combinação, agora leva ao item que começa com elas, em vez de pular a cada letra.
 - Busca (issue 1171): a lista de conversas, as conversas arquivadas e trancadas, os contatos, a nova conversa, o encaminhamento e a escolha de contatos do status também esperam uma pausa na digitação antes de filtrar, sem travar o leitor de tela. A seta para baixo mostra sempre o resultado mais recente.
-- Neonize: um grupo em que você acabou de ser adicionado agora aparece com o nome já na primeira mensagem, em vez de ficar sem nome até a segunda. A conversa também passa a começar com o aviso de quem adicionou você ou de que você criou o grupo.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
-- Show a just-added group's name and who added you (Neonize) (#1189)
+- Neonize: um grupo em que você acabou de ser adicionado agora aparece com o nome já na primeira mensagem, em vez de ficar sem nome até a segunda. A conversa também passa a começar com o aviso de quem adicionou você ou de que você criou o grupo.
+- Códigos longos enviados sem texto adicional agora aparecem nas conversas, nas prévias, nas notificações e nas mensagens citadas.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Keep the Chats buffer aligned when a sync reorders hidden conversations (#1191)
+- Prevent two chats from sharing a name after a phone or LID reassignment (#1195)
+- Show long standalone codes in messages and previews (#1193)
+- Approve WPPConnect Server 2.10.107 to 2.10.110 (#1197)
+- Neonize: group delete confirmation matches the phone delete (#1187, #1185) (#1198)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -655,9 +666,13 @@ CORREÇÕES
 - Pesquisa (issue 1171): escrever nas Definições e na pesquisa dentro da conversa já não bloqueia o leitor de ecrã. A pesquisa espera uma pausa curta na escrita e corre uma só vez; Enter e a seta para baixo usam sempre o resultado mais recente.
 - Listas: escrever várias letras de seguida na lista de conversas para reencaminhar, e noutras listas e caixas de combinação, leva agora ao item que começa por elas, em vez de saltar a cada letra.
 - Pesquisa (issue 1171): a lista de conversas, as conversas arquivadas e bloqueadas, os contactos, a nova conversa, o reencaminhamento e a escolha de contactos do estado também esperam uma pausa na escrita antes de filtrar, sem bloquear o leitor de ecrã. A seta para baixo mostra sempre o resultado mais recente.
-- Neonize: um grupo a que acabou de ser adicionado passa a aparecer com o nome logo na primeira mensagem, em vez de ficar sem nome até à segunda. A conversa também passa a começar com o aviso de quem o adicionou ou de que criou o grupo.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
-- Show a just-added group's name and who added you (Neonize) (#1189)
+- Neonize: um grupo a que acabou de ser adicionado passa a aparecer com o nome logo na primeira mensagem, em vez de ficar sem nome até à segunda. A conversa também passa a começar com o aviso de quem o adicionou ou de que criou o grupo.
+- Os códigos longos enviados sem texto adicional aparecem agora nas conversas, nas pré-visualizações, nas notificações e nas mensagens citadas.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Keep the Chats buffer aligned when a sync reorders hidden conversations (#1191)
+- Prevent two chats from sharing a name after a phone or LID reassignment (#1195)
+- Show long standalone codes in messages and previews (#1193)
+- Approve WPPConnect Server 2.10.107 to 2.10.110 (#1197)
+- Neonize: group delete confirmation matches the phone delete (#1187, #1185) (#1198)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -870,9 +885,13 @@ CORRECCIONES
 - Búsqueda (issue 1171): escribir en la búsqueda de Configuración y en la búsqueda dentro de la conversación ya no bloquea el lector de pantalla. La búsqueda espera una breve pausa al escribir y se ejecuta una sola vez; Enter y la flecha abajo usan siempre el resultado más reciente.
 - Listas: al escribir varias letras seguidas en la lista de chats a los que reenviar, y en otras listas y cuadros combinados, ahora se va al elemento que empieza por ellas, en lugar de saltar con cada letra.
 - Búsqueda (issue 1171): la lista de conversaciones, las conversaciones archivadas y bloqueadas, los contactos, la nueva conversación, el reenvío y la selección de contactos del estado también esperan una pausa al escribir antes de filtrar, sin bloquear el lector de pantalla. La flecha abajo muestra siempre el resultado más reciente.
-- Neonize: un grupo al que acabas de ser añadido ahora aparece con su nombre desde el primer mensaje, en lugar de quedarse sin nombre hasta el segundo. La conversación también empieza con el aviso de quién te añadió o de que creaste el grupo.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
-- Show a just-added group's name and who added you (Neonize) (#1189)
+- Neonize: un grupo al que acabas de ser añadido ahora aparece con su nombre desde el primer mensaje, en lugar de quedarse sin nombre hasta el segundo. La conversación también empieza con el aviso de quién te añadió o de que creaste el grupo.
+- Los códigos largos enviados solos ahora se muestran en los chats, las vistas previas, las notificaciones y los mensajes citados.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Keep the Chats buffer aligned when a sync reorders hidden conversations (#1191)
+- Prevent two chats from sharing a name after a phone or LID reassignment (#1195)
+- Show long standalone codes in messages and previews (#1193)
+- Approve WPPConnect Server 2.10.107 to 2.10.110 (#1197)
+- Neonize: group delete confirmation matches the phone delete (#1187, #1185) (#1198)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1085,9 +1104,13 @@ POPRAWKI
 - Wyszukiwanie (issue 1171): pisanie w wyszukiwarce Ustawień i w wyszukiwarce wiadomości w rozmowie nie zawiesza już czytnika ekranu. Wyszukiwanie czeka na krótką przerwę w pisaniu i uruchamia się raz; Enter i strzałka w dół zawsze używają najnowszego wyniku.
 - Listy: szybkie wpisanie kilku liter na liście czatów do przekazania oraz na innych listach i listach rozwijanych przenosi teraz do pozycji, która się od nich zaczyna, zamiast przeskakiwać przy każdej literze.
 - Wyszukiwanie (issue 1171): lista rozmów, rozmowy zarchiwizowane i zablokowane, kontakty, nowa rozmowa, przekazywanie i wybór kontaktów statusu również czekają na przerwę w pisaniu przed filtrowaniem, więc czytnik ekranu się nie zawiesza. Strzałka w dół zawsze pokazuje najnowszy wynik.
-- Neonize: grupa, do której właśnie dodano Ciebie, pokazuje teraz nazwę już od pierwszej wiadomości, zamiast pozostawać bez nazwy do drugiej. Rozmowa zaczyna się też powiadomieniem o tym, kto Cię dodał albo że utworzyłeś grupę.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
-- Show a just-added group's name and who added you (Neonize) (#1189)
+- Neonize: grupa, do której właśnie dodano Ciebie, pokazuje teraz nazwę już od pierwszej wiadomości, zamiast pozostawać bez nazwy do drugiej. Rozmowa zaczyna się też powiadomieniem o tym, kto Cię dodał albo że utworzyłeś grupę.
+- Długie kody wysłane bez dodatkowego tekstu są teraz widoczne w rozmowach, podglądach, powiadomieniach i cytowanych wiadomościach.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Keep the Chats buffer aligned when a sync reorders hidden conversations (#1191)
+- Prevent two chats from sharing a name after a phone or LID reassignment (#1195)
+- Show long standalone codes in messages and previews (#1193)
+- Approve WPPConnect Server 2.10.107 to 2.10.110 (#1197)
+- Neonize: group delete confirmation matches the phone delete (#1187, #1185) (#1198)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1300,9 +1323,13 @@ DÜZELTMELER
 - Arama (issue 1171): Ayarlar aramasında ve sohbet içi mesaj aramasında yazmak artık ekran okuyucuyu dondurmuyor. Arama, yazmada kısa bir duraklamayı bekler ve bir kez çalışır; Enter ve Aşağı ok her zaman en son sonucu kullanır.
 - Listeler: iletilecek sohbetler listesinde ve diğer listelerde ve açılır listelerde art arda birkaç harf yazmak, artık her harfte ayrı ayrı atlamak yerine bu harflerle başlayan öğeye götürüyor.
 - Arama (issue 1171): sohbet listesi, arşivlenmiş ve kilitli sohbetler, kişiler, yeni sohbet, iletme ve durum kişi seçimi de filtrelemeden önce yazmada kısa bir duraklamayı bekler; ekran okuyucu artık donmaz. Aşağı ok her zaman en son sonucu gösterir.
-- Neonize: yeni eklendiğiniz bir grup artık adını ikinci mesajı beklemeden ilk mesajdan itibaren gösteriyor. Konuşma ayrıca sizi kimin eklediğini ya da grubu sizin oluşturduğunuzu belirten bildirimle başlıyor.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
-- Show a just-added group's name and who added you (Neonize) (#1189)
+- Neonize: yeni eklendiğiniz bir grup artık adını ikinci mesajı beklemeden ilk mesajdan itibaren gösteriyor. Konuşma ayrıca sizi kimin eklediğini ya da grubu sizin oluşturduğunuzu belirten bildirimle başlıyor.
+- Tek başına gönderilen uzun kodlar artık sohbetlerde, önizlemelerde, bildirimlerde ve alıntılanan mesajlarda görünüyor.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Keep the Chats buffer aligned when a sync reorders hidden conversations (#1191)
+- Prevent two chats from sharing a name after a phone or LID reassignment (#1195)
+- Show long standalone codes in messages and previews (#1193)
+- Approve WPPConnect Server 2.10.107 to 2.10.110 (#1197)
+- Neonize: group delete confirmation matches the phone delete (#1187, #1185) (#1198)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1515,9 +1542,13 @@ CORECTĂRI
 - Căutare (issue 1171): scrierea în căutarea din Setări și în căutarea din conversație nu mai blochează cititorul de ecran. Căutarea așteaptă o scurtă pauză în scriere și rulează o singură dată; Enter și săgeata în jos folosesc mereu cel mai recent rezultat.
 - Liste: tastarea rapidă a mai multor litere în lista de conversații pentru redirecționare, precum și în alte liste și liste derulante, duce acum la elementul care începe cu ele, în loc să sară la fiecare literă.
 - Căutare (issue 1171): lista de conversații, conversațiile arhivate și blocate, contactele, conversația nouă, redirecționarea și alegerea contactelor pentru status așteaptă acum o pauză în scriere înainte de a filtra, fără să blocheze cititorul de ecran. Săgeata în jos arată mereu cel mai recent rezultat.
-- Neonize: un grup în care tocmai ai fost adăugat își arată acum numele de la primul mesaj, în loc să rămână fără nume până la al doilea. Conversația începe acum și cu anunțul cine te-a adăugat sau că ai creat grupul.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
-- Show a just-added group's name and who added you (Neonize) (#1189)
+- Neonize: un grup în care tocmai ai fost adăugat își arată acum numele de la primul mesaj, în loc să rămână fără nume până la al doilea. Conversația începe acum și cu anunțul cine te-a adăugat sau că ai creat grupul.
+- Codurile lungi trimise fără alt text apar acum în conversații, previzualizări, notificări și mesaje citate.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Keep the Chats buffer aligned when a sync reorders hidden conversations (#1191)
+- Prevent two chats from sharing a name after a phone or LID reassignment (#1195)
+- Show long standalone codes in messages and previews (#1193)
+- Approve WPPConnect Server 2.10.107 to 2.10.110 (#1197)
+- Neonize: group delete confirmation matches the phone delete (#1187, #1185) (#1198)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1730,9 +1761,13 @@ FIXES
 - البحث (issue 1171): لم يعد الكتابة في بحث الإعدادات وفي البحث داخل المحادثة يجمّد قارئ الشاشة. ينتظر البحث توقفًا قصيرًا في الكتابة ثم يعمل مرة واحدة؛ ويستخدم Enter والسهم لأسفل دائمًا أحدث نتيجة.
 - القوائم: كتابة عدة أحرف بسرعة في قائمة المحادثات المراد إعادة التوجيه إليها، وفي القوائم الأخرى والقوائم المنسدلة، تنقلك الآن إلى العنصر الذي يبدأ بها، بدلًا من القفز مع كل حرف على حدة.
 - البحث (issue 1171): قائمة المحادثات والمحادثات المؤرشفة والمقفلة وجهات الاتصال والمحادثة الجديدة وإعادة التوجيه واختيار جهات اتصال الحالة تنتظر الآن توقفًا قصيرًا في الكتابة قبل التصفية، فلا يتجمد قارئ الشاشة. ويعرض السهم لأسفل دائمًا أحدث نتيجة.
-- Neonize: المجموعة التي أُضيفت إليها للتو تظهر الآن باسمها منذ الرسالة الأولى بدلاً من أن تبقى بلا اسم حتى الرسالة الثانية. وتبدأ المحادثة أيضاً بإشعار يبيّن من أضافك أو أنك أنشأت المجموعة.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
-- Show a just-added group's name and who added you (Neonize) (#1189)
+- Neonize: المجموعة التي أُضيفت إليها للتو تظهر الآن باسمها منذ الرسالة الأولى بدلاً من أن تبقى بلا اسم حتى الرسالة الثانية. وتبدأ المحادثة أيضاً بإشعار يبيّن من أضافك أو أنك أنشأت المجموعة.
+- تظهر الآن الرموز الطويلة المرسلة وحدها في المحادثات والمعاينات والإشعارات والرسائل المقتبسة.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Keep the Chats buffer aligned when a sync reorders hidden conversations (#1191)
+- Prevent two chats from sharing a name after a phone or LID reassignment (#1195)
+- Show long standalone codes in messages and previews (#1193)
+- Approve WPPConnect Server 2.10.107 to 2.10.110 (#1197)
+- Neonize: group delete confirmation matches the phone delete (#1187, #1185) (#1198)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -1945,9 +1980,13 @@ FIXES
 - Ricerca (issue 1171): scrivere nella ricerca delle Impostazioni e in quella dentro la conversazione non blocca più lo screen reader. La ricerca attende una breve pausa nella digitazione e viene eseguita una sola volta; Invio e freccia giù usano sempre il risultato più recente.
 - Elenchi: digitando rapidamente più lettere nell'elenco delle chat a cui inoltrare, e in altri elenchi e caselle combinate, ora si va alla voce che inizia con quelle lettere, invece di saltare a ogni singola lettera.
 - Ricerca (issue 1171): l'elenco delle conversazioni, le conversazioni archiviate e bloccate, i contatti, la nuova conversazione, l'inoltro e la scelta dei contatti dello stato attendono ora una pausa nella digitazione prima di filtrare, senza bloccare lo screen reader. La freccia giù mostra sempre il risultato più recente.
-- Neonize: un gruppo a cui sei appena stato aggiunto ora mostra il nome già dal primo messaggio, invece di restare senza nome fino al secondo. La conversazione inizia anche con l'avviso di chi ti ha aggiunto o che hai creato il gruppo.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Neonize: delete conversations on Android and groups too (#1176, #1185) (#1186)
-- Show a just-added group's name and who added you (Neonize) (#1189)
+- Neonize: un gruppo a cui sei appena stato aggiunto ora mostra il nome già dal primo messaggio, invece di restare senza nome fino al secondo. La conversazione inizia anche con l'avviso di chi ti ha aggiunto o che hai creato il gruppo.
+- I codici lunghi inviati da soli ora appaiono nelle chat, nelle anteprime, nelle notifiche e nei messaggi citati.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Keep the Chats buffer aligned when a sync reorders hidden conversations (#1191)
+- Prevent two chats from sharing a name after a phone or LID reassignment (#1195)
+- Show long standalone codes in messages and previews (#1193)
+- Approve WPPConnect Server 2.10.107 to 2.10.110 (#1197)
+- Neonize: group delete confirmation matches the phone delete (#1187, #1185) (#1198)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -2160,7 +2199,17 @@ OPRAVY
 - Hledání (issue 1171): psaní do hledání v Nastavení a do hledání zpráv v konverzaci už nezasekává čtečku obrazovky. Hledání počká na krátkou pauzu v psaní a proběhne jen jednou; Enter a šipka dolů vždy použijí nejnovější výsledek.
 - Seznamy: rychlé napsání několika písmen v seznamu chatů pro přeposlání i v dalších seznamech a rozbalovacích seznamech nyní přejde na položku, která jimi začíná, místo aby se přeskakovalo po každém písmenu.
 - Hledání (issue 1171): seznam konverzací, archivované a zamčené konverzace, kontakty, nová konverzace, přeposílání a výběr kontaktů pro stav teď před filtrováním také počkají na pauzu v psaní, takže se čtečka obrazovky nezasekává. Šipka dolů vždy ukáže nejnovější výsledek.
-- Neonize: skupina, do které jste byli právě přidáni, nyní zobrazuje název už od první zprávy, místo aby zůstala bez názvu do druhé. Konverzace také začíná oznámením, kdo vás přidal, nebo že jste skupinu vytvořili.</description>
+- Neonize: skupina, do které jste byli právě přidáni, nyní zobrazuje název už od první zprávy, místo aby zůstala bez názvu do druhé. Konverzace také začíná oznámením, kdo vás přidal, nebo že jste skupinu vytvořili.
+- Dlouhé kódy odeslané samostatně se teď zobrazují v chatech, náhledech, oznámeních a citovaných zprávách.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6239alpha/WinZapp-macOS-arm64.zip" length="353177069" type="application/octet-stream" sparkle:edSignature="4GZEd1JwwxFoi0AmisLenifKuOF2i29Zzdk3yya5Kj5UE7VG0JgluhkqPahr9M9CBFSbEkqCl0QWEWBTBBLlDw=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6234alpha</title>
+      <pubDate>Sun, 13 Dec 2026 02:42:40 +0000</pubDate>
+      <sparkle:version>3.1.0.62341</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6234alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6234alpha/WinZapp-macOS-arm64.zip" length="353420834" type="application/octet-stream" sparkle:edSignature="SExJF0x576qe0jQSWJ/B93DpC69CbvjPu9rPprAaTARwJ0iVVbVRzH+UfDsylH1/Y54rRAVnH19l7FzcXU76BA=="></enclosure>
     </item>
     <item>
@@ -2189,15 +2238,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6230alpha/WinZapp-macOS-arm64.zip" length="353409029" type="application/octet-stream" sparkle:edSignature="IFJZSnZnI1Gsct7GlE3MqJnWUkSuTwjT89g22riCCCBDrPSlWcDWwXZj4C11h6NeVRsOZRhUqigd73sylnGaCg=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6229alpha</title>
-      <pubDate>Sat, 12 Dec 2026 15:28:58 +0000</pubDate>
-      <sparkle:version>3.1.0.62291</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6229alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6229alpha/WinZapp-macOS-arm64.zip" length="353421052" type="application/octet-stream" sparkle:edSignature="Evy7mmZjNDGf6YBs/RgXpbhRoc+H9ojGIEewv5mfKnK3YxLiPyf3UhWqL8Tv3FHUHklTGhuV9dw0979c0wdMCw=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3315,6 +3355,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: NMugh3snL81KnXz0c6hba4Grg2UuN3bnfLnWyFD8aZyA5eiL9yjiEjIbI6BiWC0T/ATgYJmFBjj9kUDd1DW9Bw==
-length: 903801
+edSignature: vpZDi7ueNxfdk1TrszeQqplBFC8fWN7s9L5VdGFVRqUeDMjdRvho7Gz8BOnk9osu8O5lOOQn2ZFxX398AnvJCw==
+length: 907289
 -->
