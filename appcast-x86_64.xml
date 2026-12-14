@@ -5,18 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6256alpha</title>
-      <pubDate>Mon, 14 Dec 2026 20:19:00 +0000</pubDate>
-      <sparkle:version>3.1.0.62561</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6256alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6257alpha</title>
+      <pubDate>Mon, 14 Dec 2026 23:39:15 +0000</pubDate>
+      <sparkle:version>3.1.0.62571</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6257alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Starred messages: play, open, save and the message list's menu on every row (#1224)
+      <description xml:lang="en" sparkle:format="plain-text">- Settings: Chats as its own category (#1203 phase 1) (#1229)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Settings (issue 1203): "Chats" is now a category of its own in the list, between Interface and Accessibility, instead of a window opened by a button on Interface. The options for selecting, Esc and unsent messages move to the "Selection and unsent text" window, opened by a button on Interface. The options are the same, and some label Alt letters changed.
 - Settings &gt; Interface (issue 1203): the confirmations no longer have a button and a window of their own; they are the "Confirmations" list on the page itself, one check box per question (checked, WinZapp asks). Space or Enter toggles the row, and the settings search finds each one.
 - Updates: when GitHub's servers answer a download with an error page (for example error 618), WinZapp now reports a download failure and lets you try again, instead of saying the update's verification file is invalid.
 - Settings (issue 1203): Ctrl+F jumps straight to the search field from any page, and search results now show a field's name without its trailing colon.
@@ -238,12 +239,13 @@ FIXES
 - Received reactions as their own rows (requested in issue 1196): in Settings &gt; Interface &gt; Reactions, the new option "Show received reactions as separate rows in the message list" is off by default. When on, each reaction someone else gives to a message also appears as a row in the message list, after the name of whoever reacted, for example "reacted with ❤️ to: the message text", so a screen reader finds it while moving through the conversation. The reaction also stays on the original message's row. Your own reactions and removed reactions get no row.
 - Starred messages in a chat's or group's data: Enter on a message now opens the conversation at that message, as in the global starred list, instead of pressing the Back button.
 - Business chats (such as Mercado Livre): the unread messages separator now appears when you open the chat when the new messages are templates, buttons or orders from the business, instead of showing everything as read.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Starred messages: play, open, save and the message list's menu on every row (#1224)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Settings: Chats as its own category (#1203 phase 1) (#1229)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Configurações (issue 1203): "Conversas" agora é uma categoria própria da lista, entre Interface e Acessibilidade, em vez de uma janela aberta por um botão da Interface. As opções de seleção, Esc e mensagem não enviada passam para a janela "Seleção e texto não enviado", aberta por um botão da Interface. As opções são as mesmas, e algumas teclas de atalho dos rótulos mudaram de letra.
 - Configurações &gt; Interface (issue 1203): as confirmações deixam de ter um botão e uma janela própria e viram a lista "Confirmações" na própria página, com uma caixa por pergunta (marcada, o WinZapp pergunta). Espaço ou Enter marca e desmarca a linha, e a busca das configurações encontra cada uma.
 - Atualizações: quando os servidores do GitHub respondem a um download com uma página de erro (por exemplo o erro 618), o WinZapp agora informa uma falha de download e deixa você tentar de novo, em vez de dizer que o arquivo de verificação da atualização é inválido.
 - Configurações (issue 1203): Ctrl+F leva direto ao campo de busca a partir de qualquer página, e os resultados da busca agora mostram o nome do campo sem os dois-pontos do final.
@@ -465,12 +467,13 @@ CORREÇÕES
 - Reações recebidas em linhas próprias (pedido na issue 1196): em Configurações &gt; Interface &gt; Reações, a nova opção "Mostrar as reações recebidas como linhas separadas na lista de mensagens" vem desmarcada. Marcada, cada reação que outra pessoa dá a uma mensagem aparece também como uma linha da lista, depois do nome de quem reagiu, por exemplo "reagiu com ❤️ a: texto da mensagem", e o leitor de tela a encontra ao percorrer a conversa. A reação continua também na linha da mensagem original. As suas reações e as reações removidas não ganham linha.
 - Mensagens favoritas nos dados de uma conversa ou grupo: Enter sobre a mensagem agora abre a conversa nela, como na lista global de favoritas, em vez de acionar o botão Voltar.
 - Conversas de empresas (como o Mercado Livre): o separador de mensagens não lidas agora aparece ao abrir a conversa quando as mensagens novas são modelos, botões ou pedidos da empresa, em vez de mostrar tudo como lido.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Starred messages: play, open, save and the message list's menu on every row (#1224)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Settings: Chats as its own category (#1203 phase 1) (#1229)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Definições (issue 1203): "Conversas" passa a ser uma categoria própria da lista, entre Interface e Acessibilidade, em vez de uma janela aberta por um botão da Interface. As opções de seleção, Esc e mensagem não enviada passam para a janela "Seleção e texto não enviado", aberta por um botão da Interface. As opções são as mesmas, e algumas teclas de atalho dos rótulos mudaram de letra.
 - Definições &gt; Interface (issue 1203): as confirmações deixam de ter um botão e uma janela própria e passam a ser a lista "Confirmações" na própria página, com uma caixa por pergunta (marcada, o WinZapp pergunta). Espaço ou Enter marca e desmarca a linha, e a pesquisa das definições encontra cada uma.
 - Atualizações: quando os servidores do GitHub respondem a uma transferência com uma página de erro (por exemplo o erro 618), o WinZapp passa a indicar uma falha de transferência e permite tentar de novo, em vez de dizer que o ficheiro de verificação da atualização é inválido.
 - Definições (issue 1203): Ctrl+F leva diretamente ao campo de pesquisa a partir de qualquer página, e os resultados da pesquisa passam a mostrar o nome do campo sem os dois pontos do final.
@@ -692,12 +695,13 @@ CORREÇÕES
 - Reações recebidas em linhas próprias (pedido na issue 1196): em Definições &gt; Interface &gt; Reações, a nova opção "Mostrar as reações recebidas como linhas separadas na lista de mensagens" vem desativada. Ativada, cada reação que outra pessoa dá a uma mensagem aparece também como uma linha da lista, depois do nome de quem reagiu, por exemplo "reagiu com ❤️ a: texto da mensagem", e o leitor de ecrã encontra-a ao percorrer a conversa. A reação continua também na linha da mensagem original. As suas reações e as reações removidas não ganham linha.
 - Mensagens favoritas nos dados de uma conversa ou grupo: Enter sobre a mensagem abre agora a conversa nela, como na lista global de favoritas, em vez de acionar o botão Voltar.
 - Conversas de empresas (como o Mercado Livre): o separador de mensagens não lidas passa a aparecer ao abrir a conversa quando as mensagens novas são modelos, botões ou pedidos da empresa, em vez de mostrar tudo como lido.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Starred messages: play, open, save and the message list's menu on every row (#1224)
+      <description xml:lang="es" sparkle:format="plain-text">- Settings: Chats as its own category (#1203 phase 1) (#1229)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
 NOVEDADES
 
+- Ajustes (issue 1203): "Chats" es ahora una categoría propia de la lista, entre Interfaz y Accesibilidad, en lugar de una ventana abierta por un botón de Interfaz. Las opciones de selección, Esc y mensaje sin enviar pasan a la ventana "Selección y texto sin enviar", abierta por un botón de Interfaz. Las opciones son las mismas y algunas letras de acceso rápido de las etiquetas han cambiado.
 - Ajustes &gt; Interfaz (issue 1203): las confirmaciones ya no tienen un botón y una ventana propios; son la lista "Confirmaciones" en la propia página, con una casilla por pregunta (marcada, WinZapp pregunta). Espacio o Enter marca y desmarca la fila, y la búsqueda de ajustes encuentra cada una.
 - Actualizaciones: cuando los servidores de GitHub responden a una descarga con una página de error (por ejemplo el error 618), WinZapp ahora informa de un fallo de descarga y te deja volver a intentarlo, en lugar de decir que el archivo de verificación de la actualización no es válido.
 - Ajustes (issue 1203): Ctrl+F lleva directamente al campo de búsqueda desde cualquier página, y los resultados de la búsqueda ahora muestran el nombre del campo sin los dos puntos finales.
@@ -919,12 +923,13 @@ CORRECCIONES
 - Reacciones recibidas en filas propias (pedido en la issue 1196): en Ajustes &gt; Interfaz &gt; Reacciones, la nueva opción "Mostrar las reacciones recibidas como filas separadas en la lista de mensajes" viene desactivada. Activada, cada reacción que otra persona da a un mensaje aparece también como una fila de la lista, después del nombre de quien reaccionó, por ejemplo "reaccionó con ❤️ a: texto del mensaje", y el lector de pantalla la encuentra al recorrer el chat. La reacción también sigue en la fila del mensaje original. Tus propias reacciones y las reacciones retiradas no generan fila.
 - Mensajes destacados en los datos de una conversación o grupo: Enter sobre un mensaje ahora abre la conversación en ese mensaje, como en la lista global de destacados, en lugar de pulsar el botón Volver.
 - Chats de empresas (como Mercado Livre): el separador de mensajes no leídos ahora aparece al abrir el chat cuando los mensajes nuevos son plantillas, botones o pedidos de la empresa, en lugar de mostrar todo como leído.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Starred messages: play, open, save and the message list's menu on every row (#1224)
+      <description xml:lang="pl" sparkle:format="plain-text">- Settings: Chats as its own category (#1203 phase 1) (#1229)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
 NOWOŚCI
 
+- Ustawienia (issue 1203): "Czaty" są teraz osobną kategorią na liście, między Interfejsem a Dostępnością, a nie oknem otwieranym przyciskiem w Interfejsie. Opcje zaznaczania, Esc i niewysłanej wiadomości przeniesiono do okna "Zaznaczanie i niewysłany tekst", otwieranego przyciskiem w Interfejsie. Opcje są te same, a niektóre litery skrótów Alt w etykietach się zmieniły.
 - Ustawienia &gt; Interfejs (issue 1203): potwierdzenia nie mają już osobnego przycisku i okna; są listą "Potwierdzenia" na samej stronie, z jednym polem wyboru na pytanie (zaznaczone, WinZapp pyta). Spacja lub Enter zaznacza i odznacza wiersz, a wyszukiwarka ustawień znajduje każde z nich.
 - Aktualizacje: gdy serwery GitHub odpowiadają na pobieranie stroną błędu (na przykład błąd 618), WinZapp zgłasza teraz błąd pobierania i pozwala spróbować ponownie, zamiast twierdzić, że plik weryfikacyjny aktualizacji jest nieprawidłowy.
 - Ustawienia (issue 1203): Ctrl+F przenosi bezpośrednio do pola wyszukiwania z każdej strony, a wyniki wyszukiwania pokazują teraz nazwę pola bez końcowego dwukropka.
@@ -1146,12 +1151,13 @@ POPRAWKI
 - Otrzymane reakcje w osobnych wierszach (zgłoszenie #1196): w Ustawienia &gt; Interfejs &gt; Reakcje, nowa opcja „Pokaż otrzymane reakcje jako osobne wiersze na liście wiadomości” jest domyślnie wyłączona. Po włączeniu każda reakcja, którą ktoś inny da wiadomości, pojawia się także jako wiersz listy, po nazwie osoby, która zareagowała, na przykład „reakcja ❤️ na: tekst wiadomości”, więc czytnik ekranu znajdzie ją podczas przechodzenia po czacie. Reakcja nadal pozostaje też w wierszu oryginalnej wiadomości. Twoje własne reakcje i usunięte reakcje nie dostają wiersza.
 - Wiadomości z gwiazdką w danych rozmowy lub grupy: Enter na wiadomości otwiera teraz rozmowę przy tej wiadomości, tak jak na ogólnej liście, zamiast naciskać przycisk Wstecz.
 - Czaty firmowe (np. Mercado Livre): separator nieprzeczytanych wiadomości pojawia się teraz po otwarciu czatu, gdy nowe wiadomości to szablony, przyciski lub zamówienia firmy, zamiast pokazywać wszystko jako przeczytane.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Starred messages: play, open, save and the message list's menu on every row (#1224)
+      <description xml:lang="tr" sparkle:format="plain-text">- Settings: Chats as its own category (#1203 phase 1) (#1229)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
 YENİLİKLER
 
+- Ayarlar (issue 1203): "Sohbetler" artık Arayüz'deki bir düğmeyle açılan pencere yerine, Arayüz ile Erişilebilirlik arasında listenin kendi kategorisi. Seçim, Esc ve gönderilmemiş mesaj seçenekleri, Arayüz'deki bir düğmeyle açılan "Seçim ve gönderilmemiş metin" penceresine taşındı. Seçenekler aynı; bazı etiketlerin Alt harfleri değişti.
 - Ayarlar &gt; Arayüz (issue 1203): onaylar artık kendi düğmesi ve penceresiyle gelmiyor; sayfanın kendisinde "Onaylar" listesi olarak duruyor ve her soru için bir onay kutusu var (işaretliyse WinZapp sorar). Boşluk veya Enter satırı işaretler ya da kaldırır, ayar araması da her birini bulur.
 - Güncellemeler: GitHub sunucuları bir indirmeye hata sayfasıyla yanıt verdiğinde (örneğin 618 hatası), WinZapp artık güncellemenin doğrulama dosyasının geçersiz olduğunu söylemek yerine bir indirme hatası bildirir ve yeniden denemenize izin verir.
 - Ayarlar (issue 1203): Ctrl+F, herhangi bir sayfadan doğrudan arama alanına götürür ve arama sonuçları artık alanın adını sondaki iki nokta olmadan gösterir.
@@ -1373,12 +1379,13 @@ DÜZELTMELER
 - Alınan tepkiler kendi satırlarında (issue 1196 isteği): Ayarlar &gt; Arayüz &gt; Tepkiler bölümündeki yeni "Alınan tepkileri ileti listesinde ayrı satırlar halinde göster" seçeneği varsayılan olarak kapalıdır. Açıkken, başka birinin bir mesaja verdiği her tepki, tepki verenin adından sonra, örneğin "❤️ ile tepki verdi: mesaj metni" gibi, mesaj listesinde ayrı bir satır olarak da görünür; böylece ekran okuyucu sohbette gezinirken onu bulur. Tepki, asıl mesajın satırında da kalır. Kendi tepkilerin ve kaldırılan tepkiler satır almaz.
 - Bir sohbetin veya grubun verilerindeki yıldızlı mesajlar: bir mesajda Enter artık genel yıldızlı mesajlar listesindeki gibi sohbeti o mesajda açar, Geri düğmesine basmaz.
 - İşletme sohbetleri (örneğin Mercado Livre): yeni mesajlar işletmenin şablonları, düğmeleri veya siparişleri olduğunda, okunmamış mesaj ayırıcısı artık sohbeti açtığınızda görünür; her şeyi okunmuş göstermez.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Starred messages: play, open, save and the message list's menu on every row (#1224)
+      <description xml:lang="ro" sparkle:format="plain-text">- Settings: Chats as its own category (#1203 phase 1) (#1229)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
 NOUTĂȚI
 
+- Setări (issue 1203): "Conversații" este acum o categorie proprie în listă, între Interfață și Accesibilitate, nu o fereastră deschisă de un buton din Interfață. Opțiunile pentru selecție, Esc și mesajul netrimis au trecut în fereastra "Selecție și text netrimis", deschisă de un buton din Interfață. Opțiunile sunt aceleași, iar unele litere Alt din etichete s-au schimbat.
 - Setări &gt; Interfață (issue 1203): confirmările nu mai au un buton și o fereastră proprii; sunt lista "Confirmări" chiar pe pagină, cu o casetă pentru fiecare întrebare (bifată, WinZapp întreabă). Spațiu sau Enter bifează și debifează rândul, iar căutarea în setări o găsește pe fiecare.
 - Actualizări: când serverele GitHub răspund la o descărcare cu o pagină de eroare (de exemplu eroarea 618), WinZapp raportează acum o eroare de descărcare și te lasă să încerci din nou, în loc să spună că fișierul de verificare al actualizării este invalid.
 - Setări (issue 1203): Ctrl+F duce direct la câmpul de căutare din orice pagină, iar rezultatele căutării arată acum numele câmpului fără două puncte la final.
@@ -1600,12 +1607,13 @@ CORECTĂRI
 - Reacțiile primite pe rânduri proprii (cerut în issue 1196): în Setări &gt; Interfață &gt; Reacții, noua opțiune „Afișează reacțiile primite ca rânduri separate în lista de mesaje” vine dezactivată. Când este activată, fiecare reacție pe care o dă altcineva unui mesaj apare și ca rând al listei, după numele celui care a reacționat, de exemplu „a reacționat cu ❤️ la: textul mesajului”, iar cititorul de ecran o găsește când parcurgi conversația. Reacția rămâne și pe rândul mesajului original. Reacțiile tale și reacțiile retrase nu primesc rând.
 - Mesaje cu stea în datele unei conversații sau ale unui grup: Enter pe un mesaj deschide acum conversația la acel mesaj, ca în lista globală, în loc să apese butonul Înapoi.
 - Conversații cu firme (de exemplu Mercado Livre): separatorul mesajelor necitite apare acum la deschiderea conversației când mesajele noi sunt șabloane, butoane sau comenzi ale firmei, în loc să arate totul ca citit.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Starred messages: play, open, save and the message list's menu on every row (#1224)
+      <description xml:lang="ar" sparkle:format="plain-text">- Settings: Chats as its own category (#1203 phase 1) (#1229)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
 WHAT'S NEW
 
+- الإعدادات (issue 1203): أصبحت "الدردشات" فئة مستقلة في القائمة، بين الواجهة وإمكانية الوصول، بدل نافذة يفتحها زر في الواجهة. انتقلت خيارات التحديد وEsc والرسالة غير المرسلة إلى نافذة "التحديد والنص غير المرسل" التي يفتحها زر في الواجهة. الخيارات نفسها، وتغيّرت بعض حروف الاختصار Alt في التسميات.
 - الإعدادات &gt; الواجهة (issue 1203): لم يعد للتأكيدات زر ونافذة خاصان بها؛ أصبحت قائمة "التأكيدات" في الصفحة نفسها، بمربع اختيار لكل سؤال (إذا كان محددًا يسأل WinZapp). تحدد المسافة أو Enter الصف وتلغي تحديده، ويعثر بحث الإعدادات على كل واحد منها.
 - التحديثات: عندما تردّ خوادم GitHub على التنزيل بصفحة خطأ (مثل الخطأ 618)، يُبلغ WinZapp الآن عن فشل في التنزيل ويتيح لك المحاولة مرة أخرى، بدلًا من القول إن ملف التحقق من التحديث غير صالح.
 - الإعدادات (issue 1203): ينقلك Ctrl+F مباشرة إلى حقل البحث من أي صفحة، وتعرض نتائج البحث الآن اسم الحقل دون النقطتين الأخيرتين.
@@ -1827,12 +1835,13 @@ FIXES
 - ردود الفعل المستلمة في صفوفها الخاصة (بناءً على طلب في issue 1196): في الإعدادات &gt; الواجهة &gt; ردود الفعل, الخيار الجديد "عرض ردود الفعل المستلمة كصفوف منفصلة في قائمة الرسائل" غير مفعّل افتراضيًا. عند تفعيله يظهر كل رد فعل يمنحه شخص آخر لرسالة أيضًا كصف في قائمة الرسائل، بعد اسم من تفاعل، مثل "تفاعل بـ ❤️ مع: نص الرسالة"، فيجده قارئ الشاشة أثناء التنقل في المحادثة. ويبقى رد الفعل أيضًا في صف الرسالة الأصلية. ردود فعلك الخاصة وردود الفعل المحذوفة لا تحصل على صف.
 - القائمة المفضلة داخل بيانات المحادثة أو المجموعة: Enter على رسالة مفضلة يفتح المحادثة عند الرسالة، كما في قائمة المفضلة العامة، بدل الضغط على زر «رجوع».
 - محادثات الشركات (مثل Mercado Livre): يظهر الآن فاصل الرسائل غير المقروءة عند فتح المحادثة عندما تكون الرسائل الجديدة قوالب أو أزرارًا أو طلبات من الشركة، بدلًا من عرض كل شيء كمقروء.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Starred messages: play, open, save and the message list's menu on every row (#1224)
+      <description xml:lang="it" sparkle:format="plain-text">- Settings: Chats as its own category (#1203 phase 1) (#1229)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Impostazioni (issue 1203): "Chat" è ora una categoria a sé nell'elenco, tra Interfaccia e Accessibilità, invece di una finestra aperta da un pulsante di Interfaccia. Le opzioni di selezione, Esc e messaggio non inviato passano alla finestra "Selezione e testo non inviato", aperta da un pulsante di Interfaccia. Le opzioni sono le stesse e alcune lettere di accesso rapido delle etichette sono cambiate.
 - Impostazioni &gt; Interfaccia (issue 1203): le conferme non hanno più un pulsante e una finestra propri; sono l'elenco "Conferme" nella pagina stessa, con una casella per domanda (selezionata, WinZapp chiede). Spazio o Invio seleziona e deseleziona la riga, e la ricerca nelle impostazioni trova ciascuna.
 - Aggiornamenti: quando i server di GitHub rispondono a un download con una pagina di errore (per esempio l'errore 618), WinZapp ora segnala un errore di download e permette di riprovare, invece di dire che il file di verifica dell'aggiornamento non è valido.
 - Impostazioni (issue 1203): Ctrl+F porta direttamente al campo di ricerca da qualsiasi pagina, e i risultati della ricerca ora mostrano il nome del campo senza i due punti finali.
@@ -2054,12 +2063,13 @@ FIXES
 - Reazioni ricevute in righe proprie (richiesta nella issue 1196): in Impostazioni &gt; Interfaccia &gt; Reazioni, la nuova opzione "Mostra le reazioni ricevute come righe separate nell'elenco dei messaggi" è disattivata per impostazione predefinita. Attivata, ogni reazione che un'altra persona dà a un messaggio compare anche come riga dell'elenco, dopo il nome di chi ha reagito, per esempio "ha reagito con ❤️ a: testo del messaggio", e lo screen reader la trova scorrendo la chat. La reazione resta anche nella riga del messaggio originale. Le tue reazioni e quelle rimosse non creano una riga.
 - Messaggi preferiti nei dati di una chat o di un gruppo: Invio su un messaggio ora apre la conversazione a quel messaggio, come nell'elenco globale dei preferiti, invece di premere il pulsante Indietro.
 - Chat di aziende (come Mercado Livre): il separatore dei messaggi non letti ora compare all'apertura della chat quando i nuovi messaggi sono modelli, pulsanti o ordini dell'azienda, invece di mostrare tutto come letto.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Starred messages: play, open, save and the message list's menu on every row (#1224)
+      <description xml:lang="cs" sparkle:format="plain-text">- Settings: Chats as its own category (#1203 phase 1) (#1229)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
 NOVINKY
 
+- Nastavení (issue 1203): "Chaty" jsou nyní samostatná kategorie v seznamu, mezi Rozhraním a Přístupností, a ne okno otevřené tlačítkem v Rozhraní. Možnosti výběru, Esc a neodeslané zprávy se přesunuly do okna "Výběr a neodeslaný text", které otevírá tlačítko v Rozhraní. Možnosti jsou stejné a některá písmena zkratek Alt u popisků se změnila.
 - Nastavení &gt; Rozhraní (issue 1203): potvrzení už nemají vlastní tlačítko a okno; jsou seznamem "Potvrzení" přímo na stránce, s jedním zaškrtávacím políčkem pro každou otázku (zaškrtnuto, WinZapp se ptá). Mezerník nebo Enter řádek zaškrtne a odškrtne a vyhledávání v nastavení každé najde.
 - Aktualizace: když servery GitHubu odpovědí na stahování chybovou stránkou (například chyba 618), WinZapp nyní ohlásí selhání stahování a nechá vás zkusit to znovu, místo aby tvrdil, že ověřovací soubor aktualizace je neplatný.
 - Nastavení (issue 1203): Ctrl+F přeskočí z libovolné stránky přímo do vyhledávacího pole a výsledky hledání nyní zobrazují název pole bez koncové dvojtečky.
@@ -2281,6 +2291,15 @@ OPRAVY
 - Přijaté reakce na vlastních řádcích (požadavek z issue 1196): v Nastavení &gt; Rozhraní &gt; Reakce, nová volba „Zobrazit přijaté reakce jako samostatné řádky v seznamu zpráv“ je ve výchozím stavu vypnutá. Po zapnutí se každá reakce, kterou někdo jiný dá zprávě, objeví i jako řádek seznamu, za jménem toho, kdo reagoval, například „reakce ❤️ na: text zprávy“, takže ji čtečka obrazovky najde při procházení chatu. Reakce zůstává také na řádku původní zprávy. Vaše vlastní reakce a odebrané reakce řádek nedostanou.
 - Oblíbené zprávy v údajích konverzace nebo skupiny: Enter na zprávě teď otevře konverzaci u této zprávy, stejně jako v celkovém seznamu oblíbených, místo aby stiskl tlačítko Zpět.
 - Firemní chaty (například Mercado Livre): oddělovač nepřečtených zpráv se nyní zobrazí po otevření chatu, když jsou nové zprávy šablony, tlačítka nebo objednávky firmy, místo aby se vše zobrazilo jako přečtené.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6257alpha/WinZapp-macOS-x86_64.zip" length="395423496" type="application/octet-stream" sparkle:edSignature="rh1a8w+tegsU2a705U0PQ7elzA4MCEyxIbZu04eRVNLsTnR5bnB9RDf7ic1SSox0E1WXGnIZGzas7TArQDwVCA=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6256alpha</title>
+      <pubDate>Mon, 14 Dec 2026 20:19:00 +0000</pubDate>
+      <sparkle:version>3.1.0.62561</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6256alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6256alpha/WinZapp-macOS-x86_64.zip" length="395380473" type="application/octet-stream" sparkle:edSignature="M0+dn8d2w9wbUd3SyVa/rpwlhoJON+/qimQQoE13H+A0VQE10QEFJzb8ifyj1rtPEQSxEMXPAiwR7tcxWigLAQ=="></enclosure>
     </item>
     <item>
@@ -2309,15 +2328,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6251alpha/WinZapp-macOS-x86_64.zip" length="395334028" type="application/octet-stream" sparkle:edSignature="HcIKwfS/i/dY5xvZEO74QfFJABF8mwmkvIRlQmlOU221jgM7WNkgxEqphFTIDQZx2qsyKjODx3mysRT6u/dbDA=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6248alpha</title>
-      <pubDate>Mon, 14 Dec 2026 03:18:17 +0000</pubDate>
-      <sparkle:version>3.1.0.62481</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6248alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6248alpha/WinZapp-macOS-x86_64.zip" length="395441095" type="application/octet-stream" sparkle:edSignature="CS/xcg3U/aJ0fFXe+c8dwY6LFsJg1JQZD2d2HJJUqnBb+fjtq+PLHC4WCPxD4tMU/cww2+Q5pYarLhaaVzmGDA=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3435,6 +3445,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: UnM6mYMZ3ce+UHp29w0H6Sn3WZ4hYdEl2m48cDNbJ/U3kMW75fPq/P5F8POBmCjSj+RbMLW0kCUEHpXgOqU6Dw==
-length: 969969
+edSignature: mEzOb5gnaG18Kx2r5I1c71pehmI+0gJnpaWbGGuktf907+0q4yzl+EzeW9m1kt8MujMGKGIWgl6kcUtKORzACw==
+length: 973771
 -->
