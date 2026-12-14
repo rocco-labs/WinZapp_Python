@@ -5,22 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6247alpha</title>
-      <pubDate>Mon, 14 Dec 2026 01:01:46 +0000</pubDate>
-      <sparkle:version>3.1.0.62471</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6247alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6248alpha</title>
+      <pubDate>Mon, 14 Dec 2026 03:18:16 +0000</pubDate>
+      <sparkle:version>3.1.0.62481</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6248alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- perf(settings): save shared settings in the background without losing newer changes (#1206)
-- Ask what to do before sending anything to an AI provider (#1202) (#1207)
-- Settings: Ctrl+F search, clean captions, checklist helper (#1203 phase 0) (#1208)
-- Show received reactions as separate rows (optional) (#1209)
-- Report a CDN error page as a download failure in the updater (#1210)
+      <description xml:lang="en" sparkle:format="plain-text">- Settings: Confirmations as a checklist on the Interface page (#1203 phase 1) (#1211)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Settings &gt; Interface (issue 1203): the confirmations no longer have a button and a window of their own; they are the "Confirmations" list on the page itself, one check box per question (checked, WinZapp asks). Space or Enter toggles the row, and the settings search finds each one.
 - Updates: when GitHub's servers answer a download with an error page (for example error 618), WinZapp now reports a download failure and lets you try again, instead of saying the update's verification file is invalid.
 - Settings (issue 1203): Ctrl+F jumps straight to the search field from any page, and search results now show a field's name without its trailing colon.
 - Voice messages: in the noise reducer window (Settings &gt; Audio), the engine list now has two more levels besides Neural and the noise gate: "Medium (SpeexDSP)" and "Light (WebRTC)". Both clean the whole recording when you send it, with no model to download. If the chosen one cannot run, the basic noise reduction is used and WinZapp says so.
@@ -237,16 +234,13 @@ FIXES
 - Long codes sent on their own now appear in chats, previews, notifications and quoted messages.
 - Chats: after a background sync, the Chats buffer could repeat a name, stop early or open a different conversation from the one announced. It now stays aligned with the list even while the window is hidden.
 - Received reactions as their own rows (requested in issue 1196): in Settings &gt; Interface &gt; Reactions, the new option "Show received reactions as separate rows in the message list" is off by default. When on, each reaction someone else gives to a message also appears as a row in the message list, after the name of whoever reacted, for example "reacted with ❤️ to: the message text", so a screen reader finds it while moving through the conversation. The reaction also stays on the original message's row. Your own reactions and removed reactions get no row.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- perf(settings): save shared settings in the background without losing newer changes (#1206)
-- Ask what to do before sending anything to an AI provider (#1202) (#1207)
-- Settings: Ctrl+F search, clean captions, checklist helper (#1203 phase 0) (#1208)
-- Show received reactions as separate rows (optional) (#1209)
-- Report a CDN error page as a download failure in the updater (#1210)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Settings: Confirmations as a checklist on the Interface page (#1203 phase 1) (#1211)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Configurações &gt; Interface (issue 1203): as confirmações deixam de ter um botão e uma janela própria e viram a lista "Confirmações" na própria página, com uma caixa por pergunta (marcada, o WinZapp pergunta). Espaço ou Enter marca e desmarca a linha, e a busca das configurações encontra cada uma.
 - Atualizações: quando os servidores do GitHub respondem a um download com uma página de erro (por exemplo o erro 618), o WinZapp agora informa uma falha de download e deixa você tentar de novo, em vez de dizer que o arquivo de verificação da atualização é inválido.
 - Configurações (issue 1203): Ctrl+F leva direto ao campo de busca a partir de qualquer página, e os resultados da busca agora mostram o nome do campo sem os dois-pontos do final.
 - Mensagens de voz: na janela do redutor de ruído (Configurações &gt; Áudio), a lista de motores tem agora mais dois níveis além de Neural e do gate de ruído: "Média (SpeexDSP)" e "Leve (WebRTC)". Os dois limpam a gravação inteira ao enviar, sem baixar nenhum modelo. Se o escolhido não puder ser executado, a redução de ruído básica é usada e o WinZapp avisa.
@@ -463,16 +457,13 @@ CORREÇÕES
 - Códigos longos enviados sem texto adicional agora aparecem nas conversas, nas prévias, nas notificações e nas mensagens citadas.
 - Conversas: depois de uma sincronização em segundo plano, o buffer de conversas podia repetir um nome, parar antes da hora ou abrir uma conversa diferente da anunciada. Agora ele continua alinhado com a lista mesmo com a janela oculta.
 - Reações recebidas em linhas próprias (pedido na issue 1196): em Configurações &gt; Interface &gt; Reações, a nova opção "Mostrar as reações recebidas como linhas separadas na lista de mensagens" vem desmarcada. Marcada, cada reação que outra pessoa dá a uma mensagem aparece também como uma linha da lista, depois do nome de quem reagiu, por exemplo "reagiu com ❤️ a: texto da mensagem", e o leitor de tela a encontra ao percorrer a conversa. A reação continua também na linha da mensagem original. As suas reações e as reações removidas não ganham linha.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- perf(settings): save shared settings in the background without losing newer changes (#1206)
-- Ask what to do before sending anything to an AI provider (#1202) (#1207)
-- Settings: Ctrl+F search, clean captions, checklist helper (#1203 phase 0) (#1208)
-- Show received reactions as separate rows (optional) (#1209)
-- Report a CDN error page as a download failure in the updater (#1210)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Settings: Confirmations as a checklist on the Interface page (#1203 phase 1) (#1211)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Definições &gt; Interface (issue 1203): as confirmações deixam de ter um botão e uma janela própria e passam a ser a lista "Confirmações" na própria página, com uma caixa por pergunta (marcada, o WinZapp pergunta). Espaço ou Enter marca e desmarca a linha, e a pesquisa das definições encontra cada uma.
 - Atualizações: quando os servidores do GitHub respondem a uma transferência com uma página de erro (por exemplo o erro 618), o WinZapp passa a indicar uma falha de transferência e permite tentar de novo, em vez de dizer que o ficheiro de verificação da atualização é inválido.
 - Definições (issue 1203): Ctrl+F leva diretamente ao campo de pesquisa a partir de qualquer página, e os resultados da pesquisa passam a mostrar o nome do campo sem os dois pontos do final.
 - Mensagens de voz: na janela do redutor de ruído (Definições &gt; Áudio), a lista de motores tem agora mais dois níveis além de Neuronal e do gate de ruído: "Média (SpeexDSP)" e "Ligeira (WebRTC)". Os dois limpam a gravação inteira ao enviar, sem descarregar nenhum modelo. Se o escolhido não puder ser executado, é usada a redução de ruído básica e o WinZapp avisa.
@@ -689,16 +680,13 @@ CORREÇÕES
 - Os códigos longos enviados sem texto adicional aparecem agora nas conversas, nas pré-visualizações, nas notificações e nas mensagens citadas.
 - Conversas: depois de uma sincronização em segundo plano, o buffer de conversas podia repetir um nome, parar antes do tempo ou abrir uma conversa diferente da anunciada. Agora mantém-se alinhado com a lista mesmo com a janela oculta.
 - Reações recebidas em linhas próprias (pedido na issue 1196): em Definições &gt; Interface &gt; Reações, a nova opção "Mostrar as reações recebidas como linhas separadas na lista de mensagens" vem desativada. Ativada, cada reação que outra pessoa dá a uma mensagem aparece também como uma linha da lista, depois do nome de quem reagiu, por exemplo "reagiu com ❤️ a: texto da mensagem", e o leitor de ecrã encontra-a ao percorrer a conversa. A reação continua também na linha da mensagem original. As suas reações e as reações removidas não ganham linha.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- perf(settings): save shared settings in the background without losing newer changes (#1206)
-- Ask what to do before sending anything to an AI provider (#1202) (#1207)
-- Settings: Ctrl+F search, clean captions, checklist helper (#1203 phase 0) (#1208)
-- Show received reactions as separate rows (optional) (#1209)
-- Report a CDN error page as a download failure in the updater (#1210)
+      <description xml:lang="es" sparkle:format="plain-text">- Settings: Confirmations as a checklist on the Interface page (#1203 phase 1) (#1211)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
 NOVEDADES
 
+- Ajustes &gt; Interfaz (issue 1203): las confirmaciones ya no tienen un botón y una ventana propios; son la lista "Confirmaciones" en la propia página, con una casilla por pregunta (marcada, WinZapp pregunta). Espacio o Enter marca y desmarca la fila, y la búsqueda de ajustes encuentra cada una.
 - Actualizaciones: cuando los servidores de GitHub responden a una descarga con una página de error (por ejemplo el error 618), WinZapp ahora informa de un fallo de descarga y te deja volver a intentarlo, en lugar de decir que el archivo de verificación de la actualización no es válido.
 - Ajustes (issue 1203): Ctrl+F lleva directamente al campo de búsqueda desde cualquier página, y los resultados de la búsqueda ahora muestran el nombre del campo sin los dos puntos finales.
 - Mensajes de voz: en la ventana del reductor de ruido (Ajustes &gt; Audio), la lista de motores tiene ahora dos niveles más además de Neuronal y la compuerta de ruido: "Media (SpeexDSP)" y "Ligera (WebRTC)". Los dos limpian toda la grabación al enviarla, sin descargar ningún modelo. Si el elegido no puede ejecutarse, se usa la reducción de ruido básica y WinZapp lo avisa.
@@ -915,16 +903,13 @@ CORRECCIONES
 - Los códigos largos enviados solos ahora se muestran en los chats, las vistas previas, las notificaciones y los mensajes citados.
 - Chats: tras una sincronización en segundo plano, el búfer de chats podía repetir un nombre, detenerse antes de tiempo o abrir una conversación distinta de la anunciada. Ahora se mantiene alineado con la lista incluso con la ventana oculta.
 - Reacciones recibidas en filas propias (pedido en la issue 1196): en Ajustes &gt; Interfaz &gt; Reacciones, la nueva opción "Mostrar las reacciones recibidas como filas separadas en la lista de mensajes" viene desactivada. Activada, cada reacción que otra persona da a un mensaje aparece también como una fila de la lista, después del nombre de quien reaccionó, por ejemplo "reaccionó con ❤️ a: texto del mensaje", y el lector de pantalla la encuentra al recorrer el chat. La reacción también sigue en la fila del mensaje original. Tus propias reacciones y las reacciones retiradas no generan fila.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- perf(settings): save shared settings in the background without losing newer changes (#1206)
-- Ask what to do before sending anything to an AI provider (#1202) (#1207)
-- Settings: Ctrl+F search, clean captions, checklist helper (#1203 phase 0) (#1208)
-- Show received reactions as separate rows (optional) (#1209)
-- Report a CDN error page as a download failure in the updater (#1210)
+      <description xml:lang="pl" sparkle:format="plain-text">- Settings: Confirmations as a checklist on the Interface page (#1203 phase 1) (#1211)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
 NOWOŚCI
 
+- Ustawienia &gt; Interfejs (issue 1203): potwierdzenia nie mają już osobnego przycisku i okna; są listą "Potwierdzenia" na samej stronie, z jednym polem wyboru na pytanie (zaznaczone, WinZapp pyta). Spacja lub Enter zaznacza i odznacza wiersz, a wyszukiwarka ustawień znajduje każde z nich.
 - Aktualizacje: gdy serwery GitHub odpowiadają na pobieranie stroną błędu (na przykład błąd 618), WinZapp zgłasza teraz błąd pobierania i pozwala spróbować ponownie, zamiast twierdzić, że plik weryfikacyjny aktualizacji jest nieprawidłowy.
 - Ustawienia (issue 1203): Ctrl+F przenosi bezpośrednio do pola wyszukiwania z każdej strony, a wyniki wyszukiwania pokazują teraz nazwę pola bez końcowego dwukropka.
 - Wiadomości głosowe: w oknie redukcji szumów (Ustawienia &gt; Dźwięk) lista silników ma teraz dwa dodatkowe poziomy obok neuronowego i bramki szumów: „Średnia (SpeexDSP)” i „Lekka (WebRTC)”. Oba warianty przetwarzają całe nagranie przy wysyłaniu, bez pobierania modelu. Jeśli wybrany silnik nie może działać, używana jest podstawowa redukcja szumów, a WinZapp o tym informuje.
@@ -1141,16 +1126,13 @@ POPRAWKI
 - Długie kody wysłane bez dodatkowego tekstu są teraz widoczne w rozmowach, podglądach, powiadomieniach i cytowanych wiadomościach.
 - Czaty: po synchronizacji w tle bufor czatów mógł powtórzyć nazwę, zatrzymać się za wcześnie lub otworzyć inną rozmowę niż ogłoszona. Teraz pozostaje zgodny z listą także przy ukrytym oknie.
 - Otrzymane reakcje w osobnych wierszach (zgłoszenie #1196): w Ustawienia &gt; Interfejs &gt; Reakcje, nowa opcja „Pokaż otrzymane reakcje jako osobne wiersze na liście wiadomości” jest domyślnie wyłączona. Po włączeniu każda reakcja, którą ktoś inny da wiadomości, pojawia się także jako wiersz listy, po nazwie osoby, która zareagowała, na przykład „reakcja ❤️ na: tekst wiadomości”, więc czytnik ekranu znajdzie ją podczas przechodzenia po czacie. Reakcja nadal pozostaje też w wierszu oryginalnej wiadomości. Twoje własne reakcje i usunięte reakcje nie dostają wiersza.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- perf(settings): save shared settings in the background without losing newer changes (#1206)
-- Ask what to do before sending anything to an AI provider (#1202) (#1207)
-- Settings: Ctrl+F search, clean captions, checklist helper (#1203 phase 0) (#1208)
-- Show received reactions as separate rows (optional) (#1209)
-- Report a CDN error page as a download failure in the updater (#1210)
+      <description xml:lang="tr" sparkle:format="plain-text">- Settings: Confirmations as a checklist on the Interface page (#1203 phase 1) (#1211)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
 YENİLİKLER
 
+- Ayarlar &gt; Arayüz (issue 1203): onaylar artık kendi düğmesi ve penceresiyle gelmiyor; sayfanın kendisinde "Onaylar" listesi olarak duruyor ve her soru için bir onay kutusu var (işaretliyse WinZapp sorar). Boşluk veya Enter satırı işaretler ya da kaldırır, ayar araması da her birini bulur.
 - Güncellemeler: GitHub sunucuları bir indirmeye hata sayfasıyla yanıt verdiğinde (örneğin 618 hatası), WinZapp artık güncellemenin doğrulama dosyasının geçersiz olduğunu söylemek yerine bir indirme hatası bildirir ve yeniden denemenize izin verir.
 - Ayarlar (issue 1203): Ctrl+F, herhangi bir sayfadan doğrudan arama alanına götürür ve arama sonuçları artık alanın adını sondaki iki nokta olmadan gösterir.
 - Sesli mesajlar: gürültü azaltıcı penceresinde (Ayarlar &gt; Ses) motor listesinde Sinirsel ve gürültü kapısının yanında iki seviye daha var: "Orta (SpeexDSP)" ve "Hafif (WebRTC)". İkisi de gönderirken kaydın tamamını temizler, indirilecek model yoktur. Seçilen motor çalışamazsa temel gürültü azaltma kullanılır ve WinZapp bunu bildirir.
@@ -1367,16 +1349,13 @@ DÜZELTMELER
 - Tek başına gönderilen uzun kodlar artık sohbetlerde, önizlemelerde, bildirimlerde ve alıntılanan mesajlarda görünüyor.
 - Sohbetler: arka planda bir eşitlemeden sonra sohbet arabelleği bir adı tekrarlayabiliyor, erken durabiliyor veya duyurulandan farklı bir sohbeti açabiliyordu. Artık pencere gizliyken bile listeyle uyumlu kalıyor.
 - Alınan tepkiler kendi satırlarında (issue 1196 isteği): Ayarlar &gt; Arayüz &gt; Tepkiler bölümündeki yeni "Alınan tepkileri ileti listesinde ayrı satırlar halinde göster" seçeneği varsayılan olarak kapalıdır. Açıkken, başka birinin bir mesaja verdiği her tepki, tepki verenin adından sonra, örneğin "❤️ ile tepki verdi: mesaj metni" gibi, mesaj listesinde ayrı bir satır olarak da görünür; böylece ekran okuyucu sohbette gezinirken onu bulur. Tepki, asıl mesajın satırında da kalır. Kendi tepkilerin ve kaldırılan tepkiler satır almaz.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- perf(settings): save shared settings in the background without losing newer changes (#1206)
-- Ask what to do before sending anything to an AI provider (#1202) (#1207)
-- Settings: Ctrl+F search, clean captions, checklist helper (#1203 phase 0) (#1208)
-- Show received reactions as separate rows (optional) (#1209)
-- Report a CDN error page as a download failure in the updater (#1210)
+      <description xml:lang="ro" sparkle:format="plain-text">- Settings: Confirmations as a checklist on the Interface page (#1203 phase 1) (#1211)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
 NOUTĂȚI
 
+- Setări &gt; Interfață (issue 1203): confirmările nu mai au un buton și o fereastră proprii; sunt lista "Confirmări" chiar pe pagină, cu o casetă pentru fiecare întrebare (bifată, WinZapp întreabă). Spațiu sau Enter bifează și debifează rândul, iar căutarea în setări o găsește pe fiecare.
 - Actualizări: când serverele GitHub răspund la o descărcare cu o pagină de eroare (de exemplu eroarea 618), WinZapp raportează acum o eroare de descărcare și te lasă să încerci din nou, în loc să spună că fișierul de verificare al actualizării este invalid.
 - Setări (issue 1203): Ctrl+F duce direct la câmpul de căutare din orice pagină, iar rezultatele căutării arată acum numele câmpului fără două puncte la final.
 - Mesaje vocale: în fereastra reducerii zgomotului (Setări &gt; Audio), lista de motoare are acum două niveluri în plus față de Neural și poarta de zgomot: "Medie (SpeexDSP)" și "Ușoară (WebRTC)". Ambele curăță toată înregistrarea la trimitere, fără niciun model de descărcat. Dacă motorul ales nu poate rula, se folosește reducerea de bază a zgomotului, iar WinZapp te anunță.
@@ -1593,16 +1572,13 @@ CORECTĂRI
 - Codurile lungi trimise fără alt text apar acum în conversații, previzualizări, notificări și mesaje citate.
 - Conversații: după o sincronizare în fundal, bufferul de conversații putea repeta un nume, se putea opri prea devreme sau deschidea altă conversație decât cea anunțată. Acum rămâne aliniat cu lista chiar și cu fereastra ascunsă.
 - Reacțiile primite pe rânduri proprii (cerut în issue 1196): în Setări &gt; Interfață &gt; Reacții, noua opțiune „Afișează reacțiile primite ca rânduri separate în lista de mesaje” vine dezactivată. Când este activată, fiecare reacție pe care o dă altcineva unui mesaj apare și ca rând al listei, după numele celui care a reacționat, de exemplu „a reacționat cu ❤️ la: textul mesajului”, iar cititorul de ecran o găsește când parcurgi conversația. Reacția rămâne și pe rândul mesajului original. Reacțiile tale și reacțiile retrase nu primesc rând.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- perf(settings): save shared settings in the background without losing newer changes (#1206)
-- Ask what to do before sending anything to an AI provider (#1202) (#1207)
-- Settings: Ctrl+F search, clean captions, checklist helper (#1203 phase 0) (#1208)
-- Show received reactions as separate rows (optional) (#1209)
-- Report a CDN error page as a download failure in the updater (#1210)
+      <description xml:lang="ar" sparkle:format="plain-text">- Settings: Confirmations as a checklist on the Interface page (#1203 phase 1) (#1211)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
 WHAT'S NEW
 
+- الإعدادات &gt; الواجهة (issue 1203): لم يعد للتأكيدات زر ونافذة خاصان بها؛ أصبحت قائمة "التأكيدات" في الصفحة نفسها، بمربع اختيار لكل سؤال (إذا كان محددًا يسأل WinZapp). تحدد المسافة أو Enter الصف وتلغي تحديده، ويعثر بحث الإعدادات على كل واحد منها.
 - التحديثات: عندما تردّ خوادم GitHub على التنزيل بصفحة خطأ (مثل الخطأ 618)، يُبلغ WinZapp الآن عن فشل في التنزيل ويتيح لك المحاولة مرة أخرى، بدلًا من القول إن ملف التحقق من التحديث غير صالح.
 - الإعدادات (issue 1203): ينقلك Ctrl+F مباشرة إلى حقل البحث من أي صفحة، وتعرض نتائج البحث الآن اسم الحقل دون النقطتين الأخيرتين.
 - الرسائل الصوتية: في نافذة مخفض الضوضاء (الإعدادات &gt; الصوت)، تضم قائمة المحركات الآن مستويين إضافيين إلى جانب العصبي وبوابة الضوضاء: "متوسط (SpeexDSP)" و"خفيف (WebRTC)". كلاهما ينظف التسجيل كاملاً عند الإرسال دون تنزيل أي نموذج. إذا تعذر تشغيل المحرك المختار، يُستخدم تقليل الضوضاء الأساسي ويُعلمك WinZapp بذلك.
@@ -1819,16 +1795,13 @@ FIXES
 - تظهر الآن الرموز الطويلة المرسلة وحدها في المحادثات والمعاينات والإشعارات والرسائل المقتبسة.
 - المحادثات: بعد المزامنة في الخلفية، كان مخزن المحادثات المؤقت قد يكرر اسماً أو يتوقف مبكراً أو يفتح محادثة غير التي أُعلن عنها. صار يبقى متوافقاً مع القائمة حتى والنافذة مخفية.
 - ردود الفعل المستلمة في صفوفها الخاصة (بناءً على طلب في issue 1196): في الإعدادات &gt; الواجهة &gt; ردود الفعل, الخيار الجديد "عرض ردود الفعل المستلمة كصفوف منفصلة في قائمة الرسائل" غير مفعّل افتراضيًا. عند تفعيله يظهر كل رد فعل يمنحه شخص آخر لرسالة أيضًا كصف في قائمة الرسائل، بعد اسم من تفاعل، مثل "تفاعل بـ ❤️ مع: نص الرسالة"، فيجده قارئ الشاشة أثناء التنقل في المحادثة. ويبقى رد الفعل أيضًا في صف الرسالة الأصلية. ردود فعلك الخاصة وردود الفعل المحذوفة لا تحصل على صف.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- perf(settings): save shared settings in the background without losing newer changes (#1206)
-- Ask what to do before sending anything to an AI provider (#1202) (#1207)
-- Settings: Ctrl+F search, clean captions, checklist helper (#1203 phase 0) (#1208)
-- Show received reactions as separate rows (optional) (#1209)
-- Report a CDN error page as a download failure in the updater (#1210)
+      <description xml:lang="it" sparkle:format="plain-text">- Settings: Confirmations as a checklist on the Interface page (#1203 phase 1) (#1211)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Impostazioni &gt; Interfaccia (issue 1203): le conferme non hanno più un pulsante e una finestra propri; sono l'elenco "Conferme" nella pagina stessa, con una casella per domanda (selezionata, WinZapp chiede). Spazio o Invio seleziona e deseleziona la riga, e la ricerca nelle impostazioni trova ciascuna.
 - Aggiornamenti: quando i server di GitHub rispondono a un download con una pagina di errore (per esempio l'errore 618), WinZapp ora segnala un errore di download e permette di riprovare, invece di dire che il file di verifica dell'aggiornamento non è valido.
 - Impostazioni (issue 1203): Ctrl+F porta direttamente al campo di ricerca da qualsiasi pagina, e i risultati della ricerca ora mostrano il nome del campo senza i due punti finali.
 - Voice messages: in the noise reducer window (Settings &gt; Audio), the engine list now has two more levels besides Neural and the noise gate: "Medium (SpeexDSP)" and "Light (WebRTC)". Both clean the whole recording when you send it, with no model to download. If the chosen one cannot run, the basic noise reduction is used and WinZapp says so.
@@ -2045,16 +2018,13 @@ FIXES
 - I codici lunghi inviati da soli ora appaiono nelle chat, nelle anteprime, nelle notifiche e nei messaggi citati.
 - Chat: dopo una sincronizzazione in background, il buffer delle chat poteva ripetere un nome, fermarsi prima o aprire una conversazione diversa da quella annunciata. Ora resta allineato all'elenco anche con la finestra nascosta.
 - Reazioni ricevute in righe proprie (richiesta nella issue 1196): in Impostazioni &gt; Interfaccia &gt; Reazioni, la nuova opzione "Mostra le reazioni ricevute come righe separate nell'elenco dei messaggi" è disattivata per impostazione predefinita. Attivata, ogni reazione che un'altra persona dà a un messaggio compare anche come riga dell'elenco, dopo il nome di chi ha reagito, per esempio "ha reagito con ❤️ a: testo del messaggio", e lo screen reader la trova scorrendo la chat. La reazione resta anche nella riga del messaggio originale. Le tue reazioni e quelle rimosse non creano una riga.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- perf(settings): save shared settings in the background without losing newer changes (#1206)
-- Ask what to do before sending anything to an AI provider (#1202) (#1207)
-- Settings: Ctrl+F search, clean captions, checklist helper (#1203 phase 0) (#1208)
-- Show received reactions as separate rows (optional) (#1209)
-- Report a CDN error page as a download failure in the updater (#1210)
+      <description xml:lang="cs" sparkle:format="plain-text">- Settings: Confirmations as a checklist on the Interface page (#1203 phase 1) (#1211)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
 NOVINKY
 
+- Nastavení &gt; Rozhraní (issue 1203): potvrzení už nemají vlastní tlačítko a okno; jsou seznamem "Potvrzení" přímo na stránce, s jedním zaškrtávacím políčkem pro každou otázku (zaškrtnuto, WinZapp se ptá). Mezerník nebo Enter řádek zaškrtne a odškrtne a vyhledávání v nastavení každé najde.
 - Aktualizace: když servery GitHubu odpovědí na stahování chybovou stránkou (například chyba 618), WinZapp nyní ohlásí selhání stahování a nechá vás zkusit to znovu, místo aby tvrdil, že ověřovací soubor aktualizace je neplatný.
 - Nastavení (issue 1203): Ctrl+F přeskočí z libovolné stránky přímo do vyhledávacího pole a výsledky hledání nyní zobrazují název pole bez koncové dvojtečky.
 - Hlasové zprávy: v okně redukce šumu (Nastavení &gt; Zvuk) mají motory vedle Neurálního a šumové brány dvě další úrovně: "Střední (SpeexDSP)" a "Lehká (WebRTC)". Obě vyčistí celou nahrávku při odeslání a nestahuje se žádný model. Pokud zvolený motor nelze spustit, použije se základní potlačení šumu a WinZapp to oznámí.
@@ -2271,6 +2241,15 @@ OPRAVY
 - Dlouhé kódy odeslané samostatně se teď zobrazují v chatech, náhledech, oznámeních a citovaných zprávách.
 - Chaty: po synchronizaci na pozadí mohl vyrovnávací paměť chatů zopakovat jméno, skončit dříve nebo otevřít jinou konverzaci, než byla oznámena. Nyní zůstává v souladu se seznamem i při skrytém okně.
 - Přijaté reakce na vlastních řádcích (požadavek z issue 1196): v Nastavení &gt; Rozhraní &gt; Reakce, nová volba „Zobrazit přijaté reakce jako samostatné řádky v seznamu zpráv“ je ve výchozím stavu vypnutá. Po zapnutí se každá reakce, kterou někdo jiný dá zprávě, objeví i jako řádek seznamu, za jménem toho, kdo reagoval, například „reakce ❤️ na: text zprávy“, takže ji čtečka obrazovky najde při procházení chatu. Reakce zůstává také na řádku původní zprávy. Vaše vlastní reakce a odebrané reakce řádek nedostanou.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6248alpha/WinZapp-macOS-arm64.zip" length="353120877" type="application/octet-stream" sparkle:edSignature="eSuKyRAqIYIxg7PRRXZ8r9u0qK+jsJ7A5N3kURgAVPFMBLZ8lxRmTHd+ufw4saveYZk/Z1OtdzjFFO8dtRlfDA=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6247alpha</title>
+      <pubDate>Mon, 14 Dec 2026 01:01:46 +0000</pubDate>
+      <sparkle:version>3.1.0.62471</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6247alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6247alpha/WinZapp-macOS-arm64.zip" length="358686026" type="application/octet-stream" sparkle:edSignature="bJQDNrDKgt59N/Jk1/Ogh+RzwKmiWLDd5Phl/aip5zFUBXUY9XUFkFNbDYBhFGQ3Vb5b1flpmt6ezpVHNivbBg=="></enclosure>
     </item>
     <item>
@@ -2299,15 +2278,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6239alpha/WinZapp-macOS-arm64.zip" length="353177069" type="application/octet-stream" sparkle:edSignature="4GZEd1JwwxFoi0AmisLenifKuOF2i29Zzdk3yya5Kj5UE7VG0JgluhkqPahr9M9CBFSbEkqCl0QWEWBTBBLlDw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6234alpha</title>
-      <pubDate>Sun, 13 Dec 2026 02:42:40 +0000</pubDate>
-      <sparkle:version>3.1.0.62341</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6234alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6234alpha/WinZapp-macOS-arm64.zip" length="353420834" type="application/octet-stream" sparkle:edSignature="SExJF0x576qe0jQSWJ/B93DpC69CbvjPu9rPprAaTARwJ0iVVbVRzH+UfDsylH1/Y54rRAVnH19l7FzcXU76BA=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3425,6 +3395,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Ma8pIOm7O8Ai0ONieO2yHd6RcpflKszsPwC4spTysuUS+wqvsJQ0pgZKj1s/z6WbKwTdzqCfs7p7bO60bCdXAg==
-length: 937848
+edSignature: 5DbcqzlhfcIz9V4wuWiKgaLqjJHMp+bNq7eS3vIVv/xyzS25DET7Fcc0F+8ZGv9NAmgh9q+27PuhX51yS7o1BA==
+length: 938058
 -->
