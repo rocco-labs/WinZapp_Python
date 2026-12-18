@@ -5,21 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6287alpha</title>
-      <pubDate>Fri, 18 Dec 2026 00:17:27 +0000</pubDate>
-      <sparkle:version>3.1.0.62871</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6287alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6288alpha</title>
+      <pubDate>Fri, 18 Dec 2026 13:24:43 +0000</pubDate>
+      <sparkle:version>3.1.0.62881</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6288alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Give the message box the width of its characters-per-line setting (#1265)
-- Neonize: try the other key infos on a re-uploaded media (#1254) (#1267)
-- Tests: fix write-behind race and short thread waits that failed the alpha (#1268)
-- Settings: profile backup on the Connection page (#1203 phase 1) (#1266)
+      <description xml:lang="en" sparkle:format="plain-text">- Let users hide optional buttons and navigation items per account (#1270)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Interface &gt; Visible buttons. Choose the screen and clear the check boxes for the controls you want to hide. Press Space to check or clear a row. Confirm with OK, then save with Apply or OK in Settings. To show a control again, check it in the same list. You can also restore the defaults for the selected screen. For example, clear Live captions in the call window's list to take its button out of that window and its Tab order.
 - Settings (issue 1203): the WhatsApp profile backup options (WPPConnect engine only) move from the "Profile backup" window opened from the Storage page to the end of the Connection page. The check lists in Settings now put the focus on their first item when you enter them.
 - Updates (issue 1255): when installing an update with the Neonize engine, the installer now also waits for the Neonize bridge this WinZapp started, found through its bridge.pid file, and stops it if it does not exit in time, even with custom API on. Before, a bridge still running kept the neonize_bridge files open, so the install failed with a sharing violation, was left half done and WinZapp was not reopened.
 - Voice messages: a recording too long to fit WhatsApp's 16 MB limit for audio at the bitrate you chose is now sent at the highest bitrate that fits, instead of failing to send. At 256 kbps that happened after about eight and a half minutes. Shorter recordings keep the bitrate you chose. A voice message, photo, video or document that WhatsApp refuses for its size is now reported as too large, with the limit, instead of "WhatsApp did not confirm this send".
@@ -257,15 +255,13 @@ FIXES
 - Sync: the stale-chat recheck (the safety net that fetches again the chats WhatsApp stopped updating) now grows with the size of the account instead of looking at only 5 chats per round, so the one-hour limit without checking a chat holds on accounts with more than 300 chats too (issue 1239).
 - Settings: a choice, setting or AI key still waiting for a busy file is no longer lost when WinZapp closes, nor undone by a clock set back or by a write from an older version. Removing an AI key is no longer blocked by a damaged journal, and an account's portable copy takes the pending app.json changes with it.
 - Groups you left: a group you left (from WinZapp, from your phone or by being removed) no longer lets you write in it. Where the message field was, a text now says "You can't send messages to this group because you're no longer a participant." You reach it with Tab or the shortcut for the message field, and sending, attaching and recording are off. The same text replaces the field in groups where only admins can send messages. Before, you could type and send, and WhatsApp refused the message.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Give the message box the width of its characters-per-line setting (#1265)
-- Neonize: try the other key infos on a re-uploaded media (#1254) (#1267)
-- Tests: fix write-behind race and short thread waits that failed the alpha (#1268)
-- Settings: profile backup on the Connection page (#1203 phase 1) (#1266)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Let users hide optional buttons and navigation items per account (#1270)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Interface &gt; Botões visíveis. Escolha a tela e desmarque os controles que deseja ocultar. Pressione Espaço para marcar ou desmarcar. Confirme em OK e salve com Aplicar ou OK nas configurações. Para mostrar um controle novamente, marque-o na mesma lista. Também é possível restaurar os padrões da tela selecionada, por exemplo, para trazer de volta o botão de legendas ao vivo da janela da chamada.
 - Configurações (issue 1203): as opções de backup do perfil do WhatsApp (só com o motor WPPConnect) saem da janela "Cópia de segurança", aberta pela página Armazenamento, e ficam no fim da página Conexão. As listas de caixas de seleção das configurações passam a focar o primeiro item ao receber o foco.
 - Atualizações (issue 1255): ao instalar uma atualização com o motor Neonize, o instalador agora também espera pela ponte do Neonize que este WinZapp iniciou, localizada pelo arquivo bridge.pid, e a encerra se ela não sair a tempo, mesmo com a API personalizada ligada. Antes, uma ponte ainda aberta travava os arquivos de neonize_bridge e a instalação falhava com violação de compartilhamento, ficando pela metade e sem reabrir o WinZapp.
 - Mensagens de voz: uma gravação longa demais para caber no limite de 16 MB do WhatsApp para áudio na taxa de bits escolhida agora é enviada na maior taxa que cabe, em vez de falhar no envio. A 256 kbps isso acontecia depois de uns oito minutos e meio. Gravações mais curtas mantêm a taxa de bits escolhida. Uma mensagem de voz, foto, vídeo ou documento que o WhatsApp recusa pelo tamanho agora é informado como grande demais, com o limite, em vez de dizer que o WhatsApp não confirmou o envio.
@@ -503,15 +499,13 @@ CORREÇÕES
 - Sincronização: a verificação de conversas paradas (a rede de segurança que busca de novo as conversas que o WhatsApp deixou de atualizar) agora cresce com o tamanho da conta, em vez de olhar só 5 conversas por rodada. Assim o limite de uma hora sem verificar uma conversa vale também em contas com mais de 300 conversas (issue 1239).
 - Configurações: uma escolha, configuração ou chave de IA que ainda espera por um arquivo ocupado não se perde mais quando o WinZapp fecha, nem é desfeita por um relógio acertado para trás ou pela escrita de uma versão mais antiga. A remoção de uma chave de IA não é mais bloqueada por um registro danificado, e a cópia portátil de uma conta leva as alterações pendentes do app.json.
 - Grupos dos quais você saiu: um grupo que você deixou (pelo WinZapp, pelo celular ou por ter sido removido) não deixa mais escrever nele. No lugar do campo de mensagem aparece o texto "Você não pode enviar mensagens para o grupo porque não participa mais dele.", que você alcança com Tab ou com o atalho do campo de mensagem, e enviar, anexar e gravar ficam desativados. O mesmo texto substitui o campo nos grupos em que só admins enviam mensagens. Antes dava para digitar e enviar, e o WhatsApp recusava a mensagem.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Give the message box the width of its characters-per-line setting (#1265)
-- Neonize: try the other key infos on a re-uploaded media (#1254) (#1267)
-- Tests: fix write-behind race and short thread waits that failed the alpha (#1268)
-- Settings: profile backup on the Connection page (#1203 phase 1) (#1266)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Let users hide optional buttons and navigation items per account (#1270)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Interface &gt; Botões visíveis. Escolha o ecrã e desmarque os controlos que pretende ocultar. Prima Espaço para marcar ou desmarcar. Confirme com OK e guarde com Aplicar ou OK nas definições. Para voltar a mostrar um controlo, marque-o na mesma lista. Também pode repor as predefinições do ecrã selecionado, por exemplo, para voltar a mostrar o botão das legendas em direto na janela da chamada.
 - Definições (issue 1203): as opções de cópia de segurança do perfil do WhatsApp (só com o motor WPPConnect) saem da janela "Cópia de segurança", aberta pela página Armazenamento, e ficam no fim da página Ligação. As listas de caixas de seleção das definições passam a focar o primeiro item ao receber o foco.
 - Atualizações (issue 1255): ao instalar uma atualização com o motor Neonize, o instalador passa também a esperar pela ponte do Neonize que este WinZapp iniciou, localizada pelo ficheiro bridge.pid, e a terminá-la se não sair a tempo, mesmo com a API personalizada ligada. Antes, uma ponte ainda aberta bloqueava os ficheiros de neonize_bridge e a instalação falhava com violação de partilha, ficando a meio e sem reabrir o WinZapp.
 - Mensagens de voz: uma gravação demasiado longa para caber no limite de 16 MB do WhatsApp para áudio na taxa de bits escolhida passa a ser enviada na maior taxa que cabe, em vez de falhar o envio. A 256 kbps isso acontecia ao fim de cerca de oito minutos e meio. As gravações mais curtas mantêm a taxa de bits escolhida. Uma mensagem de voz, fotografia, vídeo ou documento que o WhatsApp recusa pelo tamanho passa a ser indicado como demasiado grande, com o limite, em vez de dizer que o WhatsApp não confirmou o envio.
@@ -749,15 +743,13 @@ CORREÇÕES
 - Sincronização: a verificação de conversas paradas (a rede de segurança que volta a procurar as conversas que o WhatsApp deixou de atualizar) passa a crescer com o tamanho da conta, em vez de olhar apenas 5 conversas por ronda. Assim, o limite de uma hora sem verificar uma conversa vale também em contas com mais de 300 conversas (issue 1239).
 - Definições: uma escolha, definição ou chave de IA que ainda aguarda por um ficheiro ocupado já não se perde quando o WinZapp fecha, nem é desfeita por um relógio acertado para trás ou pela escrita de uma versão mais antiga. A remoção de uma chave de IA já não é bloqueada por um registo danificado, e a cópia portátil de uma conta leva as alterações pendentes do app.json.
 - Grupos que abandonou: num grupo que deixou (pelo WinZapp, pelo telemóvel ou por ter sido removido) já não pode escrever. No lugar do campo de mensagem aparece o texto "Não pode enviar mensagens para o grupo porque já não participa nele.", a que chega com Tab ou com o atalho do campo de mensagem, e enviar, anexar e gravar ficam desativados. O mesmo texto substitui o campo nos grupos em que só os admins enviam mensagens. Antes dava para escrever e enviar, e o WhatsApp recusava a mensagem.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Give the message box the width of its characters-per-line setting (#1265)
-- Neonize: try the other key infos on a re-uploaded media (#1254) (#1267)
-- Tests: fix write-behind race and short thread waits that failed the alpha (#1268)
-- Settings: profile backup on the Connection page (#1203 phase 1) (#1266)
+      <description xml:lang="es" sparkle:format="plain-text">- Let users hide optional buttons and navigation items per account (#1270)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
 NOVEDADES
 
+- Interfaz &gt; Botones visibles. Elige la pantalla y desmarca los controles que quieras ocultar. Pulsa Espacio para marcar o desmarcar. Confirma y guarda con Aplicar o Aceptar en los ajustes. Para volver a mostrar un control, márcalo en la misma lista. También puedes restaurar los valores predeterminados de la pantalla seleccionada, por ejemplo, para recuperar el botón de subtítulos en directo en la ventana de llamada.
 - Ajustes (issue 1203): las opciones de copia de seguridad del perfil de WhatsApp (solo con el motor WPPConnect) pasan de la ventana "Copia de seguridad", abierta desde la página Almacenamiento, al final de la página Conexión. Las listas de casillas de los ajustes ahora ponen el foco en el primer elemento al entrar.
 - Actualizaciones (issue 1255): al instalar una actualización con el motor Neonize, el instalador ahora también espera al puente de Neonize que inició este WinZapp, localizado por su archivo bridge.pid, y lo detiene si no sale a tiempo, incluso con la API personalizada activada. Antes, un puente aún abierto bloqueaba los archivos de neonize_bridge y la instalación fallaba con una infracción de uso compartido, quedaba a medias y WinZapp no se reabría.
 - Mensajes de voz: una grabación demasiado larga para caber en el límite de 16 MB de WhatsApp para audio con la tasa de bits elegida ahora se envía con la tasa más alta que cabe, en lugar de fallar al enviarse. A 256 kbps ocurría a partir de unos ocho minutos y medio. Las grabaciones más cortas conservan la tasa de bits elegida. Un mensaje de voz, foto, vídeo o documento que WhatsApp rechaza por su tamaño ahora se indica como demasiado grande, con el límite, en lugar de decir que WhatsApp no confirmó el envío.
@@ -995,15 +987,13 @@ CORRECCIONES
 - Sincronización: la comprobación de chats estancados (la red de seguridad que vuelve a consultar los chats que WhatsApp dejó de actualizar) ahora crece con el tamaño de la cuenta en lugar de revisar solo 5 chats por ronda, así que el límite de una hora sin revisar un chat también se cumple en cuentas con más de 300 chats (issue 1239).
 - Configuración: una elección, ajuste o clave de IA que aún espera a un archivo ocupado ya no se pierde al cerrar WinZapp, ni lo deshace un reloj atrasado o la escritura de una versión anterior. Quitar una clave de IA ya no se bloquea por un registro dañado, y la copia portátil de una cuenta incluye los cambios pendientes de app.json.
 - Grupos que has dejado: en un grupo que has dejado (desde WinZapp, desde el móvil o por haber sido eliminado) ya no se puede escribir. En el lugar del campo de mensaje aparece el texto "No puedes enviar mensajes a este grupo porque ya no eres participante.", al que llegas con Tab o con el atajo del campo de mensaje, y enviar, adjuntar y grabar quedan desactivados. El mismo texto sustituye al campo en los grupos donde solo los administradores envían mensajes. Antes se podía escribir y enviar, y WhatsApp rechazaba el mensaje.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Give the message box the width of its characters-per-line setting (#1265)
-- Neonize: try the other key infos on a re-uploaded media (#1254) (#1267)
-- Tests: fix write-behind race and short thread waits that failed the alpha (#1268)
-- Settings: profile backup on the Connection page (#1203 phase 1) (#1266)
+      <description xml:lang="pl" sparkle:format="plain-text">- Let users hide optional buttons and navigation items per account (#1270)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
 NOWOŚCI
 
+- Interfejs &gt; Widoczne przyciski. Wybierz ekran i odznacz elementy, które chcesz ukryć. Spacja zmienia stan zaznaczenia. Potwierdź przyciskiem OK, a następnie zapisz zmiany przyciskiem Zastosuj lub OK w ustawieniach. Aby ponownie pokazać element, zaznacz go na tej samej liście. Możesz też przywrócić ustawienia domyślne wybranego ekranu, na przykład przycisk napisów na żywo w oknie połączenia.
 - Ustawienia (issue 1203): opcje kopii zapasowej profilu WhatsApp (tylko silnik WPPConnect) przeniesiono z okna "Kopia zapasowa", otwieranego ze strony Przechowywanie, na koniec strony Połączenie. Listy pól wyboru w ustawieniach ustawiają teraz fokus na pierwszym elemencie po wejściu.
 - Aktualizacje (issue 1255): przy instalowaniu aktualizacji z silnikiem Neonize instalator czeka teraz także na most Neonize uruchomiony przez ten WinZapp, znaleziony po pliku bridge.pid, i zatrzymuje go, jeśli nie zakończy się na czas, także przy włączonym własnym API. Wcześniej działający most blokował pliki neonize_bridge, instalacja kończyła się błędem naruszenia udostępniania, zostawała w połowie i WinZapp nie uruchamiał się ponownie.
 - Wiadomości głosowe: nagranie zbyt długie, by przy wybranej przepływności zmieścić się w limicie 16 MB, jaki WhatsApp stawia plikom audio, jest teraz wysyłane z najwyższą przepływnością, która się mieści, zamiast nie zostać wysłane. Przy 256 kb/s zdarzało się to po około ośmiu i pół minuty. Krótsze nagrania zachowują wybraną przepływność. Wiadomość głosowa, zdjęcie, film lub dokument, które WhatsApp odrzuca z powodu rozmiaru, są teraz zgłaszane jako zbyt duże, z podaniem limitu, zamiast komunikatu, że WhatsApp nie potwierdził wysłania.
@@ -1241,15 +1231,13 @@ POPRAWKI
 - Synchronizacja: ponowne sprawdzanie nieaktualnych czatów (zabezpieczenie, które ponownie pobiera czaty, których WhatsApp przestał aktualizować) rośnie teraz razem z rozmiarem konta, zamiast sprawdzać tylko 5 czatów na rundę, dzięki czemu limit jednej godziny bez sprawdzenia czatu obowiązuje także na kontach z ponad 300 czatami (issue 1239).
 - Ustawienia: wybór, ustawienie lub klucz AI czekający na zajęty plik nie ginie już po zamknięciu WinZapp ani nie jest cofany przez cofnięty zegar czy zapis starszej wersji. Usunięcie klucza AI nie jest już blokowane przez uszkodzony dziennik, a przenośna kopia konta zabiera oczekujące zmiany app.json.
 - Grupy, które opuściłeś: w grupie, którą opuściłeś (z WinZapp, z telefonu lub przez usunięcie), nie można już pisać. W miejscu pola wiadomości pojawia się tekst „Nie możesz wysyłać wiadomości do tej grupy, ponieważ już do niej nie należysz.”, do którego dojdziesz klawiszem Tab lub skrótem pola wiadomości, a wysyłanie, załączanie i nagrywanie są wyłączone. Ten sam tekst zastępuje pole w grupach, w których wiadomości wysyłają tylko administratorzy. Wcześniej można było pisać i wysyłać, a WhatsApp odrzucał wiadomość.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Give the message box the width of its characters-per-line setting (#1265)
-- Neonize: try the other key infos on a re-uploaded media (#1254) (#1267)
-- Tests: fix write-behind race and short thread waits that failed the alpha (#1268)
-- Settings: profile backup on the Connection page (#1203 phase 1) (#1266)
+      <description xml:lang="tr" sparkle:format="plain-text">- Let users hide optional buttons and navigation items per account (#1270)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
 YENİLİKLER
 
+- Arayüz &gt; Görünen düğmeler. Ekranı seçin ve gizlemek istediğiniz kontrollerin işaretini kaldırın. İşareti değiştirmek için Boşluk tuşuna basın. Tamam'ı seçin, ardından Ayarlar'da Uygula veya Tamam ile kaydedin. Bir düğmeyi geri getirmek için aynı listede tekrar işaretleyin. Yalnızca seçili ekranın varsayılanlarını da geri yükleyebilirsiniz. Örneğin arama penceresinde Canlı altyazı işaretini kaldırınca düğme ekrandan ve Tab sırasından çıkar.
 - Ayarlar (issue 1203): WhatsApp profil yedeği seçenekleri (yalnızca WPPConnect altyapısında), Depolama sayfasından açılan "Profil yedekleme" penceresinden Bağlantı sayfasının sonuna taşındı. Ayarlardaki onay kutusu listeleri artık girildiğinde ilk öğeye odaklanıyor.
 - Güncellemeler (issue 1255): Neonize motoruyla bir güncelleme kurulurken kurucu artık bu WinZapp'ın başlattığı Neonize köprüsünü de bridge.pid dosyasından bulup bekliyor ve zamanında kapanmazsa, özel API açık olsa bile durduruyor. Önceden çalışan bir köprü neonize_bridge dosyalarını açık tuttuğu için kurulum paylaşım ihlaliyle başarısız oluyor, yarım kalıyor ve WinZapp yeniden açılmıyordu.
 - Sesli mesajlar: seçilen bit hızında WhatsApp'ın ses için 16 MB sınırına sığmayacak kadar uzun bir kayıt artık gönderilemeden kalmak yerine sığan en yüksek bit hızıyla gönderiliyor. 256 kbps'de bu yaklaşık sekiz buçuk dakikadan sonra oluyordu. Daha kısa kayıtlar seçilen bit hızını korur. WhatsApp'ın boyutu nedeniyle reddettiği bir sesli mesaj, fotoğraf, video veya belge artık WhatsApp'ın gönderimi onaylamadığı söylenmek yerine sınırıyla birlikte çok büyük olarak bildiriliyor.
@@ -1487,15 +1475,13 @@ DÜZELTMELER
 - Eşitleme: durmuş sohbetlerin yeniden denetimi (WhatsApp'ın güncellemeyi bıraktığı sohbetleri yeniden getiren güvenlik ağı) artık turda yalnızca 5 sohbete bakmak yerine hesabın boyutuyla birlikte büyür; böylece bir sohbete bir saatten uzun süre bakılmama sınırı 300'den fazla sohbeti olan hesaplarda da geçerli olur (issue 1239).
 - Ayarlar: meşgul bir dosyayı bekleyen bir seçim, ayar veya yapay zekâ anahtarı artık WinZapp kapanınca kaybolmuyor; geri alınmış bir saat ya da eski bir sürümün yazması da onu geri almıyor. Hasarlı bir günlük artık yapay zekâ anahtarının kaldırılmasını engellemiyor ve bir hesabın taşınabilir kopyası app.json'daki bekleyen değişiklikleri de alıyor.
 - Ayrıldığınız gruplar: ayrıldığınız bir gruba (WinZapp'tan, telefondan veya çıkarılarak) artık yazılamaz. Mesaj alanının yerinde "Bu gruba mesaj gönderemezsiniz çünkü artık bu grubun katılımcısı değilsiniz." metni görünür; ona Tab ile veya mesaj alanı kısayoluyla ulaşırsınız, gönderme, ekleme ve kayıt kapalıdır. Aynı metin, yalnızca yöneticilerin mesaj gönderebildiği gruplarda da alanın yerini alır. Önceden yazıp gönderebiliyordunuz ve WhatsApp mesajı reddediyordu.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Give the message box the width of its characters-per-line setting (#1265)
-- Neonize: try the other key infos on a re-uploaded media (#1254) (#1267)
-- Tests: fix write-behind race and short thread waits that failed the alpha (#1268)
-- Settings: profile backup on the Connection page (#1203 phase 1) (#1266)
+      <description xml:lang="ro" sparkle:format="plain-text">- Let users hide optional buttons and navigation items per account (#1270)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
 NOUTĂȚI
 
+- Interfață &gt; Butoane vizibile. Alege ecranul și debifează controalele pe care vrei să le ascunzi. Apasă Spațiu pentru a bifa sau debifa. Confirmă cu OK, apoi salvează cu Aplică sau OK în setări. Pentru a afișa din nou un control, bifează-l în aceeași listă. Poți și să restabilești setările implicite ale ecranului selectat, de exemplu pentru a readuce butonul de subtitrare în direct din fereastra apelului.
 - Setări (issue 1203): opțiunile copiei de siguranță a profilului WhatsApp (doar cu motorul WPPConnect) trec din fereastra "Copie de siguranță a profilului", deschisă din pagina Stocare, la sfârșitul paginii Conexiune. Listele de casete din setări pun acum focalizarea pe primul element la intrare.
 - Actualizări (issue 1255): la instalarea unei actualizări cu motorul Neonize, instalatorul așteaptă acum și puntea Neonize pornită de acest WinZapp, găsită după fișierul bridge.pid, și o oprește dacă nu se închide la timp, chiar și cu API-ul personalizat activat. Înainte, o punte încă deschisă ținea fișierele neonize_bridge deschise, instalarea eșua cu o încălcare de partajare, rămânea la jumătate, iar WinZapp nu se redeschidea.
 - Mesaje vocale: o înregistrare prea lungă pentru a încăpea în limita de 16 MB a WhatsApp pentru audio la rata de biți aleasă se trimite acum la cea mai mare rată care încape, în loc să nu se trimită. La 256 kbps se întâmpla după aproximativ opt minute și jumătate. Înregistrările mai scurte păstrează rata de biți aleasă. Un mesaj vocal, o fotografie, un videoclip sau un document pe care WhatsApp îl refuză din cauza dimensiunii este acum semnalat ca prea mare, cu limita, în loc să se spună că WhatsApp nu a confirmat trimiterea.
@@ -1733,15 +1719,13 @@ CORECTĂRI
 - Sincronizare: reverificarea conversațiilor rămase în urmă (plasa de siguranță care aduce din nou conversațiile pe care WhatsApp a încetat să le actualizeze) crește acum odată cu mărimea contului, în loc să verifice doar 5 conversații pe rundă, astfel că limita de o oră fără verificarea unei conversații se respectă și în conturile cu peste 300 de conversații (issue 1239).
 - Setări: o alegere, o setare sau o cheie IA care încă așteaptă un fișier ocupat nu se mai pierde când se închide WinZapp și nu este anulată de un ceas dat înapoi sau de scrierea unei versiuni mai vechi. Ștergerea unei chei IA nu mai este blocată de un jurnal deteriorat, iar copia portabilă a unui cont include modificările în așteptare din app.json.
 - Grupuri pe care le-ai părăsit: într-un grup pe care l-ai părăsit (din WinZapp, de pe telefon sau prin eliminare) nu se mai poate scrie. În locul câmpului de mesaj apare textul "Nu poți trimite mesaje în acest grup, pentru că nu mai ești participant.", la care ajungi cu Tab sau cu comanda rapidă a câmpului de mesaj, iar trimiterea, atașarea și înregistrarea sunt dezactivate. Același text înlocuiește câmpul în grupurile în care doar administratorii pot trimite mesaje. Înainte puteai scrie și trimite, iar WhatsApp refuza mesajul.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Give the message box the width of its characters-per-line setting (#1265)
-- Neonize: try the other key infos on a re-uploaded media (#1254) (#1267)
-- Tests: fix write-behind race and short thread waits that failed the alpha (#1268)
-- Settings: profile backup on the Connection page (#1203 phase 1) (#1266)
+      <description xml:lang="ar" sparkle:format="plain-text">- Let users hide optional buttons and navigation items per account (#1270)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
 WHAT'S NEW
 
+- واجهة المستخدم &gt; الأزرار الظاهرة. اختر الشاشة وأزل علامة الاختيار عن العناصر التي تريد إخفاءها. استخدم مفتاح المسافة لتغيير حالة التحديد. اختر «موافق» ثم احفظ باستخدام «تطبيق» أو «موافق» في الإعدادات. لإظهار عنصر مرة أخرى، حدده في القائمة نفسها. يمكنك أيضًا استعادة الإعدادات الافتراضية للشاشة المحددة، مثل إعادة زر التسميات التوضيحية المباشرة إلى نافذة المكالمة.
 - الإعدادات (issue 1203): انتقلت خيارات النسخ الاحتياطي لملف واتساب (مع محرك WPPConnect فقط) من نافذة "نسخ الملف الشخصي الاحتياطي" التي تُفتح من صفحة التخزين إلى نهاية صفحة الاتصال. وقوائم مربعات الاختيار في الإعدادات تضع التركيز الآن على أول عنصر عند الدخول إليها.
 - التحديثات (issue 1255): عند تثبيت تحديث بمحرك Neonize، صار المثبّت ينتظر أيضًا جسر Neonize الذي بدأه هذا WinZapp، ويجده من ملف bridge.pid، ويوقفه إن لم يُغلق في الوقت المناسب، حتى مع تفعيل واجهة API المخصصة. سابقًا كان الجسر الذي ما زال يعمل يُبقي ملفات neonize_bridge مفتوحة، فيفشل التثبيت بانتهاك المشاركة ويبقى ناقصًا ولا يُعاد فتح WinZapp.
 - الرسائل الصوتية: التسجيل الأطول من أن يتسع لحد WhatsApp البالغ 16 ميغابايت للصوت بمعدل البت المختار يُرسَل الآن بأعلى معدل يتسع له بدلًا من أن يفشل إرساله. عند 256 كيلوبت/ث كان ذلك يحدث بعد نحو ثماني دقائق ونصف. التسجيلات الأقصر تحتفظ بمعدل البت المختار. الرسالة الصوتية أو الصورة أو الفيديو أو المستند الذي يرفضه WhatsApp بسبب حجمه يُبلَّغ عنه الآن بأنه كبير جدًا مع ذكر الحد، بدلًا من القول إن WhatsApp لم يؤكد الإرسال. الرسالة الصوتية أو الصورة أو الفيديو أو المستند الذي يرفضه WhatsApp بسبب حجمه يُبلَّغ عنه الآن بأنه كبير جدًا مع ذكر الحد، بدلًا من القول إن WhatsApp لم يؤكد الإرسال.
@@ -1979,15 +1963,13 @@ FIXES
 - المزامنة: أصبح إعادة فحص المحادثات المتوقفة (شبكة الأمان التي تجلب من جديد المحادثات التي توقف واتساب عن تحديثها) ينمو مع حجم الحساب بدلاً من فحص 5 محادثات فقط في كل جولة، فيسري حد الساعة الواحدة دون فحص محادثة على الحسابات التي فيها أكثر من 300 محادثة أيضاً (issue 1239).
 - الإعدادات: لم يعد اختيار أو إعداد أو مفتاح ذكاء اصطناعي ما زال ينتظر ملفًا مشغولًا يضيع عند إغلاق WinZapp، ولا يلغيه ضبط الساعة إلى الوراء أو كتابة إصدار أقدم. ولم يعد سجل تالف يمنع حذف مفتاح الذكاء الاصطناعي، وتأخذ النسخة المحمولة للحساب تغييرات app.json المعلّقة معها.
 - المجموعات التي غادرتها: لم يعد بالإمكان الكتابة في مجموعة غادرتها (من WinZapp أو من الهاتف أو بإزالتك منها). يظهر مكان حقل الرسالة النص "لا يمكنك إرسال رسائل إلى هذه المجموعة لأنك لم تعد مشاركًا فيها."، ويمكنك الوصول إليه بمفتاح Tab أو باختصار حقل الرسالة، ويتعطل الإرسال والإرفاق والتسجيل. ويحل النص نفسه محل الحقل في المجموعات التي يرسل فيها المشرفون فقط. وكان من قبل ممكنًا الكتابة والإرسال، ثم يرفض واتساب الرسالة.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Give the message box the width of its characters-per-line setting (#1265)
-- Neonize: try the other key infos on a re-uploaded media (#1254) (#1267)
-- Tests: fix write-behind race and short thread waits that failed the alpha (#1268)
-- Settings: profile backup on the Connection page (#1203 phase 1) (#1266)
+      <description xml:lang="it" sparkle:format="plain-text">- Let users hide optional buttons and navigation items per account (#1270)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Interfaccia &gt; Pulsanti visibili. Scegli la schermata e deseleziona i comandi che vuoi nascondere. Premi Spazio per cambiare la selezione. Conferma con OK, poi salva con Applica o OK nelle impostazioni. Per mostrare di nuovo un comando, selezionalo nello stesso elenco. Puoi anche ripristinare le impostazioni predefinite della schermata selezionata, per esempio per ripristinare il pulsante dei sottotitoli in tempo reale nella finestra della chiamata.
 - Impostazioni (issue 1203): le opzioni del backup del profilo WhatsApp (solo con il motore WPPConnect) passano dalla finestra "Backup del profilo", aperta dalla pagina Archiviazione, alla fine della pagina Connessione. Gli elenchi di caselle delle impostazioni ora mettono il focus sul primo elemento quando ci si entra.
 - Updates (issue 1255): when installing an update with the Neonize engine, the installer now also waits for the Neonize bridge this WinZapp started, found through its bridge.pid file, and stops it if it does not exit in time, even with custom API on. Before, a bridge still running kept the neonize_bridge files open, so the install failed with a sharing violation, was left half done and WinZapp was not reopened.
 - Messaggi vocali: una registrazione troppo lunga per stare nel limite di 16 MB di WhatsApp per l'audio con la velocità in bit scelta viene ora inviata alla velocità più alta che ci sta, invece di non essere inviata. A 256 kbps succedeva dopo circa otto minuti e mezzo. Le registrazioni più brevi mantengono la velocità in bit scelta. Un messaggio vocale, una foto, un video o un documento che WhatsApp rifiuta per le dimensioni viene ora segnalato come troppo grande, con il limite, invece di dire che WhatsApp non ha confermato l'invio.
@@ -2225,15 +2207,13 @@ FIXES
 - Sincronizzazione: il controllo delle chat ferme (la rete di sicurezza che richiede di nuovo le chat che WhatsApp ha smesso di aggiornare) ora cresce con la dimensione dell'account invece di guardare solo 5 chat per ciclo, così il limite di un'ora senza controllare una chat vale anche per gli account con più di 300 chat (issue 1239).
 - Impostazioni: una scelta, un'impostazione o una chiave IA ancora in attesa di un file occupato non si perde più alla chiusura di WinZapp, né viene annullata da un orologio spostato indietro o dalla scrittura di una versione più vecchia. La rimozione di una chiave IA non è più bloccata da un registro danneggiato, e la copia portatile di un account include le modifiche in sospeso di app.json.
 - Gruppi che hai lasciato: in un gruppo che hai lasciato (da WinZapp, dal telefono o perché sei stato rimosso) non si può più scrivere. Al posto del campo del messaggio compare il testo "Non puoi inviare messaggi a questo gruppo perché non sei più un partecipante.", che raggiungi con Tab o con la scorciatoia del campo del messaggio, e inviare, allegare e registrare sono disattivati. Lo stesso testo sostituisce il campo nei gruppi in cui solo gli amministratori possono inviare messaggi. Prima si poteva scrivere e inviare, e WhatsApp rifiutava il messaggio.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Give the message box the width of its characters-per-line setting (#1265)
-- Neonize: try the other key infos on a re-uploaded media (#1254) (#1267)
-- Tests: fix write-behind race and short thread waits that failed the alpha (#1268)
-- Settings: profile backup on the Connection page (#1203 phase 1) (#1266)
+      <description xml:lang="cs" sparkle:format="plain-text">- Let users hide optional buttons and navigation items per account (#1270)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
 NOVINKY
 
+- Rozhraní &gt; Viditelná tlačítka. Vyberte obrazovku a zrušte zaškrtnutí ovládacích prvků, které chcete skrýt. Stav změníte mezerníkem. Potvrďte tlačítkem OK a v nastavení uložte volbou Použít nebo OK. Chcete-li prvek znovu zobrazit, zaškrtněte jej v témže seznamu. Můžete také obnovit výchozí nastavení vybrané obrazovky, například tlačítko živých titulků v okně hovoru.
 - Nastavení (issue 1203): možnosti zálohy profilu WhatsApp (jen s enginem WPPConnect) se přesunuly z okna "Záloha profilu", otevíraného ze stránky Úložiště, na konec stránky Připojení. Seznamy zaškrtávacích polí v nastavení nyní po vstupu zaměří první položku.
 - Aktualizace (issue 1255): při instalaci aktualizace s enginem Neonize instalátor nově čeká také na most Neonize, který tento WinZapp spustil a který najde podle souboru bridge.pid, a pokud se včas neukončí, zastaví ho, i když je zapnuté vlastní API. Dříve běžící most držel soubory neonize_bridge otevřené, instalace selhala kvůli porušení sdílení, zůstala napůl hotová a WinZapp se znovu nespustil.
 - Hlasové zprávy: nahrávka příliš dlouhá na to, aby se při zvolené přenosové rychlosti vešla do limitu 16 MB, který WhatsApp stanoví pro zvuk, se nyní odešle nejvyšší rychlostí, která se vejde, místo aby se neodeslala. Při 256 kbps k tomu docházelo zhruba po osmi a půl minutách. Kratší nahrávky si zvolenou přenosovou rychlost ponechají. Hlasová zpráva, fotka, video nebo dokument, které WhatsApp odmítne kvůli velikosti, se nyní hlásí jako příliš velké i s limitem, místo hlášení, že WhatsApp odeslání nepotvrdil.
@@ -2471,6 +2451,15 @@ OPRAVY
 - Synchronizace: kontrola zastaralých chatů (pojistka, která znovu načte chaty, které WhatsApp přestal aktualizovat) nyní roste s velikostí účtu, místo aby v každém kole procházela jen 5 chatů, takže hodinový limit bez kontroly chatu platí i pro účty s více než 300 chaty (issue 1239).
 - Nastavení: volba, nastavení nebo klíč AI, který stále čeká na zaneprázdněný soubor, se už neztratí při zavření WinZappu a nevrátí ho zpět ani hodiny nastavené zpět, ani zápis starší verze. Odstranění klíče AI už neblokuje poškozený deník a přenosná kopie účtu obsahuje i čekající změny v app.json.
 - Skupiny, které jste opustili: do skupiny, kterou jste opustili (z WinZappu, z telefonu nebo vyřazením), už nelze psát. Na místě pole zprávy se objeví text „Do této skupiny nemůžete posílat zprávy, protože už nejste jejím účastníkem.“, ke kterému se dostanete klávesou Tab nebo zkratkou pole zprávy, a odesílání, přikládání i nahrávání jsou vypnuté. Stejný text nahrazuje pole ve skupinách, kam smějí psát jen správci. Dříve šlo psát a odeslat a WhatsApp zprávu odmítl.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6288alpha/WinZapp-macOS-x86_64.zip" length="394298833" type="application/octet-stream" sparkle:edSignature="u7SMGrlmuyjm9yTu8d1Pbd2T5zUmm5QqKimYV6oqgbVbPFni6gjnRzjYtsL4UvGo/JhRxbH4jisxEWuffVglDw=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6287alpha</title>
+      <pubDate>Fri, 18 Dec 2026 00:17:27 +0000</pubDate>
+      <sparkle:version>3.1.0.62871</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6287alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6287alpha/WinZapp-macOS-x86_64.zip" length="394140422" type="application/octet-stream" sparkle:edSignature="XtHqTn7JHtm72+K3BliLA3dV3RR3eeoQzvNRlQrPv1x8GC8vSMjmaij7f+cJFL9rCKSIuVb4UaRQItqYGYsSBA=="></enclosure>
     </item>
     <item>
@@ -2499,15 +2488,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6273alpha/WinZapp-macOS-x86_64.zip" length="394357322" type="application/octet-stream" sparkle:edSignature="759CoMe55nJa20Mem4zmvWdbwbaoNSQNyv1c/9VbuVizEz4FNwu0fJbJEACDLgO9t+nss+g//RkA4ykWKSySCg=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6272alpha</title>
-      <pubDate>Wed, 16 Dec 2026 19:01:33 +0000</pubDate>
-      <sparkle:version>3.1.0.62721</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6272alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6272alpha/WinZapp-macOS-x86_64.zip" length="394357439" type="application/octet-stream" sparkle:edSignature="MV7gu57Q16Vc2pTwcQKdm+1kIIRANql05B1JG5zEZVSvNYnrWwSbHef0qkL45DwrxPvAPsxVUo6Fkj/WgskRAw=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3625,6 +3605,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ggzp42N11iz1me+n/SiVoSUHQwm5/cAHWfLm1qwUvzEJ7mTypEPm45VwuygKoqPsHEeGEKsM5WgY3pR39J26BQ==
-length: 1044337
+edSignature: I4vM1kqPk1ipyYPqXunjI2sUWF7f9eY/f7gdkN7VnJxi44SFm7MRiSQoKpog/tHcVCa5xY7RwnRBls1yc9g/CA==
+length: 1046580
 -->
