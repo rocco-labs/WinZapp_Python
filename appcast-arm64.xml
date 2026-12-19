@@ -5,21 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6298alpha</title>
-      <pubDate>Sat, 19 Dec 2026 01:52:53 +0000</pubDate>
-      <sparkle:version>3.1.0.62981</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6298alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6299alpha</title>
+      <pubDate>Sat, 19 Dec 2026 10:56:10 +0000</pubDate>
+      <sparkle:version>3.1.0.62991</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6299alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Add accessible local conversation importer (iOS, Android, exported chats) (#1274)
-- Show broadcast list conversations on Neonize (#1273)
-- Settings: Notifications as its own category (#1203 phase 1) (#1275)
-- Local import: non-blocking backup scan, tested request builder, restart note (#1276)
-- Settings: audio playback options on the Audio page (#1203 phase 1) (#1277)
-- Settings: Messages as its own category (#1203 phase 1) (#1278)
-- Add File &gt; Keyboard shortcut settings on Ctrl+Shift+. (#1203) (#1279)
-- Settings: AI media types and answer options on the Online AI page (#1203 phase 1b) (#1280)
-- Fix flaky startup-hook wait test on loaded runners (#1281)
+      <description xml:lang="en" sparkle:format="plain-text">- Tray hide-unread option, channel sticker forwarding, unread counting, status audio and bassopus 2.4.3 (#1269)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -163,6 +155,7 @@ WHAT'S NEW
 - AI windows (requested in issue 1202): the window of a picture, sticker, video, voice message, PDF or chat summary now opens without sending anything. For pictures, stickers, videos and PDFs a list shows what can be done, free options first: "Read text on this computer", then "Describe", "Extract only the text", "Read receipt, bill or PIX proof", "Read table or menu" and "Use my own instruction". Nothing leaves this computer until you choose one and press the button, and the consent window still comes right before the request. A voice message or a summary has a single button for its action. A PDF without text that can be read on this computer (scanned) now stops after the local read and says so; "Convert to accessible text" is what sends it to the providers, no longer an automatic next step, and "Extract only the text" on a PDF tries the text of the PDF itself first. A description already saved with the message still shows at once. With the AI switched off, a PDF still offers "Read text on this computer".
 - Save as: the shortcut of every "Save as" button (a message's media, the status viewer, the media viewer, the contact card's "Save contact" button and the context menus) is now Ctrl+S, which is easier to press than Ctrl+Shift+S. Ctrl+Shift+S keeps working for anyone used to it, and you can still change the keys in the keyboard shortcuts settings. If you had already chosen your own key, it stays.
 - Starred messages (Alt+0, and the starred messages tab in a chat's or group's data): every message now has the "Play audio or open the file", "Open with the default app" and "Save as..." buttons and the message list's own context menu (delete, copy, forward, react, reply and the rest). Enter still opens the conversation at the message, so Ctrl+Enter plays the audio or opens the file; Ctrl+S saves, Ctrl+C copies and Delete removes the star. For a message of a chat that is not open, the actions that need the conversation (reply, forward, react, delete) open the chat at the message and run there.
+- System tray: in Settings &gt; Notifications, the new option "Hide the unread message count in the system tray (show only the app name)" is unchecked by default. Checked, the tray icon tooltip shows only the WinZapp name, without the unread count. The window title does not change.
 
 FIXES
 
@@ -271,16 +264,11 @@ FIXES
 - Business chats (such as Mercado Livre): the unread messages separator now appears when you open the chat when the new messages are templates, buttons or orders from the business, instead of showing everything as read.
 - Sync: the stale-chat recheck (the safety net that fetches again the chats WhatsApp stopped updating) now grows with the size of the account instead of looking at only 5 chats per round, so the one-hour limit without checking a chat holds on accounts with more than 300 chats too (issue 1239).
 - Settings: a choice, setting or AI key still waiting for a busy file is no longer lost when WinZapp closes, nor undone by a clock set back or by a write from an older version. Removing an AI key is no longer blocked by a damaged journal, and an account's portable copy takes the pending app.json changes with it.
-- Groups you left: a group you left (from WinZapp, from your phone or by being removed) no longer lets you write in it. Where the message field was, a text now says "You can't send messages to this group because you're no longer a participant." You reach it with Tab or the shortcut for the message field, and sending, attaching and recording are off. The same text replaces the field in groups where only admins can send messages. Before, you could type and send, and WhatsApp refused the message.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Add accessible local conversation importer (iOS, Android, exported chats) (#1274)
-- Show broadcast list conversations on Neonize (#1273)
-- Settings: Notifications as its own category (#1203 phase 1) (#1275)
-- Local import: non-blocking backup scan, tested request builder, restart note (#1276)
-- Settings: audio playback options on the Audio page (#1203 phase 1) (#1277)
-- Settings: Messages as its own category (#1203 phase 1) (#1278)
-- Add File &gt; Keyboard shortcut settings on Ctrl+Shift+. (#1203) (#1279)
-- Settings: AI media types and answer options on the Online AI page (#1203 phase 1b) (#1280)
-- Fix flaky startup-hook wait test on loaded runners (#1281)
+- Groups you left: a group you left (from WinZapp, from your phone or by being removed) no longer lets you write in it. Where the message field was, a text now says "You can't send messages to this group because you're no longer a participant." You reach it with Tab or the shortcut for the message field, and sending, attaching and recording are off. The same text replaces the field in groups where only admins can send messages. Before, you could type and send, and WhatsApp refused the message.
+- Channels and stickers: forwarding a photo, video, audio or sticker from a channel now also works when the media arrived without its download details stored: WinZapp downloads the file and sends it again encrypted, so the message really reaches its destination. A sticker's sound keeps its speed and progress controls beside the sticker, also when pausing and resuming; the speed button comes before "Read text on this computer" in Tab order, and "Downloading..." is no longer spoken for a sticker's sound.
+- Unread and status: the window title, the tray and the archived count now count only the chats shown in the list, so the ghost "(1)" from channels, status and hidden chats no longer appears. Status audio and voice now also play when the player cannot open the file: WinZapp converts it with ffmpeg and plays the copy.
+- Voice messages: the background noise in the pauses of speech now stays continuous instead of chopping into bursts and silence. The library that plays Opus audio (bassopus) was updated to 2.4.3. WinZapp also ships the matching BASS library (2.4.18), and the updated library is now the one that actually decodes voice messages.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Tray hide-unread option, channel sticker forwarding, unread counting, status audio and bassopus 2.4.3 (#1269)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -424,6 +412,7 @@ NOVIDADES
 - Janelas de IA (pedido na issue 1202): a janela de uma imagem, figurinha, vídeo, mensagem de voz, PDF ou resumo de conversa agora abre sem enviar nada. Para imagens, figurinhas, vídeos e PDFs, uma lista mostra o que pode ser feito, com as opções gratuitas primeiro: "Ler o texto neste computador", depois "Descrever", "Extrair somente o texto", "Ler comprovante, boleto ou PIX", "Ler tabela ou cardápio" e "Usar minha própria instrução". Nada sai deste computador até você escolher uma e pressionar o botão, e a janela de consentimento continua vindo logo antes do pedido. Uma mensagem de voz ou um resumo tem um único botão para a sua ação. Um PDF sem texto que possa ser lido neste computador (escaneado) agora para depois da leitura local e avisa; "Converter em texto acessível" é o que o envia aos provedores, não mais um passo automático, e "Extrair somente o texto" num PDF tenta primeiro o texto do próprio PDF. Uma descrição já salva com a mensagem continua aparecendo na hora. Com a IA desligada, um PDF ainda oferece "Ler o texto neste computador".
 - Salvar como: o atalho de todos os botões "Salvar como" (mídia da mensagem, visualizador de status, visualizador de mídia, botão "Salvar contato" do cartão de contato e menus de contexto) agora é Ctrl+S, mais fácil de pressionar que Ctrl+Shift+S. Ctrl+Shift+S continua funcionando para quem já está acostumado, e você ainda pode trocar as teclas nas configurações de atalhos de teclado. Se você já tinha escolhido sua própria tecla, ela continua valendo.
 - Mensagens favoritas (Alt+0 e a aba de mensagens favoritas dos dados da conversa ou grupo): cada mensagem ganha os botões "Reproduzir áudio ou abrir o arquivo", "Abrir no aplicativo padrão" e "Salvar como..." e o menu de contexto da própria lista de mensagens (apagar, copiar, encaminhar, reagir, responder e o resto). Enter continua abrindo a conversa na mensagem, então Ctrl+Enter reproduz o áudio ou abre o arquivo; Ctrl+S salva, Ctrl+C copia e Delete remove dos favoritos. Numa mensagem de uma conversa que não está aberta, as ações que dependem da conversa (responder, encaminhar, reagir, apagar) abrem a conversa na mensagem e rodam lá.
+- Bandeja do sistema: em Configurações &gt; Notificações, a nova opção "Ocultar a contagem de mensagens não lidas na bandeja do sistema (mostrar unicamente o nome do programa)" vem desmarcada. Marcada, a dica do ícone da bandeja mostra só o nome do WinZapp, sem o número de mensagens não lidas. O título da janela não muda.
 
 CORREÇÕES
 
@@ -532,16 +521,11 @@ CORREÇÕES
 - Conversas de empresas (como o Mercado Livre): o separador de mensagens não lidas agora aparece ao abrir a conversa quando as mensagens novas são modelos, botões ou pedidos da empresa, em vez de mostrar tudo como lido.
 - Sincronização: a verificação de conversas paradas (a rede de segurança que busca de novo as conversas que o WhatsApp deixou de atualizar) agora cresce com o tamanho da conta, em vez de olhar só 5 conversas por rodada. Assim o limite de uma hora sem verificar uma conversa vale também em contas com mais de 300 conversas (issue 1239).
 - Configurações: uma escolha, configuração ou chave de IA que ainda espera por um arquivo ocupado não se perde mais quando o WinZapp fecha, nem é desfeita por um relógio acertado para trás ou pela escrita de uma versão mais antiga. A remoção de uma chave de IA não é mais bloqueada por um registro danificado, e a cópia portátil de uma conta leva as alterações pendentes do app.json.
-- Grupos dos quais você saiu: um grupo que você deixou (pelo WinZapp, pelo celular ou por ter sido removido) não deixa mais escrever nele. No lugar do campo de mensagem aparece o texto "Você não pode enviar mensagens para o grupo porque não participa mais dele.", que você alcança com Tab ou com o atalho do campo de mensagem, e enviar, anexar e gravar ficam desativados. O mesmo texto substitui o campo nos grupos em que só admins enviam mensagens. Antes dava para digitar e enviar, e o WhatsApp recusava a mensagem.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Add accessible local conversation importer (iOS, Android, exported chats) (#1274)
-- Show broadcast list conversations on Neonize (#1273)
-- Settings: Notifications as its own category (#1203 phase 1) (#1275)
-- Local import: non-blocking backup scan, tested request builder, restart note (#1276)
-- Settings: audio playback options on the Audio page (#1203 phase 1) (#1277)
-- Settings: Messages as its own category (#1203 phase 1) (#1278)
-- Add File &gt; Keyboard shortcut settings on Ctrl+Shift+. (#1203) (#1279)
-- Settings: AI media types and answer options on the Online AI page (#1203 phase 1b) (#1280)
-- Fix flaky startup-hook wait test on loaded runners (#1281)
+- Grupos dos quais você saiu: um grupo que você deixou (pelo WinZapp, pelo celular ou por ter sido removido) não deixa mais escrever nele. No lugar do campo de mensagem aparece o texto "Você não pode enviar mensagens para o grupo porque não participa mais dele.", que você alcança com Tab ou com o atalho do campo de mensagem, e enviar, anexar e gravar ficam desativados. O mesmo texto substitui o campo nos grupos em que só admins enviam mensagens. Antes dava para digitar e enviar, e o WhatsApp recusava a mensagem.
+- Canais e figurinhas: encaminhar uma foto, vídeo, áudio ou figurinha de um canal agora funciona também quando a mídia veio sem os dados de download guardados: o WinZapp baixa o arquivo e o envia de novo criptografado, então a mensagem chega de verdade ao destino. O som de uma figurinha mantém os controles de velocidade e de progresso junto da figurinha, também ao pausar e continuar; o botão de velocidade vem antes de "Ler o texto neste computador" na ordem do Tab, e o aviso "Baixando..." não é mais falado para o som da figurinha.
+- Não lidas e status: o título da janela, a bandeja e as arquivadas contam só as conversas que aparecem na lista, então o "(1)" fantasma de canais, status e conversas escondidas não aparece mais. O áudio e a voz de um status agora tocam também quando o reprodutor não consegue abrir o arquivo: o WinZapp converte com o ffmpeg e toca a cópia.
+- Mensagens de voz: o ruído de fundo nas pausas da fala agora fica contínuo, em vez de picotar entre silêncios. A biblioteca que toca o áudio Opus (bassopus) foi atualizada para a 2.4.3. O WinZapp também traz a biblioteca BASS da mesma geração (2.4.18), e agora é a biblioteca atualizada que decodifica de verdade as mensagens de voz.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Tray hide-unread option, channel sticker forwarding, unread counting, status audio and bassopus 2.4.3 (#1269)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -685,6 +669,7 @@ NOVIDADES
 - Janelas de IA (pedido na issue 1202): a janela de uma imagem, autocolante, vídeo, mensagem de voz, PDF ou resumo de conversa abre agora sem enviar nada. Para imagens, autocolantes, vídeos e PDF, uma lista mostra o que se pode fazer, com as opções gratuitas primeiro: "Ler o texto neste computador", depois "Descrever", "Extrair apenas o texto", "Ler comprovativo, fatura ou PIX", "Ler tabela ou ementa" e "Usar a minha própria instrução". Nada sai deste computador até escolher uma e premir o botão, e a janela de consentimento continua a surgir mesmo antes do pedido. Uma mensagem de voz ou um resumo tem um único botão para a sua ação. Um PDF sem texto que possa ser lido neste computador (digitalizado) pára agora depois da leitura local e avisa; "Converter em texto acessível" é o que o envia aos fornecedores, deixando de ser um passo automático, e "Extrair apenas o texto" num PDF tenta primeiro o texto do próprio PDF. Uma descrição já guardada com a mensagem continua a aparecer logo. Com a IA desligada, um PDF continua a oferecer "Ler o texto neste computador".
 - Guardar como: o atalho de todos os botões "Guardar como" (multimédia da mensagem, visualizador de estados, visualizador de multimédia, botão "Guardar contacto" do cartão de contacto e menus de contexto) passa a ser Ctrl+S, mais fácil de premir do que Ctrl+Shift+S. Ctrl+Shift+S continua a funcionar para quem já está habituado, e continua a poder alterar as teclas nas definições dos atalhos de teclado. Se já tinha escolhido a sua própria tecla, esta mantém-se.
 - Mensagens marcadas com estrela (Alt+0 e o separador de mensagens marcadas nos dados da conversa ou do grupo): cada mensagem passa a ter os botões "Reproduzir áudio ou abrir o ficheiro", "Abrir na aplicação predefinida" e "Guardar como..." e o menu de contexto da própria lista de mensagens (eliminar, copiar, reencaminhar, reagir, responder e o resto). Enter continua a abrir a conversa na mensagem, por isso Ctrl+Enter reproduz o áudio ou abre o ficheiro; Ctrl+S guarda, Ctrl+C copia e Delete retira a estrela. Numa mensagem de uma conversa que não está aberta, as ações que dependem da conversa (responder, reencaminhar, reagir, eliminar) abrem a conversa na mensagem e executam-se lá.
+- Tabuleiro do sistema: em Definições &gt; Notificações, a nova opção "Ocultar o número de mensagens não lidas no tabuleiro do sistema (mostrar apenas o nome do programa)" vem desmarcada. Marcada, a dica do ícone do tabuleiro mostra só o nome do WinZapp, sem o número de mensagens não lidas. O título da janela não muda.
 
 CORREÇÕES
 
@@ -793,16 +778,11 @@ CORREÇÕES
 - Conversas de empresas (como o Mercado Livre): o separador de mensagens não lidas passa a aparecer ao abrir a conversa quando as mensagens novas são modelos, botões ou pedidos da empresa, em vez de mostrar tudo como lido.
 - Sincronização: a verificação de conversas paradas (a rede de segurança que volta a procurar as conversas que o WhatsApp deixou de atualizar) passa a crescer com o tamanho da conta, em vez de olhar apenas 5 conversas por ronda. Assim, o limite de uma hora sem verificar uma conversa vale também em contas com mais de 300 conversas (issue 1239).
 - Definições: uma escolha, definição ou chave de IA que ainda aguarda por um ficheiro ocupado já não se perde quando o WinZapp fecha, nem é desfeita por um relógio acertado para trás ou pela escrita de uma versão mais antiga. A remoção de uma chave de IA já não é bloqueada por um registo danificado, e a cópia portátil de uma conta leva as alterações pendentes do app.json.
-- Grupos que abandonou: num grupo que deixou (pelo WinZapp, pelo telemóvel ou por ter sido removido) já não pode escrever. No lugar do campo de mensagem aparece o texto "Não pode enviar mensagens para o grupo porque já não participa nele.", a que chega com Tab ou com o atalho do campo de mensagem, e enviar, anexar e gravar ficam desativados. O mesmo texto substitui o campo nos grupos em que só os admins enviam mensagens. Antes dava para escrever e enviar, e o WhatsApp recusava a mensagem.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Add accessible local conversation importer (iOS, Android, exported chats) (#1274)
-- Show broadcast list conversations on Neonize (#1273)
-- Settings: Notifications as its own category (#1203 phase 1) (#1275)
-- Local import: non-blocking backup scan, tested request builder, restart note (#1276)
-- Settings: audio playback options on the Audio page (#1203 phase 1) (#1277)
-- Settings: Messages as its own category (#1203 phase 1) (#1278)
-- Add File &gt; Keyboard shortcut settings on Ctrl+Shift+. (#1203) (#1279)
-- Settings: AI media types and answer options on the Online AI page (#1203 phase 1b) (#1280)
-- Fix flaky startup-hook wait test on loaded runners (#1281)
+- Grupos que abandonou: num grupo que deixou (pelo WinZapp, pelo telemóvel ou por ter sido removido) já não pode escrever. No lugar do campo de mensagem aparece o texto "Não pode enviar mensagens para o grupo porque já não participa nele.", a que chega com Tab ou com o atalho do campo de mensagem, e enviar, anexar e gravar ficam desativados. O mesmo texto substitui o campo nos grupos em que só os admins enviam mensagens. Antes dava para escrever e enviar, e o WhatsApp recusava a mensagem.
+- Canais e autocolantes: reencaminhar uma foto, vídeo, áudio ou autocolante de um canal agora funciona também quando o ficheiro chegou sem os dados de transferência guardados: o WinZapp transfere o ficheiro e envia-o de novo encriptado, para a mensagem chegar mesmo ao destino. O som de um autocolante mantém os controlos de velocidade e de progresso junto do autocolante, também ao pausar e continuar; o botão de velocidade vem antes de "Ler o texto neste computador" na ordem do Tab, e o aviso "A transferir..." deixa de ser falado para o som do autocolante.
+- Não lidas e estados: o título da janela, o tabuleiro e as arquivadas contam só as conversas que aparecem na lista, por isso o "(1)" fantasma de canais, estados e conversas escondidas deixa de aparecer. O áudio e a voz de um estado agora tocam também quando o leitor não consegue abrir o ficheiro: o WinZapp converte com o ffmpeg e toca a cópia.
+- Mensagens de voz: o ruído de fundo nas pausas da fala fica agora contínuo, em vez de cortar entre silêncios. A biblioteca que toca o áudio Opus (bassopus) foi atualizada para a 2.4.3. O WinZapp também traz a biblioteca BASS da mesma geração (2.4.18), e agora é a biblioteca atualizada que descodifica de facto as mensagens de voz.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Tray hide-unread option, channel sticker forwarding, unread counting, status audio and bassopus 2.4.3 (#1269)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -946,6 +926,7 @@ NOVEDADES
 - Ventanas de IA (petición de la issue 1202): la ventana de una imagen, sticker, vídeo, mensaje de voz, PDF o resumen de chat se abre ahora sin enviar nada. Para imágenes, stickers, vídeos y PDF, una lista muestra lo que se puede hacer, con las opciones gratuitas primero: "Leer el texto en este equipo", luego "Describir", "Extraer solo el texto", "Leer comprobante, factura o PIX", "Leer tabla o menú" y "Usar mi propia instrucción". Nada sale de este equipo hasta que elijas una y pulses el botón, y la ventana de consentimiento sigue apareciendo justo antes de la petición. Un mensaje de voz o un resumen tiene un único botón para su acción. Un PDF sin texto que se pueda leer en este equipo (escaneado) ahora se detiene tras la lectura local y lo indica; "Convertir en texto accesible" es lo que lo envía a los proveedores, ya no un paso automático, y "Extraer solo el texto" en un PDF intenta primero el texto del propio PDF. Una descripción ya guardada con el mensaje se sigue mostrando al instante. Con la IA desactivada, un PDF sigue ofreciendo "Leer el texto en este equipo".
 - Guardar como: el atajo de todos los botones "Guardar como" (multimedia del mensaje, visor de estados, visor multimedia, botón "Guardar contacto" de la tarjeta de contacto y menús contextuales) ahora es Ctrl+S, más fácil de pulsar que Ctrl+Shift+S. Ctrl+Shift+S sigue funcionando para quien ya está acostumbrado, y puedes seguir cambiando las teclas en los ajustes de atajos de teclado. Si ya habías elegido tu propia tecla, se mantiene.
 - Mensajes destacados (Alt+0 y la pestaña de mensajes destacados en los datos del chat o del grupo): cada mensaje tiene ahora los botones "Reproducir audio o abrir el archivo", "Abrir con la aplicación predeterminada" y "Guardar como..." y el menú contextual de la propia lista de mensajes (eliminar, copiar, reenviar, reaccionar, responder y el resto). Enter sigue abriendo el chat en el mensaje, así que Ctrl+Enter reproduce el audio o abre el archivo; Ctrl+S guarda, Ctrl+C copia y Supr quita el destacado. En un mensaje de un chat que no está abierto, las acciones que necesitan el chat (responder, reenviar, reaccionar, eliminar) abren el chat en el mensaje y se ejecutan allí.
+- Bandeja del sistema: en Configuración &gt; Notificaciones, la nueva opción "Ocultar el recuento de mensajes no leídos en la bandeja del sistema (mostrar solo el nombre del programa)" viene desmarcada. Marcada, la descripción del icono de la bandeja muestra solo el nombre de WinZapp, sin el número de mensajes no leídos. El título de la ventana no cambia.
 
 CORRECCIONES
 
@@ -1054,16 +1035,11 @@ CORRECCIONES
 - Chats de empresas (como Mercado Livre): el separador de mensajes no leídos ahora aparece al abrir el chat cuando los mensajes nuevos son plantillas, botones o pedidos de la empresa, en lugar de mostrar todo como leído.
 - Sincronización: la comprobación de chats estancados (la red de seguridad que vuelve a consultar los chats que WhatsApp dejó de actualizar) ahora crece con el tamaño de la cuenta en lugar de revisar solo 5 chats por ronda, así que el límite de una hora sin revisar un chat también se cumple en cuentas con más de 300 chats (issue 1239).
 - Configuración: una elección, ajuste o clave de IA que aún espera a un archivo ocupado ya no se pierde al cerrar WinZapp, ni lo deshace un reloj atrasado o la escritura de una versión anterior. Quitar una clave de IA ya no se bloquea por un registro dañado, y la copia portátil de una cuenta incluye los cambios pendientes de app.json.
-- Grupos que has dejado: en un grupo que has dejado (desde WinZapp, desde el móvil o por haber sido eliminado) ya no se puede escribir. En el lugar del campo de mensaje aparece el texto "No puedes enviar mensajes a este grupo porque ya no eres participante.", al que llegas con Tab o con el atajo del campo de mensaje, y enviar, adjuntar y grabar quedan desactivados. El mismo texto sustituye al campo en los grupos donde solo los administradores envían mensajes. Antes se podía escribir y enviar, y WhatsApp rechazaba el mensaje.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Add accessible local conversation importer (iOS, Android, exported chats) (#1274)
-- Show broadcast list conversations on Neonize (#1273)
-- Settings: Notifications as its own category (#1203 phase 1) (#1275)
-- Local import: non-blocking backup scan, tested request builder, restart note (#1276)
-- Settings: audio playback options on the Audio page (#1203 phase 1) (#1277)
-- Settings: Messages as its own category (#1203 phase 1) (#1278)
-- Add File &gt; Keyboard shortcut settings on Ctrl+Shift+. (#1203) (#1279)
-- Settings: AI media types and answer options on the Online AI page (#1203 phase 1b) (#1280)
-- Fix flaky startup-hook wait test on loaded runners (#1281)
+- Grupos que has dejado: en un grupo que has dejado (desde WinZapp, desde el móvil o por haber sido eliminado) ya no se puede escribir. En el lugar del campo de mensaje aparece el texto "No puedes enviar mensajes a este grupo porque ya no eres participante.", al que llegas con Tab o con el atajo del campo de mensaje, y enviar, adjuntar y grabar quedan desactivados. El mismo texto sustituye al campo en los grupos donde solo los administradores envían mensajes. Antes se podía escribir y enviar, y WhatsApp rechazaba el mensaje.
+- Canales y stickers: reenviar una foto, un vídeo, un audio o un sticker de un canal ahora funciona también cuando el archivo llegó sin los datos de descarga guardados: WinZapp descarga el archivo y lo envía de nuevo cifrado, para que el mensaje llegue de verdad a su destino. El sonido de un sticker mantiene los controles de velocidad y de progreso junto al sticker, también al pausar y continuar; el botón de velocidad va antes de "Leer el texto en este equipo" en el orden del Tab, y el aviso "Descargando..." ya no se dice para el sonido del sticker.
+- No leídos y estados: el título de la ventana, la bandeja y las archivadas cuentan solo las conversaciones que aparecen en la lista, así que el "(1)" fantasma de canales, estados y conversaciones ocultas ya no aparece. El audio y la voz de un estado ahora suenan también cuando el reproductor no puede abrir el archivo: WinZapp lo convierte con ffmpeg y reproduce la copia.
+- Mensajes de voz: el ruido de fondo en las pausas del habla ahora se mantiene continuo, en vez de cortarse entre silencios. La biblioteca que reproduce el audio Opus (bassopus) se actualizó a la 2.4.3. WinZapp también incluye la biblioteca BASS de la misma generación (2.4.18), y ahora es la biblioteca actualizada la que realmente decodifica los mensajes de voz.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Tray hide-unread option, channel sticker forwarding, unread counting, status audio and bassopus 2.4.3 (#1269)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1207,6 +1183,7 @@ NOWOŚCI
 - Okna AI (prośba z issue 1202): okno zdjęcia, naklejki, filmu, wiadomości głosowej, pliku PDF lub podsumowania czatu otwiera się teraz bez wysyłania czegokolwiek. Dla zdjęć, naklejek, filmów i plików PDF lista pokazuje, co można zrobić, najpierw darmowe opcje: „Odczytaj tekst na tym komputerze”, potem „Opisz”, „Wyodrębnij tylko tekst”, „Odczytaj paragon, rachunek lub potwierdzenie płatności PIX”, „Odczytaj tabelę lub menu” i „Użyj własnego polecenia”. Nic nie opuszcza tego komputera, dopóki nie wybierzesz jednej z nich i nie naciśniesz przycisku, a okno zgody nadal pojawia się tuż przed żądaniem. Wiadomość głosowa lub podsumowanie ma jeden przycisk dla swojej czynności. Plik PDF bez tekstu możliwego do odczytania na tym komputerze (skan) zatrzymuje się teraz po odczycie lokalnym i informuje o tym; „Konwertuj na dostępny tekst” wysyła go do dostawców i nie jest już automatycznym krokiem, a „Wyodrębnij tylko tekst” w pliku PDF najpierw próbuje tekstu samego pliku. Opis zapisany już przy wiadomości nadal pojawia się od razu. Przy wyłączonym AI plik PDF nadal oferuje „Odczytaj tekst na tym komputerze”.
 - Zapisz jako: skrót wszystkich przycisków „Zapisz jako” (multimedia wiadomości, przeglądarka statusów, przeglądarka multimediów, przycisk „Zapisz kontakt” na karcie kontaktu i menu kontekstowe) to teraz Ctrl+S, który łatwiej nacisnąć niż Ctrl+Shift+S. Ctrl+Shift+S nadal działa dla osób przyzwyczajonych do tego skrótu, a klawisze można nadal zmienić w ustawieniach skrótów klawiszowych. Jeśli wybrano już własny klawisz, pozostaje on bez zmian.
 - Wiadomości oznaczone gwiazdką (Alt+0 i karta takich wiadomości w danych czatu lub grupy): każda wiadomość ma teraz przyciski „Odtwórz dźwięk lub otwórz plik”, „Otwórz w domyślnej aplikacji” i „Zapisz jako...” oraz menu kontekstowe samej listy wiadomości (usuń, kopiuj, przekaż, zareaguj, odpowiedz i reszta). Enter nadal otwiera czat na wiadomości, więc Ctrl+Enter odtwarza dźwięk lub otwiera plik; Ctrl+S zapisuje, Ctrl+C kopiuje, a Delete usuwa gwiazdkę. W wiadomości z czatu, który nie jest otwarty, czynności wymagające czatu (odpowiedz, przekaż, zareaguj, usuń) otwierają czat na tej wiadomości i wykonują się tam.
+- Zasobnik systemowy: w Ustawieniach &gt; Powiadomienia nowa opcja "Ukryj licznik nieprzeczytanych w zasobniku systemowym (pokazuj tylko nazwę aplikacji)" jest domyślnie odznaczona. Zaznaczona sprawia, że podpowiedź ikony w zasobniku pokazuje tylko nazwę WinZapp, bez liczby nieprzeczytanych wiadomości. Tytuł okna się nie zmienia.
 
 POPRAWKI
 
@@ -1315,16 +1292,11 @@ POPRAWKI
 - Czaty firmowe (np. Mercado Livre): separator nieprzeczytanych wiadomości pojawia się teraz po otwarciu czatu, gdy nowe wiadomości to szablony, przyciski lub zamówienia firmy, zamiast pokazywać wszystko jako przeczytane.
 - Synchronizacja: ponowne sprawdzanie nieaktualnych czatów (zabezpieczenie, które ponownie pobiera czaty, których WhatsApp przestał aktualizować) rośnie teraz razem z rozmiarem konta, zamiast sprawdzać tylko 5 czatów na rundę, dzięki czemu limit jednej godziny bez sprawdzenia czatu obowiązuje także na kontach z ponad 300 czatami (issue 1239).
 - Ustawienia: wybór, ustawienie lub klucz AI czekający na zajęty plik nie ginie już po zamknięciu WinZapp ani nie jest cofany przez cofnięty zegar czy zapis starszej wersji. Usunięcie klucza AI nie jest już blokowane przez uszkodzony dziennik, a przenośna kopia konta zabiera oczekujące zmiany app.json.
-- Grupy, które opuściłeś: w grupie, którą opuściłeś (z WinZapp, z telefonu lub przez usunięcie), nie można już pisać. W miejscu pola wiadomości pojawia się tekst „Nie możesz wysyłać wiadomości do tej grupy, ponieważ już do niej nie należysz.”, do którego dojdziesz klawiszem Tab lub skrótem pola wiadomości, a wysyłanie, załączanie i nagrywanie są wyłączone. Ten sam tekst zastępuje pole w grupach, w których wiadomości wysyłają tylko administratorzy. Wcześniej można było pisać i wysyłać, a WhatsApp odrzucał wiadomość.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Add accessible local conversation importer (iOS, Android, exported chats) (#1274)
-- Show broadcast list conversations on Neonize (#1273)
-- Settings: Notifications as its own category (#1203 phase 1) (#1275)
-- Local import: non-blocking backup scan, tested request builder, restart note (#1276)
-- Settings: audio playback options on the Audio page (#1203 phase 1) (#1277)
-- Settings: Messages as its own category (#1203 phase 1) (#1278)
-- Add File &gt; Keyboard shortcut settings on Ctrl+Shift+. (#1203) (#1279)
-- Settings: AI media types and answer options on the Online AI page (#1203 phase 1b) (#1280)
-- Fix flaky startup-hook wait test on loaded runners (#1281)
+- Grupy, które opuściłeś: w grupie, którą opuściłeś (z WinZapp, z telefonu lub przez usunięcie), nie można już pisać. W miejscu pola wiadomości pojawia się tekst „Nie możesz wysyłać wiadomości do tej grupy, ponieważ już do niej nie należysz.”, do którego dojdziesz klawiszem Tab lub skrótem pola wiadomości, a wysyłanie, załączanie i nagrywanie są wyłączone. Ten sam tekst zastępuje pole w grupach, w których wiadomości wysyłają tylko administratorzy. Wcześniej można było pisać i wysyłać, a WhatsApp odrzucał wiadomość.
+- Kanały i naklejki: przekazywanie zdjęcia, filmu, dźwięku lub naklejki z kanału działa teraz także wtedy, gdy plik przyszedł bez zapisanych danych pobierania: WinZapp pobiera plik i wysyła go ponownie zaszyfrowany, więc wiadomość naprawdę dociera do celu. Dźwięk naklejki zachowuje elementy sterowania prędkością i postępem przy naklejce, także po wstrzymaniu i wznowieniu; przycisk prędkości jest przed "Odczytaj tekst na tym komputerze" w kolejności Tab, a komunikat "Pobieranie..." nie jest już wypowiadany dla dźwięku naklejki.
+- Nieprzeczytane i statusy: tytuł okna, zasobnik i zarchiwizowane liczą tylko czaty widoczne na liście, więc widmowe "(1)" z kanałów, statusów i ukrytych czatów już się nie pojawia. Dźwięk i głos statusu grają teraz także wtedy, gdy odtwarzacz nie może otworzyć pliku: WinZapp konwertuje go przez ffmpeg i odtwarza kopię.
+- Wiadomości głosowe: szum tła w pauzach mowy jest teraz ciągły, zamiast urywać się między ciszą. Biblioteka odtwarzająca dźwięk Opus (bassopus) została zaktualizowana do 2.4.3. WinZapp zawiera też bibliotekę BASS tej samej generacji (2.4.18), a wiadomości głosowe naprawdę dekoduje teraz zaktualizowana biblioteka.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Tray hide-unread option, channel sticker forwarding, unread counting, status audio and bassopus 2.4.3 (#1269)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1468,6 +1440,7 @@ YENİLİKLER
 - Yapay zekâ pencereleri (1202 numaralı issue'daki istek): bir resim, çıkartma, video, sesli ileti, PDF veya sohbet özetinin penceresi artık hiçbir şey göndermeden açılır. Resim, çıkartma, video ve PDF için bir liste yapılabilecekleri gösterir, ücretsiz seçenekler başta: "Metni bu bilgisayarda oku", ardından "Betimle", "Yalnızca metni çıkar", "Makbuz, fatura veya PIX dekontunu oku", "Tabloyu veya menüyü oku" ve "Kendi talimatımı kullan". Birini seçip düğmeye basana kadar hiçbir şey bu bilgisayardan çıkmaz; onay penceresi de önceden olduğu gibi isteğin hemen öncesinde gelir. Sesli ileti veya özetin eylemi için tek bir düğme vardır. Bu bilgisayarda okunabilir metni olmayan (taranmış) bir PDF artık yerel okumadan sonra durur ve bunu söyler; PDF'yi sağlayıcılara gönderen "Erişilebilir metne dönüştür" seçeneğidir, artık otomatik bir adım değildir; PDF'de "Yalnızca metni çıkar" önce PDF'nin kendi metnini dener. İletiyle birlikte kaydedilmiş bir betimleme yine hemen görünür. Yapay zekâ kapalıyken de PDF için "Metni bu bilgisayarda oku" sunulur.
 - Farklı kaydet: tüm "Farklı kaydet" düğmelerinin kısayolu (mesajın medyası, durum görüntüleyici, medya görüntüleyici, kişi kartındaki "Kişiyi kaydet" düğmesi ve bağlam menüleri) artık Ctrl+S; Ctrl+Shift+S'ten daha kolay basılır. Ctrl+Shift+S alışkın olanlar için çalışmaya devam eder ve tuşları klavye kısayolları ayarlarından yine değiştirebilirsiniz. Daha önce kendi tuşunuzu seçtiyseniz o geçerli kalır.
 - Yıldızlı mesajlar (Alt+0 ve sohbet ya da grup bilgilerindeki yıldızlı mesajlar sekmesi): her mesajda artık "Sesi oynat veya dosyayı aç", "Varsayılan uygulamayla aç" ve "Farklı kaydet..." düğmeleri ile mesaj listesinin kendi bağlam menüsü (sil, kopyala, ilet, tepki ver, yanıtla ve diğerleri) var. Enter yine sohbeti mesajda açar, bu yüzden Ctrl+Enter sesi oynatır veya dosyayı açar; Ctrl+S kaydeder, Ctrl+C kopyalar, Delete yıldızı kaldırır. Açık olmayan bir sohbetin mesajında sohbet gerektiren işlemler (yanıtla, ilet, tepki ver, sil) sohbeti mesajda açar ve orada çalışır.
+- Sistem tepsisi: Ayarlar &gt; Bildirimler bölümündeki yeni "Okunmamış mesaj sayısını sistem tepsisinde gizle (yalnızca uygulama adını göster)" seçeneği varsayılan olarak işaretli değildir. İşaretlendiğinde tepsi simgesinin ipucu, okunmamış sayısı olmadan yalnızca WinZapp adını gösterir. Pencere başlığı değişmez.
 
 DÜZELTMELER
 
@@ -1576,16 +1549,11 @@ DÜZELTMELER
 - İşletme sohbetleri (örneğin Mercado Livre): yeni mesajlar işletmenin şablonları, düğmeleri veya siparişleri olduğunda, okunmamış mesaj ayırıcısı artık sohbeti açtığınızda görünür; her şeyi okunmuş göstermez.
 - Eşitleme: durmuş sohbetlerin yeniden denetimi (WhatsApp'ın güncellemeyi bıraktığı sohbetleri yeniden getiren güvenlik ağı) artık turda yalnızca 5 sohbete bakmak yerine hesabın boyutuyla birlikte büyür; böylece bir sohbete bir saatten uzun süre bakılmama sınırı 300'den fazla sohbeti olan hesaplarda da geçerli olur (issue 1239).
 - Ayarlar: meşgul bir dosyayı bekleyen bir seçim, ayar veya yapay zekâ anahtarı artık WinZapp kapanınca kaybolmuyor; geri alınmış bir saat ya da eski bir sürümün yazması da onu geri almıyor. Hasarlı bir günlük artık yapay zekâ anahtarının kaldırılmasını engellemiyor ve bir hesabın taşınabilir kopyası app.json'daki bekleyen değişiklikleri de alıyor.
-- Ayrıldığınız gruplar: ayrıldığınız bir gruba (WinZapp'tan, telefondan veya çıkarılarak) artık yazılamaz. Mesaj alanının yerinde "Bu gruba mesaj gönderemezsiniz çünkü artık bu grubun katılımcısı değilsiniz." metni görünür; ona Tab ile veya mesaj alanı kısayoluyla ulaşırsınız, gönderme, ekleme ve kayıt kapalıdır. Aynı metin, yalnızca yöneticilerin mesaj gönderebildiği gruplarda da alanın yerini alır. Önceden yazıp gönderebiliyordunuz ve WhatsApp mesajı reddediyordu.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Add accessible local conversation importer (iOS, Android, exported chats) (#1274)
-- Show broadcast list conversations on Neonize (#1273)
-- Settings: Notifications as its own category (#1203 phase 1) (#1275)
-- Local import: non-blocking backup scan, tested request builder, restart note (#1276)
-- Settings: audio playback options on the Audio page (#1203 phase 1) (#1277)
-- Settings: Messages as its own category (#1203 phase 1) (#1278)
-- Add File &gt; Keyboard shortcut settings on Ctrl+Shift+. (#1203) (#1279)
-- Settings: AI media types and answer options on the Online AI page (#1203 phase 1b) (#1280)
-- Fix flaky startup-hook wait test on loaded runners (#1281)
+- Ayrıldığınız gruplar: ayrıldığınız bir gruba (WinZapp'tan, telefondan veya çıkarılarak) artık yazılamaz. Mesaj alanının yerinde "Bu gruba mesaj gönderemezsiniz çünkü artık bu grubun katılımcısı değilsiniz." metni görünür; ona Tab ile veya mesaj alanı kısayoluyla ulaşırsınız, gönderme, ekleme ve kayıt kapalıdır. Aynı metin, yalnızca yöneticilerin mesaj gönderebildiği gruplarda da alanın yerini alır. Önceden yazıp gönderebiliyordunuz ve WhatsApp mesajı reddediyordu.
+- Kanallar ve çıkartmalar: bir kanaldan fotoğraf, video, ses veya çıkartma iletmek, dosya indirme bilgileri kaydedilmeden geldiğinde de artık çalışıyor: WinZapp dosyayı indirip şifreli olarak yeniden gönderir, böylece mesaj gerçekten hedefine ulaşır. Bir çıkartmanın sesi, duraklatma ve sürdürmede de hız ve ilerleme denetimlerini çıkartmanın yanında tutar; hız düğmesi Sekme sırasında "Metni bu bilgisayarda oku" öğesinden önce gelir ve çıkartma sesi için "İndiriliyor..." artık söylenmez.
+- Okunmamışlar ve durumlar: pencere başlığı, tepsi ve arşivlenenler yalnızca listede gösterilen sohbetleri sayar, böylece kanallardan, durumlardan ve gizli sohbetlerden gelen hayalet "(1)" artık görünmez. Durum sesi ve sesli durum, oynatıcı dosyayı açamadığında da artık çalar: WinZapp dosyayı ffmpeg ile dönüştürür ve kopyayı çalar.
+- Sesli mesajlar: konuşma duraklamalarındaki arka plan gürültüsü artık sessizlikler arasında kesilmek yerine sürekli kalır. Opus sesini çalan kitaplık (bassopus) 2.4.3. WinZapp ayrıca aynı nesilden BASS kitaplığını (2.4.18) içerir ve sesli mesajları artık gerçekten güncellenmiş kitaplık çözer.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Tray hide-unread option, channel sticker forwarding, unread counting, status audio and bassopus 2.4.3 (#1269)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1729,6 +1697,7 @@ NOUTĂȚI
 - Ferestre AI (cerere din issue 1202): fereastra unei imagini, a unui autocolant, a unui videoclip, a unui mesaj vocal, a unui PDF sau a unui rezumat de chat se deschide acum fără să trimită nimic. Pentru imagini, autocolante, videoclipuri și PDF-uri, o listă arată ce se poate face, cu opțiunile gratuite primele: "Citește textul pe acest computer", apoi "Descrieți", "Extrage doar textul", "Citește chitanța, factura sau dovada PIX", "Citește tabelul sau meniul" și "Folosește instrucțiunea mea". Nimic nu pleacă de pe acest computer până nu alegi una și nu apeși butonul, iar fereastra de consimțământ apare în continuare chiar înainte de cerere. Un mesaj vocal sau un rezumat are un singur buton pentru acțiunea lui. Un PDF fără text care să poată fi citit pe acest computer (scanat) se oprește acum după citirea locală și spune asta; "Convertiți în text accesibil" este cel care îl trimite furnizorilor, nu mai este un pas automat, iar "Extrage doar textul" pe un PDF încearcă mai întâi textul PDF-ului însuși. O descriere deja salvată cu mesajul apare în continuare imediat. Cu AI oprit, un PDF oferă în continuare "Citește textul pe acest computer".
 - Salvare ca: scurtătura tuturor butoanelor „Salvare ca” (media unui mesaj, vizualizatorul de stări, vizualizatorul media, butonul „Salvează contactul” de pe cartea de contact și meniurile contextuale) este acum Ctrl+S, mai ușor de apăsat decât Ctrl+Shift+S. Ctrl+Shift+S continuă să funcționeze pentru cei obișnuiți cu ea, iar tastele pot fi schimbate în continuare în setările scurtăturilor de la tastatură. Dacă ați ales deja propria tastă, aceasta rămâne.
 - Mesaje marcate cu stea (Alt+0 și fila cu mesaje marcate din datele conversației sau ale grupului): fiecare mesaj are acum butoanele „Redă sunetul sau deschide fișierul”, „Deschide cu aplicația implicită” și „Salvați ca...” și meniul contextual al listei de mesaje (ștergeți, copiați, redirecționați, reacționați, răspundeți și restul). Enter deschide în continuare conversația la mesaj, așa că Ctrl+Enter redă sunetul sau deschide fișierul; Ctrl+S salvează, Ctrl+C copiază, iar Delete elimină marcajul cu stea. La un mesaj dintr-o conversație care nu este deschisă, acțiunile care au nevoie de conversație (răspunsul, redirecționarea, reacția, ștergerea) deschid conversația la mesaj și se execută acolo.
+- Bara de sistem: în Setări &gt; Notificări, noua opțiune „Ascunde numărul de mesaje necitite din bara de sistem (afișează doar numele aplicației)” este debifată implicit. Bifată, descrierea pictogramei din bara de sistem arată doar numele WinZapp, fără numărul de mesaje necitite. Titlul ferestrei nu se schimbă.
 
 CORECTĂRI
 
@@ -1837,16 +1806,11 @@ CORECTĂRI
 - Conversații cu firme (de exemplu Mercado Livre): separatorul mesajelor necitite apare acum la deschiderea conversației când mesajele noi sunt șabloane, butoane sau comenzi ale firmei, în loc să arate totul ca citit.
 - Sincronizare: reverificarea conversațiilor rămase în urmă (plasa de siguranță care aduce din nou conversațiile pe care WhatsApp a încetat să le actualizeze) crește acum odată cu mărimea contului, în loc să verifice doar 5 conversații pe rundă, astfel că limita de o oră fără verificarea unei conversații se respectă și în conturile cu peste 300 de conversații (issue 1239).
 - Setări: o alegere, o setare sau o cheie IA care încă așteaptă un fișier ocupat nu se mai pierde când se închide WinZapp și nu este anulată de un ceas dat înapoi sau de scrierea unei versiuni mai vechi. Ștergerea unei chei IA nu mai este blocată de un jurnal deteriorat, iar copia portabilă a unui cont include modificările în așteptare din app.json.
-- Grupuri pe care le-ai părăsit: într-un grup pe care l-ai părăsit (din WinZapp, de pe telefon sau prin eliminare) nu se mai poate scrie. În locul câmpului de mesaj apare textul "Nu poți trimite mesaje în acest grup, pentru că nu mai ești participant.", la care ajungi cu Tab sau cu comanda rapidă a câmpului de mesaj, iar trimiterea, atașarea și înregistrarea sunt dezactivate. Același text înlocuiește câmpul în grupurile în care doar administratorii pot trimite mesaje. Înainte puteai scrie și trimite, iar WhatsApp refuza mesajul.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Add accessible local conversation importer (iOS, Android, exported chats) (#1274)
-- Show broadcast list conversations on Neonize (#1273)
-- Settings: Notifications as its own category (#1203 phase 1) (#1275)
-- Local import: non-blocking backup scan, tested request builder, restart note (#1276)
-- Settings: audio playback options on the Audio page (#1203 phase 1) (#1277)
-- Settings: Messages as its own category (#1203 phase 1) (#1278)
-- Add File &gt; Keyboard shortcut settings on Ctrl+Shift+. (#1203) (#1279)
-- Settings: AI media types and answer options on the Online AI page (#1203 phase 1b) (#1280)
-- Fix flaky startup-hook wait test on loaded runners (#1281)
+- Grupuri pe care le-ai părăsit: într-un grup pe care l-ai părăsit (din WinZapp, de pe telefon sau prin eliminare) nu se mai poate scrie. În locul câmpului de mesaj apare textul "Nu poți trimite mesaje în acest grup, pentru că nu mai ești participant.", la care ajungi cu Tab sau cu comanda rapidă a câmpului de mesaj, iar trimiterea, atașarea și înregistrarea sunt dezactivate. Același text înlocuiește câmpul în grupurile în care doar administratorii pot trimite mesaje. Înainte puteai scrie și trimite, iar WhatsApp refuza mesajul.
+- Canale și autocolante: redirecționarea unei fotografii, a unui videoclip, a unui sunet sau a unui autocolant dintr-un canal funcționează acum și când fișierul a sosit fără datele de descărcare salvate: WinZapp descarcă fișierul și îl trimite din nou criptat, ca mesajul să ajungă cu adevărat la destinație. Sunetul unui autocolant își păstrează controalele de viteză și de progres lângă autocolant, și la pauză și la reluare; butonul de viteză vine înainte de „Citește textul pe acest computer” în ordinea Tab, iar anunțul „Se descarcă...” nu mai este rostit pentru sunetul autocolantului.
+- Necitite și stări: titlul ferestrei, bara de sistem și arhivatele numără doar conversațiile afișate în listă, așa că „(1)” fantomă de la canale, stări și conversații ascunse nu mai apare. Sunetul și vocea unei stări se aud acum și când playerul nu poate deschide fișierul: WinZapp îl convertește cu ffmpeg și redă copia.
+- Mesaje vocale: zgomotul de fundal din pauzele vorbirii rămâne acum continuu, în loc să se taie între tăceri. Biblioteca care redă sunetul Opus (bassopus) a fost actualizată la 2.4.3. WinZapp include și biblioteca BASS din aceeași generație (2.4.18), iar acum biblioteca actualizată este cea care decodează cu adevărat mesajele vocale.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Tray hide-unread option, channel sticker forwarding, unread counting, status audio and bassopus 2.4.3 (#1269)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1990,6 +1954,7 @@ WHAT'S NEW
 - نوافذ الذكاء الاصطناعي (بناءً على طلب في المشكلة 1202): تفتح نافذة الصورة أو الملصق أو الفيديو أو الرسالة الصوتية أو ملف PDF أو ملخص المحادثة الآن دون إرسال أي شيء. بالنسبة إلى الصور والملصقات والفيديوهات وملفات PDF تعرض قائمة ما يمكن فعله، مع الخيارات المجانية أولًا: "قراءة النص على هذا الكمبيوتر"، ثم "وصف" و"استخراج النص فقط" و"قراءة إيصال أو فاتورة أو إثبات PIX" و"قراءة جدول أو قائمة طعام" و"استخدام تعليماتي الخاصة". لا يغادر أي شيء هذا الكمبيوتر حتى تختار أحدها وتضغط الزر، وتظهر نافذة الموافقة قبل الطلب مباشرة كما كانت. للرسالة الصوتية أو الملخص زر واحد لإجرائه. أما ملف PDF الذي لا يحتوي على نص يمكن قراءته على هذا الكمبيوتر (ممسوح ضوئيًا) فيتوقف الآن بعد القراءة المحلية ويُعلمك بذلك؛ و"تحويل إلى نص يمكن الوصول إليه" هو ما يرسله إلى المزودين ولم يعد خطوة تلقائية، وعند اختيار "استخراج النص فقط" لملف PDF تجرَّب أولًا نص الملف نفسه. يظهر الوصف المحفوظ مع الرسالة فورًا كما من قبل. وعند إيقاف الذكاء الاصطناعي يظل ملف PDF يعرض "قراءة النص على هذا الكمبيوتر".
 - حفظ باسم: أصبح اختصار جميع أزرار «حفظ باسم» (وسائط الرسالة وعارض الحالات وعارض الوسائط وزر «حفظ جهة الاتصال» في بطاقة جهة الاتصال والقوائم السياقية) هو Ctrl+S، وهو أسهل في الضغط من Ctrl+Shift+S. ويستمر Ctrl+Shift+S في العمل لمن اعتاد عليه، ويمكنك أيضًا تغيير المفاتيح من إعدادات اختصارات لوحة المفاتيح. وإذا كنت قد اخترت مفتاحك الخاص من قبل فإنه يبقى كما هو.
 - الرسائل المميزة (Alt+0 وتبويب الرسائل المميزة في بيانات المحادثة أو المجموعة): صار لكل رسالة أزرار "تشغيل الصوت أو فتح الملف" و"فتح بالتطبيق الافتراضي" و"حفظ باسم..." والقائمة السياقية الخاصة بقائمة الرسائل (حذف الرسالة ونسخ وإعادة توجيه وتفاعل ورد وغيرها). يظل Enter يفتح المحادثة عند الرسالة، لذلك يشغّل Ctrl+Enter الصوت أو يفتح الملف؛ ويحفظ Ctrl+S وينسخ Ctrl+C ويزيل Delete النجمة. وفي رسالة من محادثة غير مفتوحة، تفتح الإجراءات التي تحتاج إلى المحادثة (رد وإعادة توجيه وتفاعل وحذف) المحادثة عند الرسالة وتُنفَّذ هناك.
+- منطقة الإشعارات: في الإعدادات &gt; الإشعارات، الخيار الجديد «إخفاء عدد الرسائل غير المقروءة من منطقة الإشعارات (عرض اسم التطبيق فقط)» غير محدد افتراضيًا. عند تحديده، يعرض تلميح أيقونة منطقة الإشعارات اسم WinZapp فقط، دون عدد الرسائل غير المقروءة. لا يتغير عنوان النافذة.
 
 FIXES
 
@@ -2098,16 +2063,11 @@ FIXES
 - محادثات الشركات (مثل Mercado Livre): يظهر الآن فاصل الرسائل غير المقروءة عند فتح المحادثة عندما تكون الرسائل الجديدة قوالب أو أزرارًا أو طلبات من الشركة، بدلًا من عرض كل شيء كمقروء.
 - المزامنة: أصبح إعادة فحص المحادثات المتوقفة (شبكة الأمان التي تجلب من جديد المحادثات التي توقف واتساب عن تحديثها) ينمو مع حجم الحساب بدلاً من فحص 5 محادثات فقط في كل جولة، فيسري حد الساعة الواحدة دون فحص محادثة على الحسابات التي فيها أكثر من 300 محادثة أيضاً (issue 1239).
 - الإعدادات: لم يعد اختيار أو إعداد أو مفتاح ذكاء اصطناعي ما زال ينتظر ملفًا مشغولًا يضيع عند إغلاق WinZapp، ولا يلغيه ضبط الساعة إلى الوراء أو كتابة إصدار أقدم. ولم يعد سجل تالف يمنع حذف مفتاح الذكاء الاصطناعي، وتأخذ النسخة المحمولة للحساب تغييرات app.json المعلّقة معها.
-- المجموعات التي غادرتها: لم يعد بالإمكان الكتابة في مجموعة غادرتها (من WinZapp أو من الهاتف أو بإزالتك منها). يظهر مكان حقل الرسالة النص "لا يمكنك إرسال رسائل إلى هذه المجموعة لأنك لم تعد مشاركًا فيها."، ويمكنك الوصول إليه بمفتاح Tab أو باختصار حقل الرسالة، ويتعطل الإرسال والإرفاق والتسجيل. ويحل النص نفسه محل الحقل في المجموعات التي يرسل فيها المشرفون فقط. وكان من قبل ممكنًا الكتابة والإرسال، ثم يرفض واتساب الرسالة.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Add accessible local conversation importer (iOS, Android, exported chats) (#1274)
-- Show broadcast list conversations on Neonize (#1273)
-- Settings: Notifications as its own category (#1203 phase 1) (#1275)
-- Local import: non-blocking backup scan, tested request builder, restart note (#1276)
-- Settings: audio playback options on the Audio page (#1203 phase 1) (#1277)
-- Settings: Messages as its own category (#1203 phase 1) (#1278)
-- Add File &gt; Keyboard shortcut settings on Ctrl+Shift+. (#1203) (#1279)
-- Settings: AI media types and answer options on the Online AI page (#1203 phase 1b) (#1280)
-- Fix flaky startup-hook wait test on loaded runners (#1281)
+- المجموعات التي غادرتها: لم يعد بالإمكان الكتابة في مجموعة غادرتها (من WinZapp أو من الهاتف أو بإزالتك منها). يظهر مكان حقل الرسالة النص "لا يمكنك إرسال رسائل إلى هذه المجموعة لأنك لم تعد مشاركًا فيها."، ويمكنك الوصول إليه بمفتاح Tab أو باختصار حقل الرسالة، ويتعطل الإرسال والإرفاق والتسجيل. ويحل النص نفسه محل الحقل في المجموعات التي يرسل فيها المشرفون فقط. وكان من قبل ممكنًا الكتابة والإرسال، ثم يرفض واتساب الرسالة.
+- القنوات والملصقات: إعادة توجيه صورة أو فيديو أو صوت أو ملصق من قناة تعمل الآن أيضًا عندما يصل الملف دون بيانات التنزيل المحفوظة: ينزّل WinZapp الملف ويرسله من جديد مشفرًا، لتصل الرسالة فعلًا إلى وجهتها. يحتفظ صوت الملصق بأدوات التحكم في السرعة والتقدم بجانب الملصق، أيضًا عند الإيقاف المؤقت والاستئناف؛ ويأتي زر السرعة قبل «قراءة النص على هذا الكمبيوتر» في ترتيب Tab، ولم يعد يُقال تنبيه «جارٍ التنزيل...» لصوت الملصق.
+- غير المقروءة والحالات: عنوان النافذة ومنطقة الإشعارات والمؤرشفة تعدّ فقط المحادثات المعروضة في القائمة، فلا يظهر «(1)» الوهمي من القنوات والحالات والمحادثات المخفية. صوت الحالة وصوتها يعملان الآن أيضًا عندما لا يستطيع المشغل فتح الملف: يحوّله WinZapp بواسطة ffmpeg ويشغّل النسخة.
+- الرسائل الصوتية: ضوضاء الخلفية في وقفات الكلام تبقى الآن مستمرة، بدل أن تتقطع بين الصمت. حُدّثت المكتبة التي تشغّل صوت Opus (bassopus) إلى 2.4.3. يتضمن WinZapp أيضًا مكتبة BASS من الجيل نفسه (2.4.18)، وأصبحت المكتبة المحدّثة هي التي تفكّ ترميز الرسائل الصوتية فعلًا.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Tray hide-unread option, channel sticker forwarding, unread counting, status audio and bassopus 2.4.3 (#1269)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -2251,6 +2211,7 @@ WHAT'S NEW
 - Finestre IA (richiesta nella issue 1202): la finestra di un'immagine, sticker, video, messaggio vocale, PDF o riepilogo della chat ora si apre senza inviare nulla. Per immagini, sticker, video e PDF un elenco mostra cosa si può fare, con le opzioni gratuite per prime: "Leggi il testo su questo computer", poi "Descrizione", "Estrai solo il testo", "Leggi ricevuta, bolletta o prova PIX", "Leggi tabella o menu" e "Usa la mia istruzione". Nulla lascia questo computer finché non ne scegli una e premi il pulsante, e la finestra di consenso continua ad apparire subito prima della richiesta. Un messaggio vocale o un riepilogo ha un solo pulsante per la sua azione. Un PDF senza testo leggibile su questo computer (scansionato) ora si ferma dopo la lettura locale e lo dice; "Converti in testo accessibile" è ciò che lo invia ai provider, non più un passo automatico, e "Estrai solo il testo" su un PDF prova prima il testo del PDF stesso. Una descrizione già salvata con il messaggio continua a comparire subito. Con l'IA disattivata, un PDF offre comunque "Leggi il testo su questo computer".
 - Salva con nome: la scorciatoia di tutti i pulsanti "Salva con nome" (media del messaggio, visualizzatore degli stati, visualizzatore multimediale, pulsante "Salva contatto" della scheda contatto e menu contestuali) ora è Ctrl+S, più facile da premere di Ctrl+Shift+S. Ctrl+Shift+S continua a funzionare per chi è abituato, e puoi ancora cambiare i tasti nelle impostazioni delle scorciatoie da tastiera. Se avevi già scelto un tasto tuo, resta quello.
 - Messaggi con stella (Alt+0 e la scheda dei messaggi con stella nei dati della chat o del gruppo): ogni messaggio ha ora i pulsanti "Riproduci l'audio o apri il file", "Apri con l'app predefinita" e "Salva con nome…" e il menu contestuale della lista dei messaggi (elimina, copia, inoltra, reagisci, rispondi e il resto). Invio continua ad aprire la chat sul messaggio, quindi Ctrl+Invio riproduce l'audio o apre il file; Ctrl+S salva, Ctrl+C copia e Canc rimuove la stella. Per un messaggio di una chat non aperta, le azioni che richiedono la chat (rispondi, inoltra, reagisci, elimina) aprono la chat sul messaggio e vengono eseguite lì.
+- Area di notifica: in Impostazioni &gt; Notifiche, la nuova opzione "Nascondi il conteggio dei messaggi non letti nell'area di notifica (mostra solo il nome dell'app)" è deselezionata per impostazione predefinita. Selezionata, il suggerimento dell'icona nell'area di notifica mostra solo il nome di WinZapp, senza il numero di messaggi non letti. Il titolo della finestra non cambia.
 
 FIXES
 
@@ -2359,16 +2320,11 @@ FIXES
 - Chat di aziende (come Mercado Livre): il separatore dei messaggi non letti ora compare all'apertura della chat quando i nuovi messaggi sono modelli, pulsanti o ordini dell'azienda, invece di mostrare tutto come letto.
 - Sincronizzazione: il controllo delle chat ferme (la rete di sicurezza che richiede di nuovo le chat che WhatsApp ha smesso di aggiornare) ora cresce con la dimensione dell'account invece di guardare solo 5 chat per ciclo, così il limite di un'ora senza controllare una chat vale anche per gli account con più di 300 chat (issue 1239).
 - Impostazioni: una scelta, un'impostazione o una chiave IA ancora in attesa di un file occupato non si perde più alla chiusura di WinZapp, né viene annullata da un orologio spostato indietro o dalla scrittura di una versione più vecchia. La rimozione di una chiave IA non è più bloccata da un registro danneggiato, e la copia portatile di un account include le modifiche in sospeso di app.json.
-- Gruppi che hai lasciato: in un gruppo che hai lasciato (da WinZapp, dal telefono o perché sei stato rimosso) non si può più scrivere. Al posto del campo del messaggio compare il testo "Non puoi inviare messaggi a questo gruppo perché non sei più un partecipante.", che raggiungi con Tab o con la scorciatoia del campo del messaggio, e inviare, allegare e registrare sono disattivati. Lo stesso testo sostituisce il campo nei gruppi in cui solo gli amministratori possono inviare messaggi. Prima si poteva scrivere e inviare, e WhatsApp rifiutava il messaggio.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Add accessible local conversation importer (iOS, Android, exported chats) (#1274)
-- Show broadcast list conversations on Neonize (#1273)
-- Settings: Notifications as its own category (#1203 phase 1) (#1275)
-- Local import: non-blocking backup scan, tested request builder, restart note (#1276)
-- Settings: audio playback options on the Audio page (#1203 phase 1) (#1277)
-- Settings: Messages as its own category (#1203 phase 1) (#1278)
-- Add File &gt; Keyboard shortcut settings on Ctrl+Shift+. (#1203) (#1279)
-- Settings: AI media types and answer options on the Online AI page (#1203 phase 1b) (#1280)
-- Fix flaky startup-hook wait test on loaded runners (#1281)
+- Gruppi che hai lasciato: in un gruppo che hai lasciato (da WinZapp, dal telefono o perché sei stato rimosso) non si può più scrivere. Al posto del campo del messaggio compare il testo "Non puoi inviare messaggi a questo gruppo perché non sei più un partecipante.", che raggiungi con Tab o con la scorciatoia del campo del messaggio, e inviare, allegare e registrare sono disattivati. Lo stesso testo sostituisce il campo nei gruppi in cui solo gli amministratori possono inviare messaggi. Prima si poteva scrivere e inviare, e WhatsApp rifiutava il messaggio.
+- Canali e adesivi: inoltrare una foto, un video, un audio o un adesivo da un canale ora funziona anche quando il file è arrivato senza i dati di download salvati: WinZapp scarica il file e lo invia di nuovo cifrato, così il messaggio arriva davvero a destinazione. Il suono di un adesivo mantiene i controlli di velocità e di avanzamento accanto all'adesivo, anche in pausa e alla ripresa; il pulsante della velocità viene prima di "Leggi il testo su questo computer" nell'ordine del Tab, e l'avviso "Download in corso..." non viene più detto per il suono dell'adesivo.
+- Non letti e stati: il titolo della finestra, l'area di notifica e le archiviate contano solo le chat mostrate nell'elenco, così l'"(1)" fantasma di canali, stati e chat nascoste non compare più. L'audio e la voce di uno stato ora suonano anche quando il lettore non riesce ad aprire il file: WinZapp lo converte con ffmpeg e riproduce la copia.
+- Messaggi vocali: il rumore di fondo nelle pause del parlato ora resta continuo, invece di tagliarsi tra i silenzi. La libreria che riproduce l'audio Opus (bassopus) è stata aggiornata alla 2.4.3. WinZapp include anche la libreria BASS della stessa generazione (2.4.18), e ora è la libreria aggiornata a decodificare davvero i messaggi vocali.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Tray hide-unread option, channel sticker forwarding, unread counting, status audio and bassopus 2.4.3 (#1269)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -2512,6 +2468,7 @@ NOVINKY
 - Okna AI (požadavek z issue 1202): okno obrázku, nálepky, videa, hlasové zprávy, PDF nebo souhrnu chatu se nyní otevře, aniž by se cokoli odeslalo. U obrázků, nálepek, videí a PDF seznam ukazuje, co lze udělat, nejdřív bezplatné možnosti: „Přečíst text v tomto počítači“, pak „Popsat“, „Extrahovat pouze text“, „Přečíst účtenku, fakturu nebo potvrzení o platbě“, „Přečíst tabulku nebo jídelní lístek“ a „Použít vlastní pokyn“. Nic neopustí tento počítač, dokud jednu nevyberete a nestisknete tlačítko, a okno souhlasu se stále zobrazí těsně před požadavkem. Hlasová zpráva nebo souhrn má jediné tlačítko pro svou akci. PDF bez textu čitelného v tomto počítači (naskenované) se nyní po místním čtení zastaví a řekne to; „Převést na přístupný text“ je to, co ho odešle poskytovatelům, už to není automatický krok, a „Extrahovat pouze text“ u PDF nejdřív zkusí text samotného PDF. Popis již uložený se zprávou se stále zobrazí hned. Při vypnuté AI PDF stále nabízí „Přečíst text v tomto počítači“.
 - Uložit jako: zkratka všech tlačítek „Uložit jako“ (média zprávy, prohlížeč stavů, prohlížeč médií, tlačítko „Uložit kontakt“ na kartě kontaktu a kontextové nabídky) je nyní Ctrl+S, které se stiskne snáze než Ctrl+Shift+S. Ctrl+Shift+S nadále funguje pro ty, kdo jsou na něj zvyklí, a klávesy můžete dál měnit v nastavení klávesových zkratek. Pokud jste si už zvolili vlastní klávesu, zůstává.
 - Zprávy s hvězdičkou (Alt+0 a karta zpráv s hvězdičkou v datech chatu nebo skupiny): každá zpráva má nyní tlačítka „Přehrát zvuk nebo otevřít soubor“, „Otevřít ve výchozí aplikaci“ a „Uložit jako...“ a kontextovou nabídku samotného seznamu zpráv (smazat, kopírovat, přeposlat, reagovat, odpovědět a další). Enter dál otevírá chat u zprávy, takže Ctrl+Enter přehraje zvuk nebo otevře soubor; Ctrl+S uloží, Ctrl+C zkopíruje a Delete odebere hvězdičku. U zprávy z chatu, který není otevřený, akce vyžadující chat (odpovědět, přeposlat, reagovat, smazat) otevřou chat u zprávy a provedou se tam.
+- Oznamovací oblast: v Nastavení &gt; Oznámení je nová volba „Skrýt počet nepřečtených zpráv v oznamovací oblasti (zobrazit jen název aplikace)“ ve výchozím stavu nezaškrtnutá. Zaškrtnutá způsobí, že popis ikony v oznamovací oblasti ukazuje jen název WinZapp, bez počtu nepřečtených zpráv. Titulek okna se nemění.
 
 OPRAVY
 
@@ -2620,7 +2577,19 @@ OPRAVY
 - Firemní chaty (například Mercado Livre): oddělovač nepřečtených zpráv se nyní zobrazí po otevření chatu, když jsou nové zprávy šablony, tlačítka nebo objednávky firmy, místo aby se vše zobrazilo jako přečtené.
 - Synchronizace: kontrola zastaralých chatů (pojistka, která znovu načte chaty, které WhatsApp přestal aktualizovat) nyní roste s velikostí účtu, místo aby v každém kole procházela jen 5 chatů, takže hodinový limit bez kontroly chatu platí i pro účty s více než 300 chaty (issue 1239).
 - Nastavení: volba, nastavení nebo klíč AI, který stále čeká na zaneprázdněný soubor, se už neztratí při zavření WinZappu a nevrátí ho zpět ani hodiny nastavené zpět, ani zápis starší verze. Odstranění klíče AI už neblokuje poškozený deník a přenosná kopie účtu obsahuje i čekající změny v app.json.
-- Skupiny, které jste opustili: do skupiny, kterou jste opustili (z WinZappu, z telefonu nebo vyřazením), už nelze psát. Na místě pole zprávy se objeví text „Do této skupiny nemůžete posílat zprávy, protože už nejste jejím účastníkem.“, ke kterému se dostanete klávesou Tab nebo zkratkou pole zprávy, a odesílání, přikládání i nahrávání jsou vypnuté. Stejný text nahrazuje pole ve skupinách, kam smějí psát jen správci. Dříve šlo psát a odeslat a WhatsApp zprávu odmítl.</description>
+- Skupiny, které jste opustili: do skupiny, kterou jste opustili (z WinZappu, z telefonu nebo vyřazením), už nelze psát. Na místě pole zprávy se objeví text „Do této skupiny nemůžete posílat zprávy, protože už nejste jejím účastníkem.“, ke kterému se dostanete klávesou Tab nebo zkratkou pole zprávy, a odesílání, přikládání i nahrávání jsou vypnuté. Stejný text nahrazuje pole ve skupinách, kam smějí psát jen správci. Dříve šlo psát a odeslat a WhatsApp zprávu odmítl.
+- Kanály a samolepky: přeposílání fotky, videa, zvuku nebo samolepky z kanálu nyní funguje i tehdy, když soubor přišel bez uložených údajů ke stažení: WinZapp soubor stáhne a pošle ho znovu zašifrovaný, takže zpráva opravdu dorazí do cíle. Zvuk samolepky si ponechává ovládání rychlosti a průběhu u samolepky, i při pozastavení a pokračování; tlačítko rychlosti je v pořadí Tab před „Přečíst text v tomto počítači“ a hlášení „Stahování...“ se pro zvuk samolepky už neříká.
+- Nepřečtené a stavy: titulek okna, oznamovací oblast a archivované počítají jen chaty zobrazené v seznamu, takže přízračné „(1)“ z kanálů, stavů a skrytých chatů se už neobjevuje. Zvuk a hlas stavu hrají nyní i tehdy, když přehrávač soubor nemůže otevřít: WinZapp ho převede pomocí ffmpeg a přehraje kopii.
+- Hlasové zprávy: hluk pozadí v pauzách řeči je nyní souvislý, místo aby se trhal mezi tichem. Knihovna přehrávající zvuk Opus (bassopus) byla aktualizována na 2.4.3. WinZapp také obsahuje knihovnu BASS stejné generace (2.4.18) a hlasové zprávy nyní skutečně dekóduje aktualizovaná knihovna.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6299alpha/WinZapp-macOS-arm64.zip" length="352359075" type="application/octet-stream" sparkle:edSignature="SV/3DZxAWa8bdaUwqSINtuBJtTyQyzC3IAb6BgQxcDxVbaR34cuS+8Wl71GuLqURmaxJGNUCCAKsphGKWLBECQ=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6298alpha</title>
+      <pubDate>Sat, 19 Dec 2026 01:52:53 +0000</pubDate>
+      <sparkle:version>3.1.0.62981</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6298alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6298alpha/WinZapp-macOS-arm64.zip" length="352096768" type="application/octet-stream" sparkle:edSignature="mc6oaePSeDHrh40sGkt3z0zXHrNsTIcfN7W4OwQh6lO1CD7NU6ebqq158QsxPu1LUVZAvBEaYGkjd4eKRZbXBw=="></enclosure>
     </item>
     <item>
@@ -2649,15 +2618,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6287alpha/WinZapp-macOS-arm64.zip" length="351824421" type="application/octet-stream" sparkle:edSignature="A8Qb5JN1ppis5RLM9MlCtU+KexraMScMutxOXdnEuZFN4HSe4PjfUoYotOouRjE/4Q2IBtcUizje+Sn1wWVmBg=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6283alpha</title>
-      <pubDate>Thu, 17 Dec 2026 21:51:42 +0000</pubDate>
-      <sparkle:version>3.1.0.62831</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6283alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6283alpha/WinZapp-macOS-arm64.zip" length="351824070" type="application/octet-stream" sparkle:edSignature="NxdUHdsFVcJXfizAoyxyp8bJDz1XI3EJ1RAORTvc4do/N1DfJueT8ls8Y/RiFD9po3vyZy8oMmdNo0nxi75vCw=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3775,6 +3735,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 70sbcJV7yc2OLriWtMAJoIPSYbMDgCQlculTc+oLvXYPSBppZ9h4eC3ogHNZNcZW+J462irQdJMRX9Ka3/MhAw==
-length: 1087038
+edSignature: eyT+dp7EQtcj+9nB+DUQj1Hz+ag6d4qrwG7ByDhDgMKfqenn1aZQ3gX4F3NJFKo5QZb5QBSta6fOKzg3yVtzBg==
+length: 1097981
 -->
