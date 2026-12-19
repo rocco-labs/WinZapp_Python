@@ -5,18 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6306alpha</title>
-      <pubDate>Sat, 19 Dec 2026 20:43:53 +0000</pubDate>
-      <sparkle:version>3.1.0.63061</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6306alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6307alpha</title>
+      <pubDate>Sat, 19 Dec 2026 22:40:41 +0000</pubDate>
+      <sparkle:version>3.1.0.63071</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6307alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Settings: transcription status options on the Transcription page (#1203 phase 1b) (#1291)
+      <description xml:lang="en" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Settings (issue 1203): the "Saved transcriptions" and "Advanced options" windows of the Transcription page become part of the Whisper page. Saved transcriptions keep their save check box, the model and the clear buttons; the advanced options keep the calculation precision and a check list, "Processing options:", with keeping the model in memory and transcribing without the progress window.
 - Settings (issue 1203): the "Statuses" window of the Transcription page is now part of the page. Its three options become one check list, "Statuses:", followed by the button that clears the saved status transcriptions.
 - Settings (issue 1203): Whisper is now a category of its own in the list, right after Transcription. The buttons for the advanced options, the models folders, the CUDA libraries and whisper.cpp moved there from the Transcription page, which keeps the model, the device, the language, the saved transcriptions and the options for statuses.
 - Settings (issue 1203): the automatic options of the Online AI page ("Automatic transcription and description") are now part of the page itself. The two automatic switches become one check list, "Automatically, with the online providers:", followed by the conversations, the message age and the daily limit, which now also says how many requests were made today. "Read new answers aloud" and "Hide the online AI button" join the "Answers and descriptions:" list.
@@ -274,12 +275,13 @@ FIXES
 - Unread and status: the window title, the tray and the archived count now count only the chats shown in the list, so the ghost "(1)" from channels, status and hidden chats no longer appears. Status audio and voice now also play when the player cannot open the file: WinZapp converts it with ffmpeg and plays the copy.
 - Voice messages: the background noise in the pauses of speech now stays continuous instead of chopping into bursts and silence. The library that plays Opus audio (bassopus) was updated to 2.4.3. WinZapp also ships the matching BASS library (2.4.18), and the updated library is now the one that actually decodes voice messages.
 - Calls: when a microphone or speaker could be opened but refused to start ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), the call now tries the next device and audio mode instead of failing with "Could not start the call".</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Settings: transcription status options on the Transcription page (#1203 phase 1b) (#1291)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Configurações (issue 1203): as janelas "Transcrições salvas" e "Opções avançadas" da página Transcrição viram parte da página Whisper. As transcrições salvas ficam com a caixa de salvar, o modelo e os botões de apagar; as opções avançadas ficam com a precisão do cálculo e uma lista de caixas, "Opções de processamento:", com manter o modelo na memória e transcrever sem a janela de progresso.
 - Configurações (issue 1203): a janela "Status" da página Transcrição vira parte da própria página. As três opções viram uma lista de caixas, "Status:", seguida do botão que apaga as transcrições salvas dos status.
 - Configurações (issue 1203): Whisper agora é uma categoria própria da lista, logo depois de Transcrição. Os botões das opções avançadas, das pastas de modelos, das bibliotecas CUDA e do whisper.cpp saíram da página Transcrição e foram para lá; a Transcrição mantém o modelo, o dispositivo, o idioma, as transcrições salvas e as opções para status.
 - Configurações (issue 1203): as opções automáticas da página IA online ("Transcrição e descrição automáticas") viram parte da própria página. Os dois interruptores automáticos viram uma lista de caixas, "Automaticamente, com os provedores online:", seguida das conversas, da idade das mensagens e do limite diário, que agora também diz quantas chamadas foram feitas hoje. "Ler respostas novas em voz alta" e "Ocultar o botão de IA online" entram na lista "Respostas e descrições:".
@@ -537,12 +539,13 @@ CORREÇÕES
 - Não lidas e status: o título da janela, a bandeja e as arquivadas contam só as conversas que aparecem na lista, então o "(1)" fantasma de canais, status e conversas escondidas não aparece mais. O áudio e a voz de um status agora tocam também quando o reprodutor não consegue abrir o arquivo: o WinZapp converte com o ffmpeg e toca a cópia.
 - Mensagens de voz: o ruído de fundo nas pausas da fala agora fica contínuo, em vez de picotar entre silêncios. A biblioteca que toca o áudio Opus (bassopus) foi atualizada para a 2.4.3. O WinZapp também traz a biblioteca BASS da mesma geração (2.4.18), e agora é a biblioteca atualizada que decodifica de verdade as mensagens de voz.
 - Chamadas: quando um microfone ou alto-falante abria mas se recusava a iniciar ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), a chamada agora tenta o próximo dispositivo e modo de áudio em vez de falhar com "Não foi possível iniciar a ligação".</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Settings: transcription status options on the Transcription page (#1203 phase 1b) (#1291)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Definições (issue 1203): as janelas "Transcrições guardadas" e "Opções avançadas" da página Transcrição passam a fazer parte da página Whisper. As transcrições guardadas ficam com a caixa de guardar, o modelo e os botões de apagar; as opções avançadas ficam com a precisão do cálculo e uma lista de caixas, "Opções de processamento:", com manter o modelo na memória e transcrever sem a janela de progresso.
 - Definições (issue 1203): a janela "Estados" da página Transcrição passa a fazer parte da própria página. As três opções passam a uma lista de caixas, "Estados:", seguida do botão que apaga as transcrições guardadas dos estados.
 - Definições (issue 1203): Whisper passa a ser uma categoria própria da lista, logo a seguir a Transcrição. Os botões das opções avançadas, das pastas de modelos, das bibliotecas CUDA e do whisper.cpp saíram da página Transcrição e foram para lá; a Transcrição mantém o modelo, o dispositivo, o idioma, as transcrições guardadas e as opções para estados.
 - Definições (issue 1203): as opções automáticas da página IA online ("Transcrição e descrição automáticas") passam a fazer parte da própria página. Os dois interruptores automáticos passam a uma lista de caixas, "Automaticamente, com os fornecedores online:", seguida das conversas, da idade das mensagens e do limite diário, que agora também diz quantos pedidos foram feitos hoje. "Ler respostas novas em voz alta" e "Ocultar o botão de IA online" entram na lista "Respostas e descrições:".
@@ -800,12 +803,13 @@ CORREÇÕES
 - Não lidas e estados: o título da janela, o tabuleiro e as arquivadas contam só as conversas que aparecem na lista, por isso o "(1)" fantasma de canais, estados e conversas escondidas deixa de aparecer. O áudio e a voz de um estado agora tocam também quando o leitor não consegue abrir o ficheiro: o WinZapp converte com o ffmpeg e toca a cópia.
 - Mensagens de voz: o ruído de fundo nas pausas da fala fica agora contínuo, em vez de cortar entre silêncios. A biblioteca que toca o áudio Opus (bassopus) foi atualizada para a 2.4.3. O WinZapp também traz a biblioteca BASS da mesma geração (2.4.18), e agora é a biblioteca atualizada que descodifica de facto as mensagens de voz.
 - Chamadas: quando um microfone ou altifalante abria mas se recusava a iniciar ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), a chamada passa a tentar o dispositivo e o modo de áudio seguintes em vez de falhar com "Não foi possível iniciar a chamada".</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Settings: transcription status options on the Transcription page (#1203 phase 1b) (#1291)
+      <description xml:lang="es" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
 NOVEDADES
 
+- Ajustes (issue 1203): las ventanas "Transcripciones guardadas" y "Opciones avanzadas" de la página Transcripción pasan a formar parte de la página Whisper. Las transcripciones guardadas conservan su casilla de guardar, el modelo y los botones de borrar; las opciones avanzadas conservan la precisión del cálculo y una lista de casillas, "Opciones de procesamiento:", con mantener el modelo en memoria y transcribir sin la ventana de progreso.
 - Ajustes (issue 1203): la ventana "Estados" de la página Transcripción pasa a ser parte de la propia página. Sus tres opciones pasan a una lista de casillas, "Estados:", seguida del botón que borra las transcripciones guardadas de los estados.
 - Ajustes (issue 1203): Whisper pasa a ser una categoría propia de la lista, justo después de Transcripción. Los botones de las opciones avanzadas, las carpetas de modelos, las bibliotecas CUDA y whisper.cpp se mudaron allí desde la página Transcripción, que conserva el modelo, el dispositivo, el idioma, las transcripciones guardadas y las opciones para estados.
 - Ajustes (issue 1203): las opciones automáticas de la página IA en línea ("Transcripción y descripción automáticas") pasan a ser parte de la propia página. Los dos interruptores automáticos pasan a una lista de casillas, "Automáticamente, con los proveedores en línea:", seguida de los chats, la antigüedad de los mensajes y el límite diario, que ahora también dice cuántas solicitudes se hicieron hoy. "Leer en voz alta las respuestas nuevas" y "Ocultar el botón de IA en línea" se unen a la lista "Respuestas y descripciones:".
@@ -1063,12 +1067,13 @@ CORRECCIONES
 - No leídos y estados: el título de la ventana, la bandeja y las archivadas cuentan solo las conversaciones que aparecen en la lista, así que el "(1)" fantasma de canales, estados y conversaciones ocultas ya no aparece. El audio y la voz de un estado ahora suenan también cuando el reproductor no puede abrir el archivo: WinZapp lo convierte con ffmpeg y reproduce la copia.
 - Mensajes de voz: el ruido de fondo en las pausas del habla ahora se mantiene continuo, en vez de cortarse entre silencios. La biblioteca que reproduce el audio Opus (bassopus) se actualizó a la 2.4.3. WinZapp también incluye la biblioteca BASS de la misma generación (2.4.18), y ahora es la biblioteca actualizada la que realmente decodifica los mensajes de voz.
 - Llamadas: cuando un micrófono o altavoz se abría pero se negaba a iniciar ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), la llamada ahora prueba el siguiente dispositivo y modo de audio en lugar de fallar con «No se pudo iniciar la llamada».</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Settings: transcription status options on the Transcription page (#1203 phase 1b) (#1291)
+      <description xml:lang="pl" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
 NOWOŚCI
 
+- Ustawienia (issue 1203): okna "Zapisane transkrypcje" i "Opcje zaawansowane" ze strony Transkrypcja stają się częścią strony Whisper. Zapisane transkrypcje zachowują pole zapisu, model i przyciski usuwania; opcje zaawansowane zachowują dokładność obliczeń oraz listę pól wyboru, "Opcje przetwarzania:", z trzymaniem modelu w pamięci i transkrypcją bez okna postępu.
 - Ustawienia (issue 1203): okno „Statusy” na stronie Transkrypcja staje się częścią samej strony. Jego trzy opcje stają się jedną listą pól wyboru, „Statusy:”, a po niej przycisk czyszczący zapisane transkrypcje statusów.
 - Ustawienia (issue 1203): Whisper jest teraz osobną kategorią na liście, zaraz po Transkrypcji. Przyciski opcji zaawansowanych, folderów modeli, bibliotek CUDA i whisper.cpp przeniosły się tam ze strony Transkrypcja, która zachowuje model, urządzenie, język, zapisane transkrypcje i opcje dla statusów.
 - Ustawienia (issue 1203): opcje automatyczne strony AI online („Automatyczna transkrypcja i opis”) stają się częścią samej strony. Dwa przełączniki automatyczne stają się jedną listą pól wyboru, „Automatycznie, z dostawcami online:”, a po niej czaty, wiek wiadomości i dzienny limit, który podaje teraz także liczbę dzisiejszych żądań. „Czytaj nowe odpowiedzi na głos” i „Ukryj przycisk AI online” dołączają do listy „Odpowiedzi i opisy:”.
@@ -1326,12 +1331,13 @@ POPRAWKI
 - Nieprzeczytane i statusy: tytuł okna, zasobnik i zarchiwizowane liczą tylko czaty widoczne na liście, więc widmowe "(1)" z kanałów, statusów i ukrytych czatów już się nie pojawia. Dźwięk i głos statusu grają teraz także wtedy, gdy odtwarzacz nie może otworzyć pliku: WinZapp konwertuje go przez ffmpeg i odtwarza kopię.
 - Wiadomości głosowe: szum tła w pauzach mowy jest teraz ciągły, zamiast urywać się między ciszą. Biblioteka odtwarzająca dźwięk Opus (bassopus) została zaktualizowana do 2.4.3. WinZapp zawiera też bibliotekę BASS tej samej generacji (2.4.18), a wiadomości głosowe naprawdę dekoduje teraz zaktualizowana biblioteka.
 - Połączenia: gdy mikrofon lub głośnik dawał się otworzyć, ale odmawiał uruchomienia ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), połączenie próbuje teraz kolejnego urządzenia i trybu dźwięku zamiast kończyć się błędem „Nie można rozpocząć połączenia”.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Settings: transcription status options on the Transcription page (#1203 phase 1b) (#1291)
+      <description xml:lang="tr" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
 YENİLİKLER
 
+- Ayarlar (issue 1203): Dökümleme sayfasındaki "Kayıtlı dökümler" ve "Gelişmiş seçenekler" pencereleri Whisper sayfasının parçası olur. Kayıtlı dökümler kaydetme kutusunu, modeli ve silme düğmelerini korur; gelişmiş seçenekler hesaplama hassasiyetini ve modeli bellekte tutma ile ilerleme penceresi olmadan dökümleme içeren bir onay kutusu listesini, "İşleme seçenekleri:", korur.
 - Ayarlar (issue 1203): Yazıya dökme sayfasındaki "Durumlar" penceresi artık sayfanın bir parçası. Üç seçenek, "Durumlar:" adlı tek bir onay kutusu listesine dönüşür; ardından kayıtlı durum dökümlerini silen düğme gelir.
 - Ayarlar (issue 1203): Whisper artık listede Yazıya dökme kategorisinden hemen sonra gelen ayrı bir kategori. Gelişmiş seçenekler, model klasörleri, CUDA kitaplıkları ve whisper.cpp düğmeleri Yazıya dökme sayfasından oraya taşındı; Yazıya dökme sayfası modeli, aygıtı, dili, kayıtlı dökümleri ve durumlara ilişkin seçenekleri tutar.
 - Ayarlar (issue 1203): Çevrimiçi YZ sayfasının otomatik seçenekleri ("Otomatik yazıya dökme ve betimleme") artık sayfanın kendisinin bir parçası. İki otomatik anahtar, "Otomatik olarak, çevrimiçi sağlayıcılarla:" adlı tek bir onay kutusu listesine dönüşür; ardından sohbetler, ileti yaşı ve bugün kaç istek yapıldığını da söyleyen günlük sınır gelir. "Yeni yanıtları sesli oku" ve "Çevrimiçi YZ düğmesini gizle" seçenekleri "Yanıtlar ve açıklamalar:" listesine katılır.
@@ -1589,12 +1595,13 @@ DÜZELTMELER
 - Okunmamışlar ve durumlar: pencere başlığı, tepsi ve arşivlenenler yalnızca listede gösterilen sohbetleri sayar, böylece kanallardan, durumlardan ve gizli sohbetlerden gelen hayalet "(1)" artık görünmez. Durum sesi ve sesli durum, oynatıcı dosyayı açamadığında da artık çalar: WinZapp dosyayı ffmpeg ile dönüştürür ve kopyayı çalar.
 - Sesli mesajlar: konuşma duraklamalarındaki arka plan gürültüsü artık sessizlikler arasında kesilmek yerine sürekli kalır. Opus sesini çalan kitaplık (bassopus) 2.4.3. WinZapp ayrıca aynı nesilden BASS kitaplığını (2.4.18) içerir ve sesli mesajları artık gerçekten güncellenmiş kitaplık çözer.
 - Aramalar: bir mikrofon veya hoparlör açılıyor ama başlamayı reddediyorsa ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), arama artık "Arama başlatılamadı" hatasıyla bitmek yerine sıradaki cihazı ve ses modunu dener.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Settings: transcription status options on the Transcription page (#1203 phase 1b) (#1291)
+      <description xml:lang="ro" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
 NOUTĂȚI
 
+- Setări (issue 1203): ferestrele "Transcrieri salvate" și "Opțiuni avansate" din pagina Transcriere devin parte din pagina Whisper. Transcrierile salvate păstrează caseta de salvare, modelul și butoanele de ștergere; opțiunile avansate păstrează precizia calculului și o listă de casete, "Opțiuni de procesare:", cu păstrarea modelului în memorie și transcrierea fără fereastra de progres.
 - Setări (issue 1203): fereastra „Statusuri” din pagina Transcriere devine parte din pagina însăși. Cele trei opțiuni devin o listă cu casete, „Statusuri:”, urmată de butonul care șterge transcrierile salvate ale statusurilor.
 - Setări (issue 1203): Whisper este acum o categorie proprie în listă, imediat după Transcriere. Butoanele pentru opțiunile avansate, folderele de modele, bibliotecile CUDA și whisper.cpp s-au mutat acolo din pagina Transcriere, care păstrează modelul, dispozitivul, limba, transcrierile salvate și opțiunile pentru statusuri.
 - Setări (issue 1203): opțiunile automate ale paginii IA online („Transcriere și descriere automate”) devin parte din pagina însăși. Cele două comutatoare automate devin o listă cu casete, „Automat, cu furnizorii online:”, urmată de conversații, vârsta mesajelor și limita zilnică, care spune acum și câte cereri s-au făcut astăzi. „Citește cu voce tare răspunsurile noi” și „Ascunde butonul IA online” intră în lista „Răspunsuri și descrieri:”.
@@ -1852,12 +1859,13 @@ CORECTĂRI
 - Necitite și stări: titlul ferestrei, bara de sistem și arhivatele numără doar conversațiile afișate în listă, așa că „(1)” fantomă de la canale, stări și conversații ascunse nu mai apare. Sunetul și vocea unei stări se aud acum și când playerul nu poate deschide fișierul: WinZapp îl convertește cu ffmpeg și redă copia.
 - Mesaje vocale: zgomotul de fundal din pauzele vorbirii rămâne acum continuu, în loc să se taie între tăceri. Biblioteca care redă sunetul Opus (bassopus) a fost actualizată la 2.4.3. WinZapp include și biblioteca BASS din aceeași generație (2.4.18), iar acum biblioteca actualizată este cea care decodează cu adevărat mesajele vocale.
 - Apeluri: când un microfon sau un difuzor se deschidea, dar refuza să pornească ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), apelul încearcă acum următorul dispozitiv și mod audio, în loc să eșueze cu „Nu s-a putut porni apelul”.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Settings: transcription status options on the Transcription page (#1203 phase 1b) (#1291)
+      <description xml:lang="ar" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
 WHAT'S NEW
 
+- الإعدادات (issue 1203): نافذتا "التفريغات النصية المحفوظة" و"الخيارات المتقدمة" من صفحة التفريغ النصي تصبحان جزءًا من صفحة Whisper. تحتفظ التفريغات المحفوظة بمربع الحفظ والنموذج وأزرار المسح، وتحتفظ الخيارات المتقدمة بدقة الحساب وقائمة مربعات اختيار، "خيارات المعالجة:"، تضم إبقاء النموذج في الذاكرة والتفريغ دون نافذة التقدم.
 - الإعدادات (issue 1203): نافذة «الحالات» في صفحة النسخ النصي أصبحت جزءًا من الصفحة نفسها. أصبحت خياراتها الثلاثة قائمة واحدة من مربعات الاختيار، «الحالات:»، يليها الزر الذي يمسح النسخ المحفوظة للحالات.
 - الإعدادات (issue 1203): أصبح Whisper فئة مستقلة في القائمة، بعد النسخ النصي مباشرة. انتقلت إليه أزرار الخيارات المتقدمة ومجلدات النماذج ومكتبات CUDA وwhisper.cpp من صفحة النسخ النصي، التي تحتفظ بالنموذج والجهاز واللغة والنسخ المحفوظة وخيارات الحالات.
 - الإعدادات (issue 1203): الخيارات التلقائية في صفحة الذكاء الاصطناعي عبر الإنترنت («النسخ والوصف التلقائيان») أصبحت جزءًا من الصفحة نفسها. أصبح المفتاحان التلقائيان قائمة واحدة من مربعات الاختيار، «تلقائيًا، مع المزودين عبر الإنترنت:»، تليها المحادثات وعمر الرسائل والحد اليومي الذي يذكر الآن عدد الطلبات التي تمت اليوم. وانضم «قراءة الإجابات الجديدة بصوت عالٍ» و«إخفاء زر الذكاء الاصطناعي عبر الإنترنت» إلى قائمة «الإجابات والأوصاف:».
@@ -2115,12 +2123,13 @@ FIXES
 - غير المقروءة والحالات: عنوان النافذة ومنطقة الإشعارات والمؤرشفة تعدّ فقط المحادثات المعروضة في القائمة، فلا يظهر «(1)» الوهمي من القنوات والحالات والمحادثات المخفية. صوت الحالة وصوتها يعملان الآن أيضًا عندما لا يستطيع المشغل فتح الملف: يحوّله WinZapp بواسطة ffmpeg ويشغّل النسخة.
 - الرسائل الصوتية: ضوضاء الخلفية في وقفات الكلام تبقى الآن مستمرة، بدل أن تتقطع بين الصمت. حُدّثت المكتبة التي تشغّل صوت Opus (bassopus) إلى 2.4.3. يتضمن WinZapp أيضًا مكتبة BASS من الجيل نفسه (2.4.18)، وأصبحت المكتبة المحدّثة هي التي تفكّ ترميز الرسائل الصوتية فعلًا.
 - المكالمات: عندما كان الميكروفون أو مكبر الصوت يُفتح لكنه يرفض البدء ("Error starting stream"، PaErrorCode -9999، WdmSyncIoctl 0x48F)، تجرّب المكالمة الآن الجهاز ووضع الصوت التاليين بدل أن تفشل برسالة تعذّر بدء المكالمة.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Settings: transcription status options on the Transcription page (#1203 phase 1b) (#1291)
+      <description xml:lang="it" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Impostazioni (issue 1203): le finestre "Trascrizioni salvate" e "Opzioni avanzate" della pagina Trascrizione diventano parte della pagina Whisper. Le trascrizioni salvate mantengono la casella di salvataggio, il modello e i pulsanti di eliminazione; le opzioni avanzate mantengono la precisione del calcolo e un elenco di caselle, "Opzioni di elaborazione:", con mantenere il modello in memoria e trascrivere senza la finestra di avanzamento.
 - Impostazioni (issue 1203): la finestra "Stati" della pagina Trascrizione diventa parte della pagina stessa. Le tre opzioni diventano un elenco di caselle, "Aggiornamenti di stato:", seguito dal pulsante che cancella le trascrizioni salvate degli stati.
 - Impostazioni (issue 1203): Whisper diventa una categoria a sé nell'elenco, subito dopo Trascrizione. I pulsanti delle opzioni avanzate, delle cartelle dei modelli, delle librerie CUDA e di whisper.cpp si sono spostati lì dalla pagina Trascrizione, che mantiene il modello, il dispositivo, la lingua, le trascrizioni salvate e le opzioni per gli stati.
 - Impostazioni (issue 1203): le opzioni automatiche della pagina IA online ("Trascrizione e descrizione automatiche") diventano parte della pagina stessa. I due interruttori automatici diventano un elenco di caselle, "Automaticamente, con i provider online:", seguito da conversazioni, età dei messaggi e limite giornaliero, che ora indica anche quante richieste sono state fatte oggi. "Leggi ad alta voce le nuove risposte" e "Nascondi il pulsante IA online" entrano nell'elenco "Risposte e descrizioni:".
@@ -2378,12 +2387,13 @@ FIXES
 - Non letti e stati: il titolo della finestra, l'area di notifica e le archiviate contano solo le chat mostrate nell'elenco, così l'"(1)" fantasma di canali, stati e chat nascoste non compare più. L'audio e la voce di uno stato ora suonano anche quando il lettore non riesce ad aprire il file: WinZapp lo converte con ffmpeg e riproduce la copia.
 - Messaggi vocali: il rumore di fondo nelle pause del parlato ora resta continuo, invece di tagliarsi tra i silenzi. La libreria che riproduce l'audio Opus (bassopus) è stata aggiornata alla 2.4.3. WinZapp include anche la libreria BASS della stessa generazione (2.4.18), e ora è la libreria aggiornata a decodificare davvero i messaggi vocali.
 - Chiamate: quando un microfono o un altoparlante si apriva ma rifiutava di avviarsi ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), la chiamata ora prova il dispositivo e la modalità audio successivi invece di fallire con «Impossibile avviare la chiamata».</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Settings: transcription status options on the Transcription page (#1203 phase 1b) (#1291)
+      <description xml:lang="cs" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
 NOVINKY
 
+- Nastavení (issue 1203): okna "Uložené přepisy" a "Pokročilé možnosti" ze stránky Přepis se stávají součástí stránky Whisper. Uložené přepisy si ponechají zaškrtávací pole pro ukládání, model a tlačítka pro smazání; pokročilé možnosti si ponechají přesnost výpočtu a seznam zaškrtávacích polí, "Možnosti zpracování:", s ponecháním modelu v paměti a přepisem bez okna průběhu.
 - Nastavení (issue 1203): okno „Stavy“ na stránce Přepis se stává součástí samotné stránky. Jeho tři možnosti se mění na jeden seznam políček, „Stavy:“, za nímž následuje tlačítko, které maže uložené přepisy stavů.
 - Nastavení (issue 1203): Whisper je nyní samostatná kategorie v seznamu, hned za Přepisem. Tlačítka pokročilých možností, složek modelů, knihoven CUDA a whisper.cpp se přesunula ze stránky Přepis, která si ponechává model, zařízení, jazyk, uložené přepisy a možnosti pro stavy.
 - Nastavení (issue 1203): automatické možnosti stránky Online AI („Automatický přepis a popis“) se stávají součástí samotné stránky. Dva automatické přepínače se mění na jeden seznam políček, „Automaticky, s online poskytovateli:“, za nímž následují konverzace, stáří zpráv a denní limit, který nově říká i počet dnešních požadavků. „Číst nové odpovědi nahlas“ a „Skrýt tlačítko online AI“ se přidávají do seznamu „Odpovědi a popisy:“.
@@ -2641,6 +2651,15 @@ OPRAVY
 - Nepřečtené a stavy: titulek okna, oznamovací oblast a archivované počítají jen chaty zobrazené v seznamu, takže přízračné „(1)“ z kanálů, stavů a skrytých chatů se už neobjevuje. Zvuk a hlas stavu hrají nyní i tehdy, když přehrávač soubor nemůže otevřít: WinZapp ho převede pomocí ffmpeg a přehraje kopii.
 - Hlasové zprávy: hluk pozadí v pauzách řeči je nyní souvislý, místo aby se trhal mezi tichem. Knihovna přehrávající zvuk Opus (bassopus) byla aktualizována na 2.4.3. WinZapp také obsahuje knihovnu BASS stejné generace (2.4.18) a hlasové zprávy nyní skutečně dekóduje aktualizovaná knihovna.
 - Hovory: když se mikrofon nebo reproduktor dal otevřít, ale odmítl se spustit ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), hovor nyní zkusí další zařízení a režim zvuku místo selhání s chybou „Hovor se nepodařilo zahájit“.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6307alpha/WinZapp-macOS-x86_64.zip" length="394848997" type="application/octet-stream" sparkle:edSignature="sMx7K3WONnNSPfUdHFMrAOFP9KALogmFcUu6+xRH4JuVNfbsgJqy7eYLPR91vlfw7kdTPlWJlVeqU195iWNkAQ=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6306alpha</title>
+      <pubDate>Sat, 19 Dec 2026 20:43:53 +0000</pubDate>
+      <sparkle:version>3.1.0.63061</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6306alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6306alpha/WinZapp-macOS-x86_64.zip" length="394849333" type="application/octet-stream" sparkle:edSignature="Lsf/nbshaAkXz3F81i3qs+u0SQMSobIV6MSgw1+bgmBwmYtQ8ft8JAdapHJbwvIfmBW3K0b1E3869eTP1958DA=="></enclosure>
     </item>
     <item>
@@ -2669,15 +2688,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6298alpha/WinZapp-macOS-x86_64.zip" length="394418081" type="application/octet-stream" sparkle:edSignature="i6D6ZDO50kUC7CPSdCEX8idRRJ/uFbSW8zOmvNhbMhH4PN8bDjzrj/nCZS7D08bdqr+k0LxwSb8tsiah5uuIBw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6289alpha</title>
-      <pubDate>Fri, 18 Dec 2026 13:55:05 +0000</pubDate>
-      <sparkle:version>3.1.0.62891</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6289alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6289alpha/WinZapp-macOS-x86_64.zip" length="394312985" type="application/octet-stream" sparkle:edSignature="jaYXD0zM6Sn6cklck6c1WkrCyscsYIVtdrT7Ev9VTwkC6VLhtbF6bsIZADsImoPG6W52jl+NSKR3D+x4BGYqBQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3795,6 +3805,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: kKVovqqqjvc10m2Tbb4NlX989sIyyTCtgS0vZ/Wed5T+J+sOW4XpvxJt2pIcwLumgslb2FOe3l/fDGdpXTzKCw==
-length: 1119706
+edSignature: nP09G3woC98mu4+mTckCuslcg8/Fu4U6Y+nzcpuGakkgdwZGPSbuT/EROiAhbzVsiya9pwHQiMEdfEO4x3AeCw==
+length: 1124127
 -->
