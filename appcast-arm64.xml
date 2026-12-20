@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6307alpha</title>
-      <pubDate>Sat, 19 Dec 2026 22:40:41 +0000</pubDate>
-      <sparkle:version>3.1.0.63071</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6307alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6308alpha</title>
+      <pubDate>Sun, 20 Dec 2026 00:36:59 +0000</pubDate>
+      <sparkle:version>3.1.0.63081</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6308alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
+      <description xml:lang="en" sparkle:format="plain-text">- Fix letter navigation for unsaved contacts with the tilde mark (#1293)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -47,6 +47,7 @@ WHAT'S NEW
 - Voice messages: in the noise reducer window (Settings &gt; Audio), the engine list now has two more levels besides Neural and the noise gate: "Medium (SpeexDSP)" and "Light (WebRTC)". Both clean the whole recording when you send it, with no model to download. If the chosen one cannot run, the basic noise reduction is used and WinZapp says so.
 - Settings: saving a setting no longer waits for the message database, another account or a slow disk, so the window and the screen reader do not stall while settings are saved.
 - Chats: the "Chat info" button now shows the contact's name together with their presence (for example, "Ana, online" or "Ana, last seen today at 3:48 PM"), and Alt+T reads the name before the presence, also when no presence information is available.
+- Conversations: typing the first letter in the conversation list (and the archived list) reaches unsaved contacts again. The "~" shown before their name stays, but the letter search skips it.
 
 - Local API port: the "Start the local API on a fixed port" option in Advanced settings now also applies to the Neonize engine (the bridge's port), not only to WPPConnect, and still takes effect the next time WinZapp starts. With Neonize the port is saved for the whole copy of WinZapp and applies to every account, because they all share one bridge (with WPPConnect it stays per account); the box shows the port of the engine chosen in Settings &gt; Connection. Two copies of WinZapp can now run with Neonize, each on its own port. If the bridge is already running on another port, WinZapp does not start a second one and says so. When the port is taken by another program (Neonize or the WPPConnect fixed port), WinZapp now warns you in a window, instead of starting offline or changing port with only a log entry.
 - Voice messages: press Shift+Enter on a received voice message or audio file, or choose "Translate message" in its context menu, to translate it. WinZapp uses the transcription already saved with the message; without one it transcribes it with your online AI providers (with the usual consent window) or with Whisper on this computer, then translates the text with the translation provider you set up. With automatic translation on, incoming voice messages that are transcribed automatically are translated too, within the automatic translation age limit.
@@ -275,7 +276,7 @@ FIXES
 - Unread and status: the window title, the tray and the archived count now count only the chats shown in the list, so the ghost "(1)" from channels, status and hidden chats no longer appears. Status audio and voice now also play when the player cannot open the file: WinZapp converts it with ffmpeg and plays the copy.
 - Voice messages: the background noise in the pauses of speech now stays continuous instead of chopping into bursts and silence. The library that plays Opus audio (bassopus) was updated to 2.4.3. WinZapp also ships the matching BASS library (2.4.18), and the updated library is now the one that actually decodes voice messages.
 - Calls: when a microphone or speaker could be opened but refused to start ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), the call now tries the next device and audio mode instead of failing with "Could not start the call".</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Fix letter navigation for unsaved contacts with the tilde mark (#1293)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -311,6 +312,7 @@ NOVIDADES
 - Mensagens de voz: na janela do redutor de ruído (Configurações &gt; Áudio), a lista de motores tem agora mais dois níveis além de Neural e do gate de ruído: "Média (SpeexDSP)" e "Leve (WebRTC)". Os dois limpam a gravação inteira ao enviar, sem baixar nenhum modelo. Se o escolhido não puder ser executado, a redução de ruído básica é usada e o WinZapp avisa.
 - Configurações: salvar uma configuração não espera mais pelo banco de dados de mensagens, por outra conta ou por um disco lento, então a janela e o leitor de tela não travam enquanto as configurações são salvas.
 - Conversas: o botão "Dados da conversa" agora mostra o nome do contato junto da presença (por exemplo, "Ana, online" ou "Ana, visto por último hoje às 15:48"), e Alt+T lê o nome antes da presença, também quando não há informação de presença disponível.
+- Conversas: digitar a letra inicial na lista de conversas (e na de arquivadas) volta a levar aos contatos não salvos. O "~" que aparece antes do nome deles continua lá, mas a busca por letra o ignora.
 
 - Porta da API local: a opção "Iniciar a API local em uma porta fixa" das configurações Avançadas agora vale também para o motor Neonize (a porta da ponte), não só para a WPPConnect, e continua valendo na próxima vez que o WinZapp abrir. Com o Neonize a porta é gravada para a cópia inteira do WinZapp e vale para todas as contas, porque todas dividem a mesma ponte (com a WPPConnect continua sendo de cada conta); a caixa mostra a porta do motor escolhido em Configurações &gt; Conexão. Dá para rodar duas cópias do WinZapp com o Neonize, cada uma em uma porta. Se a ponte já estiver rodando em outra porta, o WinZapp não sobe uma segunda e avisa. Quando a porta está ocupada por outro programa (Neonize ou porta fixa da WPPConnect), o WinZapp agora avisa com uma janela, em vez de abrir offline ou trocar de porta só no registro.
 - Mensagens de voz: pressione Shift+Enter numa mensagem de voz ou arquivo de áudio recebido, ou escolha "Traduzir mensagem" no menu de contexto, para traduzi-lo. O WinZapp usa a transcrição já salva na mensagem; sem ela, transcreve com os seus provedores de IA online (com a janela de consentimento de sempre) ou com o Whisper neste computador e traduz o texto com o provedor de tradução que você configurou. Com a tradução automática ligada, as mensagens de voz recebidas e transcritas automaticamente também são traduzidas, dentro do limite de idade da tradução automática.
@@ -539,7 +541,7 @@ CORREÇÕES
 - Não lidas e status: o título da janela, a bandeja e as arquivadas contam só as conversas que aparecem na lista, então o "(1)" fantasma de canais, status e conversas escondidas não aparece mais. O áudio e a voz de um status agora tocam também quando o reprodutor não consegue abrir o arquivo: o WinZapp converte com o ffmpeg e toca a cópia.
 - Mensagens de voz: o ruído de fundo nas pausas da fala agora fica contínuo, em vez de picotar entre silêncios. A biblioteca que toca o áudio Opus (bassopus) foi atualizada para a 2.4.3. O WinZapp também traz a biblioteca BASS da mesma geração (2.4.18), e agora é a biblioteca atualizada que decodifica de verdade as mensagens de voz.
 - Chamadas: quando um microfone ou alto-falante abria mas se recusava a iniciar ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), a chamada agora tenta o próximo dispositivo e modo de áudio em vez de falhar com "Não foi possível iniciar a ligação".</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Fix letter navigation for unsaved contacts with the tilde mark (#1293)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -575,6 +577,7 @@ NOVIDADES
 - Mensagens de voz: na janela do redutor de ruído (Definições &gt; Áudio), a lista de motores tem agora mais dois níveis além de Neuronal e do gate de ruído: "Média (SpeexDSP)" e "Ligeira (WebRTC)". Os dois limpam a gravação inteira ao enviar, sem descarregar nenhum modelo. Se o escolhido não puder ser executado, é usada a redução de ruído básica e o WinZapp avisa.
 - Definições: guardar uma definição deixa de esperar pela base de dados de mensagens, por outra conta ou por um disco lento, pelo que a janela e o leitor de ecrã não bloqueiam enquanto as definições são guardadas.
 - Conversas: o botão "Dados da conversa" passa a mostrar o nome do contacto junto da presença (por exemplo, "Ana, online" ou "Ana, visto pela última vez hoje às 15:48"), e Alt+T lê o nome antes da presença, também quando não há informação de presença disponível.
+- Conversas: escrever a letra inicial na lista de conversas (e na de arquivadas) volta a levar aos contactos não guardados. O "~" que aparece antes do nome deles continua lá, mas a pesquisa por letra ignora-o.
 
 - Porta da API local: a opção "Iniciar a API local numa porta fixa" das definições Avançadas passa a valer também para o motor Neonize (a porta da ponte), e não só para a WPPConnect, e continua a valer da próxima vez que o WinZapp abrir. Com o Neonize a porta é guardada para a cópia inteira do WinZapp e vale para todas as contas, porque todas partilham a mesma ponte (com a WPPConnect continua a ser de cada conta); a caixa mostra a porta do motor escolhido em Definições &gt; Ligação. É possível correr duas cópias do WinZapp com o Neonize, cada uma numa porta. Se a ponte já estiver a funcionar noutra porta, o WinZapp não inicia uma segunda e avisa. Quando a porta está ocupada por outro programa (Neonize ou porta fixa da WPPConnect), o WinZapp avisa agora com uma janela, em vez de abrir offline ou mudar de porta só no registo.
 - Mensagens de voz: prima Shift+Enter numa mensagem de voz ou ficheiro de áudio recebido, ou escolha "Traduzir mensagem" no menu de contexto, para o traduzir. O WinZapp usa a transcrição já guardada na mensagem; sem ela, transcreve com os seus fornecedores de IA online (com a janela de consentimento habitual) ou com o Whisper neste computador e traduz o texto com o fornecedor de tradução que configurou. Com a tradução automática ligada, as mensagens de voz recebidas e transcritas automaticamente também são traduzidas, dentro do limite de idade da tradução automática.
@@ -803,7 +806,7 @@ CORREÇÕES
 - Não lidas e estados: o título da janela, o tabuleiro e as arquivadas contam só as conversas que aparecem na lista, por isso o "(1)" fantasma de canais, estados e conversas escondidas deixa de aparecer. O áudio e a voz de um estado agora tocam também quando o leitor não consegue abrir o ficheiro: o WinZapp converte com o ffmpeg e toca a cópia.
 - Mensagens de voz: o ruído de fundo nas pausas da fala fica agora contínuo, em vez de cortar entre silêncios. A biblioteca que toca o áudio Opus (bassopus) foi atualizada para a 2.4.3. O WinZapp também traz a biblioteca BASS da mesma geração (2.4.18), e agora é a biblioteca atualizada que descodifica de facto as mensagens de voz.
 - Chamadas: quando um microfone ou altifalante abria mas se recusava a iniciar ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), a chamada passa a tentar o dispositivo e o modo de áudio seguintes em vez de falhar com "Não foi possível iniciar a chamada".</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
+      <description xml:lang="es" sparkle:format="plain-text">- Fix letter navigation for unsaved contacts with the tilde mark (#1293)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -839,6 +842,7 @@ NOVEDADES
 - Mensajes de voz: en la ventana del reductor de ruido (Ajustes &gt; Audio), la lista de motores tiene ahora dos niveles más además de Neuronal y la compuerta de ruido: "Media (SpeexDSP)" y "Ligera (WebRTC)". Los dos limpian toda la grabación al enviarla, sin descargar ningún modelo. Si el elegido no puede ejecutarse, se usa la reducción de ruido básica y WinZapp lo avisa.
 - Configuración: guardar un ajuste ya no espera a la base de datos de mensajes, a otra cuenta ni a un disco lento, así que la ventana y el lector de pantalla no se quedan parados mientras se guarda la configuración.
 - Chats: el botón "Datos de la conversación" ahora muestra el nombre del contacto junto a su presencia (por ejemplo, "Ana, en línea" o "Ana, última vez hoy a las 15:48"), y Alt+T lee el nombre antes de la presencia, también cuando no hay información de presencia disponible.
+- Conversaciones: escribir la letra inicial en la lista de conversaciones (y en la de archivadas) vuelve a llegar a los contactos no guardados. La "~" delante de su nombre se mantiene, pero la búsqueda por letra la ignora.
 
 - Puerto de la API local: la opción "Iniciar la API local en un puerto fijo" de los ajustes Avanzados ahora también vale para el motor Neonize (el puerto del puente), no solo para WPPConnect, y sigue aplicándose la próxima vez que se inicie WinZapp. Con Neonize el puerto se guarda para toda la copia de WinZapp y vale para todas las cuentas, porque todas comparten el mismo puente (con WPPConnect sigue siendo de cada cuenta); la casilla muestra el puerto del motor elegido en Ajustes &gt; Conexión. Se pueden ejecutar dos copias de WinZapp con Neonize, cada una en su puerto. Si el puente ya está en marcha en otro puerto, WinZapp no inicia un segundo y lo avisa. Cuando el puerto está ocupado por otro programa (Neonize o puerto fijo de WPPConnect), WinZapp ahora lo avisa con una ventana, en vez de abrir sin conexión o cambiar de puerto solo en el registro.
 - Mensajes de voz: pulsa Shift+Enter en un mensaje de voz o archivo de audio recibido, o elige "Traducir mensaje" en su menú contextual, para traducirlo. WinZapp usa la transcripción ya guardada con el mensaje; si no la hay, lo transcribe con tus proveedores de IA en línea (con la ventana de consentimiento de siempre) o con Whisper en este equipo y traduce el texto con el proveedor de traducción que configuraste. Con la traducción automática activada, los mensajes de voz recibidos y transcritos automáticamente también se traducen, dentro del límite de antigüedad de la traducción automática.
@@ -1067,7 +1071,7 @@ CORRECCIONES
 - No leídos y estados: el título de la ventana, la bandeja y las archivadas cuentan solo las conversaciones que aparecen en la lista, así que el "(1)" fantasma de canales, estados y conversaciones ocultas ya no aparece. El audio y la voz de un estado ahora suenan también cuando el reproductor no puede abrir el archivo: WinZapp lo convierte con ffmpeg y reproduce la copia.
 - Mensajes de voz: el ruido de fondo en las pausas del habla ahora se mantiene continuo, en vez de cortarse entre silencios. La biblioteca que reproduce el audio Opus (bassopus) se actualizó a la 2.4.3. WinZapp también incluye la biblioteca BASS de la misma generación (2.4.18), y ahora es la biblioteca actualizada la que realmente decodifica los mensajes de voz.
 - Llamadas: cuando un micrófono o altavoz se abría pero se negaba a iniciar ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), la llamada ahora prueba el siguiente dispositivo y modo de audio en lugar de fallar con «No se pudo iniciar la llamada».</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
+      <description xml:lang="pl" sparkle:format="plain-text">- Fix letter navigation for unsaved contacts with the tilde mark (#1293)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1103,6 +1107,7 @@ NOWOŚCI
 - Wiadomości głosowe: w oknie redukcji szumów (Ustawienia &gt; Dźwięk) lista silników ma teraz dwa dodatkowe poziomy obok neuronowego i bramki szumów: „Średnia (SpeexDSP)” i „Lekka (WebRTC)”. Oba warianty przetwarzają całe nagranie przy wysyłaniu, bez pobierania modelu. Jeśli wybrany silnik nie może działać, używana jest podstawowa redukcja szumów, a WinZapp o tym informuje.
 - Ustawienia: zapisywanie ustawienia nie czeka już na bazę danych wiadomości, inne konto ani wolny dysk, więc okno i czytnik ekranu nie zacinają się podczas zapisywania ustawień.
 - Czaty: przycisk danych rozmowy pokazuje teraz nazwę kontaktu razem z jego obecnością (na przykład „Ana, online” lub „Ana, ostatnio widziano dziś o 15:48”), a Alt+T czyta nazwę przed obecnością, także gdy informacja o obecności jest niedostępna.
+- Rozmowy: wpisanie pierwszej litery na liście rozmów (i na liście zarchiwizowanych) znów prowadzi do niezapisanych kontaktów. Znak „~” przed ich nazwą zostaje, ale wyszukiwanie po literze go pomija.
 
 - Port lokalnego API: opcja „Uruchamiaj lokalne API na stałym porcie” w ustawieniach zaawansowanych obowiązuje teraz także dla silnika Neonize (port mostu), nie tylko dla WPPConnect, i nadal działa od następnego uruchomienia WinZapp. W Neonize port jest zapisywany dla całej kopii WinZapp i obowiązuje wszystkie konta, bo wszystkie dzielą jeden most (w WPPConnect nadal jest osobny dla każdego konta); pole pokazuje port silnika wybranego w Ustawienia &gt; Połączenie. Dwie kopie WinZapp mogą teraz działać z Neonize, każda na własnym porcie. Jeśli most już działa na innym porcie, WinZapp nie uruchamia drugiego i informuje o tym. Gdy port jest zajęty przez inny program, WinZapp wyświetla ostrzeżenie. Neonize pozostaje offline, a WPPConnect dobiera port zastępczy na bieżącą sesję.
 - Tłumaczenie wiadomości głosowych: na otrzymanej wiadomości głosowej lub pliku audio naciśnij Shift+Enter albo wybierz „Przetłumacz wiadomość” z menu kontekstowego. WinZapp użyje zapisanej transkrypcji. Gdy jej brakuje, skorzysta z dostępnego dostawcy AI online po uzyskaniu wymaganej zgody albo z Whispera na tym komputerze. Tekst przetłumaczy skonfigurowany dostawca tłumaczeń. Jeśli włączysz automatyczne tłumaczenie, WinZapp będzie także tłumaczyć automatycznie transkrybowane przychodzące wiadomości głosowe, o ile mieszczą się w limicie wieku wiadomości.
@@ -1331,7 +1336,7 @@ POPRAWKI
 - Nieprzeczytane i statusy: tytuł okna, zasobnik i zarchiwizowane liczą tylko czaty widoczne na liście, więc widmowe "(1)" z kanałów, statusów i ukrytych czatów już się nie pojawia. Dźwięk i głos statusu grają teraz także wtedy, gdy odtwarzacz nie może otworzyć pliku: WinZapp konwertuje go przez ffmpeg i odtwarza kopię.
 - Wiadomości głosowe: szum tła w pauzach mowy jest teraz ciągły, zamiast urywać się między ciszą. Biblioteka odtwarzająca dźwięk Opus (bassopus) została zaktualizowana do 2.4.3. WinZapp zawiera też bibliotekę BASS tej samej generacji (2.4.18), a wiadomości głosowe naprawdę dekoduje teraz zaktualizowana biblioteka.
 - Połączenia: gdy mikrofon lub głośnik dawał się otworzyć, ale odmawiał uruchomienia ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), połączenie próbuje teraz kolejnego urządzenia i trybu dźwięku zamiast kończyć się błędem „Nie można rozpocząć połączenia”.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
+      <description xml:lang="tr" sparkle:format="plain-text">- Fix letter navigation for unsaved contacts with the tilde mark (#1293)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1367,6 +1372,7 @@ YENİLİKLER
 - Sesli mesajlar: gürültü azaltıcı penceresinde (Ayarlar &gt; Ses) motor listesinde Sinirsel ve gürültü kapısının yanında iki seviye daha var: "Orta (SpeexDSP)" ve "Hafif (WebRTC)". İkisi de gönderirken kaydın tamamını temizler, indirilecek model yoktur. Seçilen motor çalışamazsa temel gürültü azaltma kullanılır ve WinZapp bunu bildirir.
 - Ayarlar: bir ayarı kaydetmek artık mesaj veritabanını, başka bir hesabı veya yavaş bir diski beklemiyor; böylece ayarlar kaydedilirken pencere ve ekran okuyucu takılmıyor.
 - Sohbetler: sohbet bilgileri düğmesi artık kişinin adını durumuyla birlikte gösteriyor (örneğin "Ana, çevrimiçi" veya "Ana, son görülme bugün 15:48"); Alt+T de durumdan önce adı okuyor, durum bilgisi olmadığında da.
+- Konuşmalar: konuşma listesinde (ve arşivlenenler listesinde) ilk harfi yazmak yeniden kayıtlı olmayan kişilere ulaşır. Adlarının önündeki "~" kalır, ancak harf araması onu atlar.
 
 - Yerel API bağlantı noktası: Gelişmiş ayarlardaki "Yerel API'yi sabit bir bağlantı noktasında başlat" seçeneği artık yalnızca WPPConnect için değil, Neonize motoru için de (köprünün bağlantı noktası) geçerli ve WinZapp'ın bir sonraki açılışında etkinleşmeye devam ediyor. Neonize ile bağlantı noktası WinZapp kopyasının tamamı için kaydedilir ve tüm hesaplar için geçerlidir, çünkü hepsi aynı köprüyü paylaşır (WPPConnect ile her hesaba özel kalır); kutu, Ayarlar &gt; Bağlantı'da seçilen motorun bağlantı noktasını gösterir. Artık iki WinZapp kopyası Neonize ile, her biri kendi noktasında çalışabilir. Köprü zaten başka bir noktada çalışıyorsa WinZapp ikincisini başlatmaz ve bunu bildirir. Nokta başka bir program tarafından kullanılıyorsa (Neonize veya WPPConnect sabit noktası), WinZapp artık çevrimdışı açmak ya da noktayı yalnızca günlükte değiştirmek yerine bir pencereyle uyarır.
 - Sesli mesajlar: aldığınız bir sesli mesajda veya ses dosyasında Shift+Enter tuşuna basın ya da bağlam menüsünden "Mesajı çevir" seçeneğini seçin. WinZapp mesajla birlikte kayıtlı olan yazıya dökümü kullanır; yoksa mesajı çevrimiçi yapay zeka sağlayıcılarınızla (her zamanki onay penceresiyle) veya bu bilgisayardaki Whisper ile yazıya döker ve metni ayarladığınız çeviri sağlayıcısıyla çevirir. Otomatik çeviri açıkken, otomatik olarak yazıya dökülen gelen sesli mesajlar da otomatik çeviri yaş sınırı içinde çevrilir.
@@ -1595,7 +1601,7 @@ DÜZELTMELER
 - Okunmamışlar ve durumlar: pencere başlığı, tepsi ve arşivlenenler yalnızca listede gösterilen sohbetleri sayar, böylece kanallardan, durumlardan ve gizli sohbetlerden gelen hayalet "(1)" artık görünmez. Durum sesi ve sesli durum, oynatıcı dosyayı açamadığında da artık çalar: WinZapp dosyayı ffmpeg ile dönüştürür ve kopyayı çalar.
 - Sesli mesajlar: konuşma duraklamalarındaki arka plan gürültüsü artık sessizlikler arasında kesilmek yerine sürekli kalır. Opus sesini çalan kitaplık (bassopus) 2.4.3. WinZapp ayrıca aynı nesilden BASS kitaplığını (2.4.18) içerir ve sesli mesajları artık gerçekten güncellenmiş kitaplık çözer.
 - Aramalar: bir mikrofon veya hoparlör açılıyor ama başlamayı reddediyorsa ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), arama artık "Arama başlatılamadı" hatasıyla bitmek yerine sıradaki cihazı ve ses modunu dener.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
+      <description xml:lang="ro" sparkle:format="plain-text">- Fix letter navigation for unsaved contacts with the tilde mark (#1293)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1631,6 +1637,7 @@ NOUTĂȚI
 - Mesaje vocale: în fereastra reducerii zgomotului (Setări &gt; Audio), lista de motoare are acum două niveluri în plus față de Neural și poarta de zgomot: "Medie (SpeexDSP)" și "Ușoară (WebRTC)". Ambele curăță toată înregistrarea la trimitere, fără niciun model de descărcat. Dacă motorul ales nu poate rula, se folosește reducerea de bază a zgomotului, iar WinZapp te anunță.
 - Setări: salvarea unei setări nu mai așteaptă baza de date a mesajelor, un alt cont sau un disc lent, astfel că fereastra și cititorul de ecran nu se mai blochează în timpul salvării setărilor.
 - Conversații: butonul de date ale conversației arată acum numele contactului împreună cu prezența (de exemplu, „Ana, online” sau „Ana, văzut ultima dată azi la 15:48”), iar Alt+T citește numele înaintea prezenței, și atunci când nu există informații despre prezență.
+- Conversații: tastarea primei litere în lista de conversații (și în cea de arhivate) ajunge din nou la contactele nesalvate. „~” dinaintea numelui rămâne, dar căutarea după literă îl ignoră.
 
 - Portul API-ului local: opțiunea „Pornește API-ul local pe un port fix” din setările Avansate se aplică acum și motorului Neonize (portul punții), nu doar WPPConnect, și continuă să aibă efect la următoarea pornire a WinZapp. Cu Neonize, portul se salvează pentru întreaga copie a WinZapp și se aplică tuturor conturilor, pentru că toate împart aceeași punte (cu WPPConnect rămâne al fiecărui cont); caseta arată portul motorului ales în Setări &gt; Conexiune. Două copii ale WinZapp pot rula acum cu Neonize, fiecare pe portul ei. Dacă puntea rulează deja pe alt port, WinZapp nu pornește una a doua și anunță. Când portul este ocupat de alt program (Neonize sau portul fix WPPConnect), WinZapp avertizează acum cu o fereastră, în loc să pornească offline sau să schimbe portul doar în jurnal.
 - Mesaje vocale: apasă Shift+Enter pe un mesaj vocal sau un fișier audio primit, ori alege "Tradu mesajul" din meniul contextual, pentru a-l traduce. WinZapp folosește transcrierea deja salvată cu mesajul; dacă nu există, îl transcrie cu furnizorii tăi de IA online (cu fereastra obișnuită de consimțământ) sau cu Whisper pe acest computer și traduce textul cu furnizorul de traducere configurat. Cu traducerea automată pornită, mesajele vocale primite și transcrise automat sunt traduse și ele, în limita de vechime a traducerii automate.
@@ -1859,7 +1866,7 @@ CORECTĂRI
 - Necitite și stări: titlul ferestrei, bara de sistem și arhivatele numără doar conversațiile afișate în listă, așa că „(1)” fantomă de la canale, stări și conversații ascunse nu mai apare. Sunetul și vocea unei stări se aud acum și când playerul nu poate deschide fișierul: WinZapp îl convertește cu ffmpeg și redă copia.
 - Mesaje vocale: zgomotul de fundal din pauzele vorbirii rămâne acum continuu, în loc să se taie între tăceri. Biblioteca care redă sunetul Opus (bassopus) a fost actualizată la 2.4.3. WinZapp include și biblioteca BASS din aceeași generație (2.4.18), iar acum biblioteca actualizată este cea care decodează cu adevărat mesajele vocale.
 - Apeluri: când un microfon sau un difuzor se deschidea, dar refuza să pornească ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), apelul încearcă acum următorul dispozitiv și mod audio, în loc să eșueze cu „Nu s-a putut porni apelul”.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
+      <description xml:lang="ar" sparkle:format="plain-text">- Fix letter navigation for unsaved contacts with the tilde mark (#1293)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -1895,6 +1902,7 @@ WHAT'S NEW
 - الرسائل الصوتية: في نافذة مخفض الضوضاء (الإعدادات &gt; الصوت)، تضم قائمة المحركات الآن مستويين إضافيين إلى جانب العصبي وبوابة الضوضاء: "متوسط (SpeexDSP)" و"خفيف (WebRTC)". كلاهما ينظف التسجيل كاملاً عند الإرسال دون تنزيل أي نموذج. إذا تعذر تشغيل المحرك المختار، يُستخدم تقليل الضوضاء الأساسي ويُعلمك WinZapp بذلك.
 - الإعدادات: لم يعد حفظ إعداد ينتظر قاعدة بيانات الرسائل أو حسابًا آخر أو قرصًا بطيئًا، فلا تتوقف النافذة وقارئ الشاشة أثناء حفظ الإعدادات.
 - المحادثات: يعرض زر بيانات المحادثة الآن اسم جهة الاتصال مع حالة حضورها (مثل "Ana، متصل" أو "Ana، آخر ظهور اليوم 15:48")، ويقرأ Alt+T الاسم قبل الحضور، وكذلك عند عدم توفر معلومات الحضور.
+- المحادثات: كتابة الحرف الأول في قائمة المحادثات (وقائمة المؤرشفة) تصل من جديد إلى جهات الاتصال غير المحفوظة. تبقى العلامة "~" قبل الاسم، لكن البحث بالحرف يتجاهلها.
 
 - منفذ واجهة API المحلية: خيار "بدء واجهة برمجة التطبيقات المحلية على منفذ ثابت" في الإعدادات المتقدمة يسري الآن على محرك Neonize أيضًا (منفذ الجسر)، وليس على WPPConnect فقط، ولا يزال يسري عند تشغيل WinZapp في المرة القادمة. مع Neonize يُحفظ المنفذ للنسخة كاملة من WinZapp ويسري على كل الحسابات، لأنها كلها تشترك في جسر واحد (أما مع WPPConnect فيبقى لكل حساب على حدة)؛ ويعرض الخيار منفذ المحرك المختار في الإعدادات &gt; الاتصال. يمكن الآن تشغيل نسختين من WinZapp مع Neonize، كل منهما على منفذها. وإذا كان الجسر يعمل بالفعل على منفذ آخر، لا يشغّل WinZapp جسرًا ثانيًا ويُنبّه إلى ذلك. وعندما يكون المنفذ مستخدمًا من برنامج آخر (Neonize أو المنفذ الثابت لـ WPPConnect)، ينبّه WinZapp الآن بنافذة، بدلًا من أن يبدأ دون اتصال أو يغيّر المنفذ مع تسجيل ذلك في السجل فقط.
 - الرسائل الصوتية: اضغط Shift+Enter على رسالة صوتية أو ملف صوتي مستلم، أو اختر "ترجمة الرسالة" من قائمة السياق، لترجمته. يستخدم WinZapp التفريغ النصي المحفوظ مع الرسالة؛ وإن لم يوجد فإنه يفرّغها عبر مزوّدي الذكاء الاصطناعي عبر الإنترنت لديك (مع نافذة الموافقة المعتادة) أو عبر Whisper على هذا الكمبيوتر، ثم يترجم النص بمزوّد الترجمة الذي أعددته. وعند تشغيل الترجمة التلقائية تُترجم أيضًا الرسائل الصوتية الواردة التي تُفرَّغ تلقائيًا، ضمن حد عمر الترجمة التلقائية.
@@ -2123,7 +2131,7 @@ FIXES
 - غير المقروءة والحالات: عنوان النافذة ومنطقة الإشعارات والمؤرشفة تعدّ فقط المحادثات المعروضة في القائمة، فلا يظهر «(1)» الوهمي من القنوات والحالات والمحادثات المخفية. صوت الحالة وصوتها يعملان الآن أيضًا عندما لا يستطيع المشغل فتح الملف: يحوّله WinZapp بواسطة ffmpeg ويشغّل النسخة.
 - الرسائل الصوتية: ضوضاء الخلفية في وقفات الكلام تبقى الآن مستمرة، بدل أن تتقطع بين الصمت. حُدّثت المكتبة التي تشغّل صوت Opus (bassopus) إلى 2.4.3. يتضمن WinZapp أيضًا مكتبة BASS من الجيل نفسه (2.4.18)، وأصبحت المكتبة المحدّثة هي التي تفكّ ترميز الرسائل الصوتية فعلًا.
 - المكالمات: عندما كان الميكروفون أو مكبر الصوت يُفتح لكنه يرفض البدء ("Error starting stream"، PaErrorCode -9999، WdmSyncIoctl 0x48F)، تجرّب المكالمة الآن الجهاز ووضع الصوت التاليين بدل أن تفشل برسالة تعذّر بدء المكالمة.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
+      <description xml:lang="it" sparkle:format="plain-text">- Fix letter navigation for unsaved contacts with the tilde mark (#1293)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -2159,6 +2167,7 @@ WHAT'S NEW
 - Voice messages: in the noise reducer window (Settings &gt; Audio), the engine list now has two more levels besides Neural and the noise gate: "Medium (SpeexDSP)" and "Light (WebRTC)". Both clean the whole recording when you send it, with no model to download. If the chosen one cannot run, the basic noise reduction is used and WinZapp says so.
 - Impostazioni: il salvataggio di un'impostazione non aspetta più il database dei messaggi, un altro account o un disco lento, quindi la finestra e lo screen reader non si bloccano mentre le impostazioni vengono salvate.
 - Chat: il pulsante "Dati della conversazione" ora mostra il nome del contatto insieme alla presenza (per esempio, "Ana, online" o "Ana, ultimo accesso oggi alle 15:48"), e Alt+T legge il nome prima della presenza, anche quando non ci sono informazioni di presenza.
+- Conversazioni: digitare la lettera iniziale nell'elenco delle conversazioni (e in quello delle archiviate) torna a raggiungere i contatti non salvati. La "~" prima del nome resta, ma la ricerca per lettera la ignora.
 
 - Porta dell'API locale: l'opzione "Avvia l'API locale su una porta fissa" delle impostazioni Avanzate vale ora anche per il motore Neonize (la porta del ponte), non solo per WPPConnect, e continua a valere al prossimo avvio di WinZapp. Con Neonize la porta viene salvata per l'intera copia di WinZapp e vale per tutti gli account, perché condividono lo stesso ponte (con WPPConnect resta di ciascun account); la casella mostra la porta del motore scelto in Impostazioni &gt; Connessione. Si possono eseguire due copie di WinZapp con Neonize, ciascuna su una porta propria. Se il ponte è già in esecuzione su un'altra porta, WinZapp non ne avvia un secondo e lo segnala. Quando la porta è occupata da un altro programma (Neonize o porta fissa di WPPConnect), WinZapp ora avvisa con una finestra, invece di avviarsi offline o cambiare porta solo nel registro.
 - Messaggi vocali: premi Shift+Invio su un messaggio vocale o un file audio ricevuto, oppure scegli "Traduci messaggio" nel menu contestuale, per tradurlo. WinZapp usa la trascrizione già salvata con il messaggio; senza, lo trascrive con i tuoi provider di IA online (con la solita finestra di consenso) o con Whisper su questo computer e traduce il testo con il provider di traduzione che hai configurato. Con la traduzione automatica attiva, anche i messaggi vocali in arrivo trascritti automaticamente vengono tradotti, entro il limite di età della traduzione automatica.
@@ -2387,7 +2396,7 @@ FIXES
 - Non letti e stati: il titolo della finestra, l'area di notifica e le archiviate contano solo le chat mostrate nell'elenco, così l'"(1)" fantasma di canali, stati e chat nascoste non compare più. L'audio e la voce di uno stato ora suonano anche quando il lettore non riesce ad aprire il file: WinZapp lo converte con ffmpeg e riproduce la copia.
 - Messaggi vocali: il rumore di fondo nelle pause del parlato ora resta continuo, invece di tagliarsi tra i silenzi. La libreria che riproduce l'audio Opus (bassopus) è stata aggiornata alla 2.4.3. WinZapp include anche la libreria BASS della stessa generazione (2.4.18), e ora è la libreria aggiornata a decodificare davvero i messaggi vocali.
 - Chiamate: quando un microfono o un altoparlante si apriva ma rifiutava di avviarsi ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), la chiamata ora prova il dispositivo e la modalità audio successivi invece di fallire con «Impossibile avviare la chiamata».</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Settings: saved transcriptions and advanced options on the Whisper page (#1203 phase 1b) (#1292)
+      <description xml:lang="cs" sparkle:format="plain-text">- Fix letter navigation for unsaved contacts with the tilde mark (#1293)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -2423,6 +2432,7 @@ NOVINKY
 - Hlasové zprávy: v okně redukce šumu (Nastavení &gt; Zvuk) mají motory vedle Neurálního a šumové brány dvě další úrovně: "Střední (SpeexDSP)" a "Lehká (WebRTC)". Obě vyčistí celou nahrávku při odeslání a nestahuje se žádný model. Pokud zvolený motor nelze spustit, použije se základní potlačení šumu a WinZapp to oznámí.
 - Nastavení: ukládání nastavení už nečeká na databázi zpráv, na jiný účet ani na pomalý disk, takže okno ani čtečka obrazovky se při ukládání nezasekávají.
 - Konverzace: tlačítko s údaji o konverzaci nyní zobrazuje jméno kontaktu spolu s jeho přítomností (například „Ana, online“ nebo „Ana, naposledy viděn dnes v 15:48“) a Alt+T čte jméno před přítomností, i když informace o přítomnosti není k dispozici.
+- Konverzace: zadání první písmene v seznamu konverzací (i archivovaných) opět najde neuložené kontakty. Znak „~“ před jejich jménem zůstává, ale hledání podle písmene ho přeskočí.
 
 - Port lokálního API: volba „Spouštět místní API na pevném portu” v pokročilém nastavení nyní platí i pro engine Neonize (port mostu), nejen pro WPPConnect, a nadále se projeví při dalším spuštění WinZappu. U Neonize se port ukládá pro celou kopii WinZappu a platí pro všechny účty, protože sdílejí jeden most (u WPPConnect zůstává zvlášť pro každý účet); políčko ukazuje port enginu vybraného v Nastavení &gt; Připojení. Dvě kopie WinZappu teď mohou běžet s Neonize, každá na vlastním portu. Pokud už most běží na jiném portu, WinZapp nespustí druhý a oznámí to. Když port používá jiný program (Neonize nebo pevný port WPPConnect), WinZapp nyní varuje oknem, místo aby se spustil offline nebo změnil port jen v záznamu.
 - Hlasové zprávy: stiskněte Shift+Enter na přijaté hlasové zprávě nebo zvukovém souboru, nebo zvolte "Přeložit zprávu" v místní nabídce, a přeložíte ji. WinZapp použije přepis již uložený u zprávy; pokud žádný není, přepíše ji vašimi online poskytovateli AI (s obvyklým oknem souhlasu) nebo pomocí Whisperu v tomto počítači a text přeloží nastaveným poskytovatelem překladu. Je-li zapnutý automatický překlad, přeloží se i příchozí hlasové zprávy přepsané automaticky, v rámci věkového limitu automatického překladu.
@@ -2651,6 +2661,15 @@ OPRAVY
 - Nepřečtené a stavy: titulek okna, oznamovací oblast a archivované počítají jen chaty zobrazené v seznamu, takže přízračné „(1)“ z kanálů, stavů a skrytých chatů se už neobjevuje. Zvuk a hlas stavu hrají nyní i tehdy, když přehrávač soubor nemůže otevřít: WinZapp ho převede pomocí ffmpeg a přehraje kopii.
 - Hlasové zprávy: hluk pozadí v pauzách řeči je nyní souvislý, místo aby se trhal mezi tichem. Knihovna přehrávající zvuk Opus (bassopus) byla aktualizována na 2.4.3. WinZapp také obsahuje knihovnu BASS stejné generace (2.4.18) a hlasové zprávy nyní skutečně dekóduje aktualizovaná knihovna.
 - Hovory: když se mikrofon nebo reproduktor dal otevřít, ale odmítl se spustit ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), hovor nyní zkusí další zařízení a režim zvuku místo selhání s chybou „Hovor se nepodařilo zahájit“.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6308alpha/WinZapp-macOS-arm64.zip" length="352568887" type="application/octet-stream" sparkle:edSignature="xALMtxiWgJ8WtqRjvBqBk7CzuokGDYIyY0lQS8haXZdbIASQSSiZua/lUNn6FsBC6WTHGZXN8ORIcKYTZfS3AQ=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6307alpha</title>
+      <pubDate>Sat, 19 Dec 2026 22:40:41 +0000</pubDate>
+      <sparkle:version>3.1.0.63071</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6307alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6307alpha/WinZapp-macOS-arm64.zip" length="352567558" type="application/octet-stream" sparkle:edSignature="biSAdaz4VCkKE1Igzht1hxpg4azgX5NyO/yFtyxdot3P2dCYy4N7h9OtEyK1tkiMPBCDPg1qWVb7g2krt9lDBg=="></enclosure>
     </item>
     <item>
@@ -2679,15 +2698,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6299alpha/WinZapp-macOS-arm64.zip" length="352359075" type="application/octet-stream" sparkle:edSignature="SV/3DZxAWa8bdaUwqSINtuBJtTyQyzC3IAb6BgQxcDxVbaR34cuS+8Wl71GuLqURmaxJGNUCCAKsphGKWLBECQ=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6298alpha</title>
-      <pubDate>Sat, 19 Dec 2026 01:52:53 +0000</pubDate>
-      <sparkle:version>3.1.0.62981</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6298alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6298alpha/WinZapp-macOS-arm64.zip" length="352096768" type="application/octet-stream" sparkle:edSignature="mc6oaePSeDHrh40sGkt3z0zXHrNsTIcfN7W4OwQh6lO1CD7NU6ebqq158QsxPu1LUVZAvBEaYGkjd4eKRZbXBw=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3805,6 +3815,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: IYew+AuUGxRz6RINoD42Pu0f81PH2XTcquKIKLQjvWmRKlTwBPk/uD5St/+FIvdyhWo5zLXeqqisCw86QnjQBA==
-length: 1124118
+edSignature: kdD3oTuUkPJTz+zw3Px1or5T29jc15rzPMX1SSZmpjKFd9Ro8emx3yJPsXI57/98IM7TebPRVY/lDsseZCI5BA==
+length: 1126024
 -->
