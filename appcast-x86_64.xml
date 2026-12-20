@@ -5,14 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6310alpha</title>
-      <pubDate>Sun, 20 Dec 2026 21:08:46 +0000</pubDate>
-      <sparkle:version>3.1.0.63101</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6310alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6311alpha</title>
+      <pubDate>Sun, 20 Dec 2026 23:18:05 +0000</pubDate>
+      <sparkle:version>3.1.0.63111</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6311alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.113 (#1296)
-- UI freezes on some computers: instrumentation, thread names and first fixes (#1290)
+      <description xml:lang="en" sparkle:format="plain-text">- Changelog: freeze instrumentation and first fixes (#1290) (#1298)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -276,9 +275,9 @@ FIXES
 - Channels and stickers: forwarding a photo, video, audio or sticker from a channel now also works when the media arrived without its download details stored: WinZapp downloads the file and sends it again encrypted, so the message really reaches its destination. A sticker's sound keeps its speed and progress controls beside the sticker, also when pausing and resuming; the speed button comes before "Read text on this computer" in Tab order, and "Downloading..." is no longer spoken for a sticker's sound.
 - Unread and status: the window title, the tray and the archived count now count only the chats shown in the list, so the ghost "(1)" from channels, status and hidden chats no longer appears. Status audio and voice now also play when the player cannot open the file: WinZapp converts it with ffmpeg and plays the copy.
 - Voice messages: the background noise in the pauses of speech now stays continuous instead of chopping into bursts and silence. The library that plays Opus audio (bassopus) was updated to 2.4.3. WinZapp also ships the matching BASS library (2.4.18), and the updated library is now the one that actually decodes voice messages.
-- Calls: when a microphone or speaker could be opened but refused to start ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), the call now tries the next device and audio mode instead of failing with "Could not start the call".</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.113 (#1296)
-- UI freezes on some computers: instrumentation, thread names and first fixes (#1290)
+- Calls: when a microphone or speaker could be opened but refused to start ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), the call now tries the next device and audio mode instead of failing with "Could not start the call".
+- Freezes (PR 1290, issue 1294): WinZapp now names all of its threads and logs, without names, numbers or texts, what was running when the window freezes, slow calls to the database, speech and the log, and one line per launch about the computer and the screen reader in use. F5 and Shift+F5 check the connection in the background instead of holding the window for up to 30 seconds. Database writes that could stall the window now happen in the background, and the check for misfiled groups no longer repeats on every launch.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Changelog: freeze instrumentation and first fixes (#1290) (#1298)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -542,9 +541,9 @@ CORREÇÕES
 - Canais e figurinhas: encaminhar uma foto, vídeo, áudio ou figurinha de um canal agora funciona também quando a mídia veio sem os dados de download guardados: o WinZapp baixa o arquivo e o envia de novo criptografado, então a mensagem chega de verdade ao destino. O som de uma figurinha mantém os controles de velocidade e de progresso junto da figurinha, também ao pausar e continuar; o botão de velocidade vem antes de "Ler o texto neste computador" na ordem do Tab, e o aviso "Baixando..." não é mais falado para o som da figurinha.
 - Não lidas e status: o título da janela, a bandeja e as arquivadas contam só as conversas que aparecem na lista, então o "(1)" fantasma de canais, status e conversas escondidas não aparece mais. O áudio e a voz de um status agora tocam também quando o reprodutor não consegue abrir o arquivo: o WinZapp converte com o ffmpeg e toca a cópia.
 - Mensagens de voz: o ruído de fundo nas pausas da fala agora fica contínuo, em vez de picotar entre silêncios. A biblioteca que toca o áudio Opus (bassopus) foi atualizada para a 2.4.3. O WinZapp também traz a biblioteca BASS da mesma geração (2.4.18), e agora é a biblioteca atualizada que decodifica de verdade as mensagens de voz.
-- Chamadas: quando um microfone ou alto-falante abria mas se recusava a iniciar ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), a chamada agora tenta o próximo dispositivo e modo de áudio em vez de falhar com "Não foi possível iniciar a ligação".</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.113 (#1296)
-- UI freezes on some computers: instrumentation, thread names and first fixes (#1290)
+- Chamadas: quando um microfone ou alto-falante abria mas se recusava a iniciar ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), a chamada agora tenta o próximo dispositivo e modo de áudio em vez de falhar com "Não foi possível iniciar a ligação".
+- Travamentos (PR 1290, issue 1294): o WinZapp agora nomeia todas as suas threads e registra no log, sem nomes, números nem textos, o que estava rodando quando a janela trava, as chamadas lentas ao banco de dados, à fala e ao log, e uma linha por abertura com o computador e o leitor de tela em uso. F5 e Shift+F5 verificam a conexão em segundo plano, em vez de segurar a janela por até 30 segundos. Gravações no banco que podiam parar a janela agora acontecem em segundo plano, e a verificação de grupos mal arquivados não repete a cada abertura.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Changelog: freeze instrumentation and first fixes (#1290) (#1298)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -808,9 +807,9 @@ CORREÇÕES
 - Canais e autocolantes: reencaminhar uma foto, vídeo, áudio ou autocolante de um canal agora funciona também quando o ficheiro chegou sem os dados de transferência guardados: o WinZapp transfere o ficheiro e envia-o de novo encriptado, para a mensagem chegar mesmo ao destino. O som de um autocolante mantém os controlos de velocidade e de progresso junto do autocolante, também ao pausar e continuar; o botão de velocidade vem antes de "Ler o texto neste computador" na ordem do Tab, e o aviso "A transferir..." deixa de ser falado para o som do autocolante.
 - Não lidas e estados: o título da janela, o tabuleiro e as arquivadas contam só as conversas que aparecem na lista, por isso o "(1)" fantasma de canais, estados e conversas escondidas deixa de aparecer. O áudio e a voz de um estado agora tocam também quando o leitor não consegue abrir o ficheiro: o WinZapp converte com o ffmpeg e toca a cópia.
 - Mensagens de voz: o ruído de fundo nas pausas da fala fica agora contínuo, em vez de cortar entre silêncios. A biblioteca que toca o áudio Opus (bassopus) foi atualizada para a 2.4.3. O WinZapp também traz a biblioteca BASS da mesma geração (2.4.18), e agora é a biblioteca atualizada que descodifica de facto as mensagens de voz.
-- Chamadas: quando um microfone ou altifalante abria mas se recusava a iniciar ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), a chamada passa a tentar o dispositivo e o modo de áudio seguintes em vez de falhar com "Não foi possível iniciar a chamada".</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.113 (#1296)
-- UI freezes on some computers: instrumentation, thread names and first fixes (#1290)
+- Chamadas: quando um microfone ou altifalante abria mas se recusava a iniciar ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), a chamada passa a tentar o dispositivo e o modo de áudio seguintes em vez de falhar com "Não foi possível iniciar a chamada".
+- Bloqueios (PR 1290, issue 1294): o WinZapp passa a dar nome a todas as suas threads e regista no registo, sem nomes, números nem textos, o que estava a correr quando a janela bloqueia, as chamadas lentas à base de dados, à voz e ao registo, e uma linha por arranque com o computador e o leitor de ecrã em uso. F5 e Shift+F5 verificam a ligação em segundo plano, em vez de prenderem a janela até 30 segundos. As gravações na base de dados que podiam parar a janela passam a ser feitas em segundo plano, e a verificação de grupos mal arquivados deixa de se repetir em cada arranque.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Changelog: freeze instrumentation and first fixes (#1290) (#1298)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1074,9 +1073,9 @@ CORRECCIONES
 - Canales y stickers: reenviar una foto, un vídeo, un audio o un sticker de un canal ahora funciona también cuando el archivo llegó sin los datos de descarga guardados: WinZapp descarga el archivo y lo envía de nuevo cifrado, para que el mensaje llegue de verdad a su destino. El sonido de un sticker mantiene los controles de velocidad y de progreso junto al sticker, también al pausar y continuar; el botón de velocidad va antes de "Leer el texto en este equipo" en el orden del Tab, y el aviso "Descargando..." ya no se dice para el sonido del sticker.
 - No leídos y estados: el título de la ventana, la bandeja y las archivadas cuentan solo las conversaciones que aparecen en la lista, así que el "(1)" fantasma de canales, estados y conversaciones ocultas ya no aparece. El audio y la voz de un estado ahora suenan también cuando el reproductor no puede abrir el archivo: WinZapp lo convierte con ffmpeg y reproduce la copia.
 - Mensajes de voz: el ruido de fondo en las pausas del habla ahora se mantiene continuo, en vez de cortarse entre silencios. La biblioteca que reproduce el audio Opus (bassopus) se actualizó a la 2.4.3. WinZapp también incluye la biblioteca BASS de la misma generación (2.4.18), y ahora es la biblioteca actualizada la que realmente decodifica los mensajes de voz.
-- Llamadas: cuando un micrófono o altavoz se abría pero se negaba a iniciar ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), la llamada ahora prueba el siguiente dispositivo y modo de audio en lugar de fallar con «No se pudo iniciar la llamada».</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.113 (#1296)
-- UI freezes on some computers: instrumentation, thread names and first fixes (#1290)
+- Llamadas: cuando un micrófono o altavoz se abría pero se negaba a iniciar ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), la llamada ahora prueba el siguiente dispositivo y modo de audio en lugar de fallar con «No se pudo iniciar la llamada».
+- Bloqueos (PR 1290, issue 1294): WinZapp ahora da nombre a todos sus hilos y registra, sin nombres, números ni textos, lo que se estaba ejecutando cuando la ventana se bloquea, las llamadas lentas a la base de datos, a la voz y al registro, y una línea por inicio con el equipo y el lector de pantalla en uso. F5 y Mayús+F5 comprueban la conexión en segundo plano, en lugar de retener la ventana hasta 30 segundos. Las escrituras en la base de datos que podían detener la ventana ahora se hacen en segundo plano, y la comprobación de grupos mal archivados ya no se repite en cada inicio.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Changelog: freeze instrumentation and first fixes (#1290) (#1298)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1340,9 +1339,9 @@ POPRAWKI
 - Kanały i naklejki: przekazywanie zdjęcia, filmu, dźwięku lub naklejki z kanału działa teraz także wtedy, gdy plik przyszedł bez zapisanych danych pobierania: WinZapp pobiera plik i wysyła go ponownie zaszyfrowany, więc wiadomość naprawdę dociera do celu. Dźwięk naklejki zachowuje elementy sterowania prędkością i postępem przy naklejce, także po wstrzymaniu i wznowieniu; przycisk prędkości jest przed "Odczytaj tekst na tym komputerze" w kolejności Tab, a komunikat "Pobieranie..." nie jest już wypowiadany dla dźwięku naklejki.
 - Nieprzeczytane i statusy: tytuł okna, zasobnik i zarchiwizowane liczą tylko czaty widoczne na liście, więc widmowe "(1)" z kanałów, statusów i ukrytych czatów już się nie pojawia. Dźwięk i głos statusu grają teraz także wtedy, gdy odtwarzacz nie może otworzyć pliku: WinZapp konwertuje go przez ffmpeg i odtwarza kopię.
 - Wiadomości głosowe: szum tła w pauzach mowy jest teraz ciągły, zamiast urywać się między ciszą. Biblioteka odtwarzająca dźwięk Opus (bassopus) została zaktualizowana do 2.4.3. WinZapp zawiera też bibliotekę BASS tej samej generacji (2.4.18), a wiadomości głosowe naprawdę dekoduje teraz zaktualizowana biblioteka.
-- Połączenia: gdy mikrofon lub głośnik dawał się otworzyć, ale odmawiał uruchomienia ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), połączenie próbuje teraz kolejnego urządzenia i trybu dźwięku zamiast kończyć się błędem „Nie można rozpocząć połączenia”.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.113 (#1296)
-- UI freezes on some computers: instrumentation, thread names and first fixes (#1290)
+- Połączenia: gdy mikrofon lub głośnik dawał się otworzyć, ale odmawiał uruchomienia ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), połączenie próbuje teraz kolejnego urządzenia i trybu dźwięku zamiast kończyć się błędem „Nie można rozpocząć połączenia”.
+- Zawieszenia (PR 1290, issue 1294): WinZapp nazywa teraz wszystkie swoje wątki i zapisuje w dzienniku, bez nazw, numerów ani tekstów, co działało w chwili zawieszenia okna, wolne wywołania bazy danych, mowy i dziennika oraz jedną linię na uruchomienie z danymi komputera i używanego czytnika ekranu. F5 i Shift+F5 sprawdzają połączenie w tle, zamiast blokować okno nawet na 30 sekund. Zapisy do bazy danych, które mogły zatrzymać okno, odbywają się teraz w tle, a sprawdzanie źle zapisanych grup nie powtarza się przy każdym uruchomieniu.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Changelog: freeze instrumentation and first fixes (#1290) (#1298)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1606,9 +1605,9 @@ DÜZELTMELER
 - Kanallar ve çıkartmalar: bir kanaldan fotoğraf, video, ses veya çıkartma iletmek, dosya indirme bilgileri kaydedilmeden geldiğinde de artık çalışıyor: WinZapp dosyayı indirip şifreli olarak yeniden gönderir, böylece mesaj gerçekten hedefine ulaşır. Bir çıkartmanın sesi, duraklatma ve sürdürmede de hız ve ilerleme denetimlerini çıkartmanın yanında tutar; hız düğmesi Sekme sırasında "Metni bu bilgisayarda oku" öğesinden önce gelir ve çıkartma sesi için "İndiriliyor..." artık söylenmez.
 - Okunmamışlar ve durumlar: pencere başlığı, tepsi ve arşivlenenler yalnızca listede gösterilen sohbetleri sayar, böylece kanallardan, durumlardan ve gizli sohbetlerden gelen hayalet "(1)" artık görünmez. Durum sesi ve sesli durum, oynatıcı dosyayı açamadığında da artık çalar: WinZapp dosyayı ffmpeg ile dönüştürür ve kopyayı çalar.
 - Sesli mesajlar: konuşma duraklamalarındaki arka plan gürültüsü artık sessizlikler arasında kesilmek yerine sürekli kalır. Opus sesini çalan kitaplık (bassopus) 2.4.3. WinZapp ayrıca aynı nesilden BASS kitaplığını (2.4.18) içerir ve sesli mesajları artık gerçekten güncellenmiş kitaplık çözer.
-- Aramalar: bir mikrofon veya hoparlör açılıyor ama başlamayı reddediyorsa ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), arama artık "Arama başlatılamadı" hatasıyla bitmek yerine sıradaki cihazı ve ses modunu dener.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.113 (#1296)
-- UI freezes on some computers: instrumentation, thread names and first fixes (#1290)
+- Aramalar: bir mikrofon veya hoparlör açılıyor ama başlamayı reddediyorsa ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), arama artık "Arama başlatılamadı" hatasıyla bitmek yerine sıradaki cihazı ve ses modunu dener.
+- Donmalar (PR 1290, issue 1294): WinZapp artık tüm iş parçacıklarına ad veriyor ve pencere donduğunda nelerin çalıştığını, veritabanına, konuşmaya ve günlüğe yapılan yavaş çağrıları, ayrıca her açılışta bilgisayar ve kullanılan ekran okuyucu hakkında tek bir satırı, ad, numara veya metin olmadan günlüğe yazıyor. F5 ve Shift+F5 bağlantıyı pencereyi 30 saniyeye kadar bekletmek yerine arka planda denetliyor. Pencereyi durdurabilen veritabanı yazma işlemleri artık arka planda yapılıyor ve yanlış arşivlenmiş grupların denetimi her açılışta tekrarlanmıyor.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Changelog: freeze instrumentation and first fixes (#1290) (#1298)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1872,9 +1871,9 @@ CORECTĂRI
 - Canale și autocolante: redirecționarea unei fotografii, a unui videoclip, a unui sunet sau a unui autocolant dintr-un canal funcționează acum și când fișierul a sosit fără datele de descărcare salvate: WinZapp descarcă fișierul și îl trimite din nou criptat, ca mesajul să ajungă cu adevărat la destinație. Sunetul unui autocolant își păstrează controalele de viteză și de progres lângă autocolant, și la pauză și la reluare; butonul de viteză vine înainte de „Citește textul pe acest computer” în ordinea Tab, iar anunțul „Se descarcă...” nu mai este rostit pentru sunetul autocolantului.
 - Necitite și stări: titlul ferestrei, bara de sistem și arhivatele numără doar conversațiile afișate în listă, așa că „(1)” fantomă de la canale, stări și conversații ascunse nu mai apare. Sunetul și vocea unei stări se aud acum și când playerul nu poate deschide fișierul: WinZapp îl convertește cu ffmpeg și redă copia.
 - Mesaje vocale: zgomotul de fundal din pauzele vorbirii rămâne acum continuu, în loc să se taie între tăceri. Biblioteca care redă sunetul Opus (bassopus) a fost actualizată la 2.4.3. WinZapp include și biblioteca BASS din aceeași generație (2.4.18), iar acum biblioteca actualizată este cea care decodează cu adevărat mesajele vocale.
-- Apeluri: când un microfon sau un difuzor se deschidea, dar refuza să pornească ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), apelul încearcă acum următorul dispozitiv și mod audio, în loc să eșueze cu „Nu s-a putut porni apelul”.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.113 (#1296)
-- UI freezes on some computers: instrumentation, thread names and first fixes (#1290)
+- Apeluri: când un microfon sau un difuzor se deschidea, dar refuza să pornească ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), apelul încearcă acum următorul dispozitiv și mod audio, în loc să eșueze cu „Nu s-a putut porni apelul”.
+- Blocări (PR 1290, issue 1294): WinZapp dă acum nume tuturor firelor sale de execuție și înregistrează în jurnal, fără nume, numere sau texte, ce rula când fereastra se blochează, apelurile lente către baza de date, voce și jurnal, plus o linie la fiecare pornire despre computer și cititorul de ecran folosit. F5 și Shift+F5 verifică conexiunea în fundal, în loc să țină fereastra blocată până la 30 de secunde. Scrierile în baza de date care puteau opri fereastra se fac acum în fundal, iar verificarea grupurilor arhivate greșit nu se mai repetă la fiecare pornire.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Changelog: freeze instrumentation and first fixes (#1290) (#1298)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2138,9 +2137,9 @@ FIXES
 - القنوات والملصقات: إعادة توجيه صورة أو فيديو أو صوت أو ملصق من قناة تعمل الآن أيضًا عندما يصل الملف دون بيانات التنزيل المحفوظة: ينزّل WinZapp الملف ويرسله من جديد مشفرًا، لتصل الرسالة فعلًا إلى وجهتها. يحتفظ صوت الملصق بأدوات التحكم في السرعة والتقدم بجانب الملصق، أيضًا عند الإيقاف المؤقت والاستئناف؛ ويأتي زر السرعة قبل «قراءة النص على هذا الكمبيوتر» في ترتيب Tab، ولم يعد يُقال تنبيه «جارٍ التنزيل...» لصوت الملصق.
 - غير المقروءة والحالات: عنوان النافذة ومنطقة الإشعارات والمؤرشفة تعدّ فقط المحادثات المعروضة في القائمة، فلا يظهر «(1)» الوهمي من القنوات والحالات والمحادثات المخفية. صوت الحالة وصوتها يعملان الآن أيضًا عندما لا يستطيع المشغل فتح الملف: يحوّله WinZapp بواسطة ffmpeg ويشغّل النسخة.
 - الرسائل الصوتية: ضوضاء الخلفية في وقفات الكلام تبقى الآن مستمرة، بدل أن تتقطع بين الصمت. حُدّثت المكتبة التي تشغّل صوت Opus (bassopus) إلى 2.4.3. يتضمن WinZapp أيضًا مكتبة BASS من الجيل نفسه (2.4.18)، وأصبحت المكتبة المحدّثة هي التي تفكّ ترميز الرسائل الصوتية فعلًا.
-- المكالمات: عندما كان الميكروفون أو مكبر الصوت يُفتح لكنه يرفض البدء ("Error starting stream"، PaErrorCode -9999، WdmSyncIoctl 0x48F)، تجرّب المكالمة الآن الجهاز ووضع الصوت التاليين بدل أن تفشل برسالة تعذّر بدء المكالمة.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.113 (#1296)
-- UI freezes on some computers: instrumentation, thread names and first fixes (#1290)
+- المكالمات: عندما كان الميكروفون أو مكبر الصوت يُفتح لكنه يرفض البدء ("Error starting stream"، PaErrorCode -9999، WdmSyncIoctl 0x48F)، تجرّب المكالمة الآن الجهاز ووضع الصوت التاليين بدل أن تفشل برسالة تعذّر بدء المكالمة.
+- التجمد (PR 1290، issue 1294): يسمّي WinZapp الآن جميع خيوطه ويسجّل في السجل، دون أسماء أو أرقام أو نصوص، ما كان يعمل عند تجمد النافذة، والاستدعاءات البطيئة لقاعدة البيانات والنطق والسجل، وسطرًا واحدًا لكل تشغيل عن الكمبيوتر وقارئ الشاشة المستخدم. يتحقق F5 وShift+F5 من الاتصال في الخلفية بدلًا من تعليق النافذة حتى 30 ثانية. وأصبحت عمليات الكتابة في قاعدة البيانات التي قد توقف النافذة تتم في الخلفية، ولم يعد فحص المجموعات المحفوظة خطأً يتكرر عند كل تشغيل.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Changelog: freeze instrumentation and first fixes (#1290) (#1298)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -2404,9 +2403,9 @@ FIXES
 - Canali e adesivi: inoltrare una foto, un video, un audio o un adesivo da un canale ora funziona anche quando il file è arrivato senza i dati di download salvati: WinZapp scarica il file e lo invia di nuovo cifrato, così il messaggio arriva davvero a destinazione. Il suono di un adesivo mantiene i controlli di velocità e di avanzamento accanto all'adesivo, anche in pausa e alla ripresa; il pulsante della velocità viene prima di "Leggi il testo su questo computer" nell'ordine del Tab, e l'avviso "Download in corso..." non viene più detto per il suono dell'adesivo.
 - Non letti e stati: il titolo della finestra, l'area di notifica e le archiviate contano solo le chat mostrate nell'elenco, così l'"(1)" fantasma di canali, stati e chat nascoste non compare più. L'audio e la voce di uno stato ora suonano anche quando il lettore non riesce ad aprire il file: WinZapp lo converte con ffmpeg e riproduce la copia.
 - Messaggi vocali: il rumore di fondo nelle pause del parlato ora resta continuo, invece di tagliarsi tra i silenzi. La libreria che riproduce l'audio Opus (bassopus) è stata aggiornata alla 2.4.3. WinZapp include anche la libreria BASS della stessa generazione (2.4.18), e ora è la libreria aggiornata a decodificare davvero i messaggi vocali.
-- Chiamate: quando un microfono o un altoparlante si apriva ma rifiutava di avviarsi ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), la chiamata ora prova il dispositivo e la modalità audio successivi invece di fallire con «Impossibile avviare la chiamata».</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.113 (#1296)
-- UI freezes on some computers: instrumentation, thread names and first fixes (#1290)
+- Chiamate: quando un microfono o un altoparlante si apriva ma rifiutava di avviarsi ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), la chiamata ora prova il dispositivo e la modalità audio successivi invece di fallire con «Impossibile avviare la chiamata».
+- Blocchi (PR 1290, issue 1294): WinZapp ora dà un nome a tutti i suoi thread e registra, senza nomi, numeri né testi, che cosa era in esecuzione quando la finestra si blocca, le chiamate lente al database, alla voce e al registro, e una riga per avvio con il computer e lo screen reader in uso. F5 e Maiusc+F5 controllano la connessione in secondo piano, invece di tenere ferma la finestra fino a 30 secondi. Le scritture nel database che potevano bloccare la finestra ora avvengono in secondo piano, e il controllo dei gruppi archiviati male non si ripete a ogni avvio.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Changelog: freeze instrumentation and first fixes (#1290) (#1298)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -2670,7 +2669,17 @@ OPRAVY
 - Kanály a samolepky: přeposílání fotky, videa, zvuku nebo samolepky z kanálu nyní funguje i tehdy, když soubor přišel bez uložených údajů ke stažení: WinZapp soubor stáhne a pošle ho znovu zašifrovaný, takže zpráva opravdu dorazí do cíle. Zvuk samolepky si ponechává ovládání rychlosti a průběhu u samolepky, i při pozastavení a pokračování; tlačítko rychlosti je v pořadí Tab před „Přečíst text v tomto počítači“ a hlášení „Stahování...“ se pro zvuk samolepky už neříká.
 - Nepřečtené a stavy: titulek okna, oznamovací oblast a archivované počítají jen chaty zobrazené v seznamu, takže přízračné „(1)“ z kanálů, stavů a skrytých chatů se už neobjevuje. Zvuk a hlas stavu hrají nyní i tehdy, když přehrávač soubor nemůže otevřít: WinZapp ho převede pomocí ffmpeg a přehraje kopii.
 - Hlasové zprávy: hluk pozadí v pauzách řeči je nyní souvislý, místo aby se trhal mezi tichem. Knihovna přehrávající zvuk Opus (bassopus) byla aktualizována na 2.4.3. WinZapp také obsahuje knihovnu BASS stejné generace (2.4.18) a hlasové zprávy nyní skutečně dekóduje aktualizovaná knihovna.
-- Hovory: když se mikrofon nebo reproduktor dal otevřít, ale odmítl se spustit ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), hovor nyní zkusí další zařízení a režim zvuku místo selhání s chybou „Hovor se nepodařilo zahájit“.</description>
+- Hovory: když se mikrofon nebo reproduktor dal otevřít, ale odmítl se spustit ("Error starting stream", PaErrorCode -9999, WdmSyncIoctl 0x48F), hovor nyní zkusí další zařízení a režim zvuku místo selhání s chybou „Hovor se nepodařilo zahájit“.
+- Zamrzání (PR 1290, issue 1294): WinZapp nyní pojmenovává všechna svá vlákna a do protokolu zapisuje, bez jmen, čísel a textů, co běželo ve chvíli zamrznutí okna, pomalá volání databáze, hlasového výstupu a protokolu a jeden řádek při každém spuštění o počítači a používaném čtečce obrazovky. F5 a Shift+F5 kontrolují připojení na pozadí, místo aby okno blokovaly až 30 sekund. Zápisy do databáze, které mohly okno zastavit, se nyní dějí na pozadí a kontrola špatně zařazených skupin se už neopakuje při každém spuštění.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6311alpha/WinZapp-macOS-x86_64.zip" length="394896154" type="application/octet-stream" sparkle:edSignature="LH+wulml3GUIpdLL4R+VQt9CryU29Tjgx5oVTUy+2SEh8ha1fVr81aDWBoOBgWCLIfk/1G8iSM5Z/324nmCoCg=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6310alpha</title>
+      <pubDate>Sun, 20 Dec 2026 21:08:46 +0000</pubDate>
+      <sparkle:version>3.1.0.63101</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6310alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6310alpha/WinZapp-macOS-x86_64.zip" length="395053444" type="application/octet-stream" sparkle:edSignature="Ahtqr9hnN8vmgkGJ8QMwG+pq6Te6j4CaNpUOw1Kbicb8AENzA9FwtfowIuxy40AI3ffK/a14BUHE/Qw9w/qNCQ=="></enclosure>
     </item>
     <item>
@@ -2699,15 +2708,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6306alpha/WinZapp-macOS-x86_64.zip" length="394849333" type="application/octet-stream" sparkle:edSignature="Lsf/nbshaAkXz3F81i3qs+u0SQMSobIV6MSgw1+bgmBwmYtQ8ft8JAdapHJbwvIfmBW3K0b1E3869eTP1958DA=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6305alpha</title>
-      <pubDate>Sat, 19 Dec 2026 19:57:50 +0000</pubDate>
-      <sparkle:version>3.1.0.63051</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6305alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6305alpha/WinZapp-macOS-x86_64.zip" length="394847142" type="application/octet-stream" sparkle:edSignature="7ptYbl6949kKBqCOexdpgr7/lbD/1urW6RPtrh8FpQ5IJ8p09VEpGdpkWMMn272WWU4NLwHZV+/fPEpZiSxcCg=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3825,6 +3825,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: vZfbDi6GeZd1ekU7PFuu6E4/y/XOr0S2Et6kBLSgJ2uEUGnxlFAHCCLnW2afJ8binl6ISY4m7Yr6N7Doyw1UCg==
-length: 1126613
+edSignature: BnXYsnwzKNOZZ54K2AkS+SHqMETs8yZ+FHYLtpv/rbXjIxErX8e9ppWnewpaMFq1CsajYtyyCUFtllrX6ufcAA==
+length: 1131986
 -->
