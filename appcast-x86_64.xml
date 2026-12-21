@@ -5,26 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6322alpha</title>
-      <pubDate>Mon, 21 Dec 2026 14:33:07 +0000</pubDate>
-      <sparkle:version>3.1.0.63221</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6322alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6325alpha</title>
+      <pubDate>Mon, 21 Dec 2026 15:20:07 +0000</pubDate>
+      <sparkle:version>3.1.0.63251</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6325alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Forget the oldest own sent id first (#1303)
-- Keep a message's furthest delivery stage when a sync replaces it (#1302)
-- Speed up search text normalization (#1305)
-- Open long chats faster (#1304)
-- Write server-event database changes off the window thread (supersedes #1306) (#1307)
-- Changelog: faster search text normalization (#1305) (#1310)
-- Changelog entry for #1303 (own sent ids) (#1309)
-- Changelog entry for #1302 (furthest delivery stage kept on sync) (#1308)
+      <description xml:lang="en" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
+- Changelog for faster opening of long chats (#1304) (#1311)
+- Open a chat in two database waits instead of three (#1313)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Opening a chat during a sync waits less: WinZapp counts the messages and reads the chat's page in two database queries instead of three, so the chat opens faster while the sync's writes are queued.
 - Stability: clearing a chat or deleting a message on the phone, changing a profile picture and pinning or unpinning a chat no longer write to the database on the window thread. The changes go through one ordered writer with an encrypted journal that is replayed at the next start, so closing WinZapp neither waits for the database nor loses a change.
+- Opening very long chats is faster: WinZapp reads each form of the chat identifier in index order instead of sorting the whole history (PR 1304, by tareh7z).
 - Local conversation import (filters, progress bars, and automatic restart): in "Import local conversations...", you can now filter messages and media together by Conversations (All conversations, Private chats only, Groups only, or Specific conversations using the same searchable, background-loaded selection list as Forward, with Ctrl+Space, Space in selection mode, Shift+Arrows, and Ctrl+Shift+Space) and by Period (All dates, Last month, Last 6 months, Last year, or Custom range using your Windows regional date format), as well as filter copied media by direction (Sent and received, Received only, or Sent by me only) while keeping all text intact. Analyzing a backup, loading conversations, and undoing an import now show accessible progress bars; safety backups live in their own "Safety backups..." button (automatically keeping up to the 3 most recent copies and removing media added by an import on Undo), and confirming an import or undo now restarts WinZapp automatically in a single step and opens the progress dialog immediately. Older-history loading (Ctrl+Home) and stored-history search also fall back cleanly across @lid and phone JID aliases.
 - Settings (issue 1203): the "Saved transcriptions" and "Advanced options" windows of the Transcription page become part of the Whisper page. Saved transcriptions keep their save check box, the model and the clear buttons; the advanced options keep the calculation precision and a check list, "Processing options:", with keeping the model in memory and transcribing without the progress window.
 - Settings (issue 1203): the "Statuses" window of the Transcription page is now part of the page. Its three options become one check list, "Statuses:", followed by the button that clears the saved status transcriptions.
@@ -175,6 +172,7 @@ WHAT'S NEW
 
 FIXES
 
+- Groups (Neonize): a group admin now sees "Delete for everyone" on other members' messages too, even after reopening WinZapp. Before, only "Delete for me" appeared because the participant list did not come with the conversation.
 - Messages: after a chat sync, a message already shown as read (or played) no longer goes back to delivered when the ack from WhatsApp Web lags behind. The sync keeps the furthest delivery stage, on screen and on disk (PR 1302, by tareh7z).
 - Broadcast lists (Neonize): broadcast list conversations now show up in the conversation list, as in WhatsApp for Windows. Before, WinZapp hid them along with statuses, and Neonize also dropped them when importing history. Lists dropped earlier come back with the next history sync; new messages already appear.
 - Status: viewing a contact's status in WinZapp now marks it as seen on the phone too, and lists you among its viewers; before, the phone kept showing the status as unseen because WinZapp only remembered it locally. The seen notice is sent once, the first time you open the status.
@@ -291,20 +289,17 @@ FIXES
 - Chats: with "Show channels in the chat list" on, the list now shows every channel you follow, not only the ones followed recently. Before, with the Neonize engine, older channels did not appear.
 - Search: searching chats, contacts and messages is now faster with large lists, because plain unaccented text is compared directly and the starred messages filter normalizes each message only once (PR 1305). The results are the same as before.
 - Sent messages (PR 1303): when WinZapp sends many messages in one session, it now forgets the id of the oldest one first, not an arbitrary id, when recognizing the echo of its own messages; the same limit applies to dropped edit ids, which used to grow without bound.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Forget the oldest own sent id first (#1303)
-- Keep a message's furthest delivery stage when a sync replaces it (#1302)
-- Speed up search text normalization (#1305)
-- Open long chats faster (#1304)
-- Write server-event database changes off the window thread (supersedes #1306) (#1307)
-- Changelog: faster search text normalization (#1305) (#1310)
-- Changelog entry for #1303 (own sent ids) (#1309)
-- Changelog entry for #1302 (furthest delivery stage kept on sync) (#1308)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
+- Changelog for faster opening of long chats (#1304) (#1311)
+- Open a chat in two database waits instead of three (#1313)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Abrir uma conversa durante uma sincronização espera menos: o WinZapp conta as mensagens e lê a página da conversa em duas consultas ao banco de dados, e não mais em três, então a conversa abre mais rápido enquanto as gravações da sincronização estão na fila.
 - Estabilidade: limpar uma conversa ou apagar uma mensagem pelo celular, mudar a foto de perfil e fixar ou desafixar uma conversa não gravam mais no banco de dados na thread da janela. As alterações passam por um único gravador ordenado, com um diário criptografado que é reaplicado na próxima abertura, então fechar o WinZapp não espera o banco nem perde a alteração.
+- Abrir conversas muito longas ficou mais rápido: o WinZapp lê cada forma do identificador da conversa na ordem do índice, em vez de ordenar todo o histórico (PR 1304, de tareh7z).
 - Importação local de conversas (filtros, barras de progresso e reinício automático): em "Importar conversas locais...", agora você pode filtrar mensagens e mídias juntas por Conversas (Todas as conversas, Somente conversas individuais, Somente grupos ou Conversas específicas, usando a mesma lista de seleção de Encaminhar carregada em segundo plano, com Ctrl+Espaço, Espaço no modo de seleção, Shift+Setas e Ctrl+Shift+Espaço) e por Período (Todo o período, Último mês, Últimos 6 meses, Último ano ou Personalizado no formato regional de data do Windows), além de filtrar mídias copiadas por direção (Enviadas e recebidas, Somente recebidas ou Somente enviadas por mim) mantendo todo o texto intacto. Analisar o backup, carregar conversas e desfazer uma importação agora exibem barras de progresso acessíveis; as cópias de segurança ficam no botão próprio "Cópias de segurança..." (mantendo automaticamente até as 3 mais recentes e removendo também as mídias adicionadas ao desfazer), e confirmar a importação ou o desfazer reinicia o WinZapp automaticamente em uma única confirmação já abrindo a tela de progresso. O carregamento de histórico antigo (Ctrl+Home) e a busca no histórico também consultam todos os aliases (@lid e telefone) da conversa.
 - Configurações (issue 1203): as janelas "Transcrições salvas" e "Opções avançadas" da página Transcrição viram parte da página Whisper. As transcrições salvas ficam com a caixa de salvar, o modelo e os botões de apagar; as opções avançadas ficam com a precisão do cálculo e uma lista de caixas, "Opções de processamento:", com manter o modelo na memória e transcrever sem a janela de progresso.
 - Configurações (issue 1203): a janela "Status" da página Transcrição vira parte da própria página. As três opções viram uma lista de caixas, "Status:", seguida do botão que apaga as transcrições salvas dos status.
@@ -455,6 +450,7 @@ NOVIDADES
 
 CORREÇÕES
 
+- Grupos (Neonize): quem é administrador de um grupo agora vê "Apagar para todos" também nas mensagens dos outros membros, inclusive depois de reabrir o WinZapp. Antes, só aparecia "Apagar para mim" porque a lista de participantes não vinha junto da conversa.
 - Mensagens: depois de uma sincronização da conversa, uma mensagem já mostrada como lida (ou reproduzida) não volta mais para entregue quando o aviso do WhatsApp Web demora a chegar. A sincronização mantém a etapa de entrega mais avançada, na tela e no disco (PR 1302, de tareh7z).
 - Listas de transmissão (Neonize): as conversas de lista de transmissão agora aparecem na lista de conversas, como no WhatsApp para Windows. Antes o WinZapp as escondia junto com os status, e o Neonize também as descartava ao importar o histórico. As listas que já tinham sido descartadas voltam na próxima sincronização do histórico; as mensagens novas já aparecem.
 - Status: ver o status de um contato no WinZapp agora o marca como visto também no celular e na lista de visualizadores dele; antes o celular continuava mostrando o status como não visto, porque o WinZapp só guardava isso localmente. O aviso de visto é enviado uma vez, na primeira vez que você abre o status.
@@ -571,20 +567,17 @@ CORREÇÕES
 - Conversas: com "Mostrar canais na lista de conversas" marcado, a lista agora traz todos os canais que você segue, e não só os seguidos há pouco tempo. Antes, com o motor Neonize, os canais mais antigos não apareciam.
 - Busca: a pesquisa de conversas, contatos e mensagens ficou mais rápida com listas grandes, pois o texto sem acentos é comparado direto e o filtro de mensagens favoritas normaliza cada mensagem uma só vez (PR 1305). Os resultados são os mesmos de antes.
 - Mensagens enviadas (PR 1303): quando o WinZapp envia muitas mensagens numa mesma sessão, ele agora esquece primeiro o id da mais antiga, e não um id qualquer, ao reconhecer o eco das próprias mensagens; o mesmo limite vale para as edições já descartadas, que antes cresciam sem limite.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Forget the oldest own sent id first (#1303)
-- Keep a message's furthest delivery stage when a sync replaces it (#1302)
-- Speed up search text normalization (#1305)
-- Open long chats faster (#1304)
-- Write server-event database changes off the window thread (supersedes #1306) (#1307)
-- Changelog: faster search text normalization (#1305) (#1310)
-- Changelog entry for #1303 (own sent ids) (#1309)
-- Changelog entry for #1302 (furthest delivery stage kept on sync) (#1308)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
+- Changelog for faster opening of long chats (#1304) (#1311)
+- Open a chat in two database waits instead of three (#1313)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Abrir uma conversa durante uma sincronização espera menos: o WinZapp conta as mensagens e lê a página da conversa em duas consultas à base de dados, e já não em três, pelo que a conversa abre mais depressa enquanto as gravações da sincronização estão na fila.
 - Estabilidade: limpar uma conversa ou apagar uma mensagem no telemóvel, mudar a fotografia de perfil e fixar ou desafixar uma conversa já não gravam na base de dados na thread da janela. As alterações passam por um único gravador ordenado, com um diário cifrado que é reaplicado no próximo arranque, pelo que fechar o WinZapp não espera pela base de dados nem perde a alteração.
+- Abrir conversas muito longas ficou mais rápido: o WinZapp lê cada forma do identificador da conversa pela ordem do índice, em vez de ordenar todo o histórico (PR 1304, de tareh7z).
 - Importação local de conversas (filtros, barras de progresso e reinício automático): em "Importar conversas locais...", agora pode filtrar mensagens e multimédia em conjunto por Conversas (Todas as conversas, Apenas conversas individuais, Apenas grupos ou Conversas específicas, com a mesma lista pesquisável de Reencaminhar carregada em segundo plano, usando Ctrl+Espaço, Espaço no modo de seleção, Shift+Setas e Ctrl+Shift+Espaço) e por Período (Todo o período, Último mês, Últimos 6 meses, Último ano ou Personalizado no formato regional do Windows), além de filtrar multimédia por origem (Enviadas e recebidas, Apenas recebidas ou Apenas enviadas por mim) mantendo todo o texto intacto. Analisar a cópia, carregar conversas e anular uma importação mostram agora barras de progresso acessíveis; as cópias de segurança ficam no botão dedicado "Cópias de segurança..." (mantendo automaticamente até às 3 mais recentes e removendo também o multimédia adicionado ao anular), e confirmar a importação ou anulação reinicia o WinZapp automaticamente numa única confirmação abrindo logo o progresso. O carregamento de histórico antigo (Ctrl+Home) e a pesquisa no histórico consultam também todos os aliases (@lid e telefone) da conversa.
 - Definições (issue 1203): as janelas "Transcrições guardadas" e "Opções avançadas" da página Transcrição passam a fazer parte da página Whisper. As transcrições guardadas ficam com a caixa de guardar, o modelo e os botões de apagar; as opções avançadas ficam com a precisão do cálculo e uma lista de caixas, "Opções de processamento:", com manter o modelo na memória e transcrever sem a janela de progresso.
 - Definições (issue 1203): a janela "Estados" da página Transcrição passa a fazer parte da própria página. As três opções passam a uma lista de caixas, "Estados:", seguida do botão que apaga as transcrições guardadas dos estados.
@@ -735,6 +728,7 @@ NOVIDADES
 
 CORREÇÕES
 
+- Grupos (Neonize): quem é administrador de um grupo passa a ver "Apagar para todos" também nas mensagens dos outros membros, mesmo depois de reabrir o WinZapp. Antes, só aparecia "Apagar para mim" porque a lista de participantes não vinha com a conversa.
 - Mensagens: depois de uma sincronização da conversa, uma mensagem já mostrada como lida (ou reproduzida) já não volta a entregue quando o aviso do WhatsApp Web demora a chegar. A sincronização mantém a fase de entrega mais avançada, no ecrã e no disco (PR 1302, de tareh7z).
 - Listas de difusão (Neonize): as conversas de listas de difusão passam a aparecer na lista de conversas, como no WhatsApp para Windows. Antes o WinZapp escondia-as juntamente com os estados, e o Neonize também as descartava ao importar o histórico. As listas já descartadas voltam na próxima sincronização do histórico; as mensagens novas já aparecem.
 - Estados: ver o estado de um contacto no WinZapp passa a marcá-lo como visto também no telemóvel e na lista de visualizadores dele; antes o telemóvel continuava a mostrar o estado como não visto, porque o WinZapp só o guardava localmente. O aviso de visto é enviado uma vez, na primeira vez que abre o estado.
@@ -851,20 +845,17 @@ CORREÇÕES
 - Conversas: com "Mostrar canais na lista de conversas" marcado, a lista passa a trazer todos os canais que segue, e não só os seguidos há pouco tempo. Antes, com o motor Neonize, os canais mais antigos não apareciam.
 - Pesquisa: a pesquisa de conversas, contactos e mensagens ficou mais rápida com listas grandes, porque o texto sem acentos é comparado diretamente e o filtro de mensagens favoritas normaliza cada mensagem uma só vez (PR 1305). Os resultados são os mesmos de antes.
 - Mensagens enviadas (PR 1303): quando o WinZapp envia muitas mensagens numa mesma sessão, esquece primeiro o id da mais antiga, e não um id qualquer, ao reconhecer o eco das próprias mensagens; o mesmo limite aplica-se às edições já descartadas, que antes cresciam sem limite.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Forget the oldest own sent id first (#1303)
-- Keep a message's furthest delivery stage when a sync replaces it (#1302)
-- Speed up search text normalization (#1305)
-- Open long chats faster (#1304)
-- Write server-event database changes off the window thread (supersedes #1306) (#1307)
-- Changelog: faster search text normalization (#1305) (#1310)
-- Changelog entry for #1303 (own sent ids) (#1309)
-- Changelog entry for #1302 (furthest delivery stage kept on sync) (#1308)
+      <description xml:lang="es" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
+- Changelog for faster opening of long chats (#1304) (#1311)
+- Open a chat in two database waits instead of three (#1313)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
 NOVEDADES
 
+- Abrir un chat durante una sincronización espera menos: WinZapp cuenta los mensajes y lee la página del chat en dos consultas a la base de datos en lugar de tres, así que el chat se abre más rápido mientras las escrituras de la sincronización están en cola.
 - Estabilidad: vaciar un chat o borrar un mensaje desde el teléfono, cambiar la foto de perfil y fijar o desfijar un chat ya no escriben en la base de datos en el hilo de la ventana. Los cambios pasan por un único escritor ordenado, con un diario cifrado que se reaplica en el siguiente arranque, así que cerrar WinZapp no espera a la base de datos ni pierde el cambio.
+- Abrir chats muy largos es más rápido: WinZapp lee cada forma del identificador del chat en el orden del índice, en lugar de ordenar todo el historial (PR 1304, de tareh7z).
 - Importación local de conversaciones (filtros, barras de progreso y reinicio automático): en "Importar conversaciones locales...", ahora puedes filtrar mensajes y archivos multimedia juntos por Conversaciones (Todas las conversaciones, Solo chats individuales, Solo grupos o Conversaciones específicas, usando la misma lista de selección con búsqueda cargada en segundo plano que Reenviar, con Ctrl+Espacio, Espacio en modo de selección, Mayús+Flechas y Ctrl+Mayús+Espacio) y por Período (Todo el período, Último mes, Últimos 6 meses, Último año o Personalizado con el formato regional de fecha de Windows), además de filtrar los archivos multimedia por dirección (Enviados y recibidos, Solo recibidos o Solo enviados por mí) manteniendo intacto todo el texto. Analizar la copia, cargar conversaciones y deshacer una importación muestran ahora barras de progreso accesibles; las copias de seguridad se gestionan desde el botón "Copias de seguridad..." (conservando automáticamente hasta las 3 más recientes y eliminando también los archivos multimedia añadidos al deshacer), y confirmar la importación o deshacer reinicia WinZapp automáticamente en un solo paso abriendo el progreso de inmediato. La carga de historial antiguo (Ctrl+Inicio) y la búsqueda en el historial también consultan todos los alias (@lid y teléfono).
 - Ajustes (issue 1203): las ventanas "Transcripciones guardadas" y "Opciones avanzadas" de la página Transcripción pasan a formar parte de la página Whisper. Las transcripciones guardadas conservan su casilla de guardar, el modelo y los botones de borrar; las opciones avanzadas conservan la precisión del cálculo y una lista de casillas, "Opciones de procesamiento:", con mantener el modelo en memoria y transcribir sin la ventana de progreso.
 - Ajustes (issue 1203): la ventana "Estados" de la página Transcripción pasa a ser parte de la propia página. Sus tres opciones pasan a una lista de casillas, "Estados:", seguida del botón que borra las transcripciones guardadas de los estados.
@@ -1015,6 +1006,7 @@ NOVEDADES
 
 CORRECCIONES
 
+- Grupos (Neonize): quien es administrador de un grupo ahora ve "Eliminar para todos" también en los mensajes de otros miembros, incluso tras reabrir WinZapp. Antes solo aparecía "Eliminar para mí" porque la lista de participantes no venía con la conversación.
 - Mensajes: tras una sincronización del chat, un mensaje ya mostrado como leído (o reproducido) ya no vuelve a entregado cuando el aviso de WhatsApp Web se retrasa. La sincronización conserva la etapa de entrega más avanzada, en pantalla y en disco (PR 1302, de tareh7z).
 - Listas de difusión (Neonize): las conversaciones de listas de difusión ahora aparecen en la lista de conversaciones, como en WhatsApp para Windows. Antes WinZapp las ocultaba junto con los estados, y Neonize también las descartaba al importar el historial. Las listas descartadas antes vuelven con la próxima sincronización del historial; los mensajes nuevos ya aparecen.
 - Estados: ver el estado de un contacto en WinZapp ahora lo marca como visto también en el teléfono y en su lista de visualizaciones; antes el teléfono seguía mostrándolo como no visto, porque WinZapp solo lo recordaba localmente. El aviso de visto se envía una vez, la primera vez que abres el estado.
@@ -1131,20 +1123,17 @@ CORRECCIONES
 - Chats: con "Mostrar canales en la lista de chats" activado, la lista ahora muestra todos los canales que sigues, no solo los seguidos hace poco. Antes, con el motor Neonize, los canales más antiguos no aparecían.
 - Búsqueda: buscar chats, contactos y mensajes es ahora más rápido con listas grandes, porque el texto sin acentos se compara directamente y el filtro de mensajes destacados normaliza cada mensaje una sola vez (PR 1305). Los resultados son los mismos de antes.
 - Mensajes enviados (PR 1303): cuando WinZapp envía muchos mensajes en una misma sesión, ahora olvida primero el id del más antiguo, y no uno cualquiera, al reconocer el eco de sus propios mensajes; el mismo límite se aplica a las ediciones descartadas, que antes crecían sin límite.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Forget the oldest own sent id first (#1303)
-- Keep a message's furthest delivery stage when a sync replaces it (#1302)
-- Speed up search text normalization (#1305)
-- Open long chats faster (#1304)
-- Write server-event database changes off the window thread (supersedes #1306) (#1307)
-- Changelog: faster search text normalization (#1305) (#1310)
-- Changelog entry for #1303 (own sent ids) (#1309)
-- Changelog entry for #1302 (furthest delivery stage kept on sync) (#1308)
+      <description xml:lang="pl" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
+- Changelog for faster opening of long chats (#1304) (#1311)
+- Open a chat in two database waits instead of three (#1313)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
 NOWOŚCI
 
+- Otwieranie czatu podczas synchronizacji trwa krócej: WinZapp liczy wiadomości i czyta stronę czatu w dwóch zapytaniach do bazy danych zamiast trzech, więc czat otwiera się szybciej, gdy zapisy synchronizacji czekają w kolejce.
 - Stabilność: wyczyszczenie czatu lub usunięcie wiadomości na telefonie, zmiana zdjęcia profilowego oraz przypięcie lub odpięcie czatu nie zapisują już do bazy danych w wątku okna. Zmiany przechodzą przez jeden uporządkowany zapis z zaszyfrowanym dziennikiem, odtwarzanym przy następnym uruchomieniu, więc zamykanie WinZapp nie czeka na bazę danych ani nie gubi zmiany.
+- Otwieranie bardzo długich czatów jest szybsze: WinZapp czyta każdą postać identyfikatora czatu w kolejności indeksu zamiast sortować całą historię (PR 1304, autor: tareh7z).
 - Lokalny import czatów (filtry, paski postępu i automatyczne ponowne uruchomienie): w oknie „Importuj lokalne czaty...” można teraz filtrować wiadomości i media razem według Czatów (Wszystkie czaty, Tylko czaty prywatne, Tylko grupy lub Wybrane czaty z taką samą przeszukiwalną listą wyboru ładowaną w tle jak w Przekaż, z Ctrl+Spacja, Spacja w trybie wyboru, Shift+Strzałki i Ctrl+Shift+Spacja) oraz według Okresu (Cały okres, Ostatni miesiąc, Ostatnie 6 miesięcy, Ostatni rok lub Zakres własny w regionalnym formacie daty Windows), a także filtrować media według kierunku (Wysłane i odebrane, Tylko odebrane lub Tylko wysłane przeze mnie) z zachowaniem wszystkich wiadomości tekstowych. Analiza kopii, wczytywanie czatów i cofanie importu pokazują dostępne paski postępu; kopie bezpieczeństwa są pod osobnym przyciskiem „Kopie bezpieczeństwa...” (automatycznie zachowywane są maksymalnie 3 najnowsze kopie, a cofnięcie usuwa również dodane pliki mediów), a potwierdzenie importu lub cofnięcia automatycznie uruchamia WinZapp ponownie w jednym kroku i od razu otwiera okno postępu. Wczytywanie starszej historii (Ctrl+Home) i wyszukiwanie w historii obejmują również wszystkie aliasy (@lid i numer telefonu).
 - Ustawienia (issue 1203): okna "Zapisane transkrypcje" i "Opcje zaawansowane" ze strony Transkrypcja stają się częścią strony Whisper. Zapisane transkrypcje zachowują pole zapisu, model i przyciski usuwania; opcje zaawansowane zachowują dokładność obliczeń oraz listę pól wyboru, "Opcje przetwarzania:", z trzymaniem modelu w pamięci i transkrypcją bez okna postępu.
 - Ustawienia (issue 1203): okno „Statusy” na stronie Transkrypcja staje się częścią samej strony. Jego trzy opcje stają się jedną listą pól wyboru, „Statusy:”, a po niej przycisk czyszczący zapisane transkrypcje statusów.
@@ -1295,6 +1284,7 @@ NOWOŚCI
 
 POPRAWKI
 
+- Grupy (Neonize): administrator grupy widzi teraz „Usuń dla wszystkich” także przy wiadomościach innych członków, również po ponownym uruchomieniu WinZappa. Wcześniej pojawiało się tylko „Usuń dla mnie”, bo lista uczestników nie przychodziła razem z rozmową.
 - Wiadomości: po synchronizacji czatu wiadomość już pokazana jako przeczytana (lub odtworzona) nie wraca do stanu dostarczonej, gdy potwierdzenie z WhatsApp Web się spóźnia. Synchronizacja zachowuje najdalszy etap dostarczenia, na ekranie i na dysku (PR 1302, autor tareh7z).
 - Listy transmisji (Neonize): rozmowy z listami transmisji pojawiają się teraz na liście rozmów, tak jak w WhatsApp na Windows. Wcześniej WinZapp ukrywał je razem ze statusami, a Neonize pomijał je także przy imporcie historii. Wcześniej pominięte listy wrócą przy następnej synchronizacji historii; nowe wiadomości już się pojawiają.
 - Statusy: obejrzenie statusu kontaktu w WinZapp oznacza go teraz jako obejrzany także na telefonie i na liście osób, które go widziały; wcześniej telefon nadal pokazywał status jako nieobejrzany, bo WinZapp zapamiętywał to tylko lokalnie. Informacja o obejrzeniu jest wysyłana raz, przy pierwszym otwarciu statusu.
@@ -1411,20 +1401,17 @@ POPRAWKI
 - Czaty: po zaznaczeniu "Pokaż kanały na liście czatów" lista pokazuje teraz wszystkie obserwowane kanały, a nie tylko te obserwowane niedawno. Wcześniej, z silnikiem Neonize, starsze kanały się nie pojawiały.
 - Wyszukiwanie: wyszukiwanie czatów, kontaktów i wiadomości jest teraz szybsze przy dużych listach, ponieważ tekst bez znaków diakrytycznych jest porównywany bezpośrednio, a filtr wiadomości oznaczonych gwiazdką normalizuje każdą wiadomość tylko raz (PR 1305). Wyniki są takie same jak wcześniej.
 - Wysłane wiadomości (PR 1303): gdy WinZapp wysyła wiele wiadomości w jednej sesji, przy rozpoznawaniu echa własnych wiadomości zapomina teraz najpierw identyfikator najstarszej, a nie dowolny; ten sam limit dotyczy odrzuconych edycji, które wcześniej rosły bez ograniczeń.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Forget the oldest own sent id first (#1303)
-- Keep a message's furthest delivery stage when a sync replaces it (#1302)
-- Speed up search text normalization (#1305)
-- Open long chats faster (#1304)
-- Write server-event database changes off the window thread (supersedes #1306) (#1307)
-- Changelog: faster search text normalization (#1305) (#1310)
-- Changelog entry for #1303 (own sent ids) (#1309)
-- Changelog entry for #1302 (furthest delivery stage kept on sync) (#1308)
+      <description xml:lang="tr" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
+- Changelog for faster opening of long chats (#1304) (#1311)
+- Open a chat in two database waits instead of three (#1313)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
 YENİLİKLER
 
+- Eşitleme sırasında bir sohbeti açmak daha az bekletiyor: WinZapp iletileri saymayı ve sohbetin sayfasını okumayı üç yerine iki veritabanı sorgusuyla yapıyor, böylece eşitlemenin yazmaları sırada beklerken sohbet daha hızlı açılıyor.
 - Kararlılık: telefonda bir sohbeti temizlemek veya bir iletiyi silmek, profil fotoğrafını değiştirmek ve bir sohbeti sabitlemek ya da sabitlemeyi kaldırmak artık veritabanına pencere iş parçacığında yazmaz. Değişiklikler, bir sonraki açılışta yeniden uygulanan şifreli bir günlükle tek bir sıralı yazıcıdan geçer; böylece WinZapp'ı kapatmak veritabanını beklemez ve değişikliği kaybetmez.
+- Çok uzun sohbetleri açmak daha hızlı: WinZapp, tüm geçmişi sıralamak yerine sohbet kimliğinin her biçimini dizin sırasıyla okuyor (PR 1304, tareh7z'den).
 - Yerel sohbet içe aktarma (filtreler, ilerleme çubukları ve otomatik yeniden başlatma): "Yerel sohbetleri içe aktar..." penceresinde artık mesajları ve medyaları birlikte Sohbetler (Tüm sohbetler, Yalnızca bireysel sohbetler, Yalnızca gruplar veya İlet ile aynı arka planda yüklenen aranabilir seçim listesiyle Belirli sohbetler: Ctrl+Boşluk, seçim modunda Boşluk, Shift+Oklar ve Ctrl+Shift+Boşluk) ve Dönem (Tüm tarihler, Son ay, Son 6 ay, Son yıl veya Windows bölgesel tarih biçimiyle Özel aralık) ölçütlerine göre filtreleyebilir, ayrıca tüm metinleri koruyarak medyaları yöne göre (Gönderilen ve alınan, Yalnızca alınan veya Yalnızca benim gönderdiklerim) seçebilirsiniz. Yedeği analiz etme, sohbetleri yükleme ve içe aktarmayı geri alma artık erişilebilir ilerleme çubukları gösterir; güvenlik yedekleri kendi "Güvenlik yedekleri..." düğmesinde yer alır (otomatik olarak en son en fazla 3 kopyayı saklar ve geri alırken eklenen medyaları da siler), onay sonrası WinZapp tek adımda otomatik yeniden başlar ve ilerleme penceresini hemen açar. Eski geçmiş yükleme (Ctrl+Home) ve geçmiş araması da @lid ve telefon takma adları arasında sorunsuz çalışır.
 - Ayarlar (issue 1203): Dökümleme sayfasındaki "Kayıtlı dökümler" ve "Gelişmiş seçenekler" pencereleri Whisper sayfasının parçası olur. Kayıtlı dökümler kaydetme kutusunu, modeli ve silme düğmelerini korur; gelişmiş seçenekler hesaplama hassasiyetini ve modeli bellekte tutma ile ilerleme penceresi olmadan dökümleme içeren bir onay kutusu listesini, "İşleme seçenekleri:", korur.
 - Ayarlar (issue 1203): Yazıya dökme sayfasındaki "Durumlar" penceresi artık sayfanın bir parçası. Üç seçenek, "Durumlar:" adlı tek bir onay kutusu listesine dönüşür; ardından kayıtlı durum dökümlerini silen düğme gelir.
@@ -1575,6 +1562,7 @@ YENİLİKLER
 
 DÜZELTMELER
 
+- Gruplar (Neonize): bir grubun yöneticisi artık diğer üyelerin mesajlarında da, WinZapp yeniden açıldıktan sonra bile "Herkesten sil" seçeneğini görür. Önceden katılımcı listesi sohbetle gelmediği için yalnızca "Benden sil" görünüyordu.
 - Mesajlar: bir sohbet eşitlemesinden sonra, zaten okundu (veya oynatıldı) olarak gösterilen bir mesaj, WhatsApp Web'in onayı gecikince artık iletildi durumuna geri dönmez. Eşitleme, en ileri teslim aşamasını hem ekranda hem diskte korur (PR 1302, tareh7z tarafından).
 - Yayın listeleri (Neonize): yayın listesi sohbetleri artık Windows için WhatsApp'taki gibi sohbet listesinde görünüyor. Önceden WinZapp bunları durumlarla birlikte gizliyordu ve Neonize geçmişi içe aktarırken de atlıyordu. Daha önce atlanan listeler bir sonraki geçmiş eşitlemesinde geri gelir; yeni mesajlar zaten görünür.
 - Durum: WinZapp'ta bir kişinin durumuna bakmak artık durumu telefonda da görüldü olarak işaretliyor ve görüntüleyenler listesinde sizi gösteriyor; önceden WinZapp bunu yalnızca yerelde sakladığı için telefon durumu görülmemiş gösteriyordu. Görüldü bildirimi, durumu ilk açtığınızda bir kez gönderilir.
@@ -1691,20 +1679,17 @@ DÜZELTMELER
 - Sohbetler: "Kanalları sohbet listesinde göster" işaretliyken liste artık takip ettiğiniz tüm kanalları gösteriyor, yalnızca yakında takip ettiklerinizi değil. Önceden Neonize motorunda eski kanallar görünmüyordu.
 - Arama: sohbetlerde, kişilerde ve mesajlarda arama artık büyük listelerde daha hızlı; çünkü aksansız metin doğrudan karşılaştırılıyor ve yıldızlı mesajlar süzgeci her mesajı yalnızca bir kez normalleştiriyor (PR 1305). Sonuçlar eskisiyle aynı.
 - Gönderilen mesajlar (PR 1303): WinZapp aynı oturumda çok sayıda mesaj gönderdiğinde, kendi mesajlarının yankısını tanırken artık rastgele bir kimliği değil, en eski kimliği önce unutur; aynı sınır, daha önce sınırsız büyüyen yok sayılan düzenlemeler için de geçerlidir.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Forget the oldest own sent id first (#1303)
-- Keep a message's furthest delivery stage when a sync replaces it (#1302)
-- Speed up search text normalization (#1305)
-- Open long chats faster (#1304)
-- Write server-event database changes off the window thread (supersedes #1306) (#1307)
-- Changelog: faster search text normalization (#1305) (#1310)
-- Changelog entry for #1303 (own sent ids) (#1309)
-- Changelog entry for #1302 (furthest delivery stage kept on sync) (#1308)
+      <description xml:lang="ro" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
+- Changelog for faster opening of long chats (#1304) (#1311)
+- Open a chat in two database waits instead of three (#1313)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
 NOUTĂȚI
 
+- Deschiderea unei conversații în timpul unei sincronizări așteaptă mai puțin: WinZapp numără mesajele și citește pagina conversației în două interogări ale bazei de date în loc de trei, așa că conversația se deschide mai repede cât timp scrierile sincronizării sunt în coadă.
 - Stabilitate: golirea unei conversații sau ștergerea unui mesaj de pe telefon, schimbarea pozei de profil și fixarea sau eliberarea unei conversații nu mai scriu în baza de date pe firul ferestrei. Modificările trec printr-un singur scriitor ordonat, cu un jurnal criptat reluat la următoarea pornire, deci închiderea WinZapp nu așteaptă baza de date și nu pierde modificarea.
+- Deschiderea conversațiilor foarte lungi este mai rapidă: WinZapp citește fiecare formă a identificatorului conversației în ordinea indexului, în loc să sorteze tot istoricul (PR 1304, de la tareh7z).
 - Import local al conversațiilor (filtre, bare de progres și repornire automată): în „Importă conversații locale...” poți acum filtra mesajele și fișierele media împreună după Conversații (Toate conversațiile, Doar conversații individuale, Doar grupuri sau Conversații specifice, folosind aceeași listă de selecție cu căutare încărcată în fundal ca la Redirecționare, cu Ctrl+Spațiu, Spațiu în modul selecție, Shift+Săgeți și Ctrl+Shift+Spațiu) și după Perioadă (Toată perioada, Ultima lună, Ultimele 6 luni, Ultimul an sau Interval personalizat în formatul regional de dată Windows), plus filtrarea fișierelor media după direcție (Trimise și primite, Doar primite sau Doar trimise de mine) păstrând toate mesajele text. Analizarea copiei, încărcarea conversațiilor și anularea unui import afișează bare de progres accesibile; copiile de siguranță se află în butonul dedicat „Copii de siguranță...” (păstrând automat cel mult ultimele 3 copii și eliminând și fișierele media adăugate la anulare), iar confirmarea importului sau a anulării repornește WinZapp automat într-un singur pas și deschide imediat progresul. Încărcarea istoricului vechi (Ctrl+Home) și căutarea în istoric verifică și toate aliasurile (@lid și telefon).
 - Setări (issue 1203): ferestrele "Transcrieri salvate" și "Opțiuni avansate" din pagina Transcriere devin parte din pagina Whisper. Transcrierile salvate păstrează caseta de salvare, modelul și butoanele de ștergere; opțiunile avansate păstrează precizia calculului și o listă de casete, "Opțiuni de procesare:", cu păstrarea modelului în memorie și transcrierea fără fereastra de progres.
 - Setări (issue 1203): fereastra „Statusuri” din pagina Transcriere devine parte din pagina însăși. Cele trei opțiuni devin o listă cu casete, „Statusuri:”, urmată de butonul care șterge transcrierile salvate ale statusurilor.
@@ -1855,6 +1840,7 @@ NOUTĂȚI
 
 CORECTĂRI
 
+- Grupuri (Neonize): administratorul unui grup vede acum „Șterge pentru toți” și la mesajele altor membri, chiar și după redeschiderea WinZapp. Înainte apărea doar „Șterge pentru mine”, pentru că lista participanților nu venea împreună cu conversația.
 - Mesaje: după o sincronizare a conversației, un mesaj deja afișat ca citit (sau redat) nu mai revine la livrat când confirmarea de la WhatsApp Web întârzie. Sincronizarea păstrează cea mai avansată etapă de livrare, pe ecran și pe disc (PR 1302, de la tareh7z).
 - Liste de difuzare (Neonize): conversațiile din listele de difuzare apar acum în lista de conversații, ca în WhatsApp pentru Windows. Înainte WinZapp le ascundea împreună cu stările, iar Neonize le omitea și la importul istoricului. Listele omise mai devreme revin la următoarea sincronizare a istoricului; mesajele noi apar deja.
 - Statusuri: vizualizarea statusului unui contact în WinZapp îl marchează acum ca văzut și pe telefon și în lista celor care l-au văzut; înainte telefonul îl arăta în continuare ca nevăzut, deoarece WinZapp reținea asta doar local. Notificarea de vizualizare se trimite o dată, la prima deschidere a statusului.
@@ -1971,20 +1957,17 @@ CORECTĂRI
 - Conversații: cu "Afișează canalele în lista de conversații" bifat, lista arată acum toate canalele pe care le urmărești, nu doar pe cele urmărite recent. Înainte, cu motorul Neonize, canalele mai vechi nu apăreau.
 - Căutare: căutarea în conversații, contacte și mesaje este acum mai rapidă în listele mari, deoarece textul fără diacritice este comparat direct, iar filtrul mesajelor cu stea normalizează fiecare mesaj o singură dată (PR 1305). Rezultatele sunt aceleași ca înainte.
 - Mesaje trimise (PR 1303): când WinZapp trimite multe mesaje în aceeași sesiune, la recunoașterea ecoului propriilor mesaje uită acum mai întâi id-ul celui mai vechi, nu unul oarecare; aceeași limită se aplică editărilor ignorate, care înainte creșteau fără limită.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Forget the oldest own sent id first (#1303)
-- Keep a message's furthest delivery stage when a sync replaces it (#1302)
-- Speed up search text normalization (#1305)
-- Open long chats faster (#1304)
-- Write server-event database changes off the window thread (supersedes #1306) (#1307)
-- Changelog: faster search text normalization (#1305) (#1310)
-- Changelog entry for #1303 (own sent ids) (#1309)
-- Changelog entry for #1302 (furthest delivery stage kept on sync) (#1308)
+      <description xml:lang="ar" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
+- Changelog for faster opening of long chats (#1304) (#1311)
+- Open a chat in two database waits instead of three (#1313)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
 WHAT'S NEW
 
+- أصبح فتح دردشة أثناء المزامنة ينتظر أقل: يعدّ WinZapp الرسائل ويقرأ صفحة الدردشة في استعلامين إلى قاعدة البيانات بدلًا من ثلاثة، فتُفتح الدردشة أسرع بينما تنتظر عمليات الكتابة الخاصة بالمزامنة في الطابور.
 - الاستقرار: لم يعد مسح محادثة أو حذف رسالة من الهاتف وتغيير صورة الملف الشخصي وتثبيت محادثة أو إلغاء تثبيتها يكتب في قاعدة البيانات على خيط النافذة. تمر التغييرات عبر كاتب واحد مرتب مع سجل مشفر يُعاد تطبيقه عند التشغيل التالي، فلا ينتظر إغلاق WinZapp قاعدة البيانات ولا يفقد التغيير.
+- أصبح فتح الدردشات الطويلة جدًا أسرع: يقرأ WinZapp كل صيغة من معرّف الدردشة بترتيب الفهرس بدلًا من فرز السجل كله (PR 1304، من tareh7z).
 - استيراد الدردشات المحلية (التصفية وأشرطة التقدم وإعادة التشغيل التلقائي): في «استيراد الدردشات المحلية...» يمكنك الآن تصفية الرسائل والوسائط معًا حسب الدردشات (جميع الدردشات، أو الدردشات الفردية فقط، أو المجموعات فقط، أو دردشات محددة باستخدام قائمة الاختيار القابلة للبحث والمحمّلة في الخلفية بنمط إعادة التوجيه نفسه مع Ctrl+مسافة، ومسافة في وضع التحديد، وShift+الأسهم، وCtrl+Shift+مسافة) وحسب الفترة (كل التواريخ، أو الشهر الأخير، أو آخر 6 أشهر، أو السنة الأخيرة، أو نطاق مخصص بتنسيق التاريخ الإقليمي في ويندوز)، كما يمكنك تصفية الوسائط المنسوخة حسب الاتجاه (المرسلة والمستلمة، أو المستلمة فقط، أو التي أرسلتها فقط) مع الاحتفاظ بجميع الرسائل النصية. يعرض تحليل النسخة وتحميل الدردشات والتراجع عن الاستيراد أشرطة تقدم ميسرة؛ وتتوفر نسخ الأمان في زر «نسخ الأمان...» المستقل (مع الاحتفاظ تلقائيًا بآخر 3 نسخ على الأكثر وحذف ملفات الوسائط التي أضافها الاستيراد عند التراجع)، وعند التأكيد يعيد WinZapp تشغيل نفسه تلقائيًا في خطوة واحدة ويفتح شاشة التقدم فورًا. كما يدعم تحميل السجل الأقدم (Ctrl+Home) والبحث في السجل جميع المعرفات البديلة (@lid ورقم الهاتف).
 - الإعدادات (issue 1203): نافذتا "التفريغات النصية المحفوظة" و"الخيارات المتقدمة" من صفحة التفريغ النصي تصبحان جزءًا من صفحة Whisper. تحتفظ التفريغات المحفوظة بمربع الحفظ والنموذج وأزرار المسح، وتحتفظ الخيارات المتقدمة بدقة الحساب وقائمة مربعات اختيار، "خيارات المعالجة:"، تضم إبقاء النموذج في الذاكرة والتفريغ دون نافذة التقدم.
 - الإعدادات (issue 1203): نافذة «الحالات» في صفحة النسخ النصي أصبحت جزءًا من الصفحة نفسها. أصبحت خياراتها الثلاثة قائمة واحدة من مربعات الاختيار، «الحالات:»، يليها الزر الذي يمسح النسخ المحفوظة للحالات.
@@ -2135,6 +2118,7 @@ WHAT'S NEW
 
 FIXES
 
+- المجموعات (Neonize): أصبح مشرف المجموعة يرى الآن خيار «حذف للجميع» في رسائل الأعضاء الآخرين أيضًا، حتى بعد إعادة فتح WinZapp. كان يظهر سابقًا «حذف لي» فقط لأن قائمة المشاركين لم تكن تأتي مع المحادثة.
 - الرسائل: بعد مزامنة المحادثة، لا تعود رسالة ظاهرة أصلاً كمقروءة (أو مشغّلة) إلى حالة التسليم عندما يتأخر إشعار WhatsApp Web. تحتفظ المزامنة بأبعد مرحلة تسليم، على الشاشة وعلى القرص (PR 1302، من tareh7z).
 - قوائم البث (Neonize): تظهر الآن محادثات قوائم البث في قائمة المحادثات كما في واتساب لنظام Windows. كان WinZapp يخفيها سابقًا مع الحالات، وكان Neonize يتجاهلها أيضًا عند استيراد السجل. القوائم التي تم تجاهلها سابقًا تعود عند المزامنة التالية للسجل، أما الرسائل الجديدة فتظهر بالفعل.
 - الحالة: مشاهدة حالة جهة اتصال في WinZapp تضعها الآن كمشاهَدة على الهاتف أيضًا وفي قائمة من شاهدوها؛ فقد كان الهاتف يستمر في عرضها كغير مشاهَدة لأن WinZapp كان يتذكر ذلك محليًا فقط. يُرسل إشعار المشاهدة مرة واحدة، عند فتح الحالة لأول مرة.
@@ -2251,20 +2235,17 @@ FIXES
 - المحادثات: عند تفعيل "إظهار القنوات في قائمة المحادثات" تعرض القائمة الآن كل القنوات التي تتابعها، لا القنوات التي تابعتها حديثًا فقط. سابقًا، مع محرك Neonize، لم تكن القنوات الأقدم تظهر.
 - البحث: أصبح البحث في المحادثات وجهات الاتصال والرسائل أسرع في القوائم الكبيرة، لأن النص الخالي من علامات التشكيل والحركات يُقارن مباشرة، ولأن مرشح الرسائل المميزة بنجمة يُوحِّد كل رسالة مرة واحدة فقط (PR 1305). النتائج هي نفسها كما كانت.
 - الرسائل المرسلة (PR 1303): عندما يرسل WinZapp رسائل كثيرة في جلسة واحدة، فإنه ينسى الآن معرّف أقدم رسالة أولاً، وليس معرّفاً عشوائياً، عند التعرف على صدى رسائله؛ وينطبق الحد نفسه على التعديلات المهملة التي كانت تنمو دون حد.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Forget the oldest own sent id first (#1303)
-- Keep a message's furthest delivery stage when a sync replaces it (#1302)
-- Speed up search text normalization (#1305)
-- Open long chats faster (#1304)
-- Write server-event database changes off the window thread (supersedes #1306) (#1307)
-- Changelog: faster search text normalization (#1305) (#1310)
-- Changelog entry for #1303 (own sent ids) (#1309)
-- Changelog entry for #1302 (furthest delivery stage kept on sync) (#1308)
+      <description xml:lang="it" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
+- Changelog for faster opening of long chats (#1304) (#1311)
+- Open a chat in two database waits instead of three (#1313)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Aprire una conversazione durante una sincronizzazione attende meno: WinZapp conta i messaggi e legge la pagina della conversazione in due query al database invece di tre, quindi la conversazione si apre più in fretta mentre le scritture della sincronizzazione sono in coda.
 - Stabilità: svuotare una chat o eliminare un messaggio dal telefono, cambiare la foto del profilo e fissare o sbloccare una chat non scrivono più nel database sul thread della finestra. Le modifiche passano da un unico scrittore ordinato, con un diario cifrato che viene riapplicato al prossimo avvio, quindi chiudere WinZapp non aspetta il database e non perde la modifica.
+- L'apertura di conversazioni molto lunghe è più veloce: WinZapp legge ogni forma dell'identificatore della conversazione nell'ordine dell'indice invece di ordinare l'intera cronologia (PR 1304, di tareh7z).
 - Importazione locale delle conversazioni (filtri, barre di avanzamento e riavvio automatico): in "Importa conversazioni locali..." ora puoi filtrare messaggi e file multimediali insieme per Conversazioni (Tutte le conversazioni, Solo chat individuali, Solo gruppi o Conversazioni specifiche, con lo stesso elenco selezionabile e ricercabile di Inoltra caricato in background, con Ctrl+Spazio, Spazio in modalità selezione, Maiusc+Frecce e Ctrl+Maiusc+Spazio) e per Periodo (Tutto il periodo, Ultimo mese, Ultimi 6 mesi, Ultimo anno o Personalizzato nel formato data regionale di Windows), oltre a filtrare i file multimediali per direzione (Inviati e ricevuti, Solo ricevuti o Solo inviati da me) mantenendo tutti i testi. L'analisi del backup, il caricamento delle conversazioni e l'annullamento mostrano barre di avanzamento accessibili; i backup di sicurezza si aprono dal pulsante dedicato "Backup di sicurezza..." (conservando automaticamente al massimo i 3 più recenti e rimuovendo anche i file multimediali aggiunti all'annullamento), e la conferma riavvia WinZapp automaticamente in un solo passaggio aprendo subito il progresso. Anche il caricamento della cronologia precedente (Ctrl+Home) e la ricerca consultano tutti gli alias (@lid e numero).
 - Impostazioni (issue 1203): le finestre "Trascrizioni salvate" e "Opzioni avanzate" della pagina Trascrizione diventano parte della pagina Whisper. Le trascrizioni salvate mantengono la casella di salvataggio, il modello e i pulsanti di eliminazione; le opzioni avanzate mantengono la precisione del calcolo e un elenco di caselle, "Opzioni di elaborazione:", con mantenere il modello in memoria e trascrivere senza la finestra di avanzamento.
 - Impostazioni (issue 1203): la finestra "Stati" della pagina Trascrizione diventa parte della pagina stessa. Le tre opzioni diventano un elenco di caselle, "Aggiornamenti di stato:", seguito dal pulsante che cancella le trascrizioni salvate degli stati.
@@ -2415,6 +2396,7 @@ WHAT'S NEW
 
 FIXES
 
+- Gruppi (Neonize): chi è amministratore di un gruppo ora vede "Elimina per tutti" anche sui messaggi degli altri membri, anche dopo aver riaperto WinZapp. Prima compariva solo "Elimina per me" perché l'elenco dei partecipanti non arrivava con la conversazione.
 - Messages: after a chat sync, a message already shown as read (or played) no longer goes back to delivered when the ack from WhatsApp Web lags behind. The sync keeps the furthest delivery stage, on screen and on disk (PR 1302, by tareh7z).
 - Liste broadcast (Neonize): le conversazioni delle liste broadcast ora compaiono nell'elenco delle conversazioni, come in WhatsApp per Windows. Prima WinZapp le nascondeva insieme agli stati e Neonize le scartava anche importando la cronologia. Le liste scartate in precedenza tornano con la prossima sincronizzazione della cronologia; i nuovi messaggi compaiono già.
 - Stati: guardare lo stato di un contatto in WinZapp ora lo segna come visto anche sul telefono e nell'elenco di chi lo ha visto; prima il telefono continuava a mostrarlo come non visto, perché WinZapp lo ricordava solo in locale. L'avviso di visualizzazione viene inviato una sola volta, la prima volta che apri lo stato.
@@ -2531,20 +2513,17 @@ FIXES
 - Chat: con "Mostra Canali nell'elenco delle chat" attivo, l'elenco ora mostra tutti i canali che segui, non solo quelli seguiti da poco. Prima, con il motore Neonize, i canali più vecchi non comparivano.
 - Ricerca: la ricerca di chat, contatti e messaggi è ora più veloce con elenchi grandi, perché il testo senza accenti viene confrontato direttamente e il filtro dei messaggi importanti normalizza ogni messaggio una sola volta (PR 1305). I risultati sono gli stessi di prima.
 - Messaggi inviati (PR 1303): quando WinZapp invia molti messaggi nella stessa sessione, ora dimentica per primo l'id del più vecchio, e non un id qualsiasi, nel riconoscere l'eco dei propri messaggi; lo stesso limite vale per le modifiche scartate, che prima crescevano senza limite.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Forget the oldest own sent id first (#1303)
-- Keep a message's furthest delivery stage when a sync replaces it (#1302)
-- Speed up search text normalization (#1305)
-- Open long chats faster (#1304)
-- Write server-event database changes off the window thread (supersedes #1306) (#1307)
-- Changelog: faster search text normalization (#1305) (#1310)
-- Changelog entry for #1303 (own sent ids) (#1309)
-- Changelog entry for #1302 (furthest delivery stage kept on sync) (#1308)
+      <description xml:lang="cs" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
+- Changelog for faster opening of long chats (#1304) (#1311)
+- Open a chat in two database waits instead of three (#1313)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
 NOVINKY
 
+- Otevření konverzace během synchronizace čeká méně: WinZapp spočítá zprávy a přečte stránku konverzace dvěma dotazy do databáze místo tří, takže se konverzace otevře rychleji, když zápisy synchronizace čekají ve frontě.
 - Stabilita: vymazání konverzace nebo smazání zprávy v telefonu, změna profilové fotografie a připnutí či odepnutí konverzace už nezapisují do databáze ve vlákně okna. Změny procházejí jedním uspořádaným zapisovačem se šifrovaným deníkem, který se znovu přehraje při dalším spuštění, takže zavření WinZapp nečeká na databázi ani neztratí změnu.
+- Otevírání velmi dlouhých konverzací je rychlejší: WinZapp čte každý tvar identifikátoru konverzace v pořadí indexu, místo aby řadil celou historii (PR 1304, od tareh7z).
 - Místní import konverzací (filtry, indikátory průběhu a automatický restart): v okně "Importovat místní konverzace..." lze nyní filtrovat zprávy a média společně podle Konverzací (Všechny konverzace, Pouze soukromé chaty, Pouze skupiny nebo Konkrétní konverzace ve stejném prohledávatelném seznamu jako u Přeposlání na pozadí s Ctrl+Mezerník, Mezerník v režimu výběru, Shift+Šipky a Ctrl+Shift+Mezerník) a podle Období (Celé období, Poslední měsíc, Posledních 6 měsíců, Poslední rok nebo Vlastní rozsah v místním formátu data Windows), a také filtrovat média podle směru (Odeslaná i přijatá, Pouze přijatá nebo Pouze mnou odeslaná) při zachování všech textů. Analýza zálohy, načítání chatů i vrácení importu zobrazují přístupné indikátory průběhu; bezpečnostní zálohy mají vlastní tlačítko "Bezpečnostní zálohy..." (automaticky uchovávají nejvýše 3 nejnovější kopie a při vrácení mažou i přidaná média) a potvrzení importu nebo vrácení automaticky restartuje WinZapp v jednom kroku s okamžitým oknem průběhu. Načítání starší historie (Ctrl+Home) i vyhledávání v uložené historii fungují napříč aliasy (@lid i telefon).
 - Nastavení (issue 1203): okna "Uložené přepisy" a "Pokročilé možnosti" ze stránky Přepis se stávají součástí stránky Whisper. Uložené přepisy si ponechají zaškrtávací pole pro ukládání, model a tlačítka pro smazání; pokročilé možnosti si ponechají přesnost výpočtu a seznam zaškrtávacích polí, "Možnosti zpracování:", s ponecháním modelu v paměti a přepisem bez okna průběhu.
 - Nastavení (issue 1203): okno „Stavy“ na stránce Přepis se stává součástí samotné stránky. Jeho tři možnosti se mění na jeden seznam políček, „Stavy:“, za nímž následuje tlačítko, které maže uložené přepisy stavů.
@@ -2695,6 +2674,7 @@ NOVINKY
 
 OPRAVY
 
+- Skupiny (Neonize): správce skupiny nyní vidí „Smazat pro všechny“ i u zpráv ostatních členů, a to i po novém spuštění WinZappu. Dříve se nabízelo jen „Smazat pro mě“, protože seznam účastníků nepřišel spolu s konverzací.
 - Zprávy: po synchronizaci chatu se zpráva, která už je zobrazena jako přečtená (nebo přehraná), nevrací zpět na doručenou, když potvrzení z WhatsApp Web zaostává. Synchronizace zachová nejdál dosažený stav doručení na obrazovce i na disku (PR 1302, od tareh7z).
 - Seznamy pro hromadné odesílání (Neonize): konverzace seznamů pro hromadné odesílání se nyní zobrazují v seznamu konverzací, stejně jako ve WhatsAppu pro Windows. Dříve je WinZapp skrýval spolu se stavy a Neonize je také vynechal při importu historie. Dříve vynechané seznamy se vrátí při další synchronizaci historie; nové zprávy se zobrazují již nyní.
 - Stavy: zobrazení stavu kontaktu ve WinZapp jej nyní označí jako zhlédnutý i v telefonu a v seznamu těch, kdo jej viděli; dříve telefon dál ukazoval stav jako nezhlédnutý, protože si to WinZapp pamatoval jen lokálně. Oznámení o zhlédnutí se odešle jednou, při prvním otevření stavu.
@@ -2811,6 +2791,15 @@ OPRAVY
 - Chaty: se zapnutou volbou "Zobrazovat kanály v seznamu chatů" seznam nyní ukazuje všechny kanály, které sledujete, ne jen nedávno sledované. Dříve se se strojem Neonize starší kanály nezobrazovaly.
 - Hledání: hledání v chatech, kontaktech a zprávách je nyní u velkých seznamů rychlejší, protože text bez diakritiky se porovnává přímo a filtr zpráv s hvězdičkou normalizuje každou zprávu jen jednou (PR 1305). Výsledky jsou stejné jako dříve.
 - Odeslané zprávy (PR 1303): když WinZapp odešle v jedné relaci mnoho zpráv, při rozpoznávání ozvěny vlastních zpráv nyní zapomíná nejdříve id nejstarší, a ne libovolné; stejný limit platí pro zahozené úpravy, které dříve rostly bez omezení.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6325alpha/WinZapp-macOS-x86_64.zip" length="395112153" type="application/octet-stream" sparkle:edSignature="d+gZHbsQqvDrIp+09rwoQ1co95x3S+dqn/aoB9RDt5mSJtgz9Ik1Nl/XXDZvRQGLw7+yCHA7tOuo0gM7CCDXDw=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6322alpha</title>
+      <pubDate>Mon, 21 Dec 2026 14:33:07 +0000</pubDate>
+      <sparkle:version>3.1.0.63221</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6322alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6322alpha/WinZapp-macOS-x86_64.zip" length="395113116" type="application/octet-stream" sparkle:edSignature="QZMjjedTqrOLnS4D/tUWUxfBakyYu/YinRF6a23aFkEg8at1fv+K1j6xepHChAwGQ1Wp+ZH03AprH/wSYu6ZCg=="></enclosure>
     </item>
     <item>
@@ -2839,15 +2828,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6312alpha/WinZapp-macOS-x86_64.zip" length="394899416" type="application/octet-stream" sparkle:edSignature="0oJziJ/3KbDPpwD/6rBpWyMrd7eoyfeWDjSjA5RtzCr7gOg414fafr25vk9N1lRP1q+Hp4uovyHEwqbgQFrCBA=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6311alpha</title>
-      <pubDate>Sun, 20 Dec 2026 23:18:05 +0000</pubDate>
-      <sparkle:version>3.1.0.63111</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6311alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6311alpha/WinZapp-macOS-x86_64.zip" length="394896154" type="application/octet-stream" sparkle:edSignature="LH+wulml3GUIpdLL4R+VQt9CryU29Tjgx5oVTUy+2SEh8ha1fVr81aDWBoOBgWCLIfk/1G8iSM5Z/324nmCoCg=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3965,6 +3945,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: pi+tuSBb5ygy3iy6w4AxKIGepVOhxo1oUfsLz8zgnM56N1kNbDhgjY2LcQ1IXz6LHv0mwLyaiCIbrLbhhlKmBA==
-length: 1168515
+edSignature: czi8M6gvv+Cc0SSoKyCu57DWGdfAd4KYai4Oq93htCppnIt1bCEB3UjHp5KG9NU9TFddeWrdnb5Nxj3KDmIHBw==
+length: 1172924
 -->
