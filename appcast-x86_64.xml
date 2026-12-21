@@ -5,20 +5,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6325alpha</title>
-      <pubDate>Mon, 21 Dec 2026 15:20:07 +0000</pubDate>
-      <sparkle:version>3.1.0.63251</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6325alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6327alpha</title>
+      <pubDate>Mon, 21 Dec 2026 16:44:49 +0000</pubDate>
+      <sparkle:version>3.1.0.63271</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6327alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
-- Changelog for faster opening of long chats (#1304) (#1311)
-- Open a chat in two database waits instead of three (#1313)
+      <description xml:lang="en" sparkle:format="plain-text">- Settings: WhatsApp privacy and profile as categories of their own (#1203 phase 2) (#1315)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Settings (issue 1203): WhatsApp Privacy and Profile are no longer windows opened by buttons; they become two categories of the list, "WhatsApp privacy" and "WhatsApp profile", just before Connection. Each reads your WhatsApp data when you open it and sends the changes with its own button, as before. File &gt; WhatsApp settings opens on WhatsApp privacy.
+- Logs (issue 1294): WinZapp now keeps the previous run's log as log.log.1 instead of erasing it at every start, and the update's install log (update_install.log) marks each stage with the time (waiting for WinZapp to exit, copy, relaunch and cleanup). Before, a freeze that ended in a restart erased the session that failed, and an update that froze the computer left no trace of its stage.
 - Opening a chat during a sync waits less: WinZapp counts the messages and reads the chat's page in two database queries instead of three, so the chat opens faster while the sync's writes are queued.
 - Stability: clearing a chat or deleting a message on the phone, changing a profile picture and pinning or unpinning a chat no longer write to the database on the window thread. The changes go through one ordered writer with an encrypted journal that is replayed at the next start, so closing WinZapp neither waits for the database nor loses a change.
 - Opening very long chats is faster: WinZapp reads each form of the chat identifier in index order instead of sorting the whole history (PR 1304, by tareh7z).
@@ -289,14 +289,14 @@ FIXES
 - Chats: with "Show channels in the chat list" on, the list now shows every channel you follow, not only the ones followed recently. Before, with the Neonize engine, older channels did not appear.
 - Search: searching chats, contacts and messages is now faster with large lists, because plain unaccented text is compared directly and the starred messages filter normalizes each message only once (PR 1305). The results are the same as before.
 - Sent messages (PR 1303): when WinZapp sends many messages in one session, it now forgets the id of the oldest one first, not an arbitrary id, when recognizing the echo of its own messages; the same limit applies to dropped edit ids, which used to grow without bound.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
-- Changelog for faster opening of long chats (#1304) (#1311)
-- Open a chat in two database waits instead of three (#1313)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Settings: WhatsApp privacy and profile as categories of their own (#1203 phase 2) (#1315)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Configurações (issue 1203): Privacidade e Perfil do WhatsApp deixam de ser janelas abertas por botões e viram duas categorias da lista, "Privacidade do WhatsApp" e "Perfil do WhatsApp", logo antes de Conexão. Cada uma lê os dados do WhatsApp ao ser aberta e envia as mudanças pelo seu próprio botão, como antes. O item Arquivo &gt; Configurações do WhatsApp abre em Privacidade do WhatsApp.
+- Registros (issue 1294): o WinZapp agora guarda o registro da execução anterior como log.log.1, em vez de apagá-lo a cada abertura, e o registro de instalação da atualização (update_install.log) marca cada etapa com a hora (espera pela saída do WinZapp, cópia, reabertura e limpeza). Antes, um travamento que terminava em reinício apagava a sessão que falhou, e uma atualização que travava o computador não deixava rastro da etapa.
 - Abrir uma conversa durante uma sincronização espera menos: o WinZapp conta as mensagens e lê a página da conversa em duas consultas ao banco de dados, e não mais em três, então a conversa abre mais rápido enquanto as gravações da sincronização estão na fila.
 - Estabilidade: limpar uma conversa ou apagar uma mensagem pelo celular, mudar a foto de perfil e fixar ou desafixar uma conversa não gravam mais no banco de dados na thread da janela. As alterações passam por um único gravador ordenado, com um diário criptografado que é reaplicado na próxima abertura, então fechar o WinZapp não espera o banco nem perde a alteração.
 - Abrir conversas muito longas ficou mais rápido: o WinZapp lê cada forma do identificador da conversa na ordem do índice, em vez de ordenar todo o histórico (PR 1304, de tareh7z).
@@ -567,14 +567,14 @@ CORREÇÕES
 - Conversas: com "Mostrar canais na lista de conversas" marcado, a lista agora traz todos os canais que você segue, e não só os seguidos há pouco tempo. Antes, com o motor Neonize, os canais mais antigos não apareciam.
 - Busca: a pesquisa de conversas, contatos e mensagens ficou mais rápida com listas grandes, pois o texto sem acentos é comparado direto e o filtro de mensagens favoritas normaliza cada mensagem uma só vez (PR 1305). Os resultados são os mesmos de antes.
 - Mensagens enviadas (PR 1303): quando o WinZapp envia muitas mensagens numa mesma sessão, ele agora esquece primeiro o id da mais antiga, e não um id qualquer, ao reconhecer o eco das próprias mensagens; o mesmo limite vale para as edições já descartadas, que antes cresciam sem limite.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
-- Changelog for faster opening of long chats (#1304) (#1311)
-- Open a chat in two database waits instead of three (#1313)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Settings: WhatsApp privacy and profile as categories of their own (#1203 phase 2) (#1315)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Definições (issue 1203): Privacidade e Perfil do WhatsApp deixam de ser janelas abertas por botões e passam a ser duas categorias da lista, "Privacidade do WhatsApp" e "Perfil do WhatsApp", mesmo antes de Ligação. Cada uma lê os dados do WhatsApp ao ser aberta e envia as alterações pelo seu próprio botão, como antes. O item Ficheiro &gt; Definições do WhatsApp abre em Privacidade do WhatsApp.
+- Registos (issue 1294): o WinZapp passa a guardar o registo da execução anterior como log.log.1, em vez de o apagar a cada arranque, e o registo de instalação da atualização (update_install.log) assinala cada etapa com a hora (espera pela saída do WinZapp, cópia, reabertura e limpeza). Antes, um bloqueio que terminava num reinício apagava a sessão que falhou, e uma atualização que bloqueava o computador não deixava rasto da etapa.
 - Abrir uma conversa durante uma sincronização espera menos: o WinZapp conta as mensagens e lê a página da conversa em duas consultas à base de dados, e já não em três, pelo que a conversa abre mais depressa enquanto as gravações da sincronização estão na fila.
 - Estabilidade: limpar uma conversa ou apagar uma mensagem no telemóvel, mudar a fotografia de perfil e fixar ou desafixar uma conversa já não gravam na base de dados na thread da janela. As alterações passam por um único gravador ordenado, com um diário cifrado que é reaplicado no próximo arranque, pelo que fechar o WinZapp não espera pela base de dados nem perde a alteração.
 - Abrir conversas muito longas ficou mais rápido: o WinZapp lê cada forma do identificador da conversa pela ordem do índice, em vez de ordenar todo o histórico (PR 1304, de tareh7z).
@@ -845,14 +845,14 @@ CORREÇÕES
 - Conversas: com "Mostrar canais na lista de conversas" marcado, a lista passa a trazer todos os canais que segue, e não só os seguidos há pouco tempo. Antes, com o motor Neonize, os canais mais antigos não apareciam.
 - Pesquisa: a pesquisa de conversas, contactos e mensagens ficou mais rápida com listas grandes, porque o texto sem acentos é comparado diretamente e o filtro de mensagens favoritas normaliza cada mensagem uma só vez (PR 1305). Os resultados são os mesmos de antes.
 - Mensagens enviadas (PR 1303): quando o WinZapp envia muitas mensagens numa mesma sessão, esquece primeiro o id da mais antiga, e não um id qualquer, ao reconhecer o eco das próprias mensagens; o mesmo limite aplica-se às edições já descartadas, que antes cresciam sem limite.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
-- Changelog for faster opening of long chats (#1304) (#1311)
-- Open a chat in two database waits instead of three (#1313)
+      <description xml:lang="es" sparkle:format="plain-text">- Settings: WhatsApp privacy and profile as categories of their own (#1203 phase 2) (#1315)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
 NOVEDADES
 
+- Ajustes (issue 1203): Privacidad y Perfil de WhatsApp dejan de ser ventanas abiertas por botones y pasan a ser dos categorías de la lista, "Privacidad de WhatsApp" y "Perfil de WhatsApp", justo antes de Conexión. Cada una lee los datos de WhatsApp al abrirse y envía los cambios con su propio botón, como antes. Archivo &gt; Ajustes de WhatsApp abre en Privacidad de WhatsApp.
+- Registros (issue 1294): WinZapp ahora conserva el registro de la ejecución anterior como log.log.1, en lugar de borrarlo en cada inicio, y el registro de instalación de la actualización (update_install.log) marca cada etapa con la hora (espera a que WinZapp se cierre, copia, reapertura y limpieza). Antes, un bloqueo que terminaba en un reinicio borraba la sesión que falló, y una actualización que bloqueaba el equipo no dejaba rastro de su etapa.
 - Abrir un chat durante una sincronización espera menos: WinZapp cuenta los mensajes y lee la página del chat en dos consultas a la base de datos en lugar de tres, así que el chat se abre más rápido mientras las escrituras de la sincronización están en cola.
 - Estabilidad: vaciar un chat o borrar un mensaje desde el teléfono, cambiar la foto de perfil y fijar o desfijar un chat ya no escriben en la base de datos en el hilo de la ventana. Los cambios pasan por un único escritor ordenado, con un diario cifrado que se reaplica en el siguiente arranque, así que cerrar WinZapp no espera a la base de datos ni pierde el cambio.
 - Abrir chats muy largos es más rápido: WinZapp lee cada forma del identificador del chat en el orden del índice, en lugar de ordenar todo el historial (PR 1304, de tareh7z).
@@ -1123,14 +1123,14 @@ CORRECCIONES
 - Chats: con "Mostrar canales en la lista de chats" activado, la lista ahora muestra todos los canales que sigues, no solo los seguidos hace poco. Antes, con el motor Neonize, los canales más antiguos no aparecían.
 - Búsqueda: buscar chats, contactos y mensajes es ahora más rápido con listas grandes, porque el texto sin acentos se compara directamente y el filtro de mensajes destacados normaliza cada mensaje una sola vez (PR 1305). Los resultados son los mismos de antes.
 - Mensajes enviados (PR 1303): cuando WinZapp envía muchos mensajes en una misma sesión, ahora olvida primero el id del más antiguo, y no uno cualquiera, al reconocer el eco de sus propios mensajes; el mismo límite se aplica a las ediciones descartadas, que antes crecían sin límite.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
-- Changelog for faster opening of long chats (#1304) (#1311)
-- Open a chat in two database waits instead of three (#1313)
+      <description xml:lang="pl" sparkle:format="plain-text">- Settings: WhatsApp privacy and profile as categories of their own (#1203 phase 2) (#1315)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
 NOWOŚCI
 
+- Ustawienia (issue 1203): Prywatność i Profil WhatsApp nie są już oknami otwieranymi przyciskami, tylko dwiema kategoriami listy, "Prywatność WhatsApp" i "Profil WhatsApp", tuż przed Połączeniem. Każda wczytuje dane z WhatsApp po otwarciu i wysyła zmiany własnym przyciskiem, jak dotąd. Plik &gt; Ustawienia WhatsApp otwiera Prywatność WhatsApp.
+- Dzienniki (issue 1294): WinZapp zachowuje teraz dziennik poprzedniego uruchomienia jako log.log.1 zamiast kasować go przy każdym starcie, a dziennik instalacji aktualizacji (update_install.log) oznacza każdy etap godziną (czekanie na zamknięcie WinZapp, kopiowanie, ponowne uruchomienie i sprzątanie). Wcześniej zawieszenie zakończone restartem kasowało sesję, w której wystąpił błąd, a aktualizacja, która zawiesiła komputer, nie zostawiała śladu etapu.
 - Otwieranie czatu podczas synchronizacji trwa krócej: WinZapp liczy wiadomości i czyta stronę czatu w dwóch zapytaniach do bazy danych zamiast trzech, więc czat otwiera się szybciej, gdy zapisy synchronizacji czekają w kolejce.
 - Stabilność: wyczyszczenie czatu lub usunięcie wiadomości na telefonie, zmiana zdjęcia profilowego oraz przypięcie lub odpięcie czatu nie zapisują już do bazy danych w wątku okna. Zmiany przechodzą przez jeden uporządkowany zapis z zaszyfrowanym dziennikiem, odtwarzanym przy następnym uruchomieniu, więc zamykanie WinZapp nie czeka na bazę danych ani nie gubi zmiany.
 - Otwieranie bardzo długich czatów jest szybsze: WinZapp czyta każdą postać identyfikatora czatu w kolejności indeksu zamiast sortować całą historię (PR 1304, autor: tareh7z).
@@ -1401,14 +1401,14 @@ POPRAWKI
 - Czaty: po zaznaczeniu "Pokaż kanały na liście czatów" lista pokazuje teraz wszystkie obserwowane kanały, a nie tylko te obserwowane niedawno. Wcześniej, z silnikiem Neonize, starsze kanały się nie pojawiały.
 - Wyszukiwanie: wyszukiwanie czatów, kontaktów i wiadomości jest teraz szybsze przy dużych listach, ponieważ tekst bez znaków diakrytycznych jest porównywany bezpośrednio, a filtr wiadomości oznaczonych gwiazdką normalizuje każdą wiadomość tylko raz (PR 1305). Wyniki są takie same jak wcześniej.
 - Wysłane wiadomości (PR 1303): gdy WinZapp wysyła wiele wiadomości w jednej sesji, przy rozpoznawaniu echa własnych wiadomości zapomina teraz najpierw identyfikator najstarszej, a nie dowolny; ten sam limit dotyczy odrzuconych edycji, które wcześniej rosły bez ograniczeń.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
-- Changelog for faster opening of long chats (#1304) (#1311)
-- Open a chat in two database waits instead of three (#1313)
+      <description xml:lang="tr" sparkle:format="plain-text">- Settings: WhatsApp privacy and profile as categories of their own (#1203 phase 2) (#1315)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
 YENİLİKLER
 
+- Ayarlar (issue 1203): WhatsApp Gizliliği ve Profili artık düğmelerle açılan pencereler değil; Bağlantı'dan hemen önce gelen "WhatsApp gizliliği" ve "WhatsApp profili" adlı iki kategoridir. Her biri açıldığında WhatsApp verilerini okur ve değişiklikleri eskisi gibi kendi düğmesiyle gönderir. Dosya &gt; WhatsApp ayarları WhatsApp gizliliği sayfasında açılır.
+- Kayıtlar (issue 1294): WinZapp artık önceki çalıştırmanın kaydını her başlangıçta silmek yerine log.log.1 olarak saklıyor ve güncellemenin kurulum kaydı (update_install.log) her aşamayı saatle işaretliyor (WinZapp'ın kapanmasını bekleme, kopyalama, yeniden başlatma ve temizlik). Önceden, yeniden başlatmayla biten bir donma hata veren oturumu siliyordu ve bilgisayarı donduran bir güncelleme hangi aşamada olduğuna dair iz bırakmıyordu.
 - Eşitleme sırasında bir sohbeti açmak daha az bekletiyor: WinZapp iletileri saymayı ve sohbetin sayfasını okumayı üç yerine iki veritabanı sorgusuyla yapıyor, böylece eşitlemenin yazmaları sırada beklerken sohbet daha hızlı açılıyor.
 - Kararlılık: telefonda bir sohbeti temizlemek veya bir iletiyi silmek, profil fotoğrafını değiştirmek ve bir sohbeti sabitlemek ya da sabitlemeyi kaldırmak artık veritabanına pencere iş parçacığında yazmaz. Değişiklikler, bir sonraki açılışta yeniden uygulanan şifreli bir günlükle tek bir sıralı yazıcıdan geçer; böylece WinZapp'ı kapatmak veritabanını beklemez ve değişikliği kaybetmez.
 - Çok uzun sohbetleri açmak daha hızlı: WinZapp, tüm geçmişi sıralamak yerine sohbet kimliğinin her biçimini dizin sırasıyla okuyor (PR 1304, tareh7z'den).
@@ -1679,14 +1679,14 @@ DÜZELTMELER
 - Sohbetler: "Kanalları sohbet listesinde göster" işaretliyken liste artık takip ettiğiniz tüm kanalları gösteriyor, yalnızca yakında takip ettiklerinizi değil. Önceden Neonize motorunda eski kanallar görünmüyordu.
 - Arama: sohbetlerde, kişilerde ve mesajlarda arama artık büyük listelerde daha hızlı; çünkü aksansız metin doğrudan karşılaştırılıyor ve yıldızlı mesajlar süzgeci her mesajı yalnızca bir kez normalleştiriyor (PR 1305). Sonuçlar eskisiyle aynı.
 - Gönderilen mesajlar (PR 1303): WinZapp aynı oturumda çok sayıda mesaj gönderdiğinde, kendi mesajlarının yankısını tanırken artık rastgele bir kimliği değil, en eski kimliği önce unutur; aynı sınır, daha önce sınırsız büyüyen yok sayılan düzenlemeler için de geçerlidir.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
-- Changelog for faster opening of long chats (#1304) (#1311)
-- Open a chat in two database waits instead of three (#1313)
+      <description xml:lang="ro" sparkle:format="plain-text">- Settings: WhatsApp privacy and profile as categories of their own (#1203 phase 2) (#1315)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
 NOUTĂȚI
 
+- Setări (issue 1203): Confidențialitatea și Profilul WhatsApp nu mai sunt ferestre deschise de butoane, ci două categorii ale listei, "Confidențialitate WhatsApp" și "Profil WhatsApp", chiar înainte de Conexiune. Fiecare citește datele din WhatsApp la deschidere și trimite modificările cu propriul buton, ca înainte. Fișier &gt; Setări WhatsApp se deschide la Confidențialitate WhatsApp.
+- Jurnale (issue 1294): WinZapp păstrează acum jurnalul rulării anterioare ca log.log.1, în loc să îl șteargă la fiecare pornire, iar jurnalul de instalare al actualizării (update_install.log) marchează fiecare etapă cu ora (așteptarea închiderii WinZapp, copierea, repornirea și curățarea). Înainte, o blocare încheiată cu o repornire ștergea sesiunea care a eșuat, iar o actualizare care bloca computerul nu lăsa nicio urmă a etapei.
 - Deschiderea unei conversații în timpul unei sincronizări așteaptă mai puțin: WinZapp numără mesajele și citește pagina conversației în două interogări ale bazei de date în loc de trei, așa că conversația se deschide mai repede cât timp scrierile sincronizării sunt în coadă.
 - Stabilitate: golirea unei conversații sau ștergerea unui mesaj de pe telefon, schimbarea pozei de profil și fixarea sau eliberarea unei conversații nu mai scriu în baza de date pe firul ferestrei. Modificările trec printr-un singur scriitor ordonat, cu un jurnal criptat reluat la următoarea pornire, deci închiderea WinZapp nu așteaptă baza de date și nu pierde modificarea.
 - Deschiderea conversațiilor foarte lungi este mai rapidă: WinZapp citește fiecare formă a identificatorului conversației în ordinea indexului, în loc să sorteze tot istoricul (PR 1304, de la tareh7z).
@@ -1957,14 +1957,14 @@ CORECTĂRI
 - Conversații: cu "Afișează canalele în lista de conversații" bifat, lista arată acum toate canalele pe care le urmărești, nu doar pe cele urmărite recent. Înainte, cu motorul Neonize, canalele mai vechi nu apăreau.
 - Căutare: căutarea în conversații, contacte și mesaje este acum mai rapidă în listele mari, deoarece textul fără diacritice este comparat direct, iar filtrul mesajelor cu stea normalizează fiecare mesaj o singură dată (PR 1305). Rezultatele sunt aceleași ca înainte.
 - Mesaje trimise (PR 1303): când WinZapp trimite multe mesaje în aceeași sesiune, la recunoașterea ecoului propriilor mesaje uită acum mai întâi id-ul celui mai vechi, nu unul oarecare; aceeași limită se aplică editărilor ignorate, care înainte creșteau fără limită.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
-- Changelog for faster opening of long chats (#1304) (#1311)
-- Open a chat in two database waits instead of three (#1313)
+      <description xml:lang="ar" sparkle:format="plain-text">- Settings: WhatsApp privacy and profile as categories of their own (#1203 phase 2) (#1315)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
 WHAT'S NEW
 
+- الإعدادات (issue 1203): لم تعد خصوصية واتساب وملفه نوافذ تُفتح بأزرار، بل أصبحتا فئتين في القائمة، "خصوصية واتساب" و"ملف واتساب"، قبل الاتصال مباشرة. تقرأ كل منهما بيانات واتساب عند فتحها وترسل التغييرات بزرها الخاص كما كان. يفتح ملف &gt; إعدادات واتساب على خصوصية واتساب.
+- السجلات (issue 1294): يحتفظ WinZapp الآن بسجل التشغيل السابق باسم log.log.1 بدلًا من حذفه عند كل بدء، ويضع سجل تثبيت التحديث (update_install.log) وقتًا على كل مرحلة (انتظار إغلاق WinZapp، النسخ، إعادة التشغيل والتنظيف). سابقًا كان التجمّد الذي ينتهي بإعادة تشغيل يمحو الجلسة التي فشلت، وكان التحديث الذي يجمّد الحاسوب لا يترك أثرًا للمرحلة.
 - أصبح فتح دردشة أثناء المزامنة ينتظر أقل: يعدّ WinZapp الرسائل ويقرأ صفحة الدردشة في استعلامين إلى قاعدة البيانات بدلًا من ثلاثة، فتُفتح الدردشة أسرع بينما تنتظر عمليات الكتابة الخاصة بالمزامنة في الطابور.
 - الاستقرار: لم يعد مسح محادثة أو حذف رسالة من الهاتف وتغيير صورة الملف الشخصي وتثبيت محادثة أو إلغاء تثبيتها يكتب في قاعدة البيانات على خيط النافذة. تمر التغييرات عبر كاتب واحد مرتب مع سجل مشفر يُعاد تطبيقه عند التشغيل التالي، فلا ينتظر إغلاق WinZapp قاعدة البيانات ولا يفقد التغيير.
 - أصبح فتح الدردشات الطويلة جدًا أسرع: يقرأ WinZapp كل صيغة من معرّف الدردشة بترتيب الفهرس بدلًا من فرز السجل كله (PR 1304، من tareh7z).
@@ -2235,14 +2235,14 @@ FIXES
 - المحادثات: عند تفعيل "إظهار القنوات في قائمة المحادثات" تعرض القائمة الآن كل القنوات التي تتابعها، لا القنوات التي تابعتها حديثًا فقط. سابقًا، مع محرك Neonize، لم تكن القنوات الأقدم تظهر.
 - البحث: أصبح البحث في المحادثات وجهات الاتصال والرسائل أسرع في القوائم الكبيرة، لأن النص الخالي من علامات التشكيل والحركات يُقارن مباشرة، ولأن مرشح الرسائل المميزة بنجمة يُوحِّد كل رسالة مرة واحدة فقط (PR 1305). النتائج هي نفسها كما كانت.
 - الرسائل المرسلة (PR 1303): عندما يرسل WinZapp رسائل كثيرة في جلسة واحدة، فإنه ينسى الآن معرّف أقدم رسالة أولاً، وليس معرّفاً عشوائياً، عند التعرف على صدى رسائله؛ وينطبق الحد نفسه على التعديلات المهملة التي كانت تنمو دون حد.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
-- Changelog for faster opening of long chats (#1304) (#1311)
-- Open a chat in two database waits instead of three (#1313)
+      <description xml:lang="it" sparkle:format="plain-text">- Settings: WhatsApp privacy and profile as categories of their own (#1203 phase 2) (#1315)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Impostazioni (issue 1203): Privacy e Profilo di WhatsApp non sono più finestre aperte da pulsanti, ma due categorie dell'elenco, "Privacy di WhatsApp" e "Profilo WhatsApp", subito prima di Connessione. Ognuna legge i dati di WhatsApp all'apertura e invia le modifiche con il proprio pulsante, come prima. File &gt; Impostazioni di WhatsApp si apre su Privacy di WhatsApp.
+- Registri (issue 1294): WinZapp ora conserva il registro dell'esecuzione precedente come log.log.1, invece di cancellarlo a ogni avvio, e il registro di installazione dell'aggiornamento (update_install.log) segna ogni fase con l'ora (attesa della chiusura di WinZapp, copia, riavvio e pulizia). Prima, un blocco che finiva con un riavvio cancellava la sessione che aveva fallito, e un aggiornamento che bloccava il computer non lasciava traccia della fase.
 - Aprire una conversazione durante una sincronizzazione attende meno: WinZapp conta i messaggi e legge la pagina della conversazione in due query al database invece di tre, quindi la conversazione si apre più in fretta mentre le scritture della sincronizzazione sono in coda.
 - Stabilità: svuotare una chat o eliminare un messaggio dal telefono, cambiare la foto del profilo e fissare o sbloccare una chat non scrivono più nel database sul thread della finestra. Le modifiche passano da un unico scrittore ordinato, con un diario cifrato che viene riapplicato al prossimo avvio, quindi chiudere WinZapp non aspetta il database e non perde la modifica.
 - L'apertura di conversazioni molto lunghe è più veloce: WinZapp legge ogni forma dell'identificatore della conversazione nell'ordine dell'indice invece di ordinare l'intera cronologia (PR 1304, di tareh7z).
@@ -2513,14 +2513,14 @@ FIXES
 - Chat: con "Mostra Canali nell'elenco delle chat" attivo, l'elenco ora mostra tutti i canali che segui, non solo quelli seguiti da poco. Prima, con il motore Neonize, i canali più vecchi non comparivano.
 - Ricerca: la ricerca di chat, contatti e messaggi è ora più veloce con elenchi grandi, perché il testo senza accenti viene confrontato direttamente e il filtro dei messaggi importanti normalizza ogni messaggio una sola volta (PR 1305). I risultati sono gli stessi di prima.
 - Messaggi inviati (PR 1303): quando WinZapp invia molti messaggi nella stessa sessione, ora dimentica per primo l'id del più vecchio, e non un id qualsiasi, nel riconoscere l'eco dei propri messaggi; lo stesso limite vale per le modifiche scartate, che prima crescevano senza limite.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Offer delete for everyone to group admins on Neonize (#1312)
-- Changelog for faster opening of long chats (#1304) (#1311)
-- Open a chat in two database waits instead of three (#1313)
+      <description xml:lang="cs" sparkle:format="plain-text">- Settings: WhatsApp privacy and profile as categories of their own (#1203 phase 2) (#1315)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
 NOVINKY
 
+- Nastavení (issue 1203): Soukromí a Profil WhatsApp už nejsou okna otevírána tlačítky, ale dvě kategorie seznamu, "Soukromí WhatsApp" a "Profil WhatsApp", těsně před Připojením. Každá při otevření načte data z WhatsApp a změny odešle vlastním tlačítkem jako dříve. Soubor &gt; Nastavení WhatsApp se otevře na Soukromí WhatsApp.
+- Protokoly (issue 1294): WinZapp nyní uchovává protokol předchozího spuštění jako log.log.1 místo jeho smazání při každém spuštění a instalační protokol aktualizace (update_install.log) označuje každou fázi časem (čekání na ukončení WinZappu, kopírování, opětovné spuštění a úklid). Dříve zamrznutí zakončené restartem smazalo relaci, která selhala, a aktualizace, která zablokovala počítač, nezanechala žádnou stopu o své fázi.
 - Otevření konverzace během synchronizace čeká méně: WinZapp spočítá zprávy a přečte stránku konverzace dvěma dotazy do databáze místo tří, takže se konverzace otevře rychleji, když zápisy synchronizace čekají ve frontě.
 - Stabilita: vymazání konverzace nebo smazání zprávy v telefonu, změna profilové fotografie a připnutí či odepnutí konverzace už nezapisují do databáze ve vlákně okna. Změny procházejí jedním uspořádaným zapisovačem se šifrovaným deníkem, který se znovu přehraje při dalším spuštění, takže zavření WinZapp nečeká na databázi ani neztratí změnu.
 - Otevírání velmi dlouhých konverzací je rychlejší: WinZapp čte každý tvar identifikátoru konverzace v pořadí indexu, místo aby řadil celou historii (PR 1304, od tareh7z).
@@ -2791,6 +2791,15 @@ OPRAVY
 - Chaty: se zapnutou volbou "Zobrazovat kanály v seznamu chatů" seznam nyní ukazuje všechny kanály, které sledujete, ne jen nedávno sledované. Dříve se se strojem Neonize starší kanály nezobrazovaly.
 - Hledání: hledání v chatech, kontaktech a zprávách je nyní u velkých seznamů rychlejší, protože text bez diakritiky se porovnává přímo a filtr zpráv s hvězdičkou normalizuje každou zprávu jen jednou (PR 1305). Výsledky jsou stejné jako dříve.
 - Odeslané zprávy (PR 1303): když WinZapp odešle v jedné relaci mnoho zpráv, při rozpoznávání ozvěny vlastních zpráv nyní zapomíná nejdříve id nejstarší, a ne libovolné; stejný limit platí pro zahozené úpravy, které dříve rostly bez omezení.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6327alpha/WinZapp-macOS-x86_64.zip" length="395117771" type="application/octet-stream" sparkle:edSignature="Cbq+EsniSScmXIjDmio97hRZsbgm3n6a4blcm/bECXIonj84+gExBd9bZm+5tsqQVoBFcxwS4SvrmUdXz+QxDw=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6325alpha</title>
+      <pubDate>Mon, 21 Dec 2026 15:20:07 +0000</pubDate>
+      <sparkle:version>3.1.0.63251</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6325alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6325alpha/WinZapp-macOS-x86_64.zip" length="395112153" type="application/octet-stream" sparkle:edSignature="d+gZHbsQqvDrIp+09rwoQ1co95x3S+dqn/aoB9RDt5mSJtgz9Ik1Nl/XXDZvRQGLw7+yCHA7tOuo0gM7CCDXDw=="></enclosure>
     </item>
     <item>
@@ -2819,15 +2828,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6313alpha/WinZapp-macOS-x86_64.zip" length="394975988" type="application/octet-stream" sparkle:edSignature="YTxWv9YUWOJNvdlZa4K2Ezc2w5YFY8qDNQy6aravnyhAtJ1Fc7ZH1hyZEDhXduQ+uaL7iVpAVhIN662RqaR+Cw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6312alpha</title>
-      <pubDate>Mon, 21 Dec 2026 00:01:20 +0000</pubDate>
-      <sparkle:version>3.1.0.63121</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6312alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6312alpha/WinZapp-macOS-x86_64.zip" length="394899416" type="application/octet-stream" sparkle:edSignature="0oJziJ/3KbDPpwD/6rBpWyMrd7eoyfeWDjSjA5RtzCr7gOg414fafr25vk9N1lRP1q+Hp4uovyHEwqbgQFrCBA=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3945,6 +3945,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: czi8M6gvv+Cc0SSoKyCu57DWGdfAd4KYai4Oq93htCppnIt1bCEB3UjHp5KG9NU9TFddeWrdnb5Nxj3KDmIHBw==
-length: 1172924
+edSignature: y/Y4oxILOM5O/GoyF8+L4mBho1dDb7PZSJrSyGX/h5J/dQLIwPKbOnWADO5g5uVtddYiy/BZawQYVpMXsRinCQ==
+length: 1180581
 -->
