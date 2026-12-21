@@ -77,7 +77,9 @@ jobs:
           # ship several a day), so ask for it directly.
           stable=$(gh api "repos/$UPSTREAM/releases/latest" --jq 'select((.tag_name + .name | ascii_downcase | contains("alpha")) | not) | .tag_name' 2>/dev/null || true)
           alpha=$(echo "$upstream" | jq -r '[.[] | select(.tag_name + .name | ascii_downcase | contains("alpha"))][0].tag_name // empty')
-          ours=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '.[].tag_name')
+          # --paginate: the fork passed 100 releases on 12-05 and v3.0.1.0 fell off page 1,
+          # so every run rebuilt it and failed to publish ("already exists").
+          ours=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '.[].tag_name')
           todo=()
           for t in $stable $alpha; do
             # The macOS layer targets WinZapp 2.0 onwards.
@@ -679,7 +681,7 @@ jobs:
           wanted = [r for r in (next((r for r in rels if is_alpha(r)), None),
                                 latest if latest and not is_alpha(latest) else None)
                     if r and mac_era(r["tag_name"])]
-          ours = {r["tag_name"] for r in json.loads(gh("api", f"repos/{REPO}/releases?per_page=100"))}
+          ours = set(gh("api", "--paginate", f"repos/{REPO}/releases?per_page=100", "--jq", ".[].tag_name").split())
           feed = None
           if os.environ["SPARKLE"] == "true":
               raw = gh("api", f"repos/{REPO}/contents/appcast-arm64.json?ref=appcast",
