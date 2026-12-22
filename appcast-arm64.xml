@@ -5,13 +5,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6329alpha</title>
-      <pubDate>Tue, 22 Dec 2026 00:05:10 +0000</pubDate>
-      <sparkle:version>3.1.0.63291</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6329alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6342alpha</title>
+      <pubDate>Tue, 22 Dec 2026 01:00:51 +0000</pubDate>
+      <sparkle:version>3.1.0.63421</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6342alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Mark a channel read on the phone with the Neonize engine (#1331)
+      <description xml:lang="en" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
+- Wait for a pause in typing in the starred messages search (#1319)
+- Hide queued deletes in the older history of a chat's other JID forms (#1326)
+- Remove the space before the full stop after a message status (#1329)
+- Update dependencies with known security advisories (#1320)
+- Remove dead code, unused imports and 26 unused translation keys (#1324)
+- Delete the staged copies of clipboard files and pasted images (#1327)
+- Announce how many text messages were copied (#1333)
+- Prepare voice messages off the window thread (#1334)
+- Drop 11 unused packages and move av to 18.1.1 (#1332)
+- Ask before exiting with messages still waiting to be sent (#1336)
+- Run chat actions off the window thread (#1335)
+- Changelog and guide entries for #1317 to #1330 (#1337)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -169,6 +181,8 @@ WHAT'S NEW
 - Save as: the shortcut of every "Save as" button (a message's media, the status viewer, the media viewer, the contact card's "Save contact" button and the context menus) is now Ctrl+S, which is easier to press than Ctrl+Shift+S. Ctrl+Shift+S keeps working for anyone used to it, and you can still change the keys in the keyboard shortcuts settings. If you had already chosen your own key, it stays.
 - Starred messages (Alt+0, and the starred messages tab in a chat's or group's data): every message now has the "Play audio or open the file", "Open with the default app" and "Save as..." buttons and the message list's own context menu (delete, copy, forward, react, reply and the rest). Enter still opens the conversation at the message, so Ctrl+Enter plays the audio or opens the file; Ctrl+S saves, Ctrl+C copies and Delete removes the star. For a message of a chat that is not open, the actions that need the conversation (reply, forward, react, delete) open the chat at the message and run there.
 - System tray: in Settings &gt; Notifications, the new option "Hide the unread message count in the system tray (show only the app name)" is unchecked by default. Checked, the tray icon tooltip shows only the WinZapp name, without the unread count. The window title does not change.
+- Exit: when you exit WinZapp with messages still waiting to be sent, it now asks first, and the default button keeps WinZapp open. Hiding to the tray and the end of the Windows session never ask.
+- Copying messages: after you copy several selected text messages, WinZapp now announces how many were copied.
 
 FIXES
 
@@ -290,8 +304,27 @@ FIXES
 - Search: searching chats, contacts and messages is now faster with large lists, because plain unaccented text is compared directly and the starred messages filter normalizes each message only once (PR 1305). The results are the same as before.
 - Sent messages (PR 1303): when WinZapp sends many messages in one session, it now forgets the id of the oldest one first, not an arbitrary id, when recognizing the echo of its own messages; the same limit applies to dropped edit ids, which used to grow without bound.
 - Sent messages (Neonize): a message you have just sent now takes WhatsApp's server time, not the computer clock's. Before, with the clock ahead, a reply received right after could appear above your message in the list, and the chat preview showed your message instead of the reply.
-- Channels: with the Neonize engine, reading a channel in WinZapp now also marks it as read on the phone. Before, it still showed as unread there, and channels followed a long time ago became unread again in WinZapp too.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Mark a channel read on the phone with the Neonize engine (#1331)
+- Channels: with the Neonize engine, reading a channel in WinZapp now also marks it as read on the phone. Before, it still showed as unread there, and channels followed a long time ago became unread again in WinZapp too.
+- Voice messages: playing a voice message no longer freezes the window while WinZapp reads, decrypts and converts the file.
+- Starred messages: the search now waits for a pause in typing before it filters the list, instead of filtering at every key.
+- Chats: archiving, deleting, muting, blocking, pinning and clearing a chat no longer hold the window while a sync is writing to the database.
+- Video messages: the temporary copy of a video message is now deleted when playback ends or stops, and what a crash left behind is removed at a later start.
+- Clipboard: the decrypted copies WinZapp makes when you copy a file or paste an image are now deleted from the temporary folder after a week, never while the clipboard still holds them, and a pasted image you remove before sending is deleted at once. The copies that earlier versions made when you copied a file are cleaned up the same way.
+- Security: requests, urllib3, certifi, idna, anyio, cryptography and Pillow are updated to releases that fix known security advisories.
+- Message list: in the row of a message with reactions, there is no longer a stray space before the full stop that comes before the reactions, nor a repeated full stop.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
+- Wait for a pause in typing in the starred messages search (#1319)
+- Hide queued deletes in the older history of a chat's other JID forms (#1326)
+- Remove the space before the full stop after a message status (#1329)
+- Update dependencies with known security advisories (#1320)
+- Remove dead code, unused imports and 26 unused translation keys (#1324)
+- Delete the staged copies of clipboard files and pasted images (#1327)
+- Announce how many text messages were copied (#1333)
+- Prepare voice messages off the window thread (#1334)
+- Drop 11 unused packages and move av to 18.1.1 (#1332)
+- Ask before exiting with messages still waiting to be sent (#1336)
+- Run chat actions off the window thread (#1335)
+- Changelog and guide entries for #1317 to #1330 (#1337)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -449,6 +482,8 @@ NOVIDADES
 - Salvar como: o atalho de todos os botões "Salvar como" (mídia da mensagem, visualizador de status, visualizador de mídia, botão "Salvar contato" do cartão de contato e menus de contexto) agora é Ctrl+S, mais fácil de pressionar que Ctrl+Shift+S. Ctrl+Shift+S continua funcionando para quem já está acostumado, e você ainda pode trocar as teclas nas configurações de atalhos de teclado. Se você já tinha escolhido sua própria tecla, ela continua valendo.
 - Mensagens favoritas (Alt+0 e a aba de mensagens favoritas dos dados da conversa ou grupo): cada mensagem ganha os botões "Reproduzir áudio ou abrir o arquivo", "Abrir no aplicativo padrão" e "Salvar como..." e o menu de contexto da própria lista de mensagens (apagar, copiar, encaminhar, reagir, responder e o resto). Enter continua abrindo a conversa na mensagem, então Ctrl+Enter reproduz o áudio ou abre o arquivo; Ctrl+S salva, Ctrl+C copia e Delete remove dos favoritos. Numa mensagem de uma conversa que não está aberta, as ações que dependem da conversa (responder, encaminhar, reagir, apagar) abrem a conversa na mensagem e rodam lá.
 - Bandeja do sistema: em Configurações &gt; Notificações, a nova opção "Ocultar a contagem de mensagens não lidas na bandeja do sistema (mostrar unicamente o nome do programa)" vem desmarcada. Marcada, a dica do ícone da bandeja mostra só o nome do WinZapp, sem o número de mensagens não lidas. O título da janela não muda.
+- Saída: ao sair do WinZapp com mensagens ainda à espera de envio, ele agora pergunta antes, e o botão padrão mantém o WinZapp aberto. Ocultar na bandeja e o fim da sessão do Windows nunca perguntam.
+- Copiar mensagens: depois de copiar várias mensagens de texto selecionadas, o WinZapp agora anuncia quantas foram copiadas.
 
 CORREÇÕES
 
@@ -570,8 +605,27 @@ CORREÇÕES
 - Busca: a pesquisa de conversas, contatos e mensagens ficou mais rápida com listas grandes, pois o texto sem acentos é comparado direto e o filtro de mensagens favoritas normaliza cada mensagem uma só vez (PR 1305). Os resultados são os mesmos de antes.
 - Mensagens enviadas (PR 1303): quando o WinZapp envia muitas mensagens numa mesma sessão, ele agora esquece primeiro o id da mais antiga, e não um id qualquer, ao reconhecer o eco das próprias mensagens; o mesmo limite vale para as edições já descartadas, que antes cresciam sem limite.
 - Mensagens enviadas (Neonize): a mensagem que você acabou de enviar agora recebe o horário do servidor do WhatsApp, e não o do relógio do computador. Antes, com o relógio adiantado, uma resposta recebida logo depois podia aparecer antes da sua mensagem na lista, e a prévia da conversa mostrava a sua mensagem no lugar da resposta.
-- Canais: com o motor Neonize, ler um canal no WinZapp agora também o marca como lido no celular. Antes, ele continuava aparecendo como não lido lá, e nos canais seguidos há mais tempo voltava a ficar não lido também no WinZapp.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Mark a channel read on the phone with the Neonize engine (#1331)
+- Canais: com o motor Neonize, ler um canal no WinZapp agora também o marca como lido no celular. Antes, ele continuava aparecendo como não lido lá, e nos canais seguidos há mais tempo voltava a ficar não lido também no WinZapp.
+- Mensagens de voz: reproduzir uma mensagem de voz não trava mais a janela enquanto o WinZapp lê, descriptografa e converte o arquivo.
+- Mensagens favoritas: a pesquisa agora espera uma pausa na digitação antes de filtrar a lista, em vez de filtrar a cada tecla.
+- Conversas: arquivar, apagar, silenciar, bloquear, fixar e limpar uma conversa não prendem mais a janela enquanto uma sincronização grava no banco de dados.
+- Mensagens de vídeo: a cópia temporária de uma mensagem de vídeo agora é apagada quando a reprodução termina ou para, e o que uma falha deixou para trás é removido em uma inicialização posterior.
+- Área de transferência: as cópias descriptografadas que o WinZapp faz ao copiar um arquivo ou colar uma imagem agora são apagadas da pasta temporária depois de uma semana, nunca enquanto a área de transferência ainda as contém, e uma imagem colada que você remove antes de enviar é apagada na hora. As cópias que versões anteriores fizeram ao copiar um arquivo são limpas do mesmo modo.
+- Segurança: requests, urllib3, certifi, idna, anyio, cryptography e Pillow foram atualizados para versões que corrigem avisos de segurança conhecidos.
+- Lista de mensagens: na linha de uma mensagem com reações, não há mais um espaço sobrando antes do ponto que vem antes das reações, nem um ponto repetido.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
+- Wait for a pause in typing in the starred messages search (#1319)
+- Hide queued deletes in the older history of a chat's other JID forms (#1326)
+- Remove the space before the full stop after a message status (#1329)
+- Update dependencies with known security advisories (#1320)
+- Remove dead code, unused imports and 26 unused translation keys (#1324)
+- Delete the staged copies of clipboard files and pasted images (#1327)
+- Announce how many text messages were copied (#1333)
+- Prepare voice messages off the window thread (#1334)
+- Drop 11 unused packages and move av to 18.1.1 (#1332)
+- Ask before exiting with messages still waiting to be sent (#1336)
+- Run chat actions off the window thread (#1335)
+- Changelog and guide entries for #1317 to #1330 (#1337)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -729,6 +783,8 @@ NOVIDADES
 - Guardar como: o atalho de todos os botões "Guardar como" (multimédia da mensagem, visualizador de estados, visualizador de multimédia, botão "Guardar contacto" do cartão de contacto e menus de contexto) passa a ser Ctrl+S, mais fácil de premir do que Ctrl+Shift+S. Ctrl+Shift+S continua a funcionar para quem já está habituado, e continua a poder alterar as teclas nas definições dos atalhos de teclado. Se já tinha escolhido a sua própria tecla, esta mantém-se.
 - Mensagens marcadas com estrela (Alt+0 e o separador de mensagens marcadas nos dados da conversa ou do grupo): cada mensagem passa a ter os botões "Reproduzir áudio ou abrir o ficheiro", "Abrir na aplicação predefinida" e "Guardar como..." e o menu de contexto da própria lista de mensagens (eliminar, copiar, reencaminhar, reagir, responder e o resto). Enter continua a abrir a conversa na mensagem, por isso Ctrl+Enter reproduz o áudio ou abre o ficheiro; Ctrl+S guarda, Ctrl+C copia e Delete retira a estrela. Numa mensagem de uma conversa que não está aberta, as ações que dependem da conversa (responder, reencaminhar, reagir, eliminar) abrem a conversa na mensagem e executam-se lá.
 - Tabuleiro do sistema: em Definições &gt; Notificações, a nova opção "Ocultar o número de mensagens não lidas no tabuleiro do sistema (mostrar apenas o nome do programa)" vem desmarcada. Marcada, a dica do ícone do tabuleiro mostra só o nome do WinZapp, sem o número de mensagens não lidas. O título da janela não muda.
+- Saída: ao sair do WinZapp com mensagens ainda à espera de envio, passa a perguntar primeiro, e o botão predefinido mantém o WinZapp aberto. Ocultar na área de notificação e o fim da sessão do Windows nunca perguntam.
+- Copiar mensagens: depois de copiar várias mensagens de texto selecionadas, o WinZapp passa a anunciar quantas foram copiadas.
 
 CORREÇÕES
 
@@ -850,8 +906,27 @@ CORREÇÕES
 - Pesquisa: a pesquisa de conversas, contactos e mensagens ficou mais rápida com listas grandes, porque o texto sem acentos é comparado diretamente e o filtro de mensagens favoritas normaliza cada mensagem uma só vez (PR 1305). Os resultados são os mesmos de antes.
 - Mensagens enviadas (PR 1303): quando o WinZapp envia muitas mensagens numa mesma sessão, esquece primeiro o id da mais antiga, e não um id qualquer, ao reconhecer o eco das próprias mensagens; o mesmo limite aplica-se às edições já descartadas, que antes cresciam sem limite.
 - Mensagens enviadas (Neonize): a mensagem que acabou de enviar passa a receber a hora do servidor do WhatsApp, e não a do relógio do computador. Antes, com o relógio adiantado, uma resposta recebida logo a seguir podia aparecer antes da sua mensagem na lista, e a pré-visualização da conversa mostrava a sua mensagem no lugar da resposta.
-- Canais: com o motor Neonize, ler um canal no WinZapp passa a marcá-lo como lido também no telemóvel. Antes, continuava a aparecer como não lido lá, e nos canais seguidos há mais tempo voltava a ficar não lido também no WinZapp.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Mark a channel read on the phone with the Neonize engine (#1331)
+- Canais: com o motor Neonize, ler um canal no WinZapp passa a marcá-lo como lido também no telemóvel. Antes, continuava a aparecer como não lido lá, e nos canais seguidos há mais tempo voltava a ficar não lido também no WinZapp.
+- Mensagens de voz: reproduzir uma mensagem de voz já não bloqueia a janela enquanto o WinZapp lê, desencripta e converte o ficheiro.
+- Mensagens marcadas com estrela: a pesquisa passa a esperar por uma pausa na escrita antes de filtrar a lista, em vez de filtrar a cada tecla.
+- Conversas: arquivar, eliminar, silenciar, bloquear, afixar e limpar uma conversa já não bloqueiam a janela enquanto uma sincronização escreve na base de dados.
+- Mensagens de vídeo: a cópia temporária de uma mensagem de vídeo passa a ser eliminada quando a reprodução termina ou para, e o que uma falha deixou para trás é removido num arranque posterior.
+- Área de transferência: as cópias desencriptadas que o WinZapp faz ao copiar um ficheiro ou colar uma imagem passam a ser eliminadas da pasta temporária ao fim de uma semana, nunca enquanto a área de transferência ainda as contiver, e uma imagem colada que remova antes de enviar é eliminada logo. As cópias que versões anteriores fizeram ao copiar um ficheiro são limpas da mesma forma.
+- Segurança: requests, urllib3, certifi, idna, anyio, cryptography e Pillow foram atualizados para versões que corrigem avisos de segurança conhecidos.
+- Lista de mensagens: na linha de uma mensagem com reações, já não há um espaço a mais antes do ponto que vem antes das reações, nem um ponto repetido.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
+- Wait for a pause in typing in the starred messages search (#1319)
+- Hide queued deletes in the older history of a chat's other JID forms (#1326)
+- Remove the space before the full stop after a message status (#1329)
+- Update dependencies with known security advisories (#1320)
+- Remove dead code, unused imports and 26 unused translation keys (#1324)
+- Delete the staged copies of clipboard files and pasted images (#1327)
+- Announce how many text messages were copied (#1333)
+- Prepare voice messages off the window thread (#1334)
+- Drop 11 unused packages and move av to 18.1.1 (#1332)
+- Ask before exiting with messages still waiting to be sent (#1336)
+- Run chat actions off the window thread (#1335)
+- Changelog and guide entries for #1317 to #1330 (#1337)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1009,6 +1084,8 @@ NOVEDADES
 - Guardar como: el atajo de todos los botones "Guardar como" (multimedia del mensaje, visor de estados, visor multimedia, botón "Guardar contacto" de la tarjeta de contacto y menús contextuales) ahora es Ctrl+S, más fácil de pulsar que Ctrl+Shift+S. Ctrl+Shift+S sigue funcionando para quien ya está acostumbrado, y puedes seguir cambiando las teclas en los ajustes de atajos de teclado. Si ya habías elegido tu propia tecla, se mantiene.
 - Mensajes destacados (Alt+0 y la pestaña de mensajes destacados en los datos del chat o del grupo): cada mensaje tiene ahora los botones "Reproducir audio o abrir el archivo", "Abrir con la aplicación predeterminada" y "Guardar como..." y el menú contextual de la propia lista de mensajes (eliminar, copiar, reenviar, reaccionar, responder y el resto). Enter sigue abriendo el chat en el mensaje, así que Ctrl+Enter reproduce el audio o abre el archivo; Ctrl+S guarda, Ctrl+C copia y Supr quita el destacado. En un mensaje de un chat que no está abierto, las acciones que necesitan el chat (responder, reenviar, reaccionar, eliminar) abren el chat en el mensaje y se ejecutan allí.
 - Bandeja del sistema: en Configuración &gt; Notificaciones, la nueva opción "Ocultar el recuento de mensajes no leídos en la bandeja del sistema (mostrar solo el nombre del programa)" viene desmarcada. Marcada, la descripción del icono de la bandeja muestra solo el nombre de WinZapp, sin el número de mensajes no leídos. El título de la ventana no cambia.
+- Salida: al salir de WinZapp con mensajes aún pendientes de enviar, ahora pregunta antes, y el botón predeterminado mantiene WinZapp abierto. Ocultar en la bandeja y el fin de la sesión de Windows nunca preguntan.
+- Copiar mensajes: después de copiar varios mensajes de texto seleccionados, WinZapp ahora anuncia cuántos se han copiado.
 
 CORRECCIONES
 
@@ -1130,8 +1207,27 @@ CORRECCIONES
 - Búsqueda: buscar chats, contactos y mensajes es ahora más rápido con listas grandes, porque el texto sin acentos se compara directamente y el filtro de mensajes destacados normaliza cada mensaje una sola vez (PR 1305). Los resultados son los mismos de antes.
 - Mensajes enviados (PR 1303): cuando WinZapp envía muchos mensajes en una misma sesión, ahora olvida primero el id del más antiguo, y no uno cualquiera, al reconocer el eco de sus propios mensajes; el mismo límite se aplica a las ediciones descartadas, que antes crecían sin límite.
 - Mensajes enviados (Neonize): el mensaje que acabas de enviar ahora toma la hora del servidor de WhatsApp, y no la del reloj del ordenador. Antes, con el reloj adelantado, una respuesta recibida justo después podía aparecer antes de tu mensaje en la lista, y la vista previa del chat mostraba tu mensaje en lugar de la respuesta.
-- Canales: con el motor Neonize, leer un canal en WinZapp ahora también lo marca como leído en el teléfono. Antes, allí seguía apareciendo como no leído, y los canales seguidos hace más tiempo volvían a quedar como no leídos también en WinZapp.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Mark a channel read on the phone with the Neonize engine (#1331)
+- Canales: con el motor Neonize, leer un canal en WinZapp ahora también lo marca como leído en el teléfono. Antes, allí seguía apareciendo como no leído, y los canales seguidos hace más tiempo volvían a quedar como no leídos también en WinZapp.
+- Mensajes de voz: reproducir un mensaje de voz ya no bloquea la ventana mientras WinZapp lee, descifra y convierte el archivo.
+- Mensajes destacados: la búsqueda ahora espera a una pausa al escribir antes de filtrar la lista, en lugar de filtrar con cada tecla.
+- Chats: archivar, eliminar, silenciar, bloquear, fijar y vaciar un chat ya no bloquean la ventana mientras una sincronización escribe en la base de datos.
+- Mensajes de vídeo: la copia temporal de un mensaje de vídeo ahora se elimina cuando la reproducción termina o se detiene, y lo que dejó un fallo se quita en un inicio posterior.
+- Portapapeles: las copias descifradas que WinZapp crea al copiar un archivo o pegar una imagen ahora se eliminan de la carpeta temporal pasada una semana, nunca mientras el portapapeles aún las contiene, y una imagen pegada que quitas antes de enviar se elimina de inmediato. Las copias que hicieron versiones anteriores al copiar un archivo se limpian del mismo modo.
+- Seguridad: requests, urllib3, certifi, idna, anyio, cryptography y Pillow se han actualizado a versiones que corrigen avisos de seguridad conocidos.
+- Lista de mensajes: en la fila de un mensaje con reacciones, ya no sobra un espacio antes del punto que precede a las reacciones, ni se repite el punto.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
+- Wait for a pause in typing in the starred messages search (#1319)
+- Hide queued deletes in the older history of a chat's other JID forms (#1326)
+- Remove the space before the full stop after a message status (#1329)
+- Update dependencies with known security advisories (#1320)
+- Remove dead code, unused imports and 26 unused translation keys (#1324)
+- Delete the staged copies of clipboard files and pasted images (#1327)
+- Announce how many text messages were copied (#1333)
+- Prepare voice messages off the window thread (#1334)
+- Drop 11 unused packages and move av to 18.1.1 (#1332)
+- Ask before exiting with messages still waiting to be sent (#1336)
+- Run chat actions off the window thread (#1335)
+- Changelog and guide entries for #1317 to #1330 (#1337)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1289,6 +1385,8 @@ NOWOŚCI
 - Zapisz jako: skrót wszystkich przycisków „Zapisz jako” (multimedia wiadomości, przeglądarka statusów, przeglądarka multimediów, przycisk „Zapisz kontakt” na karcie kontaktu i menu kontekstowe) to teraz Ctrl+S, który łatwiej nacisnąć niż Ctrl+Shift+S. Ctrl+Shift+S nadal działa dla osób przyzwyczajonych do tego skrótu, a klawisze można nadal zmienić w ustawieniach skrótów klawiszowych. Jeśli wybrano już własny klawisz, pozostaje on bez zmian.
 - Wiadomości oznaczone gwiazdką (Alt+0 i karta takich wiadomości w danych czatu lub grupy): każda wiadomość ma teraz przyciski „Odtwórz dźwięk lub otwórz plik”, „Otwórz w domyślnej aplikacji” i „Zapisz jako...” oraz menu kontekstowe samej listy wiadomości (usuń, kopiuj, przekaż, zareaguj, odpowiedz i reszta). Enter nadal otwiera czat na wiadomości, więc Ctrl+Enter odtwarza dźwięk lub otwiera plik; Ctrl+S zapisuje, Ctrl+C kopiuje, a Delete usuwa gwiazdkę. W wiadomości z czatu, który nie jest otwarty, czynności wymagające czatu (odpowiedz, przekaż, zareaguj, usuń) otwierają czat na tej wiadomości i wykonują się tam.
 - Zasobnik systemowy: w Ustawieniach &gt; Powiadomienia nowa opcja "Ukryj licznik nieprzeczytanych w zasobniku systemowym (pokazuj tylko nazwę aplikacji)" jest domyślnie odznaczona. Zaznaczona sprawia, że podpowiedź ikony w zasobniku pokazuje tylko nazwę WinZapp, bez liczby nieprzeczytanych wiadomości. Tytuł okna się nie zmienia.
+- Zamykanie: gdy kończysz pracę WinZapp, a wiadomości nadal czekają na wysłanie, program najpierw pyta, a domyślny przycisk zostawia WinZapp otwarty. Ukrycie w zasobniku i koniec sesji Windows nigdy nie pytają.
+- Kopiowanie wiadomości: po skopiowaniu kilku zaznaczonych wiadomości tekstowych WinZapp ogłasza teraz, ile ich skopiowano.
 
 POPRAWKI
 
@@ -1410,8 +1508,27 @@ POPRAWKI
 - Wyszukiwanie: wyszukiwanie czatów, kontaktów i wiadomości jest teraz szybsze przy dużych listach, ponieważ tekst bez znaków diakrytycznych jest porównywany bezpośrednio, a filtr wiadomości oznaczonych gwiazdką normalizuje każdą wiadomość tylko raz (PR 1305). Wyniki są takie same jak wcześniej.
 - Wysłane wiadomości (PR 1303): gdy WinZapp wysyła wiele wiadomości w jednej sesji, przy rozpoznawaniu echa własnych wiadomości zapomina teraz najpierw identyfikator najstarszej, a nie dowolny; ten sam limit dotyczy odrzuconych edycji, które wcześniej rosły bez ograniczeń.
 - Wysłane wiadomości (Neonize): wiadomość, którą właśnie wysłano, dostaje teraz czas serwera WhatsApp, a nie zegara komputera. Wcześniej, gdy zegar się spieszył, odpowiedź odebrana tuż po niej mogła pojawić się na liście przed twoją wiadomością, a podgląd rozmowy pokazywał twoją wiadomość zamiast odpowiedzi.
-- Kanały: z silnikiem Neonize przeczytanie kanału w WinZapp oznacza go teraz jako przeczytany także na telefonie. Wcześniej nadal widniał tam jako nieprzeczytany, a dawniej zaobserwowane kanały stawały się znów nieprzeczytane również w WinZapp.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Mark a channel read on the phone with the Neonize engine (#1331)
+- Kanały: z silnikiem Neonize przeczytanie kanału w WinZapp oznacza go teraz jako przeczytany także na telefonie. Wcześniej nadal widniał tam jako nieprzeczytany, a dawniej zaobserwowane kanały stawały się znów nieprzeczytane również w WinZapp.
+- Wiadomości głosowe: odtwarzanie wiadomości głosowej nie blokuje już okna, gdy WinZapp odczytuje, odszyfrowuje i konwertuje plik.
+- Wiadomości oznaczone gwiazdką: wyszukiwanie czeka teraz na przerwę w pisaniu, zanim przefiltruje listę, zamiast filtrować po każdym klawiszu.
+- Czaty: archiwizowanie, usuwanie, wyciszanie, blokowanie, przypinanie i czyszczenie czatu nie blokuje już okna, gdy synchronizacja zapisuje w bazie danych.
+- Wiadomości wideo: tymczasowa kopia wiadomości wideo jest teraz usuwana, gdy odtwarzanie się kończy lub zatrzymuje, a to, co zostawiła awaria, jest usuwane przy późniejszym uruchomieniu.
+- Schowek: odszyfrowane kopie, które WinZapp tworzy podczas kopiowania pliku lub wklejania obrazu, są teraz usuwane z folderu tymczasowego po tygodniu, nigdy gdy schowek jeszcze je zawiera, a wklejony obraz usunięty przed wysłaniem jest kasowany od razu. Kopie, które wcześniejsze wersje tworzyły przy kopiowaniu pliku, są czyszczone w ten sam sposób.
+- Bezpieczeństwo: requests, urllib3, certifi, idna, anyio, cryptography i Pillow zaktualizowano do wersji usuwających znane luki bezpieczeństwa.
+- Lista wiadomości: w wierszu wiadomości z reakcjami nie ma już zbędnej spacji przed kropką poprzedzającą reakcje ani powtórzonej kropki.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
+- Wait for a pause in typing in the starred messages search (#1319)
+- Hide queued deletes in the older history of a chat's other JID forms (#1326)
+- Remove the space before the full stop after a message status (#1329)
+- Update dependencies with known security advisories (#1320)
+- Remove dead code, unused imports and 26 unused translation keys (#1324)
+- Delete the staged copies of clipboard files and pasted images (#1327)
+- Announce how many text messages were copied (#1333)
+- Prepare voice messages off the window thread (#1334)
+- Drop 11 unused packages and move av to 18.1.1 (#1332)
+- Ask before exiting with messages still waiting to be sent (#1336)
+- Run chat actions off the window thread (#1335)
+- Changelog and guide entries for #1317 to #1330 (#1337)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1569,6 +1686,8 @@ YENİLİKLER
 - Farklı kaydet: tüm "Farklı kaydet" düğmelerinin kısayolu (mesajın medyası, durum görüntüleyici, medya görüntüleyici, kişi kartındaki "Kişiyi kaydet" düğmesi ve bağlam menüleri) artık Ctrl+S; Ctrl+Shift+S'ten daha kolay basılır. Ctrl+Shift+S alışkın olanlar için çalışmaya devam eder ve tuşları klavye kısayolları ayarlarından yine değiştirebilirsiniz. Daha önce kendi tuşunuzu seçtiyseniz o geçerli kalır.
 - Yıldızlı mesajlar (Alt+0 ve sohbet ya da grup bilgilerindeki yıldızlı mesajlar sekmesi): her mesajda artık "Sesi oynat veya dosyayı aç", "Varsayılan uygulamayla aç" ve "Farklı kaydet..." düğmeleri ile mesaj listesinin kendi bağlam menüsü (sil, kopyala, ilet, tepki ver, yanıtla ve diğerleri) var. Enter yine sohbeti mesajda açar, bu yüzden Ctrl+Enter sesi oynatır veya dosyayı açar; Ctrl+S kaydeder, Ctrl+C kopyalar, Delete yıldızı kaldırır. Açık olmayan bir sohbetin mesajında sohbet gerektiren işlemler (yanıtla, ilet, tepki ver, sil) sohbeti mesajda açar ve orada çalışır.
 - Sistem tepsisi: Ayarlar &gt; Bildirimler bölümündeki yeni "Okunmamış mesaj sayısını sistem tepsisinde gizle (yalnızca uygulama adını göster)" seçeneği varsayılan olarak işaretli değildir. İşaretlendiğinde tepsi simgesinin ipucu, okunmamış sayısı olmadan yalnızca WinZapp adını gösterir. Pencere başlığı değişmez.
+- Çıkış: WinZapp'tan gönderilmeyi bekleyen mesajlar varken çıktığınızda artık önce soruyor ve varsayılan düğme WinZapp'ı açık tutuyor. Sistem tepsisine gizleme ve Windows oturumunun sona ermesi hiçbir zaman sormaz.
+- Mesajları kopyalama: seçili birkaç metin mesajını kopyaladığınızda WinZapp artık kaç mesajın kopyalandığını duyuruyor.
 
 DÜZELTMELER
 
@@ -1690,8 +1809,27 @@ DÜZELTMELER
 - Arama: sohbetlerde, kişilerde ve mesajlarda arama artık büyük listelerde daha hızlı; çünkü aksansız metin doğrudan karşılaştırılıyor ve yıldızlı mesajlar süzgeci her mesajı yalnızca bir kez normalleştiriyor (PR 1305). Sonuçlar eskisiyle aynı.
 - Gönderilen mesajlar (PR 1303): WinZapp aynı oturumda çok sayıda mesaj gönderdiğinde, kendi mesajlarının yankısını tanırken artık rastgele bir kimliği değil, en eski kimliği önce unutur; aynı sınır, daha önce sınırsız büyüyen yok sayılan düzenlemeler için de geçerlidir.
 - Gönderilen mesajlar (Neonize): az önce gönderdiğiniz mesaj artık bilgisayar saatinin değil, WhatsApp sunucusunun saatini alır. Önceden saat ileri olduğunda hemen sonra gelen bir yanıt listede mesajınızın üstünde görünebiliyor, sohbet önizlemesi de yanıt yerine sizin mesajınızı gösteriyordu.
-- Kanallar: Neonize motorunda bir kanalı WinZapp'te okumak artık onu telefonda da okundu olarak işaretliyor. Önceden orada okunmamış görünmeye devam ediyordu ve uzun süre önce takip edilen kanallar WinZapp'te de yeniden okunmamış oluyordu.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Mark a channel read on the phone with the Neonize engine (#1331)
+- Kanallar: Neonize motorunda bir kanalı WinZapp'te okumak artık onu telefonda da okundu olarak işaretliyor. Önceden orada okunmamış görünmeye devam ediyordu ve uzun süre önce takip edilen kanallar WinZapp'te de yeniden okunmamış oluyordu.
+- Sesli mesajlar: bir sesli mesajı oynatmak, WinZapp dosyayı okurken, şifresini çözerken ve dönüştürürken artık pencereyi dondurmuyor.
+- Yıldızlı mesajlar: arama artık her tuşta süzmek yerine, listeyi süzmeden önce yazmada bir duraklama bekliyor.
+- Sohbetler: bir sohbeti arşivlemek, silmek, sessize almak, engellemek, sabitlemek ve temizlemek, bir eşitleme veritabanına yazarken artık pencereyi bekletmiyor.
+- Video mesajları: bir video mesajının geçici kopyası artık oynatma bittiğinde veya durduğunda siliniyor, bir çökmenin geride bıraktıkları da sonraki bir başlatmada kaldırılıyor.
+- Pano: bir dosyayı kopyalarken veya bir görüntüyü yapıştırırken WinZapp'ın oluşturduğu şifresi çözülmüş kopyalar artık bir hafta sonra geçici klasörden siliniyor, pano onları hâlâ içerirken asla silinmiyor, göndermeden önce kaldırdığınız yapıştırılmış görüntü ise hemen siliniyor. Önceki sürümlerin bir dosyayı kopyalarken oluşturduğu kopyalar da aynı şekilde temizleniyor.
+- Güvenlik: requests, urllib3, certifi, idna, anyio, cryptography ve Pillow, bilinen güvenlik uyarılarını gideren sürümlere güncellendi.
+- İleti listesi: tepki almış bir iletinin satırında, tepkilerden önce gelen noktanın önünde artık fazladan bir boşluk ya da yinelenen bir nokta yok.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
+- Wait for a pause in typing in the starred messages search (#1319)
+- Hide queued deletes in the older history of a chat's other JID forms (#1326)
+- Remove the space before the full stop after a message status (#1329)
+- Update dependencies with known security advisories (#1320)
+- Remove dead code, unused imports and 26 unused translation keys (#1324)
+- Delete the staged copies of clipboard files and pasted images (#1327)
+- Announce how many text messages were copied (#1333)
+- Prepare voice messages off the window thread (#1334)
+- Drop 11 unused packages and move av to 18.1.1 (#1332)
+- Ask before exiting with messages still waiting to be sent (#1336)
+- Run chat actions off the window thread (#1335)
+- Changelog and guide entries for #1317 to #1330 (#1337)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -1849,6 +1987,8 @@ NOUTĂȚI
 - Salvare ca: scurtătura tuturor butoanelor „Salvare ca” (media unui mesaj, vizualizatorul de stări, vizualizatorul media, butonul „Salvează contactul” de pe cartea de contact și meniurile contextuale) este acum Ctrl+S, mai ușor de apăsat decât Ctrl+Shift+S. Ctrl+Shift+S continuă să funcționeze pentru cei obișnuiți cu ea, iar tastele pot fi schimbate în continuare în setările scurtăturilor de la tastatură. Dacă ați ales deja propria tastă, aceasta rămâne.
 - Mesaje marcate cu stea (Alt+0 și fila cu mesaje marcate din datele conversației sau ale grupului): fiecare mesaj are acum butoanele „Redă sunetul sau deschide fișierul”, „Deschide cu aplicația implicită” și „Salvați ca...” și meniul contextual al listei de mesaje (ștergeți, copiați, redirecționați, reacționați, răspundeți și restul). Enter deschide în continuare conversația la mesaj, așa că Ctrl+Enter redă sunetul sau deschide fișierul; Ctrl+S salvează, Ctrl+C copiază, iar Delete elimină marcajul cu stea. La un mesaj dintr-o conversație care nu este deschisă, acțiunile care au nevoie de conversație (răspunsul, redirecționarea, reacția, ștergerea) deschid conversația la mesaj și se execută acolo.
 - Bara de sistem: în Setări &gt; Notificări, noua opțiune „Ascunde numărul de mesaje necitite din bara de sistem (afișează doar numele aplicației)” este debifată implicit. Bifată, descrierea pictogramei din bara de sistem arată doar numele WinZapp, fără numărul de mesaje necitite. Titlul ferestrei nu se schimbă.
+- Ieșire: când ieși din WinZapp cu mesaje încă în așteptarea trimiterii, acum întreabă mai întâi, iar butonul implicit păstrează WinZapp deschis. Ascunderea în zona de notificare și sfârșitul sesiunii Windows nu întreabă niciodată.
+- Copierea mesajelor: după ce copiezi mai multe mesaje text selectate, WinZapp anunță acum câte au fost copiate.
 
 CORECTĂRI
 
@@ -1970,8 +2110,27 @@ CORECTĂRI
 - Căutare: căutarea în conversații, contacte și mesaje este acum mai rapidă în listele mari, deoarece textul fără diacritice este comparat direct, iar filtrul mesajelor cu stea normalizează fiecare mesaj o singură dată (PR 1305). Rezultatele sunt aceleași ca înainte.
 - Mesaje trimise (PR 1303): când WinZapp trimite multe mesaje în aceeași sesiune, la recunoașterea ecoului propriilor mesaje uită acum mai întâi id-ul celui mai vechi, nu unul oarecare; aceeași limită se aplică editărilor ignorate, care înainte creșteau fără limită.
 - Mesaje trimise (Neonize): mesajul pe care tocmai l-ai trimis primește acum ora serverului WhatsApp, nu pe cea a ceasului calculatorului. Înainte, cu ceasul înainte, un răspuns primit imediat după putea apărea în listă înaintea mesajului tău, iar previzualizarea conversației arăta mesajul tău în locul răspunsului.
-- Canale: cu motorul Neonize, citirea unui canal în WinZapp îl marchează acum ca citit și pe telefon. Înainte, acolo apărea în continuare ca necitit, iar canalele urmărite de mai demult redeveneau necitite și în WinZapp.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Mark a channel read on the phone with the Neonize engine (#1331)
+- Canale: cu motorul Neonize, citirea unui canal în WinZapp îl marchează acum ca citit și pe telefon. Înainte, acolo apărea în continuare ca necitit, iar canalele urmărite de mai demult redeveneau necitite și în WinZapp.
+- Mesaje vocale: redarea unui mesaj vocal nu mai blochează fereastra cât timp WinZapp citește, decriptează și convertește fișierul.
+- Mesaje marcate cu stea: căutarea așteaptă acum o pauză în tastare înainte de a filtra lista, în loc să filtreze la fiecare tastă.
+- Conversații: arhivarea, ștergerea, dezactivarea notificărilor, blocarea, fixarea și golirea unei conversații nu mai blochează fereastra cât timp o sincronizare scrie în baza de date.
+- Mesaje video: copia temporară a unui mesaj video este acum ștearsă când redarea se termină sau se oprește, iar ce a lăsat în urmă o cădere a programului este eliminat la o pornire ulterioară.
+- Clipboard: copiile decriptate pe care WinZapp le face când copiezi un fișier sau lipești o imagine sunt acum șterse din folderul temporar după o săptămână, niciodată cât timp clipboardul le conține încă, iar o imagine lipită pe care o elimini înainte de trimitere este ștearsă imediat. Copiile făcute de versiunile anterioare la copierea unui fișier sunt curățate la fel.
+- Securitate: requests, urllib3, certifi, idna, anyio, cryptography și Pillow au fost actualizate la versiuni care remediază avertismente de securitate cunoscute.
+- Lista de mesaje: pe rândul unui mesaj cu reacții nu mai există un spațiu în plus înaintea punctului care precedă reacțiile și nici un punct repetat.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
+- Wait for a pause in typing in the starred messages search (#1319)
+- Hide queued deletes in the older history of a chat's other JID forms (#1326)
+- Remove the space before the full stop after a message status (#1329)
+- Update dependencies with known security advisories (#1320)
+- Remove dead code, unused imports and 26 unused translation keys (#1324)
+- Delete the staged copies of clipboard files and pasted images (#1327)
+- Announce how many text messages were copied (#1333)
+- Prepare voice messages off the window thread (#1334)
+- Drop 11 unused packages and move av to 18.1.1 (#1332)
+- Ask before exiting with messages still waiting to be sent (#1336)
+- Run chat actions off the window thread (#1335)
+- Changelog and guide entries for #1317 to #1330 (#1337)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2129,6 +2288,8 @@ WHAT'S NEW
 - حفظ باسم: أصبح اختصار جميع أزرار «حفظ باسم» (وسائط الرسالة وعارض الحالات وعارض الوسائط وزر «حفظ جهة الاتصال» في بطاقة جهة الاتصال والقوائم السياقية) هو Ctrl+S، وهو أسهل في الضغط من Ctrl+Shift+S. ويستمر Ctrl+Shift+S في العمل لمن اعتاد عليه، ويمكنك أيضًا تغيير المفاتيح من إعدادات اختصارات لوحة المفاتيح. وإذا كنت قد اخترت مفتاحك الخاص من قبل فإنه يبقى كما هو.
 - الرسائل المميزة (Alt+0 وتبويب الرسائل المميزة في بيانات المحادثة أو المجموعة): صار لكل رسالة أزرار "تشغيل الصوت أو فتح الملف" و"فتح بالتطبيق الافتراضي" و"حفظ باسم..." والقائمة السياقية الخاصة بقائمة الرسائل (حذف الرسالة ونسخ وإعادة توجيه وتفاعل ورد وغيرها). يظل Enter يفتح المحادثة عند الرسالة، لذلك يشغّل Ctrl+Enter الصوت أو يفتح الملف؛ ويحفظ Ctrl+S وينسخ Ctrl+C ويزيل Delete النجمة. وفي رسالة من محادثة غير مفتوحة، تفتح الإجراءات التي تحتاج إلى المحادثة (رد وإعادة توجيه وتفاعل وحذف) المحادثة عند الرسالة وتُنفَّذ هناك.
 - منطقة الإشعارات: في الإعدادات &gt; الإشعارات، الخيار الجديد «إخفاء عدد الرسائل غير المقروءة من منطقة الإشعارات (عرض اسم التطبيق فقط)» غير محدد افتراضيًا. عند تحديده، يعرض تلميح أيقونة منطقة الإشعارات اسم WinZapp فقط، دون عدد الرسائل غير المقروءة. لا يتغير عنوان النافذة.
+- الخروج: عند الخروج من WinZapp وما زالت هناك رسائل بانتظار الإرسال، يسأل الآن أولاً، ويُبقي الزر الافتراضي WinZapp مفتوحاً. الإخفاء في منطقة الإشعارات ونهاية جلسة ويندوز لا يسألان أبداً.
+- نسخ الرسائل: بعد نسخ عدة رسائل نصية محددة، يعلن WinZapp الآن عدد الرسائل التي نُسخت.
 
 FIXES
 
@@ -2250,8 +2411,27 @@ FIXES
 - البحث: أصبح البحث في المحادثات وجهات الاتصال والرسائل أسرع في القوائم الكبيرة، لأن النص الخالي من علامات التشكيل والحركات يُقارن مباشرة، ولأن مرشح الرسائل المميزة بنجمة يُوحِّد كل رسالة مرة واحدة فقط (PR 1305). النتائج هي نفسها كما كانت.
 - الرسائل المرسلة (PR 1303): عندما يرسل WinZapp رسائل كثيرة في جلسة واحدة، فإنه ينسى الآن معرّف أقدم رسالة أولاً، وليس معرّفاً عشوائياً، عند التعرف على صدى رسائله؛ وينطبق الحد نفسه على التعديلات المهملة التي كانت تنمو دون حد.
 - الرسائل المرسلة (Neonize): الرسالة التي أرسلتها للتو تأخذ الآن وقت خادم واتساب لا وقت ساعة الحاسوب. سابقًا، عندما كانت الساعة متقدمة، كان الرد الذي يصل بعدها مباشرة قد يظهر في القائمة قبل رسالتك، وكانت معاينة المحادثة تعرض رسالتك بدل الرد.
-- القنوات: مع محرك Neonize، أصبحت قراءة قناة في WinZapp تضع عليها علامة مقروءة على الهاتف أيضًا. سابقًا كانت تظل غير مقروءة هناك، وكانت القنوات التي تتابعها منذ وقت طويل تعود غير مقروءة في WinZapp أيضًا.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Mark a channel read on the phone with the Neonize engine (#1331)
+- القنوات: مع محرك Neonize، أصبحت قراءة قناة في WinZapp تضع عليها علامة مقروءة على الهاتف أيضًا. سابقًا كانت تظل غير مقروءة هناك، وكانت القنوات التي تتابعها منذ وقت طويل تعود غير مقروءة في WinZapp أيضًا.
+- الرسائل الصوتية: لم يعد تشغيل رسالة صوتية يجمّد النافذة بينما يقرأ WinZapp الملف ويفك تشفيره ويحوّله.
+- الرسائل المميزة: ينتظر البحث الآن توقفاً في الكتابة قبل تصفية القائمة، بدلاً من التصفية عند كل مفتاح.
+- الدردشات: لم تعد أرشفة دردشة أو حذفها أو كتمها أو حظرها أو تثبيتها أو مسحها تحجز النافذة بينما تكتب المزامنة في قاعدة البيانات.
+- رسائل الفيديو: تُحذف الآن النسخة المؤقتة من رسالة فيديو عند انتهاء التشغيل أو توقفه، ويُزال عند تشغيل لاحق ما خلّفه تعطل البرنامج.
+- الحافظة: تُحذف الآن من المجلد المؤقت، بعد أسبوع، النسخ المفكوكة التشفير التي ينشئها WinZapp عند نسخ ملف أو لصق صورة، ولا تُحذف أبداً ما دامت الحافظة تحتويها، وتُحذف فوراً صورة ملصقة تزيلها قبل الإرسال. وتُنظَّف بالطريقة نفسها النسخ التي أنشأتها الإصدارات السابقة عند نسخ ملف.
+- الأمان: جرى تحديث requests وurllib3 وcertifi وidna وanyio وcryptography وPillow إلى إصدارات تصلح تنبيهات أمان معروفة.
+- قائمة الرسائل: في سطر رسالة عليها ردود فعل، لم تعد هناك مسافة زائدة قبل النقطة التي تسبق ردود الفعل، ولا نقطة مكررة.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
+- Wait for a pause in typing in the starred messages search (#1319)
+- Hide queued deletes in the older history of a chat's other JID forms (#1326)
+- Remove the space before the full stop after a message status (#1329)
+- Update dependencies with known security advisories (#1320)
+- Remove dead code, unused imports and 26 unused translation keys (#1324)
+- Delete the staged copies of clipboard files and pasted images (#1327)
+- Announce how many text messages were copied (#1333)
+- Prepare voice messages off the window thread (#1334)
+- Drop 11 unused packages and move av to 18.1.1 (#1332)
+- Ask before exiting with messages still waiting to be sent (#1336)
+- Run chat actions off the window thread (#1335)
+- Changelog and guide entries for #1317 to #1330 (#1337)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -2409,6 +2589,8 @@ WHAT'S NEW
 - Salva con nome: la scorciatoia di tutti i pulsanti "Salva con nome" (media del messaggio, visualizzatore degli stati, visualizzatore multimediale, pulsante "Salva contatto" della scheda contatto e menu contestuali) ora è Ctrl+S, più facile da premere di Ctrl+Shift+S. Ctrl+Shift+S continua a funzionare per chi è abituato, e puoi ancora cambiare i tasti nelle impostazioni delle scorciatoie da tastiera. Se avevi già scelto un tasto tuo, resta quello.
 - Messaggi con stella (Alt+0 e la scheda dei messaggi con stella nei dati della chat o del gruppo): ogni messaggio ha ora i pulsanti "Riproduci l'audio o apri il file", "Apri con l'app predefinita" e "Salva con nome…" e il menu contestuale della lista dei messaggi (elimina, copia, inoltra, reagisci, rispondi e il resto). Invio continua ad aprire la chat sul messaggio, quindi Ctrl+Invio riproduce l'audio o apre il file; Ctrl+S salva, Ctrl+C copia e Canc rimuove la stella. Per un messaggio di una chat non aperta, le azioni che richiedono la chat (rispondi, inoltra, reagisci, elimina) aprono la chat sul messaggio e vengono eseguite lì.
 - Area di notifica: in Impostazioni &gt; Notifiche, la nuova opzione "Nascondi il conteggio dei messaggi non letti nell'area di notifica (mostra solo il nome dell'app)" è deselezionata per impostazione predefinita. Selezionata, il suggerimento dell'icona nell'area di notifica mostra solo il nome di WinZapp, senza il numero di messaggi non letti. Il titolo della finestra non cambia.
+- Uscita: quando esci da WinZapp con messaggi ancora in attesa di invio, ora chiede prima conferma, e il pulsante predefinito mantiene WinZapp aperto. Nascondere nell'area di notifica e la fine della sessione di Windows non chiedono mai nulla.
+- Copia dei messaggi: dopo aver copiato più messaggi di testo selezionati, WinZapp ora annuncia quanti ne sono stati copiati.
 
 FIXES
 
@@ -2530,8 +2712,27 @@ FIXES
 - Ricerca: la ricerca di chat, contatti e messaggi è ora più veloce con elenchi grandi, perché il testo senza accenti viene confrontato direttamente e il filtro dei messaggi importanti normalizza ogni messaggio una sola volta (PR 1305). I risultati sono gli stessi di prima.
 - Messaggi inviati (PR 1303): quando WinZapp invia molti messaggi nella stessa sessione, ora dimentica per primo l'id del più vecchio, e non un id qualsiasi, nel riconoscere l'eco dei propri messaggi; lo stesso limite vale per le modifiche scartate, che prima crescevano senza limite.
 - Messaggi inviati (Neonize): il messaggio che hai appena inviato ora prende l'ora del server di WhatsApp, non quella dell'orologio del computer. Prima, con l'orologio avanti, una risposta ricevuta subito dopo poteva comparire sopra il tuo messaggio nell'elenco e l'anteprima della chat mostrava il tuo messaggio al posto della risposta.
-- Canali: con il motore Neonize, leggere un canale in WinZapp ora lo segna come letto anche sul telefono. Prima lì risultava ancora non letto, e i canali seguiti da più tempo tornavano non letti anche in WinZapp.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Mark a channel read on the phone with the Neonize engine (#1331)
+- Canali: con il motore Neonize, leggere un canale in WinZapp ora lo segna come letto anche sul telefono. Prima lì risultava ancora non letto, e i canali seguiti da più tempo tornavano non letti anche in WinZapp.
+- Messaggi vocali: riprodurre un messaggio vocale non blocca più la finestra mentre WinZapp legge, decifra e converte il file.
+- Messaggi con stella: la ricerca ora attende una pausa nella digitazione prima di filtrare l'elenco, invece di filtrare a ogni tasto.
+- Chat: archiviare, eliminare, silenziare, bloccare, fissare e svuotare una chat non blocca più la finestra mentre una sincronizzazione scrive nel database.
+- Messaggi video: la copia temporanea di un messaggio video ora viene eliminata quando la riproduzione termina o si ferma, e ciò che un arresto anomalo ha lasciato viene rimosso a un avvio successivo.
+- Appunti: le copie decifrate che WinZapp crea quando copi un file o incolli un'immagine ora vengono eliminate dalla cartella temporanea dopo una settimana, mai finché gli appunti le contengono ancora, e un'immagine incollata che rimuovi prima dell'invio viene eliminata subito. Le copie fatte dalle versioni precedenti quando copiavi un file vengono pulite allo stesso modo.
+- Sicurezza: requests, urllib3, certifi, idna, anyio, cryptography e Pillow sono stati aggiornati a versioni che correggono avvisi di sicurezza noti.
+- Elenco dei messaggi: nella riga di un messaggio con reazioni non c'è più uno spazio di troppo prima del punto che precede le reazioni, né un punto ripetuto.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
+- Wait for a pause in typing in the starred messages search (#1319)
+- Hide queued deletes in the older history of a chat's other JID forms (#1326)
+- Remove the space before the full stop after a message status (#1329)
+- Update dependencies with known security advisories (#1320)
+- Remove dead code, unused imports and 26 unused translation keys (#1324)
+- Delete the staged copies of clipboard files and pasted images (#1327)
+- Announce how many text messages were copied (#1333)
+- Prepare voice messages off the window thread (#1334)
+- Drop 11 unused packages and move av to 18.1.1 (#1332)
+- Ask before exiting with messages still waiting to be sent (#1336)
+- Run chat actions off the window thread (#1335)
+- Changelog and guide entries for #1317 to #1330 (#1337)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -2689,6 +2890,8 @@ NOVINKY
 - Uložit jako: zkratka všech tlačítek „Uložit jako“ (média zprávy, prohlížeč stavů, prohlížeč médií, tlačítko „Uložit kontakt“ na kartě kontaktu a kontextové nabídky) je nyní Ctrl+S, které se stiskne snáze než Ctrl+Shift+S. Ctrl+Shift+S nadále funguje pro ty, kdo jsou na něj zvyklí, a klávesy můžete dál měnit v nastavení klávesových zkratek. Pokud jste si už zvolili vlastní klávesu, zůstává.
 - Zprávy s hvězdičkou (Alt+0 a karta zpráv s hvězdičkou v datech chatu nebo skupiny): každá zpráva má nyní tlačítka „Přehrát zvuk nebo otevřít soubor“, „Otevřít ve výchozí aplikaci“ a „Uložit jako...“ a kontextovou nabídku samotného seznamu zpráv (smazat, kopírovat, přeposlat, reagovat, odpovědět a další). Enter dál otevírá chat u zprávy, takže Ctrl+Enter přehraje zvuk nebo otevře soubor; Ctrl+S uloží, Ctrl+C zkopíruje a Delete odebere hvězdičku. U zprávy z chatu, který není otevřený, akce vyžadující chat (odpovědět, přeposlat, reagovat, smazat) otevřou chat u zprávy a provedou se tam.
 - Oznamovací oblast: v Nastavení &gt; Oznámení je nová volba „Skrýt počet nepřečtených zpráv v oznamovací oblasti (zobrazit jen název aplikace)“ ve výchozím stavu nezaškrtnutá. Zaškrtnutá způsobí, že popis ikony v oznamovací oblasti ukazuje jen název WinZapp, bez počtu nepřečtených zpráv. Titulek okna se nemění.
+- Ukončení: když ukončíte WinZapp a nějaké zprávy ještě čekají na odeslání, nyní se nejdřív zeptá a výchozí tlačítko nechá WinZapp otevřený. Skrytí do oznamovací oblasti a konec relace Windows se nikdy neptají.
+- Kopírování zpráv: po zkopírování několika vybraných textových zpráv WinZapp nyní oznámí, kolik jich bylo zkopírováno.
 
 OPRAVY
 
@@ -2810,7 +3013,23 @@ OPRAVY
 - Hledání: hledání v chatech, kontaktech a zprávách je nyní u velkých seznamů rychlejší, protože text bez diakritiky se porovnává přímo a filtr zpráv s hvězdičkou normalizuje každou zprávu jen jednou (PR 1305). Výsledky jsou stejné jako dříve.
 - Odeslané zprávy (PR 1303): když WinZapp odešle v jedné relaci mnoho zpráv, při rozpoznávání ozvěny vlastních zpráv nyní zapomíná nejdříve id nejstarší, a ne libovolné; stejný limit platí pro zahozené úpravy, které dříve rostly bez omezení.
 - Odeslané zprávy (Neonize): zpráva, kterou jste právě odeslali, nyní dostane čas serveru WhatsApp, ne hodin počítače. Dříve, když se hodiny předbíhaly, se odpověď přijatá hned potom mohla v seznamu objevit před vaší zprávou a náhled konverzace ukazoval vaši zprávu místo odpovědi.
-- Kanály: se strojem Neonize se kanál přečtený ve WinZappu nyní označí jako přečtený i v telefonu. Dříve se tam dál zobrazoval jako nepřečtený a dříve sledované kanály se znovu označily jako nepřečtené i ve WinZappu.</description>
+- Kanály: se strojem Neonize se kanál přečtený ve WinZappu nyní označí jako přečtený i v telefonu. Dříve se tam dál zobrazoval jako nepřečtený a dříve sledované kanály se znovu označily jako nepřečtené i ve WinZappu.
+- Hlasové zprávy: přehrávání hlasové zprávy už nezamrazí okno, zatímco WinZapp čte, dešifruje a převádí soubor.
+- Zprávy s hvězdičkou: hledání nyní čeká na pauzu v psaní, než seznam filtruje, místo aby filtrovalo při každé klávese.
+- Chaty: archivace, odstranění, ztlumení, zablokování, připnutí a vymazání chatu už nezdržují okno, zatímco synchronizace zapisuje do databáze.
+- Video zprávy: dočasná kopie video zprávy se nyní odstraní, když přehrávání skončí nebo se zastaví, a to, co po sobě nechalo selhání, se odstraní při pozdějším spuštění.
+- Schránka: dešifrované kopie, které WinZapp vytvoří při kopírování souboru nebo vkládání obrázku, se nyní po týdnu odstraní z dočasné složky, nikdy dokud je schránka ještě obsahuje, a vložený obrázek, který před odesláním odeberete, se odstraní hned. Kopie, které dřívější verze vytvořily při kopírování souboru, se čistí stejně.
+- Zabezpečení: requests, urllib3, certifi, idna, anyio, cryptography a Pillow byly aktualizovány na verze, které opravují známé bezpečnostní problémy.
+- Seznam zpráv: na řádku zprávy s reakcemi už není přebytečná mezera před tečkou, která předchází reakcím, ani zdvojená tečka.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6342alpha/WinZapp-macOS-arm64.zip" length="350959305" type="application/octet-stream" sparkle:edSignature="Rdb3baRJ511B+NUG+1eJ0nTfTpeP3OoBGbe5+eP0zBEMJlhs2/CFWcuKrwFKgca5+TDkoq7s9rZ5KajEZDvHDA=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6329alpha</title>
+      <pubDate>Tue, 22 Dec 2026 00:05:10 +0000</pubDate>
+      <sparkle:version>3.1.0.63291</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6329alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6329alpha/WinZapp-macOS-arm64.zip" length="352443832" type="application/octet-stream" sparkle:edSignature="drEhpoJskEM84bw8IHwZ0MI0h9VD3WSiJ1mfjV3wg6hAO7/Y7d0qhjNDx2CWKti3m4ijyjd9E7xTOEbAQvDyAA=="></enclosure>
     </item>
     <item>
@@ -2839,15 +3058,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6325alpha/WinZapp-macOS-arm64.zip" length="352785140" type="application/octet-stream" sparkle:edSignature="RCLLGdAlVJEyJ5siD0dP7s9OgPGFIAlDOm/PGo/mEUTY+Q8RviY2wWPT2yXMv3dbs3HYVGTh/Xr0R+E7EsG6Cg=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6322alpha</title>
-      <pubDate>Mon, 21 Dec 2026 14:33:07 +0000</pubDate>
-      <sparkle:version>3.1.0.63221</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6322alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6322alpha/WinZapp-macOS-arm64.zip" length="352784107" type="application/octet-stream" sparkle:edSignature="yDUt6bP3q7Zx7NjJSpW7gbJV2kspGuR387AR4V0jKP0YZwMgMdBoj5MAIBh0MICXyuUo48KgnD0WxHf4Mn1XBg=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -3965,6 +4175,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 64BwsuOMZhvx/evrECsfpSLk9fVVH8WZEZ7u6Kxh9kaD5p+vv4FZiLJyjhP/UfCnHopTqm2JRhBygJsi30IVBA==
-length: 1186178
+edSignature: Onk1fouLpD9icG5mftWmDFIBq6tCWZJ58R7E0eI5jS+X1m/SKU50K5NL+Hqcu5koL02zicXh/TakgKaCCv39BQ==
+length: 1210938
 -->
