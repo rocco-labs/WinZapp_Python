@@ -5,20 +5,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6355alpha</title>
-      <pubDate>Tue, 22 Dec 2026 18:55:31 +0000</pubDate>
-      <sparkle:version>3.1.0.63551</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6355alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6358alpha</title>
+      <pubDate>Tue, 22 Dec 2026 20:34:15 +0000</pubDate>
+      <sparkle:version>3.1.0.63581</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6358alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Announce quick reaction swaps and how to cancel background transcription (#1203) (#1350)
-- Stage the Copy format choice as a draft in Settings (#1203) (#1351)
-- Add an optional WhatsApp-style layout for low vision (#1343)
+      <description xml:lang="en" sparkle:format="plain-text">- Say when "Delete for me" fails on the phone (#1185) (#1349)
+- Fix two Polish settings labels (#1347, #1348 feedback) (#1352)
+- Merge call audio and video settings buttons; scan cameras off the GUI thread (#1203) (#1353)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Settings (issue 1203): the two call buttons, audio and video, become one, "Call audio and video settings", which chooses the microphone, speaker and camera. The camera list now loads in the background, so the window opens at once and the full list appears when the search ends.
 - Settings (issue 1203): the Copy format button now works like the rest of Settings: what you choose in its window is saved only when you press OK or Apply in Settings, and Cancel drops it. Before, it saved the moment its window closed.
 - Settings (issue 1203): when you give a quick reaction position an emoji that is already in another position, the screen reader now says which position it swapped with. Starting a background transcription now reminds you that the same shortcut again cancels it. The labels of the quick reaction positions and of Enter and Space transcribing voice messages are shorter.
 - Settings (issue 1203): twenty options get shorter texts, among them automatic transcription, profile backups, WhatsApp links, the tray unread count, the virtual buffer, list box mode and the transcription vocabulary. The options and what they do do not change.
@@ -182,6 +183,7 @@ WHAT'S NEW
 
 FIXES
 
+- Deleting messages: when "Delete for me" cannot delete the message on your phone (no connection, for example), WinZapp now says so. Before, the message disappeared from WinZapp and stayed on the phone without any warning (issue 1185).
 - Tab navigation: in the main window, moving through the controls with Tab and Shift+Tab is now faster with a screen reader. The buttons, the search field and the message list now give their shortcut or name through annotations built into Windows, and what is announced stays the same.
 - Neonize: when you open WinZapp after some time offline, the messages that arrived in the meantime now come in batches of 200, requested from WhatsApp the way WhatsApp Web does, instead of a few at a time. Before, about 6,000 waiting messages took around 7 minutes to arrive. The Neonize bridge also writes each received message and receipt to disk once, instead of two to four times.
 - Groups (Neonize): a group admin now sees "Delete for everyone" on other members' messages too, even after reopening WinZapp. Before, only "Delete for me" appeared because the participant list did not come with the conversation.
@@ -310,14 +312,15 @@ FIXES
 - Clipboard: the decrypted copies WinZapp makes when you copy a file or paste an image are now deleted from the temporary folder after a week, never while the clipboard still holds them, and a pasted image you remove before sending is deleted at once. The copies that earlier versions made when you copied a file are cleaned up the same way.
 - Security: requests, urllib3, certifi, idna, anyio, cryptography and Pillow are updated to releases that fix known security advisories.
 - Message list: in the row of a message with reactions, there is no longer a stray space before the full stop that comes before the reactions, nor a repeated full stop.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Announce quick reaction swaps and how to cancel background transcription (#1203) (#1350)
-- Stage the Copy format choice as a draft in Settings (#1203) (#1351)
-- Add an optional WhatsApp-style layout for low vision (#1343)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Say when "Delete for me" fails on the phone (#1185) (#1349)
+- Fix two Polish settings labels (#1347, #1348 feedback) (#1352)
+- Merge call audio and video settings buttons; scan cameras off the GUI thread (#1203) (#1353)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Configurações (issue 1203): os dois botões de chamada, de áudio e de vídeo, viram um só, "Configurações de áudio e vídeo da chamada", que escolhe microfone, alto-falante e câmera. A lista de câmeras agora carrega em segundo plano, então a janela abre na hora e a lista completa aparece quando a busca termina.
 - Configurações (issue 1203): o botão Formato de cópia agora funciona como o resto das configurações: o que você escolhe na janela só é salvo ao clicar em OK ou Aplicar nas Configurações, e Cancelar descarta a mudança. Antes, ele salvava na hora ao fechar a janelinha.
 - Configurações (issue 1203): ao trocar o emoji de uma posição das reações rápidas por um que já está em outra posição, o leitor de tela agora anuncia com qual posição ela foi trocada. Ao iniciar uma transcrição em segundo plano, o aviso lembra que o mesmo atalho de novo a cancela. Os rótulos das reações rápidas e de Enter e Espaço transcrevendo mensagens de voz ficaram curtos.
 - Configurações (issue 1203): vinte opções das configurações ganham textos mais curtos, entre elas transcrição automática, backups do perfil, links do WhatsApp, contagem de não lidas na bandeja, buffer virtual, modo caixa de lista e vocabulário da transcrição. As opções e o que elas fazem não mudam.
@@ -481,6 +484,7 @@ NOVIDADES
 
 CORREÇÕES
 
+- Apagar mensagens: quando "Apagar para mim" não consegue apagar a mensagem no seu celular (sem conexão, por exemplo), o WinZapp agora avisa. Antes, a mensagem sumia do WinZapp e continuava no celular sem nenhum aviso (issue 1185).
 - Navegação com Tab: na janela principal, passar pelos controles com Tab e Shift+Tab ficou mais rápido com o leitor de tela. Os botões, o campo de pesquisa e a lista de mensagens passaram a informar o atalho ou o nome por anotações do próprio Windows, e o que é anunciado continua o mesmo.
 - Neonize: ao abrir o WinZapp depois de um tempo desconectado, as mensagens que chegaram nesse meio-tempo agora vêm em lotes de 200, pedidos ao WhatsApp como o WhatsApp Web faz, em vez de poucas por vez. Antes, umas 6 mil mensagens acumuladas levavam cerca de 7 minutos para chegar. A ponte do Neonize também passou a gravar cada mensagem e cada confirmação recebida no disco de uma vez só, em vez de duas a quatro.
 - Grupos (Neonize): quem é administrador de um grupo agora vê "Apagar para todos" também nas mensagens dos outros membros, inclusive depois de reabrir o WinZapp. Antes, só aparecia "Apagar para mim" porque a lista de participantes não vinha junto da conversa.
@@ -609,14 +613,15 @@ CORREÇÕES
 - Área de transferência: as cópias descriptografadas que o WinZapp faz ao copiar um arquivo ou colar uma imagem agora são apagadas da pasta temporária depois de uma semana, nunca enquanto a área de transferência ainda as contém, e uma imagem colada que você remove antes de enviar é apagada na hora. As cópias que versões anteriores fizeram ao copiar um arquivo são limpas do mesmo modo.
 - Segurança: requests, urllib3, certifi, idna, anyio, cryptography e Pillow foram atualizados para versões que corrigem avisos de segurança conhecidos.
 - Lista de mensagens: na linha de uma mensagem com reações, não há mais um espaço sobrando antes do ponto que vem antes das reações, nem um ponto repetido.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Announce quick reaction swaps and how to cancel background transcription (#1203) (#1350)
-- Stage the Copy format choice as a draft in Settings (#1203) (#1351)
-- Add an optional WhatsApp-style layout for low vision (#1343)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Say when "Delete for me" fails on the phone (#1185) (#1349)
+- Fix two Polish settings labels (#1347, #1348 feedback) (#1352)
+- Merge call audio and video settings buttons; scan cameras off the GUI thread (#1203) (#1353)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Definições (issue 1203): os dois botões de chamada, de áudio e de vídeo, passam a um só, "Definições de áudio e vídeo da chamada", que escolhe microfone, altifalante e câmara. A lista de câmaras passa a carregar em segundo plano, por isso a janela abre logo e a lista completa aparece quando a pesquisa termina.
 - Definições (issue 1203): o botão Formato de cópia passa a funcionar como o resto das definições: o que escolhe na janela só é guardado ao clicar em OK ou Aplicar nas Definições, e Cancelar descarta a alteração. Antes, guardava logo ao fechar a janela.
 - Definições (issue 1203): ao trocar o emoji de uma posição das reações rápidas por um que já está noutra posição, o leitor de ecrã passa a anunciar com que posição ficou trocada. Ao iniciar uma transcrição em segundo plano, o aviso lembra que o mesmo atalho outra vez a cancela. Os rótulos das reações rápidas e de Enter e Espaço a transcrever mensagens de voz ficaram curtos.
 - Definições (issue 1203): vinte opções das definições ganham textos mais curtos, entre elas transcrição automática, cópias do perfil, ligações do WhatsApp, contagem de não lidas no tabuleiro, buffer virtual, modo caixa de lista e vocabulário da transcrição. As opções e o que fazem não mudam.
@@ -780,6 +785,7 @@ NOVIDADES
 
 CORREÇÕES
 
+- Eliminar mensagens: quando "Eliminar para mim" não consegue eliminar a mensagem no seu telemóvel (sem ligação, por exemplo), o WinZapp agora avisa. Antes, a mensagem desaparecia do WinZapp e continuava no telemóvel sem qualquer aviso (issue 1185).
 - Navegação com Tab: na janela principal, passar pelos controlos com Tab e Shift+Tab ficou mais rápido com o leitor de ecrã. Os botões, o campo de pesquisa e a lista de mensagens passaram a indicar o atalho ou o nome através de anotações do próprio Windows, e o que é anunciado mantém-se igual.
 - Neonize: ao abrir o WinZapp depois de algum tempo desligado, as mensagens que chegaram entretanto vêm agora em lotes de 200, pedidos ao WhatsApp como o WhatsApp Web faz, em vez de poucas de cada vez. Antes, cerca de 6 mil mensagens acumuladas demoravam uns 7 minutos a chegar. A ponte do Neonize também passou a gravar cada mensagem e cada confirmação recebida no disco de uma só vez, em vez de duas a quatro.
 - Grupos (Neonize): quem é administrador de um grupo passa a ver "Apagar para todos" também nas mensagens dos outros membros, mesmo depois de reabrir o WinZapp. Antes, só aparecia "Apagar para mim" porque a lista de participantes não vinha com a conversa.
@@ -908,14 +914,15 @@ CORREÇÕES
 - Área de transferência: as cópias desencriptadas que o WinZapp faz ao copiar um ficheiro ou colar uma imagem passam a ser eliminadas da pasta temporária ao fim de uma semana, nunca enquanto a área de transferência ainda as contiver, e uma imagem colada que remova antes de enviar é eliminada logo. As cópias que versões anteriores fizeram ao copiar um ficheiro são limpas da mesma forma.
 - Segurança: requests, urllib3, certifi, idna, anyio, cryptography e Pillow foram atualizados para versões que corrigem avisos de segurança conhecidos.
 - Lista de mensagens: na linha de uma mensagem com reações, já não há um espaço a mais antes do ponto que vem antes das reações, nem um ponto repetido.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Announce quick reaction swaps and how to cancel background transcription (#1203) (#1350)
-- Stage the Copy format choice as a draft in Settings (#1203) (#1351)
-- Add an optional WhatsApp-style layout for low vision (#1343)
+      <description xml:lang="es" sparkle:format="plain-text">- Say when "Delete for me" fails on the phone (#1185) (#1349)
+- Fix two Polish settings labels (#1347, #1348 feedback) (#1352)
+- Merge call audio and video settings buttons; scan cameras off the GUI thread (#1203) (#1353)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
 NOVEDADES
 
+- Ajustes (issue 1203): los dos botones de llamada, de audio y de vídeo, pasan a ser uno, "Configuración de audio y vídeo de la llamada", que elige micrófono, altavoz y cámara. La lista de cámaras se carga ahora en segundo plano, así que la ventana se abre al instante y la lista completa aparece cuando termina la búsqueda.
 - Ajustes (issue 1203): el botón Formato de copia ahora funciona como el resto de los ajustes: lo que eliges en su ventana solo se guarda al pulsar Aceptar o Aplicar en Ajustes, y Cancelar lo descarta. Antes se guardaba al cerrar la ventana.
 - Ajustes (issue 1203): al dar a una posición de las reacciones rápidas un emoji que ya está en otra posición, el lector de pantalla dice ahora con qué posición se intercambió. Al iniciar una transcripción en segundo plano, el aviso recuerda que el mismo atajo otra vez la cancela. Las etiquetas de las posiciones de reacciones rápidas y de Enter y Espacio transcribiendo mensajes de voz son más cortas.
 - Ajustes (issue 1203): veinte opciones tienen textos más cortos, entre ellas transcripción automática, copias del perfil, enlaces de WhatsApp, recuento de no leídos en la bandeja, búfer virtual, modo cuadro de lista y vocabulario de la transcripción. Las opciones y lo que hacen no cambian.
@@ -1079,6 +1086,7 @@ NOVEDADES
 
 CORRECCIONES
 
+- Eliminar mensajes: cuando "Eliminar para mí" no puede eliminar el mensaje en tu teléfono (sin conexión, por ejemplo), WinZapp ahora lo avisa. Antes, el mensaje desaparecía de WinZapp y seguía en el teléfono sin ningún aviso (issue 1185).
 - Navegación con Tab: en la ventana principal, pasar por los controles con Tab y Mayús+Tab ahora es más rápido con el lector de pantalla. Los botones, el campo de búsqueda y la lista de mensajes indican su atajo o su nombre mediante anotaciones del propio Windows, y lo que se anuncia sigue siendo lo mismo.
 - Neonize: al abrir WinZapp después de un tiempo desconectado, los mensajes que llegaron mientras tanto ahora vienen en lotes de 200, pedidos a WhatsApp como lo hace WhatsApp Web, en vez de unos pocos cada vez. Antes, unos 6000 mensajes acumulados tardaban unos 7 minutos en llegar. El puente de Neonize también graba cada mensaje y cada confirmación recibidos en el disco una sola vez, en vez de dos a cuatro.
 - Grupos (Neonize): quien es administrador de un grupo ahora ve "Eliminar para todos" también en los mensajes de otros miembros, incluso tras reabrir WinZapp. Antes solo aparecía "Eliminar para mí" porque la lista de participantes no venía con la conversación.
@@ -1207,14 +1215,15 @@ CORRECCIONES
 - Portapapeles: las copias descifradas que WinZapp crea al copiar un archivo o pegar una imagen ahora se eliminan de la carpeta temporal pasada una semana, nunca mientras el portapapeles aún las contiene, y una imagen pegada que quitas antes de enviar se elimina de inmediato. Las copias que hicieron versiones anteriores al copiar un archivo se limpian del mismo modo.
 - Seguridad: requests, urllib3, certifi, idna, anyio, cryptography y Pillow se han actualizado a versiones que corrigen avisos de seguridad conocidos.
 - Lista de mensajes: en la fila de un mensaje con reacciones, ya no sobra un espacio antes del punto que precede a las reacciones, ni se repite el punto.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Announce quick reaction swaps and how to cancel background transcription (#1203) (#1350)
-- Stage the Copy format choice as a draft in Settings (#1203) (#1351)
-- Add an optional WhatsApp-style layout for low vision (#1343)
+      <description xml:lang="pl" sparkle:format="plain-text">- Say when "Delete for me" fails on the phone (#1185) (#1349)
+- Fix two Polish settings labels (#1347, #1348 feedback) (#1352)
+- Merge call audio and video settings buttons; scan cameras off the GUI thread (#1203) (#1353)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
 NOWOŚCI
 
+- Ustawienia (issue 1203): dwa przyciski połączeń, dźwięku i wideo, stają się jednym, „Ustawienia dźwięku i kamery połączeń”, który wybiera mikrofon, głośnik i kamerę. Lista kamer ładuje się teraz w tle, więc okno otwiera się od razu, a pełna lista pojawia się po zakończeniu wyszukiwania.
 - Ustawienia (issue 1203): przycisk Format kopiowania działa teraz jak reszta ustawień: wybór z jego okna zapisuje się dopiero po OK lub Zastosuj w Ustawieniach, a Anuluj go odrzuca. Wcześniej zapisywał się w chwili zamknięcia okna.
 - Ustawienia (issue 1203): gdy przypiszesz pozycji szybkiej reakcji emoji, które jest już na innej pozycji, czytnik ekranu mówi teraz, z którą pozycją nastąpiła zamiana. Start transkrypcji w tle przypomina, że ten sam skrót naciśnięty ponownie ją anuluje. Etykiety pozycji szybkich reakcji oraz Enter i Spacji transkrybujących wiadomości głosowe są krótsze.
 - Ustawienia (issue 1203): dwadzieścia opcji ma krótsze teksty, m.in. automatyczna transkrypcja, kopie profilu, linki WhatsApp, liczba nieprzeczytanych w zasobniku, bufor wirtualny, tryb pola listy i słownik transkrypcji. Opcje i ich działanie się nie zmieniają.
@@ -1378,6 +1387,7 @@ NOWOŚCI
 
 POPRAWKI
 
+- Usuwanie wiadomości: gdy opcja „Usuń u mnie” nie może usunąć wiadomości w telefonie (na przykład bez połączenia), WinZapp teraz o tym informuje. Wcześniej wiadomość znikała z WinZapp i zostawała w telefonie bez żadnego ostrzeżenia (issue 1185).
 - Nawigacja klawiszem Tab: w oknie głównym przechodzenie między kontrolkami klawiszami Tab i Shift+Tab jest teraz szybsze z czytnikiem ekranu. Przyciski, pole wyszukiwania i lista wiadomości podają skrót lub nazwę za pomocą adnotacji systemu Windows, a odczytywane informacje pozostają takie same.
 - Neonize: po otwarciu WinZapp po pewnym czasie offline wiadomości, które w tym czasie przyszły, przychodzą teraz w paczkach po 200, o które WinZapp prosi WhatsApp tak jak WhatsApp Web, zamiast po kilka naraz. Wcześniej około 6000 oczekujących wiadomości docierało przez mniej więcej 7 minut. Mostek Neonize zapisuje też każdą odebraną wiadomość i każde potwierdzenie na dysku raz, a nie od dwóch do czterech razy.
 - Grupy (Neonize): administrator grupy widzi teraz „Usuń dla wszystkich” także przy wiadomościach innych członków, również po ponownym uruchomieniu WinZappa. Wcześniej pojawiało się tylko „Usuń dla mnie”, bo lista uczestników nie przychodziła razem z rozmową.
@@ -1506,14 +1516,15 @@ POPRAWKI
 - Schowek: odszyfrowane kopie, które WinZapp tworzy podczas kopiowania pliku lub wklejania obrazu, są teraz usuwane z folderu tymczasowego po tygodniu, nigdy gdy schowek jeszcze je zawiera, a wklejony obraz usunięty przed wysłaniem jest kasowany od razu. Kopie, które wcześniejsze wersje tworzyły przy kopiowaniu pliku, są czyszczone w ten sam sposób.
 - Bezpieczeństwo: requests, urllib3, certifi, idna, anyio, cryptography i Pillow zaktualizowano do wersji usuwających znane luki bezpieczeństwa.
 - Lista wiadomości: w wierszu wiadomości z reakcjami nie ma już zbędnej spacji przed kropką poprzedzającą reakcje ani powtórzonej kropki.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Announce quick reaction swaps and how to cancel background transcription (#1203) (#1350)
-- Stage the Copy format choice as a draft in Settings (#1203) (#1351)
-- Add an optional WhatsApp-style layout for low vision (#1343)
+      <description xml:lang="tr" sparkle:format="plain-text">- Say when "Delete for me" fails on the phone (#1185) (#1349)
+- Fix two Polish settings labels (#1347, #1348 feedback) (#1352)
+- Merge call audio and video settings buttons; scan cameras off the GUI thread (#1203) (#1353)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
 YENİLİKLER
 
+- Ayarlar (issue 1203): arama için ses ve görüntü olmak üzere iki düğme tek bir "Arama ses ve görüntü ayarları" düğmesi oldu; mikrofonu, hoparlörü ve kamerayı seçer. Kamera listesi artık arka planda yüklenir, bu yüzden pencere hemen açılır ve tam liste arama bitince görünür.
 - Ayarlar (issue 1203): Kopyalama biçimi düğmesi artık Ayarlar'ın geri kalanı gibi çalışır: penceresinde yaptığınız seçim yalnızca Ayarlar'da Tamam veya Uygula'ya bastığınızda kaydedilir, İptal onu atar. Önceden pencere kapanır kapanmaz kaydediyordu.
 - Ayarlar (issue 1203): bir hızlı tepki konumuna başka bir konumda zaten bulunan emojiyi verdiğinizde ekran okuyucu artık hangi konumla yer değiştirdiğini söyler. Arka planda döküm başlatıldığında duyuru, aynı kısayola yeniden basmanın onu iptal ettiğini hatırlatır. Hızlı tepki konumlarının ve sesli mesajları döken Enter ile Boşluk seçeneğinin etiketleri kısaldı.
 - Ayarlar (issue 1203): yirmi seçeneğin metni kısaldı; bunlar arasında otomatik döküm, profil yedekleri, WhatsApp bağlantıları, tepsideki okunmamış sayısı, sanal arabellek, liste kutusu kipi ve döküm sözlüğü var. Seçenekler ve yaptıkları değişmedi.
@@ -1677,6 +1688,7 @@ YENİLİKLER
 
 DÜZELTMELER
 
+- Mesaj silme: "Benden sil" mesajı telefonunuzdan silemediğinde (örneğin bağlantı yokken) WinZapp artık bunu bildiriyor. Önceden mesaj WinZapp'tan kayboluyor ve hiçbir uyarı olmadan telefonda kalıyordu (issue 1185).
 - Tab ile gezinme: ana pencerede Tab ve Shift+Tab ile denetimler arasında geçiş yapmak artık ekran okuyucuyla daha hızlı. Düğmeler, arama alanı ve mesaj listesi kısayolunu veya adını Windows'un kendi ek açıklamalarıyla bildiriyor; duyurulanlar ise aynı kalıyor.
 - Neonize: WinZapp'i bir süre çevrimdışı kaldıktan sonra açtığınızda, bu arada gelen mesajlar artık birkaçar birkaçar değil, WhatsApp Web'in yaptığı gibi WhatsApp'tan 200'lük gruplar hâlinde istenerek geliyor. Önceden bekleyen yaklaşık 6.000 mesajın gelmesi 7 dakika kadar sürüyordu. Neonize köprüsü de alınan her mesajı ve onayı diske iki ila dört kez yerine bir kez yazıyor.
 - Gruplar (Neonize): bir grubun yöneticisi artık diğer üyelerin mesajlarında da, WinZapp yeniden açıldıktan sonra bile "Herkesten sil" seçeneğini görür. Önceden katılımcı listesi sohbetle gelmediği için yalnızca "Benden sil" görünüyordu.
@@ -1805,14 +1817,15 @@ DÜZELTMELER
 - Pano: bir dosyayı kopyalarken veya bir görüntüyü yapıştırırken WinZapp'ın oluşturduğu şifresi çözülmüş kopyalar artık bir hafta sonra geçici klasörden siliniyor, pano onları hâlâ içerirken asla silinmiyor, göndermeden önce kaldırdığınız yapıştırılmış görüntü ise hemen siliniyor. Önceki sürümlerin bir dosyayı kopyalarken oluşturduğu kopyalar da aynı şekilde temizleniyor.
 - Güvenlik: requests, urllib3, certifi, idna, anyio, cryptography ve Pillow, bilinen güvenlik uyarılarını gideren sürümlere güncellendi.
 - İleti listesi: tepki almış bir iletinin satırında, tepkilerden önce gelen noktanın önünde artık fazladan bir boşluk ya da yinelenen bir nokta yok.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Announce quick reaction swaps and how to cancel background transcription (#1203) (#1350)
-- Stage the Copy format choice as a draft in Settings (#1203) (#1351)
-- Add an optional WhatsApp-style layout for low vision (#1343)
+      <description xml:lang="ro" sparkle:format="plain-text">- Say when "Delete for me" fails on the phone (#1185) (#1349)
+- Fix two Polish settings labels (#1347, #1348 feedback) (#1352)
+- Merge call audio and video settings buttons; scan cameras off the GUI thread (#1203) (#1353)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
 NOUTĂȚI
 
+- Setări (issue 1203): cele două butoane pentru apeluri, audio și video, devin unul singur, „Setări audio și video pentru apeluri”, care alege microfonul, difuzorul și camera. Lista camerelor se încarcă acum în fundal, deci fereastra se deschide imediat, iar lista completă apare când se termină căutarea.
 - Setări (issue 1203): butonul Format de copiere funcționează acum ca restul setărilor: ce alegi în fereastra lui se salvează doar la OK sau Aplică în Setări, iar Anulare renunță la alegere. Înainte se salva imediat la închiderea ferestrei.
 - Setări (issue 1203): când atribui unei poziții a reacțiilor rapide un emoji care este deja pe altă poziție, cititorul de ecran spune acum cu ce poziție s-a schimbat. Pornirea unei transcrieri în fundal amintește acum că aceeași comandă rapidă apăsată din nou o anulează. Etichetele pozițiilor reacțiilor rapide și ale Enter și Spațiu care transcriu mesajele vocale sunt mai scurte.
 - Setări (issue 1203): douăzeci de opțiuni au texte mai scurte, printre ele transcrierea automată, copiile profilului, linkurile WhatsApp, numărul de necitite din bara de sistem, bufferul virtual, modul casetă listă și vocabularul transcrierii. Opțiunile și ce fac ele nu se schimbă.
@@ -1976,6 +1989,7 @@ NOUTĂȚI
 
 CORECTĂRI
 
+- Ștergerea mesajelor: când „Șterge pentru mine” nu poate șterge mesajul de pe telefon (fără conexiune, de exemplu), WinZapp anunță acum acest lucru. Înainte, mesajul dispărea din WinZapp și rămânea pe telefon fără niciun avertisment (issue 1185).
 - Navigarea cu Tab: în fereastra principală, trecerea prin controale cu Tab și Shift+Tab este acum mai rapidă cu cititorul de ecran. Butoanele, câmpul de căutare și lista de mesaje își comunică scurtătura sau numele prin adnotări ale sistemului Windows, iar ceea ce se anunță rămâne neschimbat.
 - Neonize: când deschideți WinZapp după un timp deconectat, mesajele sosite între timp vin acum în loturi de câte 200, cerute de la WhatsApp așa cum face WhatsApp Web, în loc de câteva o dată. Înainte, aproximativ 6.000 de mesaje în așteptare ajungeau în circa 7 minute. Puntea Neonize scrie acum și fiecare mesaj și confirmare primite pe disc o singură dată, în loc de două până la patru ori.
 - Grupuri (Neonize): administratorul unui grup vede acum „Șterge pentru toți” și la mesajele altor membri, chiar și după redeschiderea WinZapp. Înainte apărea doar „Șterge pentru mine”, pentru că lista participanților nu venea împreună cu conversația.
@@ -2104,14 +2118,15 @@ CORECTĂRI
 - Clipboard: copiile decriptate pe care WinZapp le face când copiezi un fișier sau lipești o imagine sunt acum șterse din folderul temporar după o săptămână, niciodată cât timp clipboardul le conține încă, iar o imagine lipită pe care o elimini înainte de trimitere este ștearsă imediat. Copiile făcute de versiunile anterioare la copierea unui fișier sunt curățate la fel.
 - Securitate: requests, urllib3, certifi, idna, anyio, cryptography și Pillow au fost actualizate la versiuni care remediază avertismente de securitate cunoscute.
 - Lista de mesaje: pe rândul unui mesaj cu reacții nu mai există un spațiu în plus înaintea punctului care precedă reacțiile și nici un punct repetat.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Announce quick reaction swaps and how to cancel background transcription (#1203) (#1350)
-- Stage the Copy format choice as a draft in Settings (#1203) (#1351)
-- Add an optional WhatsApp-style layout for low vision (#1343)
+      <description xml:lang="ar" sparkle:format="plain-text">- Say when "Delete for me" fails on the phone (#1185) (#1349)
+- Fix two Polish settings labels (#1347, #1348 feedback) (#1352)
+- Merge call audio and video settings buttons; scan cameras off the GUI thread (#1203) (#1353)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
 WHAT'S NEW
 
+- الإعدادات (issue 1203): أصبح زرّا المكالمة، الصوت والفيديو، زرًّا واحدًا هو «إعدادات صوت وفيديو المكالمة» يختار الميكروفون ومكبّر الصوت والكاميرا. وتُحمَّل قائمة الكاميرات الآن في الخلفية، فتفتح النافذة فورًا وتظهر القائمة الكاملة عند انتهاء البحث.
 - الإعدادات (issue 1203): يعمل زر تنسيق النسخ الآن مثل بقية الإعدادات: ما تختاره في نافذته لا يُحفظ إلا عند الضغط على موافق أو تطبيق في الإعدادات، ويتجاهله إلغاء الأمر. كان يُحفظ سابقًا فور إغلاق النافذة.
 - الإعدادات (issue 1203): عند إعطاء موضع من مواضع التفاعلات السريعة رمزًا تعبيريًا موجودًا في موضع آخر، يعلن قارئ الشاشة الآن مع أي موضع تم التبديل. وعند بدء تفريغ في الخلفية، يذكّرك الإعلان بأن الاختصار نفسه يلغيه. أصبحت تسميات مواضع التفاعلات السريعة وEnter وSpace لتفريغ الرسائل الصوتية أقصر.
 - الإعدادات (issue 1203): أصبحت نصوص عشرين خيارًا أقصر، منها التفريغ التلقائي والنسخ الاحتياطية للملف الشخصي وروابط واتساب وعدد غير المقروء في منطقة الإشعارات والمخزن المؤقت الافتراضي ووضع صندوق القائمة ومفردات التفريغ. الخيارات ووظيفتها لا تتغير.
@@ -2275,6 +2290,7 @@ WHAT'S NEW
 
 FIXES
 
+- حذف الرسائل: عندما يتعذّر على "حذف لي" حذف الرسالة من هاتفك (بلا اتصال مثلًا)، ينبّهك WinZapp الآن. في السابق كانت الرسالة تختفي من WinZapp وتبقى على الهاتف دون أي تنبيه (issue 1185).
 - التنقل بمفتاح Tab: في النافذة الرئيسية، أصبح الانتقال بين عناصر التحكم باستخدام Tab وShift+Tab أسرع مع قارئ الشاشة. أصبحت الأزرار وحقل البحث وقائمة الرسائل تقدّم الاختصار أو الاسم عبر تعليقات توضيحية من Windows نفسه، وما يُعلَن لم يتغير.
 - Neonize: عند فتح WinZapp بعد فترة دون اتصال، صارت الرسائل التي وصلت خلال تلك الفترة تأتي على دفعات من 200 رسالة يطلبها WinZapp من WhatsApp كما يفعل WhatsApp Web، بدلًا من بضع رسائل في كل مرة. في السابق كان وصول نحو 6000 رسالة منتظرة يستغرق قرابة 7 دقائق. كما صار جسر Neonize يكتب كل رسالة وكل إشعار استلام على القرص مرة واحدة بدلًا من مرتين إلى أربع مرات.
 - المجموعات (Neonize): أصبح مشرف المجموعة يرى الآن خيار «حذف للجميع» في رسائل الأعضاء الآخرين أيضًا، حتى بعد إعادة فتح WinZapp. كان يظهر سابقًا «حذف لي» فقط لأن قائمة المشاركين لم تكن تأتي مع المحادثة.
@@ -2403,14 +2419,15 @@ FIXES
 - الحافظة: تُحذف الآن من المجلد المؤقت، بعد أسبوع، النسخ المفكوكة التشفير التي ينشئها WinZapp عند نسخ ملف أو لصق صورة، ولا تُحذف أبداً ما دامت الحافظة تحتويها، وتُحذف فوراً صورة ملصقة تزيلها قبل الإرسال. وتُنظَّف بالطريقة نفسها النسخ التي أنشأتها الإصدارات السابقة عند نسخ ملف.
 - الأمان: جرى تحديث requests وurllib3 وcertifi وidna وanyio وcryptography وPillow إلى إصدارات تصلح تنبيهات أمان معروفة.
 - قائمة الرسائل: في سطر رسالة عليها ردود فعل، لم تعد هناك مسافة زائدة قبل النقطة التي تسبق ردود الفعل، ولا نقطة مكررة.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Announce quick reaction swaps and how to cancel background transcription (#1203) (#1350)
-- Stage the Copy format choice as a draft in Settings (#1203) (#1351)
-- Add an optional WhatsApp-style layout for low vision (#1343)
+      <description xml:lang="it" sparkle:format="plain-text">- Say when "Delete for me" fails on the phone (#1185) (#1349)
+- Fix two Polish settings labels (#1347, #1348 feedback) (#1352)
+- Merge call audio and video settings buttons; scan cameras off the GUI thread (#1203) (#1353)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Impostazioni (issue 1203): i due pulsanti delle chiamate, audio e video, diventano uno solo, "Impostazioni audio e video per le chiamate", che sceglie microfono, altoparlante e fotocamera. L'elenco delle fotocamere si carica ora in background, quindi la finestra si apre subito e l'elenco completo compare al termine della ricerca.
 - Impostazioni (issue 1203): il pulsante Formato di copia ora funziona come il resto delle impostazioni: ciò che scegli nella sua finestra viene salvato solo premendo OK o Applica nelle Impostazioni, e Annulla lo scarta. Prima veniva salvato alla chiusura della finestra.
 - Impostazioni (issue 1203): quando assegni a una posizione delle reazioni veloci un'emoji già presente in un'altra posizione, lo screen reader dice ora con quale posizione è stata scambiata. Avviando una trascrizione in background, l'annuncio ricorda che la stessa scorciatoia premuta di nuovo la annulla. Le etichette delle posizioni delle reazioni veloci e di Invio e Spazio che trascrivono i messaggi vocali sono più brevi.
 - Impostazioni (issue 1203): venti opzioni hanno testi più brevi, tra cui trascrizione automatica, backup del profilo, link di WhatsApp, conteggio dei non letti nell'area di notifica, buffer virtuale, modalità casella elenco e vocabolario della trascrizione. Le opzioni e ciò che fanno non cambiano.
@@ -2574,6 +2591,7 @@ WHAT'S NEW
 
 FIXES
 
+- Eliminazione dei messaggi: quando "Elimina per me" non riesce a eliminare il messaggio sul telefono (senza connessione, per esempio), WinZapp ora lo segnala. Prima il messaggio spariva da WinZapp e restava sul telefono senza alcun avviso (issue 1185).
 - Navigazione con Tab: nella finestra principale, passare tra i controlli con Tab e Maiusc+Tab ora è più veloce con lo screen reader. I pulsanti, il campo di ricerca e l'elenco dei messaggi comunicano la scorciatoia o il nome tramite annotazioni di Windows, e ciò che viene annunciato resta invariato.
 - Neonize: when you open WinZapp after some time offline, the messages that arrived in the meantime now come in batches of 200, requested from WhatsApp the way WhatsApp Web does, instead of a few at a time. Before, about 6,000 waiting messages took around 7 minutes to arrive. The Neonize bridge also writes each received message and receipt to disk once, instead of two to four times.
 - Gruppi (Neonize): chi è amministratore di un gruppo ora vede "Elimina per tutti" anche sui messaggi degli altri membri, anche dopo aver riaperto WinZapp. Prima compariva solo "Elimina per me" perché l'elenco dei partecipanti non arrivava con la conversazione.
@@ -2702,14 +2720,15 @@ FIXES
 - Appunti: le copie decifrate che WinZapp crea quando copi un file o incolli un'immagine ora vengono eliminate dalla cartella temporanea dopo una settimana, mai finché gli appunti le contengono ancora, e un'immagine incollata che rimuovi prima dell'invio viene eliminata subito. Le copie fatte dalle versioni precedenti quando copiavi un file vengono pulite allo stesso modo.
 - Sicurezza: requests, urllib3, certifi, idna, anyio, cryptography e Pillow sono stati aggiornati a versioni che correggono avvisi di sicurezza noti.
 - Elenco dei messaggi: nella riga di un messaggio con reazioni non c'è più uno spazio di troppo prima del punto che precede le reazioni, né un punto ripetuto.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Announce quick reaction swaps and how to cancel background transcription (#1203) (#1350)
-- Stage the Copy format choice as a draft in Settings (#1203) (#1351)
-- Add an optional WhatsApp-style layout for low vision (#1343)
+      <description xml:lang="cs" sparkle:format="plain-text">- Say when "Delete for me" fails on the phone (#1185) (#1349)
+- Fix two Polish settings labels (#1347, #1348 feedback) (#1352)
+- Merge call audio and video settings buttons; scan cameras off the GUI thread (#1203) (#1353)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
 NOVINKY
 
+- Nastavení (issue 1203): dvě tlačítka hovorů, zvuk a video, se spojila v jedno, „Nastavení zvuku a videa hovoru“, které vybírá mikrofon, reproduktor a kameru. Seznam kamer se nyní načítá na pozadí, takže se okno otevře ihned a úplný seznam se objeví po dokončení hledání.
 - Nastavení (issue 1203): tlačítko Formát kopírování nyní funguje jako zbytek nastavení: volba z jeho okna se uloží až po OK nebo Použít v Nastavení a Storno ji zahodí. Dříve se ukládala hned po zavření okna.
 - Nastavení (issue 1203): když pozici rychlé reakce přiřadíte emoji, které už je na jiné pozici, čtečka obrazovky nyní oznámí, s jakou pozicí se prohodilo. Spuštění přepisu na pozadí nyní připomene, že dalším stiskem stejné zkratky se zruší. Popisky pozic rychlých reakcí a Enteru a mezerníku přepisujících hlasové zprávy jsou kratší.
 - Nastavení (issue 1203): dvacet voleb má kratší texty, mimo jiné automatický přepis, zálohy profilu, odkazy WhatsApp, počet nepřečtených v oznamovací oblasti, virtuální buffer, režim seznamového pole a slovník přepisu. Volby a jejich účinek se nemění.
@@ -2873,6 +2892,7 @@ NOVINKY
 
 OPRAVY
 
+- Mazání zpráv: když volba „Smazat pro mě“ nemůže zprávu smazat v telefonu (například bez připojení), WinZapp to nyní oznámí. Dříve zpráva z WinZapp zmizela a v telefonu zůstala bez jakéhokoli upozornění (issue 1185).
 - Navigace klávesou Tab: v hlavním okně je procházení ovládacích prvků klávesami Tab a Shift+Tab se čtečkou obrazovky rychlejší. Tlačítka, vyhledávací pole a seznam zpráv sdělují klávesovou zkratku nebo název pomocí anotací systému Windows a oznamované informace zůstávají stejné.
 - Neonize: když WinZapp otevřete po nějaké době offline, zprávy, které mezitím přišly, teď chodí po dávkách 200, vyžádaných od WhatsAppu stejně jako to dělá WhatsApp Web, místo po několika najednou. Dříve trvalo asi 6 000 čekajících zpráv kolem 7 minut. Most Neonize také zapisuje každou přijatou zprávu a potvrzení na disk jen jednou, místo dvakrát až čtyřikrát.
 - Skupiny (Neonize): správce skupiny nyní vidí „Smazat pro všechny“ i u zpráv ostatních členů, a to i po novém spuštění WinZappu. Dříve se nabízelo jen „Smazat pro mě“, protože seznam účastníků nepřišel spolu s konverzací.
@@ -3001,6 +3021,15 @@ OPRAVY
 - Schránka: dešifrované kopie, které WinZapp vytvoří při kopírování souboru nebo vkládání obrázku, se nyní po týdnu odstraní z dočasné složky, nikdy dokud je schránka ještě obsahuje, a vložený obrázek, který před odesláním odeberete, se odstraní hned. Kopie, které dřívější verze vytvořily při kopírování souboru, se čistí stejně.
 - Zabezpečení: requests, urllib3, certifi, idna, anyio, cryptography a Pillow byly aktualizovány na verze, které opravují známé bezpečnostní problémy.
 - Seznam zpráv: na řádku zprávy s reakcemi už není přebytečná mezera před tečkou, která předchází reakcím, ani zdvojená tečka.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6358alpha/WinZapp-macOS-x86_64.zip" length="391801759" type="application/octet-stream" sparkle:edSignature="sh6EhZjKHMr7H/PUjF1De8A0wRZ9X0zq53c/k1hFJ7grS89lVBucf8heVOp4Ocs7RHxCGjRsaaV2P65R/OaYCw=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6355alpha</title>
+      <pubDate>Tue, 22 Dec 2026 18:55:31 +0000</pubDate>
+      <sparkle:version>3.1.0.63551</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6355alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6355alpha/WinZapp-macOS-x86_64.zip" length="391794576" type="application/octet-stream" sparkle:edSignature="hnUz5DM2W8E5666GXTODgImsfP+prgJ99rSJb4njZVe/2UYXzSq68Aj+RvbWZ+OqunTFbtrqbB1xD181mJ60Bw=="></enclosure>
     </item>
     <item>
@@ -3029,15 +3058,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6343alpha/WinZapp-macOS-x86_64.zip" length="392101880" type="application/octet-stream" sparkle:edSignature="EIpaXbm1uLFoeO6Zi+54y1zotIrEdBF3mXstF9oNz1sBpKMcwqJJyrBS23u9dWMs+eIa3R1LlS8iPPhun76nCA=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6342alpha</title>
-      <pubDate>Tue, 22 Dec 2026 01:00:51 +0000</pubDate>
-      <sparkle:version>3.1.0.63421</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6342alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6342alpha/WinZapp-macOS-x86_64.zip" length="392105415" type="application/octet-stream" sparkle:edSignature="JtLQbvEMpg5CgHtEvkLJWZm95WXsWa3tdbsdggep2woMpGAtzHLnbUMdTijCVSc1IlPapLZSZFw4YHp9rekVDQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -4155,6 +4175,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: yEzO9pXNKAByGVDOW5Gn7vR/G+BbdtFqg5IKU0js9RbcQwPlvOHeLqsrVsUMG73mMq7r1Yt/pjxmaIgPl8LKBw==
-length: 1237893
+edSignature: Kdj0qOh/llA8ls8NTKbKdDPfSMn9LJ63Ejyh0rSmR70Crt8TYvtiXkpkNKycx/SCnszLP2Td3Sp9M/DCvLOZDA==
+length: 1243701
 -->
