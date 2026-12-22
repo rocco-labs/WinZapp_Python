@@ -5,25 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6342alpha</title>
-      <pubDate>Tue, 22 Dec 2026 01:00:51 +0000</pubDate>
-      <sparkle:version>3.1.0.63421</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6342alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6343alpha</title>
+      <pubDate>Tue, 22 Dec 2026 01:54:29 +0000</pubDate>
+      <sparkle:version>3.1.0.63431</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6343alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
-- Wait for a pause in typing in the starred messages search (#1319)
-- Hide queued deletes in the older history of a chat's other JID forms (#1326)
-- Remove the space before the full stop after a message status (#1329)
-- Update dependencies with known security advisories (#1320)
-- Remove dead code, unused imports and 26 unused translation keys (#1324)
-- Delete the staged copies of clipboard files and pasted images (#1327)
-- Announce how many text messages were copied (#1333)
-- Prepare voice messages off the window thread (#1334)
-- Drop 11 unused packages and move av to 18.1.1 (#1332)
-- Ask before exiting with messages still waiting to be sent (#1336)
-- Run chat actions off the window thread (#1335)
-- Changelog and guide entries for #1317 to #1330 (#1337)
+      <description xml:lang="en" sparkle:format="plain-text">- Add performance and resource management standards (#1338)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -312,19 +300,7 @@ FIXES
 - Clipboard: the decrypted copies WinZapp makes when you copy a file or paste an image are now deleted from the temporary folder after a week, never while the clipboard still holds them, and a pasted image you remove before sending is deleted at once. The copies that earlier versions made when you copied a file are cleaned up the same way.
 - Security: requests, urllib3, certifi, idna, anyio, cryptography and Pillow are updated to releases that fix known security advisories.
 - Message list: in the row of a message with reactions, there is no longer a stray space before the full stop that comes before the reactions, nor a repeated full stop.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
-- Wait for a pause in typing in the starred messages search (#1319)
-- Hide queued deletes in the older history of a chat's other JID forms (#1326)
-- Remove the space before the full stop after a message status (#1329)
-- Update dependencies with known security advisories (#1320)
-- Remove dead code, unused imports and 26 unused translation keys (#1324)
-- Delete the staged copies of clipboard files and pasted images (#1327)
-- Announce how many text messages were copied (#1333)
-- Prepare voice messages off the window thread (#1334)
-- Drop 11 unused packages and move av to 18.1.1 (#1332)
-- Ask before exiting with messages still waiting to be sent (#1336)
-- Run chat actions off the window thread (#1335)
-- Changelog and guide entries for #1317 to #1330 (#1337)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Add performance and resource management standards (#1338)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -613,19 +589,7 @@ CORREÇÕES
 - Área de transferência: as cópias descriptografadas que o WinZapp faz ao copiar um arquivo ou colar uma imagem agora são apagadas da pasta temporária depois de uma semana, nunca enquanto a área de transferência ainda as contém, e uma imagem colada que você remove antes de enviar é apagada na hora. As cópias que versões anteriores fizeram ao copiar um arquivo são limpas do mesmo modo.
 - Segurança: requests, urllib3, certifi, idna, anyio, cryptography e Pillow foram atualizados para versões que corrigem avisos de segurança conhecidos.
 - Lista de mensagens: na linha de uma mensagem com reações, não há mais um espaço sobrando antes do ponto que vem antes das reações, nem um ponto repetido.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
-- Wait for a pause in typing in the starred messages search (#1319)
-- Hide queued deletes in the older history of a chat's other JID forms (#1326)
-- Remove the space before the full stop after a message status (#1329)
-- Update dependencies with known security advisories (#1320)
-- Remove dead code, unused imports and 26 unused translation keys (#1324)
-- Delete the staged copies of clipboard files and pasted images (#1327)
-- Announce how many text messages were copied (#1333)
-- Prepare voice messages off the window thread (#1334)
-- Drop 11 unused packages and move av to 18.1.1 (#1332)
-- Ask before exiting with messages still waiting to be sent (#1336)
-- Run chat actions off the window thread (#1335)
-- Changelog and guide entries for #1317 to #1330 (#1337)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Add performance and resource management standards (#1338)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -914,19 +878,7 @@ CORREÇÕES
 - Área de transferência: as cópias desencriptadas que o WinZapp faz ao copiar um ficheiro ou colar uma imagem passam a ser eliminadas da pasta temporária ao fim de uma semana, nunca enquanto a área de transferência ainda as contiver, e uma imagem colada que remova antes de enviar é eliminada logo. As cópias que versões anteriores fizeram ao copiar um ficheiro são limpas da mesma forma.
 - Segurança: requests, urllib3, certifi, idna, anyio, cryptography e Pillow foram atualizados para versões que corrigem avisos de segurança conhecidos.
 - Lista de mensagens: na linha de uma mensagem com reações, já não há um espaço a mais antes do ponto que vem antes das reações, nem um ponto repetido.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
-- Wait for a pause in typing in the starred messages search (#1319)
-- Hide queued deletes in the older history of a chat's other JID forms (#1326)
-- Remove the space before the full stop after a message status (#1329)
-- Update dependencies with known security advisories (#1320)
-- Remove dead code, unused imports and 26 unused translation keys (#1324)
-- Delete the staged copies of clipboard files and pasted images (#1327)
-- Announce how many text messages were copied (#1333)
-- Prepare voice messages off the window thread (#1334)
-- Drop 11 unused packages and move av to 18.1.1 (#1332)
-- Ask before exiting with messages still waiting to be sent (#1336)
-- Run chat actions off the window thread (#1335)
-- Changelog and guide entries for #1317 to #1330 (#1337)
+      <description xml:lang="es" sparkle:format="plain-text">- Add performance and resource management standards (#1338)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1215,19 +1167,7 @@ CORRECCIONES
 - Portapapeles: las copias descifradas que WinZapp crea al copiar un archivo o pegar una imagen ahora se eliminan de la carpeta temporal pasada una semana, nunca mientras el portapapeles aún las contiene, y una imagen pegada que quitas antes de enviar se elimina de inmediato. Las copias que hicieron versiones anteriores al copiar un archivo se limpian del mismo modo.
 - Seguridad: requests, urllib3, certifi, idna, anyio, cryptography y Pillow se han actualizado a versiones que corrigen avisos de seguridad conocidos.
 - Lista de mensajes: en la fila de un mensaje con reacciones, ya no sobra un espacio antes del punto que precede a las reacciones, ni se repite el punto.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
-- Wait for a pause in typing in the starred messages search (#1319)
-- Hide queued deletes in the older history of a chat's other JID forms (#1326)
-- Remove the space before the full stop after a message status (#1329)
-- Update dependencies with known security advisories (#1320)
-- Remove dead code, unused imports and 26 unused translation keys (#1324)
-- Delete the staged copies of clipboard files and pasted images (#1327)
-- Announce how many text messages were copied (#1333)
-- Prepare voice messages off the window thread (#1334)
-- Drop 11 unused packages and move av to 18.1.1 (#1332)
-- Ask before exiting with messages still waiting to be sent (#1336)
-- Run chat actions off the window thread (#1335)
-- Changelog and guide entries for #1317 to #1330 (#1337)
+      <description xml:lang="pl" sparkle:format="plain-text">- Add performance and resource management standards (#1338)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1516,19 +1456,7 @@ POPRAWKI
 - Schowek: odszyfrowane kopie, które WinZapp tworzy podczas kopiowania pliku lub wklejania obrazu, są teraz usuwane z folderu tymczasowego po tygodniu, nigdy gdy schowek jeszcze je zawiera, a wklejony obraz usunięty przed wysłaniem jest kasowany od razu. Kopie, które wcześniejsze wersje tworzyły przy kopiowaniu pliku, są czyszczone w ten sam sposób.
 - Bezpieczeństwo: requests, urllib3, certifi, idna, anyio, cryptography i Pillow zaktualizowano do wersji usuwających znane luki bezpieczeństwa.
 - Lista wiadomości: w wierszu wiadomości z reakcjami nie ma już zbędnej spacji przed kropką poprzedzającą reakcje ani powtórzonej kropki.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
-- Wait for a pause in typing in the starred messages search (#1319)
-- Hide queued deletes in the older history of a chat's other JID forms (#1326)
-- Remove the space before the full stop after a message status (#1329)
-- Update dependencies with known security advisories (#1320)
-- Remove dead code, unused imports and 26 unused translation keys (#1324)
-- Delete the staged copies of clipboard files and pasted images (#1327)
-- Announce how many text messages were copied (#1333)
-- Prepare voice messages off the window thread (#1334)
-- Drop 11 unused packages and move av to 18.1.1 (#1332)
-- Ask before exiting with messages still waiting to be sent (#1336)
-- Run chat actions off the window thread (#1335)
-- Changelog and guide entries for #1317 to #1330 (#1337)
+      <description xml:lang="tr" sparkle:format="plain-text">- Add performance and resource management standards (#1338)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1817,19 +1745,7 @@ DÜZELTMELER
 - Pano: bir dosyayı kopyalarken veya bir görüntüyü yapıştırırken WinZapp'ın oluşturduğu şifresi çözülmüş kopyalar artık bir hafta sonra geçici klasörden siliniyor, pano onları hâlâ içerirken asla silinmiyor, göndermeden önce kaldırdığınız yapıştırılmış görüntü ise hemen siliniyor. Önceki sürümlerin bir dosyayı kopyalarken oluşturduğu kopyalar da aynı şekilde temizleniyor.
 - Güvenlik: requests, urllib3, certifi, idna, anyio, cryptography ve Pillow, bilinen güvenlik uyarılarını gideren sürümlere güncellendi.
 - İleti listesi: tepki almış bir iletinin satırında, tepkilerden önce gelen noktanın önünde artık fazladan bir boşluk ya da yinelenen bir nokta yok.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
-- Wait for a pause in typing in the starred messages search (#1319)
-- Hide queued deletes in the older history of a chat's other JID forms (#1326)
-- Remove the space before the full stop after a message status (#1329)
-- Update dependencies with known security advisories (#1320)
-- Remove dead code, unused imports and 26 unused translation keys (#1324)
-- Delete the staged copies of clipboard files and pasted images (#1327)
-- Announce how many text messages were copied (#1333)
-- Prepare voice messages off the window thread (#1334)
-- Drop 11 unused packages and move av to 18.1.1 (#1332)
-- Ask before exiting with messages still waiting to be sent (#1336)
-- Run chat actions off the window thread (#1335)
-- Changelog and guide entries for #1317 to #1330 (#1337)
+      <description xml:lang="ro" sparkle:format="plain-text">- Add performance and resource management standards (#1338)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2118,19 +2034,7 @@ CORECTĂRI
 - Clipboard: copiile decriptate pe care WinZapp le face când copiezi un fișier sau lipești o imagine sunt acum șterse din folderul temporar după o săptămână, niciodată cât timp clipboardul le conține încă, iar o imagine lipită pe care o elimini înainte de trimitere este ștearsă imediat. Copiile făcute de versiunile anterioare la copierea unui fișier sunt curățate la fel.
 - Securitate: requests, urllib3, certifi, idna, anyio, cryptography și Pillow au fost actualizate la versiuni care remediază avertismente de securitate cunoscute.
 - Lista de mesaje: pe rândul unui mesaj cu reacții nu mai există un spațiu în plus înaintea punctului care precedă reacțiile și nici un punct repetat.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
-- Wait for a pause in typing in the starred messages search (#1319)
-- Hide queued deletes in the older history of a chat's other JID forms (#1326)
-- Remove the space before the full stop after a message status (#1329)
-- Update dependencies with known security advisories (#1320)
-- Remove dead code, unused imports and 26 unused translation keys (#1324)
-- Delete the staged copies of clipboard files and pasted images (#1327)
-- Announce how many text messages were copied (#1333)
-- Prepare voice messages off the window thread (#1334)
-- Drop 11 unused packages and move av to 18.1.1 (#1332)
-- Ask before exiting with messages still waiting to be sent (#1336)
-- Run chat actions off the window thread (#1335)
-- Changelog and guide entries for #1317 to #1330 (#1337)
+      <description xml:lang="ar" sparkle:format="plain-text">- Add performance and resource management standards (#1338)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2419,19 +2323,7 @@ FIXES
 - الحافظة: تُحذف الآن من المجلد المؤقت، بعد أسبوع، النسخ المفكوكة التشفير التي ينشئها WinZapp عند نسخ ملف أو لصق صورة، ولا تُحذف أبداً ما دامت الحافظة تحتويها، وتُحذف فوراً صورة ملصقة تزيلها قبل الإرسال. وتُنظَّف بالطريقة نفسها النسخ التي أنشأتها الإصدارات السابقة عند نسخ ملف.
 - الأمان: جرى تحديث requests وurllib3 وcertifi وidna وanyio وcryptography وPillow إلى إصدارات تصلح تنبيهات أمان معروفة.
 - قائمة الرسائل: في سطر رسالة عليها ردود فعل، لم تعد هناك مسافة زائدة قبل النقطة التي تسبق ردود الفعل، ولا نقطة مكررة.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
-- Wait for a pause in typing in the starred messages search (#1319)
-- Hide queued deletes in the older history of a chat's other JID forms (#1326)
-- Remove the space before the full stop after a message status (#1329)
-- Update dependencies with known security advisories (#1320)
-- Remove dead code, unused imports and 26 unused translation keys (#1324)
-- Delete the staged copies of clipboard files and pasted images (#1327)
-- Announce how many text messages were copied (#1333)
-- Prepare voice messages off the window thread (#1334)
-- Drop 11 unused packages and move av to 18.1.1 (#1332)
-- Ask before exiting with messages still waiting to be sent (#1336)
-- Run chat actions off the window thread (#1335)
-- Changelog and guide entries for #1317 to #1330 (#1337)
+      <description xml:lang="it" sparkle:format="plain-text">- Add performance and resource management standards (#1338)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -2720,19 +2612,7 @@ FIXES
 - Appunti: le copie decifrate che WinZapp crea quando copi un file o incolli un'immagine ora vengono eliminate dalla cartella temporanea dopo una settimana, mai finché gli appunti le contengono ancora, e un'immagine incollata che rimuovi prima dell'invio viene eliminata subito. Le copie fatte dalle versioni precedenti quando copiavi un file vengono pulite allo stesso modo.
 - Sicurezza: requests, urllib3, certifi, idna, anyio, cryptography e Pillow sono stati aggiornati a versioni che correggono avvisi di sicurezza noti.
 - Elenco dei messaggi: nella riga di un messaggio con reazioni non c'è più uno spazio di troppo prima del punto che precede le reazioni, né un punto ripetuto.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Delete the temporary copies of video messages (#1317)
-- Wait for a pause in typing in the starred messages search (#1319)
-- Hide queued deletes in the older history of a chat's other JID forms (#1326)
-- Remove the space before the full stop after a message status (#1329)
-- Update dependencies with known security advisories (#1320)
-- Remove dead code, unused imports and 26 unused translation keys (#1324)
-- Delete the staged copies of clipboard files and pasted images (#1327)
-- Announce how many text messages were copied (#1333)
-- Prepare voice messages off the window thread (#1334)
-- Drop 11 unused packages and move av to 18.1.1 (#1332)
-- Ask before exiting with messages still waiting to be sent (#1336)
-- Run chat actions off the window thread (#1335)
-- Changelog and guide entries for #1317 to #1330 (#1337)
+      <description xml:lang="cs" sparkle:format="plain-text">- Add performance and resource management standards (#1338)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -3021,6 +2901,15 @@ OPRAVY
 - Schránka: dešifrované kopie, které WinZapp vytvoří při kopírování souboru nebo vkládání obrázku, se nyní po týdnu odstraní z dočasné složky, nikdy dokud je schránka ještě obsahuje, a vložený obrázek, který před odesláním odeberete, se odstraní hned. Kopie, které dřívější verze vytvořily při kopírování souboru, se čistí stejně.
 - Zabezpečení: requests, urllib3, certifi, idna, anyio, cryptography a Pillow byly aktualizovány na verze, které opravují známé bezpečnostní problémy.
 - Seznam zpráv: na řádku zprávy s reakcemi už není přebytečná mezera před tečkou, která předchází reakcím, ani zdvojená tečka.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6343alpha/WinZapp-macOS-x86_64.zip" length="392101880" type="application/octet-stream" sparkle:edSignature="EIpaXbm1uLFoeO6Zi+54y1zotIrEdBF3mXstF9oNz1sBpKMcwqJJyrBS23u9dWMs+eIa3R1LlS8iPPhun76nCA=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6342alpha</title>
+      <pubDate>Tue, 22 Dec 2026 01:00:51 +0000</pubDate>
+      <sparkle:version>3.1.0.63421</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6342alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6342alpha/WinZapp-macOS-x86_64.zip" length="392105415" type="application/octet-stream" sparkle:edSignature="JtLQbvEMpg5CgHtEvkLJWZm95WXsWa3tdbsdggep2woMpGAtzHLnbUMdTijCVSc1IlPapLZSZFw4YHp9rekVDQ=="></enclosure>
     </item>
     <item>
@@ -3049,15 +2938,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6327alpha/WinZapp-macOS-x86_64.zip" length="395117771" type="application/octet-stream" sparkle:edSignature="Cbq+EsniSScmXIjDmio97hRZsbgm3n6a4blcm/bECXIonj84+gExBd9bZm+5tsqQVoBFcxwS4SvrmUdXz+QxDw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6325alpha</title>
-      <pubDate>Mon, 21 Dec 2026 15:20:07 +0000</pubDate>
-      <sparkle:version>3.1.0.63251</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6325alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6325alpha/WinZapp-macOS-x86_64.zip" length="395112153" type="application/octet-stream" sparkle:edSignature="d+gZHbsQqvDrIp+09rwoQ1co95x3S+dqn/aoB9RDt5mSJtgz9Ik1Nl/XXDZvRQGLw7+yCHA7tOuo0gM7CCDXDw=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -4175,6 +4055,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 9sef2uLwqD1VHNBL7NwlLa5q9DRwi0G3Iofm7z7/B3tad9f0vMc/lERcD/osnR1F50IVAlV5b6P65g7M3vhVBw==
-length: 1210947
+edSignature: 4DNN6i4+LIIR5TjKRLr6XqWs/1pqYWYPjcSy+9JCLCdEb2Nel/b7YwFaPXR96p9CEfIE4q6P79o0VuCchtsdBw==
+length: 1203347
 -->
