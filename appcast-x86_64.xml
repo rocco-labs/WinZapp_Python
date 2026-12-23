@@ -5,14 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6360alpha</title>
-      <pubDate>Tue, 22 Dec 2026 22:19:41 +0000</pubDate>
-      <sparkle:version>3.1.0.63601</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6360alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6365alpha</title>
+      <pubDate>Wed, 23 Dec 2026 12:59:35 +0000</pubDate>
+      <sparkle:version>3.1.0.63651</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6365alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Stage the call audio and video window as a draft in Settings (#1203) (#1354)
-- Stage live translation defaults as a draft in Settings (#1355)
+      <description xml:lang="en" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
+- Start the Neonize bridge without waiting on closed port probes (#1358)
+- Delete many messages without waiting for the database (#1357)
+- Release the rows of a large closed conversation after a minute (#1360)
+- Add older messages to the list in steps (#1356)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -313,8 +316,11 @@ FIXES
 - Clipboard: the decrypted copies WinZapp makes when you copy a file or paste an image are now deleted from the temporary folder after a week, never while the clipboard still holds them, and a pasted image you remove before sending is deleted at once. The copies that earlier versions made when you copied a file are cleaned up the same way.
 - Security: requests, urllib3, certifi, idna, anyio, cryptography and Pillow are updated to releases that fix known security advisories.
 - Message list: in the row of a message with reactions, there is no longer a stray space before the full stop that comes before the reactions, nor a repeated full stop.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Stage the call audio and video window as a draft in Settings (#1203) (#1354)
-- Stage live translation defaults as a draft in Settings (#1355)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
+- Start the Neonize bridge without waiting on closed port probes (#1358)
+- Delete many messages without waiting for the database (#1357)
+- Release the rows of a large closed conversation after a minute (#1360)
+- Add older messages to the list in steps (#1356)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -615,8 +621,11 @@ CORREÇÕES
 - Área de transferência: as cópias descriptografadas que o WinZapp faz ao copiar um arquivo ou colar uma imagem agora são apagadas da pasta temporária depois de uma semana, nunca enquanto a área de transferência ainda as contém, e uma imagem colada que você remove antes de enviar é apagada na hora. As cópias que versões anteriores fizeram ao copiar um arquivo são limpas do mesmo modo.
 - Segurança: requests, urllib3, certifi, idna, anyio, cryptography e Pillow foram atualizados para versões que corrigem avisos de segurança conhecidos.
 - Lista de mensagens: na linha de uma mensagem com reações, não há mais um espaço sobrando antes do ponto que vem antes das reações, nem um ponto repetido.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Stage the call audio and video window as a draft in Settings (#1203) (#1354)
-- Stage live translation defaults as a draft in Settings (#1355)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
+- Start the Neonize bridge without waiting on closed port probes (#1358)
+- Delete many messages without waiting for the database (#1357)
+- Release the rows of a large closed conversation after a minute (#1360)
+- Add older messages to the list in steps (#1356)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -917,8 +926,11 @@ CORREÇÕES
 - Área de transferência: as cópias desencriptadas que o WinZapp faz ao copiar um ficheiro ou colar uma imagem passam a ser eliminadas da pasta temporária ao fim de uma semana, nunca enquanto a área de transferência ainda as contiver, e uma imagem colada que remova antes de enviar é eliminada logo. As cópias que versões anteriores fizeram ao copiar um ficheiro são limpas da mesma forma.
 - Segurança: requests, urllib3, certifi, idna, anyio, cryptography e Pillow foram atualizados para versões que corrigem avisos de segurança conhecidos.
 - Lista de mensagens: na linha de uma mensagem com reações, já não há um espaço a mais antes do ponto que vem antes das reações, nem um ponto repetido.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Stage the call audio and video window as a draft in Settings (#1203) (#1354)
-- Stage live translation defaults as a draft in Settings (#1355)
+      <description xml:lang="es" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
+- Start the Neonize bridge without waiting on closed port probes (#1358)
+- Delete many messages without waiting for the database (#1357)
+- Release the rows of a large closed conversation after a minute (#1360)
+- Add older messages to the list in steps (#1356)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1219,8 +1231,11 @@ CORRECCIONES
 - Portapapeles: las copias descifradas que WinZapp crea al copiar un archivo o pegar una imagen ahora se eliminan de la carpeta temporal pasada una semana, nunca mientras el portapapeles aún las contiene, y una imagen pegada que quitas antes de enviar se elimina de inmediato. Las copias que hicieron versiones anteriores al copiar un archivo se limpian del mismo modo.
 - Seguridad: requests, urllib3, certifi, idna, anyio, cryptography y Pillow se han actualizado a versiones que corrigen avisos de seguridad conocidos.
 - Lista de mensajes: en la fila de un mensaje con reacciones, ya no sobra un espacio antes del punto que precede a las reacciones, ni se repite el punto.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Stage the call audio and video window as a draft in Settings (#1203) (#1354)
-- Stage live translation defaults as a draft in Settings (#1355)
+      <description xml:lang="pl" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
+- Start the Neonize bridge without waiting on closed port probes (#1358)
+- Delete many messages without waiting for the database (#1357)
+- Release the rows of a large closed conversation after a minute (#1360)
+- Add older messages to the list in steps (#1356)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1521,8 +1536,11 @@ POPRAWKI
 - Schowek: odszyfrowane kopie, które WinZapp tworzy podczas kopiowania pliku lub wklejania obrazu, są teraz usuwane z folderu tymczasowego po tygodniu, nigdy gdy schowek jeszcze je zawiera, a wklejony obraz usunięty przed wysłaniem jest kasowany od razu. Kopie, które wcześniejsze wersje tworzyły przy kopiowaniu pliku, są czyszczone w ten sam sposób.
 - Bezpieczeństwo: requests, urllib3, certifi, idna, anyio, cryptography i Pillow zaktualizowano do wersji usuwających znane luki bezpieczeństwa.
 - Lista wiadomości: w wierszu wiadomości z reakcjami nie ma już zbędnej spacji przed kropką poprzedzającą reakcje ani powtórzonej kropki.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Stage the call audio and video window as a draft in Settings (#1203) (#1354)
-- Stage live translation defaults as a draft in Settings (#1355)
+      <description xml:lang="tr" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
+- Start the Neonize bridge without waiting on closed port probes (#1358)
+- Delete many messages without waiting for the database (#1357)
+- Release the rows of a large closed conversation after a minute (#1360)
+- Add older messages to the list in steps (#1356)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1823,8 +1841,11 @@ DÜZELTMELER
 - Pano: bir dosyayı kopyalarken veya bir görüntüyü yapıştırırken WinZapp'ın oluşturduğu şifresi çözülmüş kopyalar artık bir hafta sonra geçici klasörden siliniyor, pano onları hâlâ içerirken asla silinmiyor, göndermeden önce kaldırdığınız yapıştırılmış görüntü ise hemen siliniyor. Önceki sürümlerin bir dosyayı kopyalarken oluşturduğu kopyalar da aynı şekilde temizleniyor.
 - Güvenlik: requests, urllib3, certifi, idna, anyio, cryptography ve Pillow, bilinen güvenlik uyarılarını gideren sürümlere güncellendi.
 - İleti listesi: tepki almış bir iletinin satırında, tepkilerden önce gelen noktanın önünde artık fazladan bir boşluk ya da yinelenen bir nokta yok.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Stage the call audio and video window as a draft in Settings (#1203) (#1354)
-- Stage live translation defaults as a draft in Settings (#1355)
+      <description xml:lang="ro" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
+- Start the Neonize bridge without waiting on closed port probes (#1358)
+- Delete many messages without waiting for the database (#1357)
+- Release the rows of a large closed conversation after a minute (#1360)
+- Add older messages to the list in steps (#1356)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2125,8 +2146,11 @@ CORECTĂRI
 - Clipboard: copiile decriptate pe care WinZapp le face când copiezi un fișier sau lipești o imagine sunt acum șterse din folderul temporar după o săptămână, niciodată cât timp clipboardul le conține încă, iar o imagine lipită pe care o elimini înainte de trimitere este ștearsă imediat. Copiile făcute de versiunile anterioare la copierea unui fișier sunt curățate la fel.
 - Securitate: requests, urllib3, certifi, idna, anyio, cryptography și Pillow au fost actualizate la versiuni care remediază avertismente de securitate cunoscute.
 - Lista de mesaje: pe rândul unui mesaj cu reacții nu mai există un spațiu în plus înaintea punctului care precedă reacțiile și nici un punct repetat.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Stage the call audio and video window as a draft in Settings (#1203) (#1354)
-- Stage live translation defaults as a draft in Settings (#1355)
+      <description xml:lang="ar" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
+- Start the Neonize bridge without waiting on closed port probes (#1358)
+- Delete many messages without waiting for the database (#1357)
+- Release the rows of a large closed conversation after a minute (#1360)
+- Add older messages to the list in steps (#1356)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2427,8 +2451,11 @@ FIXES
 - الحافظة: تُحذف الآن من المجلد المؤقت، بعد أسبوع، النسخ المفكوكة التشفير التي ينشئها WinZapp عند نسخ ملف أو لصق صورة، ولا تُحذف أبداً ما دامت الحافظة تحتويها، وتُحذف فوراً صورة ملصقة تزيلها قبل الإرسال. وتُنظَّف بالطريقة نفسها النسخ التي أنشأتها الإصدارات السابقة عند نسخ ملف.
 - الأمان: جرى تحديث requests وurllib3 وcertifi وidna وanyio وcryptography وPillow إلى إصدارات تصلح تنبيهات أمان معروفة.
 - قائمة الرسائل: في سطر رسالة عليها ردود فعل، لم تعد هناك مسافة زائدة قبل النقطة التي تسبق ردود الفعل، ولا نقطة مكررة.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Stage the call audio and video window as a draft in Settings (#1203) (#1354)
-- Stage live translation defaults as a draft in Settings (#1355)
+      <description xml:lang="it" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
+- Start the Neonize bridge without waiting on closed port probes (#1358)
+- Delete many messages without waiting for the database (#1357)
+- Release the rows of a large closed conversation after a minute (#1360)
+- Add older messages to the list in steps (#1356)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -2729,8 +2756,11 @@ FIXES
 - Appunti: le copie decifrate che WinZapp crea quando copi un file o incolli un'immagine ora vengono eliminate dalla cartella temporanea dopo una settimana, mai finché gli appunti le contengono ancora, e un'immagine incollata che rimuovi prima dell'invio viene eliminata subito. Le copie fatte dalle versioni precedenti quando copiavi un file vengono pulite allo stesso modo.
 - Sicurezza: requests, urllib3, certifi, idna, anyio, cryptography e Pillow sono stati aggiornati a versioni che correggono avvisi di sicurezza noti.
 - Elenco dei messaggi: nella riga di un messaggio con reazioni non c'è più uno spazio di troppo prima del punto che precede le reazioni, né un punto ripetuto.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Stage the call audio and video window as a draft in Settings (#1203) (#1354)
-- Stage live translation defaults as a draft in Settings (#1355)
+      <description xml:lang="cs" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
+- Start the Neonize bridge without waiting on closed port probes (#1358)
+- Delete many messages without waiting for the database (#1357)
+- Release the rows of a large closed conversation after a minute (#1360)
+- Add older messages to the list in steps (#1356)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -3031,6 +3061,15 @@ OPRAVY
 - Schránka: dešifrované kopie, které WinZapp vytvoří při kopírování souboru nebo vkládání obrázku, se nyní po týdnu odstraní z dočasné složky, nikdy dokud je schránka ještě obsahuje, a vložený obrázek, který před odesláním odeberete, se odstraní hned. Kopie, které dřívější verze vytvořily při kopírování souboru, se čistí stejně.
 - Zabezpečení: requests, urllib3, certifi, idna, anyio, cryptography a Pillow byly aktualizovány na verze, které opravují známé bezpečnostní problémy.
 - Seznam zpráv: na řádku zprávy s reakcemi už není přebytečná mezera před tečkou, která předchází reakcím, ani zdvojená tečka.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6365alpha/WinZapp-macOS-x86_64.zip" length="391529034" type="application/octet-stream" sparkle:edSignature="0uDoWspH+v6YaDtv88FyGGCp4UFwEL69WPkLeZbRM6JMosjP+pbIG1Yohn4UIkGXCQn2L/vzkGRBM6hepMAJDQ=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6360alpha</title>
+      <pubDate>Tue, 22 Dec 2026 22:19:41 +0000</pubDate>
+      <sparkle:version>3.1.0.63601</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6360alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6360alpha/WinZapp-macOS-x86_64.zip" length="391769272" type="application/octet-stream" sparkle:edSignature="AvcC5/grHfGm7zGEXFZtOJeeXeca5D2e0Uoqqxt8cjKtGN+P4opVozgCobXeeHGpcLVTFvCJcZslamZN2qjMBg=="></enclosure>
     </item>
     <item>
@@ -3059,15 +3098,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6352alpha/WinZapp-macOS-x86_64.zip" length="391644956" type="application/octet-stream" sparkle:edSignature="qSBEyngmeThM/i81pX8gnGjhKNkR0xtluPv2b5rVOYCuanfwzn8ELlBMaEbEGwPn/Xe9Au6Zq6yU9luAM8KhCQ=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6348alpha</title>
-      <pubDate>Tue, 22 Dec 2026 15:24:12 +0000</pubDate>
-      <sparkle:version>3.1.0.63481</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6348alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6348alpha/WinZapp-macOS-x86_64.zip" length="391658748" type="application/octet-stream" sparkle:edSignature="cdFu3dQ6oNIPs9b4DgXwr0eQgoJa/Yl0Qsd/HFAis/2cCuvmZMMJqj3/BUmtus98nZ0geZGZlt8sqGSqZat2BQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -4185,6 +4215,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: lwPN+GOi+7J/yJFsebl9UZpNjk5nZf+/dPkp8Wuz0M+DGYkUdNV6HRK5709Tf7yzCGPYro2tbppkLICAwlSBDw==
-length: 1249333
+edSignature: P7VhcAJxB/pQTiLpvHufdIvjWiISvfTq5RG50/o+snuWPSG+5Zd3+a+aJT6uQIxPpnNBnQ1K7qo3AglZmAFzBQ==
+length: 1251123
 -->
