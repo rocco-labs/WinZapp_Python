@@ -5,22 +5,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6365alpha</title>
-      <pubDate>Wed, 23 Dec 2026 12:59:35 +0000</pubDate>
-      <sparkle:version>3.1.0.63651</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6365alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6370alpha</title>
+      <pubDate>Wed, 23 Dec 2026 17:03:58 +0000</pubDate>
+      <sparkle:version>3.1.0.63701</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6370alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
-- Start the Neonize bridge without waiting on closed port probes (#1358)
-- Delete many messages without waiting for the database (#1357)
-- Release the rows of a large closed conversation after a minute (#1360)
-- Add older messages to the list in steps (#1356)
+      <description xml:lang="en" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
+- Add a standard for reuse and one place for each rule (#1364)
+- Use one flow, dialog and rule set for deleting messages (#1366)
+- Mark the account-switching group as install-wide in Settings (#1365)
+- Offer the automatic transcription as one three-way choice in Settings (#1367)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Settings (issue 1203): on the Transcription tab, the automatic transcription of voice messages is now a single list with three choices: None, Local with Whisper, or Online with the AI providers. Picking one turns the other off, and transcribing messages of any age stays local-only.
+- Settings (issue 1203): the "When switching accounts, what to do" group now says "(all accounts)", because it applies to the whole WinZapp install, not only the open account.
+- Deleting messages: the Delete key, the context menu, starred messages and a selection of several now use the same window and the same rules, and Alt+D deletes inside it. In a mixed selection, "Delete for everyone" takes back the messages that allow it and deletes the others only for you, and the window says so. While the request is on its way the message shows "Deleting for everyone"; a refused or unanswered request is announced and the message stays as it was (PR 1361, by tareh7z).
+- Settings (issue 1203): in Locked chats, the separate introduction text is folded into its button, which now says what it unlocks: visibility, timeout, PIN and code.
 - Settings (issue 1203): the "Live translation" button in Settings &gt; Calls now keeps the default languages as a draft: they are saved only when you press OK or Apply in Settings, and Cancel drops the change.
 - Settings (issue 1203): the "Call audio and video settings" window, opened from Settings, now keeps what you choose as a draft: microphone, speaker, camera and effects are saved, and change a call in progress, only when you press OK or Apply in Settings, and Cancel drops them. The window opened from inside a call still saves and applies at once.
 - Settings (issue 1203): the two call buttons, audio and video, become one, "Call audio and video settings", which chooses the microphone, speaker and camera. The camera list now loads in the background, so the window opens at once and the full list appears when the search ends.
@@ -316,16 +320,20 @@ FIXES
 - Clipboard: the decrypted copies WinZapp makes when you copy a file or paste an image are now deleted from the temporary folder after a week, never while the clipboard still holds them, and a pasted image you remove before sending is deleted at once. The copies that earlier versions made when you copied a file are cleaned up the same way.
 - Security: requests, urllib3, certifi, idna, anyio, cryptography and Pillow are updated to releases that fix known security advisories.
 - Message list: in the row of a message with reactions, there is no longer a stray space before the full stop that comes before the reactions, nor a repeated full stop.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
-- Start the Neonize bridge without waiting on closed port probes (#1358)
-- Delete many messages without waiting for the database (#1357)
-- Release the rows of a large closed conversation after a minute (#1360)
-- Add older messages to the list in steps (#1356)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
+- Add a standard for reuse and one place for each rule (#1364)
+- Use one flow, dialog and rule set for deleting messages (#1366)
+- Mark the account-switching group as install-wide in Settings (#1365)
+- Offer the automatic transcription as one three-way choice in Settings (#1367)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Configurações (issue 1203): na aba Transcrição, a transcrição automática de mensagens de voz agora é uma única lista com três opções: Nenhuma, Local com o Whisper ou Online com os provedores de IA. Escolher uma desliga a outra e a opção de transcrever mensagens de qualquer idade continua só para a local.
+- Configurações (issue 1203): o grupo "Ao trocar de conta, o que fazer" agora indica "(todas as contas)", porque vale para toda a instalação do WinZapp, não só para a conta aberta.
+- Apagar mensagens: o Delete, o menu de contexto, as mensagens favoritas e a seleção de várias agora usam a mesma janela e as mesmas regras, e Alt+D apaga dentro dela. Numa seleção misturada, "Apagar para todos" apaga para todos as mensagens que permitem isso e as demais só para você, com um aviso na janela. Enquanto o pedido está a caminho a mensagem mostra "Apagando para todos"; um pedido recusado ou sem resposta é avisado e a mensagem continua como estava (PR 1361, de tareh7z).
+- Configurações (issue 1203): em Conversas trancadas, o texto de introdução separado foi fundido ao botão, que agora diz o que ele libera: visibilidade, inatividade, PIN e código.
 - Configurações (issue 1203): o botão "Tradução ao vivo" das Configurações &gt; Chamadas agora guarda os idiomas padrão como rascunho: só são salvos ao clicar em OK ou Aplicar nas Configurações, e Cancelar descarta a mudança.
 - Configurações (issue 1203): a janela "Configurações de áudio e vídeo da chamada", aberta pelas Configurações, agora guarda o que você escolhe como rascunho: microfone, alto-falante, câmera e efeitos só são salvos, e só mudam uma chamada em andamento, ao clicar em OK ou Aplicar nas Configurações, e Cancelar descarta. A janela aberta de dentro da chamada continua salvando e aplicando na hora.
 - Configurações (issue 1203): os dois botões de chamada, de áudio e de vídeo, viram um só, "Configurações de áudio e vídeo da chamada", que escolhe microfone, alto-falante e câmera. A lista de câmeras agora carrega em segundo plano, então a janela abre na hora e a lista completa aparece quando a busca termina.
@@ -621,16 +629,20 @@ CORREÇÕES
 - Área de transferência: as cópias descriptografadas que o WinZapp faz ao copiar um arquivo ou colar uma imagem agora são apagadas da pasta temporária depois de uma semana, nunca enquanto a área de transferência ainda as contém, e uma imagem colada que você remove antes de enviar é apagada na hora. As cópias que versões anteriores fizeram ao copiar um arquivo são limpas do mesmo modo.
 - Segurança: requests, urllib3, certifi, idna, anyio, cryptography e Pillow foram atualizados para versões que corrigem avisos de segurança conhecidos.
 - Lista de mensagens: na linha de uma mensagem com reações, não há mais um espaço sobrando antes do ponto que vem antes das reações, nem um ponto repetido.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
-- Start the Neonize bridge without waiting on closed port probes (#1358)
-- Delete many messages without waiting for the database (#1357)
-- Release the rows of a large closed conversation after a minute (#1360)
-- Add older messages to the list in steps (#1356)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
+- Add a standard for reuse and one place for each rule (#1364)
+- Use one flow, dialog and rule set for deleting messages (#1366)
+- Mark the account-switching group as install-wide in Settings (#1365)
+- Offer the automatic transcription as one three-way choice in Settings (#1367)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Definições (issue 1203): no separador Transcrição, a transcrição automática de mensagens de voz passa a ser uma única lista com três opções: Nenhuma, Local com o Whisper ou Online com os fornecedores de IA. Escolher uma desliga a outra e a opção de transcrever mensagens de qualquer idade continua só para a local.
+- Definições (issue 1203): o grupo "Ao mudar de conta, o que fazer" passa a indicar "(todas as contas)", porque vale para toda a instalação do WinZapp, não só para a conta aberta.
+- Eliminar mensagens: o Delete, o menu de contexto, as mensagens favoritas e a seleção de várias usam agora a mesma janela e as mesmas regras, e Alt+D elimina dentro dela. Numa seleção misturada, "Eliminar para todos" elimina para todos as mensagens que o permitem e as restantes só para si, com um aviso na janela. Enquanto o pedido está a caminho a mensagem mostra "A eliminar para todos"; um pedido recusado ou sem resposta é avisado e a mensagem fica como estava (PR 1361, de tareh7z).
+- Definições (issue 1203): em Conversas trancadas, o texto de introdução separado foi fundido no botão, que agora diz o que ele liberta: visibilidade, inatividade, PIN e código.
 - Definições (issue 1203): o botão "Tradução em direto" das Definições &gt; Chamadas passa a guardar as línguas predefinidas como rascunho: só são guardadas ao clicar em OK ou Aplicar nas Definições, e Cancelar descarta a alteração.
 - Definições (issue 1203): a janela "Definições de áudio e vídeo da chamada", aberta pelas Definições, passa a guardar o que escolhe como rascunho: microfone, altifalante, câmara e efeitos só são guardados, e só mudam uma chamada em curso, ao clicar em OK ou Aplicar nas Definições, e Cancelar descarta. A janela aberta de dentro da chamada continua a guardar e aplicar logo.
 - Definições (issue 1203): os dois botões de chamada, de áudio e de vídeo, passam a um só, "Definições de áudio e vídeo da chamada", que escolhe microfone, altifalante e câmara. A lista de câmaras passa a carregar em segundo plano, por isso a janela abre logo e a lista completa aparece quando a pesquisa termina.
@@ -926,16 +938,20 @@ CORREÇÕES
 - Área de transferência: as cópias desencriptadas que o WinZapp faz ao copiar um ficheiro ou colar uma imagem passam a ser eliminadas da pasta temporária ao fim de uma semana, nunca enquanto a área de transferência ainda as contiver, e uma imagem colada que remova antes de enviar é eliminada logo. As cópias que versões anteriores fizeram ao copiar um ficheiro são limpas da mesma forma.
 - Segurança: requests, urllib3, certifi, idna, anyio, cryptography e Pillow foram atualizados para versões que corrigem avisos de segurança conhecidos.
 - Lista de mensagens: na linha de uma mensagem com reações, já não há um espaço a mais antes do ponto que vem antes das reações, nem um ponto repetido.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
-- Start the Neonize bridge without waiting on closed port probes (#1358)
-- Delete many messages without waiting for the database (#1357)
-- Release the rows of a large closed conversation after a minute (#1360)
-- Add older messages to the list in steps (#1356)
+      <description xml:lang="es" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
+- Add a standard for reuse and one place for each rule (#1364)
+- Use one flow, dialog and rule set for deleting messages (#1366)
+- Mark the account-switching group as install-wide in Settings (#1365)
+- Offer the automatic transcription as one three-way choice in Settings (#1367)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
 NOVEDADES
 
+- Ajustes (issue 1203): en la pestaña Transcripción, la transcripción automática de mensajes de voz es ahora una única lista con tres opciones: Ninguna, Local con Whisper u Online con los proveedores de IA. Elegir una desactiva la otra y transcribir mensajes de cualquier antigüedad sigue siendo solo local.
+- Ajustes (issue 1203): el grupo "Al cambiar de cuenta, qué hacer" ahora indica "(todas las cuentas)", porque vale para toda la instalación de WinZapp y no solo para la cuenta abierta.
+- Eliminar mensajes: la tecla Suprimir, el menú contextual, los mensajes destacados y la selección de varios usan ahora la misma ventana y las mismas reglas, y Alt+D elimina dentro de ella. En una selección mixta, "Eliminar para todos" elimina para todos los mensajes que lo permiten y los demás solo para ti, y la ventana lo avisa. Mientras la petición está en camino el mensaje muestra "Eliminando para todos"; una petición rechazada o sin respuesta se anuncia y el mensaje queda como estaba (PR 1361, de tareh7z).
+- Ajustes (issue 1203): en Chats bloqueados, el texto de introducción separado se integró en su botón, que ahora dice qué desbloquea: visibilidad, inactividad, PIN y código.
 - Ajustes (issue 1203): el botón "Traducción en directo" de Ajustes &gt; Llamadas ahora guarda los idiomas predeterminados como borrador: solo se guardan al pulsar Aceptar o Aplicar en Ajustes, y Cancelar descarta el cambio.
 - Ajustes (issue 1203): la ventana "Configuración de audio y vídeo de la llamada", abierta desde Ajustes, ahora guarda lo que eliges como borrador: micrófono, altavoz, cámara y efectos solo se guardan, y solo cambian una llamada en curso, al pulsar Aceptar o Aplicar en Ajustes, y Cancelar los descarta. La ventana abierta desde dentro de la llamada sigue guardando y aplicando al instante.
 - Ajustes (issue 1203): los dos botones de llamada, de audio y de vídeo, pasan a ser uno, "Configuración de audio y vídeo de la llamada", que elige micrófono, altavoz y cámara. La lista de cámaras se carga ahora en segundo plano, así que la ventana se abre al instante y la lista completa aparece cuando termina la búsqueda.
@@ -1231,16 +1247,20 @@ CORRECCIONES
 - Portapapeles: las copias descifradas que WinZapp crea al copiar un archivo o pegar una imagen ahora se eliminan de la carpeta temporal pasada una semana, nunca mientras el portapapeles aún las contiene, y una imagen pegada que quitas antes de enviar se elimina de inmediato. Las copias que hicieron versiones anteriores al copiar un archivo se limpian del mismo modo.
 - Seguridad: requests, urllib3, certifi, idna, anyio, cryptography y Pillow se han actualizado a versiones que corrigen avisos de seguridad conocidos.
 - Lista de mensajes: en la fila de un mensaje con reacciones, ya no sobra un espacio antes del punto que precede a las reacciones, ni se repite el punto.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
-- Start the Neonize bridge without waiting on closed port probes (#1358)
-- Delete many messages without waiting for the database (#1357)
-- Release the rows of a large closed conversation after a minute (#1360)
-- Add older messages to the list in steps (#1356)
+      <description xml:lang="pl" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
+- Add a standard for reuse and one place for each rule (#1364)
+- Use one flow, dialog and rule set for deleting messages (#1366)
+- Mark the account-switching group as install-wide in Settings (#1365)
+- Offer the automatic transcription as one three-way choice in Settings (#1367)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
 NOWOŚCI
 
+- Ustawienia (issue 1203): na karcie Transkrypcja automatyczna transkrypcja wiadomości głosowych jest teraz jedną listą z trzema wyborami: Brak, Lokalnie za pomocą Whispera lub Online za pomocą usług AI. Wybór jednej wyłącza drugą, a transkrypcja wiadomości w dowolnym wieku pozostaje tylko lokalna.
+- Ustawienia (issue 1203): grupa „Co zrobić podczas przełączania kont” ma teraz dopisek „(wszystkie konta)”, bo dotyczy całej instalacji WinZapp, a nie tylko otwartego konta.
+- Usuwanie wiadomości: klawisz Delete, menu kontekstowe, wiadomości oznaczone gwiazdką i zaznaczenie wielu wiadomości korzystają teraz z tego samego okna i tych samych zasad, a Alt+D usuwa w tym oknie. Przy mieszanym zaznaczeniu „Usuń u wszystkich” usuwa u wszystkich wiadomości, które na to pozwalają, a pozostałe tylko u Ciebie, i okno o tym informuje. Gdy żądanie jest w drodze, wiadomość pokazuje „Usuwanie u wszystkich”; odrzucone lub pozostawione bez odpowiedzi żądanie jest ogłaszane, a wiadomość pozostaje bez zmian (PR 1361, autor: tareh7z).
+- Ustawienia (issue 1203): w Zabezpieczonych czatach osobny tekst wprowadzenia został połączony z przyciskiem, który teraz mówi, co odblokowuje: widoczność, limit, PIN i kod.
 - Ustawienia (issue 1203): przycisk „Tłumaczenie na żywo” w Ustawienia &gt; Połączenia zachowuje teraz domyślne języki jako szkic: są zapisywane dopiero po OK lub Zastosuj w Ustawieniach, a Anuluj odrzuca zmianę.
 - Ustawienia (issue 1203): okno „Ustawienia dźwięku i kamery połączeń”, otwierane z Ustawień, zachowuje teraz wybór jako szkic: mikrofon, głośnik, kamera i efekty są zapisywane, i zmieniają trwające połączenie, dopiero po OK lub Zastosuj w Ustawieniach, a Anuluj je odrzuca. Okno otwarte w trakcie połączenia nadal zapisuje i stosuje od razu.
 - Ustawienia (issue 1203): dwa przyciski połączeń, dźwięku i wideo, stają się jednym, „Ustawienia dźwięku i kamery połączeń”, który wybiera mikrofon, głośnik i kamerę. Lista kamer ładuje się teraz w tle, więc okno otwiera się od razu, a pełna lista pojawia się po zakończeniu wyszukiwania.
@@ -1536,16 +1556,20 @@ POPRAWKI
 - Schowek: odszyfrowane kopie, które WinZapp tworzy podczas kopiowania pliku lub wklejania obrazu, są teraz usuwane z folderu tymczasowego po tygodniu, nigdy gdy schowek jeszcze je zawiera, a wklejony obraz usunięty przed wysłaniem jest kasowany od razu. Kopie, które wcześniejsze wersje tworzyły przy kopiowaniu pliku, są czyszczone w ten sam sposób.
 - Bezpieczeństwo: requests, urllib3, certifi, idna, anyio, cryptography i Pillow zaktualizowano do wersji usuwających znane luki bezpieczeństwa.
 - Lista wiadomości: w wierszu wiadomości z reakcjami nie ma już zbędnej spacji przed kropką poprzedzającą reakcje ani powtórzonej kropki.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
-- Start the Neonize bridge without waiting on closed port probes (#1358)
-- Delete many messages without waiting for the database (#1357)
-- Release the rows of a large closed conversation after a minute (#1360)
-- Add older messages to the list in steps (#1356)
+      <description xml:lang="tr" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
+- Add a standard for reuse and one place for each rule (#1364)
+- Use one flow, dialog and rule set for deleting messages (#1366)
+- Mark the account-switching group as install-wide in Settings (#1365)
+- Offer the automatic transcription as one three-way choice in Settings (#1367)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
 YENİLİKLER
 
+- Ayarlar (issue 1203): Döküm sekmesinde sesli mesajların otomatik dökümü artık üç seçenekli tek bir liste: Yok, Whisper ile yerel veya yapay zekâ sağlayıcılarıyla çevrimiçi. Birini seçmek diğerini kapatır ve her yaştaki mesajı dökme seçeneği yalnızca yerel için kalır.
+- Ayarlar (issue 1203): "Hesap değiştirirken yapılacak işlem" grubu artık "(tüm hesaplar)" ibaresini taşıyor; çünkü yalnızca açık hesabı değil, tüm WinZapp kurulumunu etkiler.
+- Mesaj silme: Delete tuşu, bağlam menüsü, yıldızlı mesajlar ve birden çok mesaj seçimi artık aynı pencereyi ve aynı kuralları kullanıyor; Alt+D pencerede silme yapar. Karışık bir seçimde "Herkesten sil" buna izin veren mesajları herkesten, diğerlerini yalnızca sizden siler ve pencere bunu belirtir. İstek yoldayken mesajda "Herkesten siliniyor" görünür; reddedilen veya yanıtsız kalan istek duyurulur ve mesaj olduğu gibi kalır (PR 1361, tareh7z).
+- Ayarlar (issue 1203): Kilitli sohbetlerde ayrı giriş metni düğmenin içine alındı; düğme artık neyi açtığını söylüyor: görünürlük, süre, PIN ve kod.
 - Ayarlar (issue 1203): Ayarlar &gt; Aramalar içindeki "Canlı çeviri" düğmesi artık varsayılan dilleri taslak olarak tutar: yalnızca Ayarlar'da Tamam veya Uygula'ya bastığınızda kaydedilir, İptal değişikliği atar.
 - Ayarlar (issue 1203): Ayarlar'dan açılan "Arama ses ve görüntü ayarları" penceresi artık seçimlerinizi taslak olarak tutar: mikrofon, hoparlör, kamera ve efektler yalnızca Ayarlar'da Tamam veya Uygula'ya bastığınızda kaydedilir ve sürmekte olan aramayı değiştirir, İptal onları atar. Arama sırasında açılan pencere değişiklikleri hemen kaydetmeye ve uygulamaya devam eder.
 - Ayarlar (issue 1203): arama için ses ve görüntü olmak üzere iki düğme tek bir "Arama ses ve görüntü ayarları" düğmesi oldu; mikrofonu, hoparlörü ve kamerayı seçer. Kamera listesi artık arka planda yüklenir, bu yüzden pencere hemen açılır ve tam liste arama bitince görünür.
@@ -1841,16 +1865,20 @@ DÜZELTMELER
 - Pano: bir dosyayı kopyalarken veya bir görüntüyü yapıştırırken WinZapp'ın oluşturduğu şifresi çözülmüş kopyalar artık bir hafta sonra geçici klasörden siliniyor, pano onları hâlâ içerirken asla silinmiyor, göndermeden önce kaldırdığınız yapıştırılmış görüntü ise hemen siliniyor. Önceki sürümlerin bir dosyayı kopyalarken oluşturduğu kopyalar da aynı şekilde temizleniyor.
 - Güvenlik: requests, urllib3, certifi, idna, anyio, cryptography ve Pillow, bilinen güvenlik uyarılarını gideren sürümlere güncellendi.
 - İleti listesi: tepki almış bir iletinin satırında, tepkilerden önce gelen noktanın önünde artık fazladan bir boşluk ya da yinelenen bir nokta yok.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
-- Start the Neonize bridge without waiting on closed port probes (#1358)
-- Delete many messages without waiting for the database (#1357)
-- Release the rows of a large closed conversation after a minute (#1360)
-- Add older messages to the list in steps (#1356)
+      <description xml:lang="ro" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
+- Add a standard for reuse and one place for each rule (#1364)
+- Use one flow, dialog and rule set for deleting messages (#1366)
+- Mark the account-switching group as install-wide in Settings (#1365)
+- Offer the automatic transcription as one three-way choice in Settings (#1367)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
 NOUTĂȚI
 
+- Setări (issue 1203): în fila Transcriere, transcrierea automată a mesajelor vocale este acum o singură listă cu trei opțiuni: Niciuna, Local cu Whisper sau Online cu furnizorii de IA. Alegerea uneia o dezactivează pe cealaltă, iar transcrierea mesajelor de orice vechime rămâne doar locală.
+- Setări (issue 1203): grupul „Când schimbați conturile, ce trebuie să faceți” indică acum „(toate conturile)”, deoarece se aplică întregii instalări WinZapp, nu doar contului deschis.
+- Ștergerea mesajelor: tasta Delete, meniul contextual, mesajele cu stea și selecția mai multor mesaje folosesc acum aceeași fereastră și aceleași reguli, iar Alt+D șterge din ea. Într-o selecție mixtă, „Șterge pentru toată lumea” șterge pentru toți mesajele care permit acest lucru, iar celelalte doar pentru tine, și fereastra spune asta. Cât timp cererea este în curs, mesajul arată „Se șterge pentru toată lumea”; o cerere refuzată sau fără răspuns este anunțată, iar mesajul rămâne cum era (PR 1361, de tareh7z).
+- Setări (issue 1203): la Conversații blocate, textul introductiv separat a fost integrat în buton, care spune acum ce deblochează: vizibilitatea, inactivitatea, PIN-ul și codul.
 - Setări (issue 1203): butonul „Traducere în timp real” din Setări &gt; Apeluri păstrează acum limbile implicite ca ciornă: se salvează doar la OK sau Aplică în Setări, iar Anulare renunță la modificare.
 - Setări (issue 1203): fereastra „Setări audio și video pentru apeluri”, deschisă din Setări, păstrează acum alegerea ca ciornă: microfonul, difuzorul, camera și efectele se salvează, și schimbă un apel în curs, doar la OK sau Aplică în Setări, iar Anulare le renunță. Fereastra deschisă în timpul unui apel continuă să salveze și să aplice imediat.
 - Setări (issue 1203): cele două butoane pentru apeluri, audio și video, devin unul singur, „Setări audio și video pentru apeluri”, care alege microfonul, difuzorul și camera. Lista camerelor se încarcă acum în fundal, deci fereastra se deschide imediat, iar lista completă apare când se termină căutarea.
@@ -2146,16 +2174,20 @@ CORECTĂRI
 - Clipboard: copiile decriptate pe care WinZapp le face când copiezi un fișier sau lipești o imagine sunt acum șterse din folderul temporar după o săptămână, niciodată cât timp clipboardul le conține încă, iar o imagine lipită pe care o elimini înainte de trimitere este ștearsă imediat. Copiile făcute de versiunile anterioare la copierea unui fișier sunt curățate la fel.
 - Securitate: requests, urllib3, certifi, idna, anyio, cryptography și Pillow au fost actualizate la versiuni care remediază avertismente de securitate cunoscute.
 - Lista de mesaje: pe rândul unui mesaj cu reacții nu mai există un spațiu în plus înaintea punctului care precedă reacțiile și nici un punct repetat.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
-- Start the Neonize bridge without waiting on closed port probes (#1358)
-- Delete many messages without waiting for the database (#1357)
-- Release the rows of a large closed conversation after a minute (#1360)
-- Add older messages to the list in steps (#1356)
+      <description xml:lang="ar" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
+- Add a standard for reuse and one place for each rule (#1364)
+- Use one flow, dialog and rule set for deleting messages (#1366)
+- Mark the account-switching group as install-wide in Settings (#1365)
+- Offer the automatic transcription as one three-way choice in Settings (#1367)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
 WHAT'S NEW
 
+- الإعدادات (issue 1203): في تبويب التفريغ، أصبح التفريغ التلقائي للرسائل الصوتية قائمة واحدة بثلاثة خيارات: بدون، أو محلي بواسطة Whisper، أو عبر الإنترنت بمزودي الذكاء الاصطناعي. اختيار أحدها يوقف الآخر ويبقى تفريغ الرسائل مهما كان عمرها محليًا فقط.
+- الإعدادات (issue 1203): تذكر مجموعة «عند التبديل بين الحسابات، ماذا تفعل» الآن «(كل الحسابات)»، لأنها تسري على تثبيت WinZapp كله وليس على الحساب المفتوح فقط.
+- حذف الرسائل: مفتاح Delete وقائمة السياق والرسائل المميزة بنجمة وتحديد عدة رسائل تستخدم الآن النافذة نفسها والقواعد نفسها، ويحذف Alt+D من داخلها. في التحديد المختلط يحذف «حذف للجميع» للجميع الرسائل التي تسمح بذلك، ويحذف الباقي لك فقط، وتذكر النافذة ذلك. أثناء إرسال الطلب تعرض الرسالة «جارٍ الحذف للجميع»، وإذا رُفض الطلب أو لم يصل رد يُعلَن ذلك وتبقى الرسالة كما كانت (PR 1361، من tareh7z).
+- الإعدادات (issue 1203): في الدردشات المقفلة، دُمج نص المقدمة المنفصل في زره، الذي يذكر الآن ما يفتحه: الظهور والمهلة والرقم والرمز.
 - الإعدادات (issue 1203): يحتفظ زر «الترجمة الفورية» في الإعدادات &gt; المكالمات الآن باللغات الافتراضية كمسودة: لا تُحفظ إلا عند الضغط على موافق أو تطبيق في الإعدادات، ويتجاهل إلغاء الأمر التغيير.
 - الإعدادات (issue 1203): نافذة «إعدادات صوت وفيديو المكالمة» المفتوحة من الإعدادات تحتفظ الآن باختياراتك كمسودة: لا يُحفظ الميكروفون ومكبّر الصوت والكاميرا والمؤثرات، ولا تتغير مكالمة جارية، إلا عند الضغط على موافق أو تطبيق في الإعدادات، ويتجاهلها إلغاء الأمر. أما النافذة المفتوحة أثناء المكالمة فتواصل الحفظ والتطبيق فورًا.
 - الإعدادات (issue 1203): أصبح زرّا المكالمة، الصوت والفيديو، زرًّا واحدًا هو «إعدادات صوت وفيديو المكالمة» يختار الميكروفون ومكبّر الصوت والكاميرا. وتُحمَّل قائمة الكاميرات الآن في الخلفية، فتفتح النافذة فورًا وتظهر القائمة الكاملة عند انتهاء البحث.
@@ -2451,16 +2483,20 @@ FIXES
 - الحافظة: تُحذف الآن من المجلد المؤقت، بعد أسبوع، النسخ المفكوكة التشفير التي ينشئها WinZapp عند نسخ ملف أو لصق صورة، ولا تُحذف أبداً ما دامت الحافظة تحتويها، وتُحذف فوراً صورة ملصقة تزيلها قبل الإرسال. وتُنظَّف بالطريقة نفسها النسخ التي أنشأتها الإصدارات السابقة عند نسخ ملف.
 - الأمان: جرى تحديث requests وurllib3 وcertifi وidna وanyio وcryptography وPillow إلى إصدارات تصلح تنبيهات أمان معروفة.
 - قائمة الرسائل: في سطر رسالة عليها ردود فعل، لم تعد هناك مسافة زائدة قبل النقطة التي تسبق ردود الفعل، ولا نقطة مكررة.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
-- Start the Neonize bridge without waiting on closed port probes (#1358)
-- Delete many messages without waiting for the database (#1357)
-- Release the rows of a large closed conversation after a minute (#1360)
-- Add older messages to the list in steps (#1356)
+      <description xml:lang="it" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
+- Add a standard for reuse and one place for each rule (#1364)
+- Use one flow, dialog and rule set for deleting messages (#1366)
+- Mark the account-switching group as install-wide in Settings (#1365)
+- Offer the automatic transcription as one three-way choice in Settings (#1367)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Impostazioni (issue 1203): nella scheda Trascrizione, la trascrizione automatica dei messaggi vocali è ora un unico elenco con tre scelte: Nessuna, Locale con Whisper oppure Online con i provider IA. Sceglierne una disattiva l'altra e la trascrizione di messaggi di qualsiasi età resta solo locale.
+- Impostazioni (issue 1203): il gruppo "Cosa fare quando si passa da un account all'altro" ora indica "(tutti gli account)", perché vale per tutta l'installazione di WinZapp, non solo per l'account aperto.
+- Eliminare messaggi: il tasto Canc, il menu contestuale, i messaggi importanti e la selezione di più messaggi usano ora la stessa finestra e le stesse regole, e Alt+D elimina al suo interno. In una selezione mista, "Elimina per tutti" elimina per tutti i messaggi che lo consentono e gli altri solo per te, e la finestra lo dice. Mentre la richiesta è in corso il messaggio mostra "Eliminazione per tutti in corso"; una richiesta rifiutata o senza risposta viene annunciata e il messaggio resta com'era (PR 1361, di tareh7z).
+- Impostazioni (issue 1203): nelle Chat bloccate, il testo introduttivo separato è stato unito al suo pulsante, che ora dice cosa sblocca: visibilità, timeout, PIN e codice.
 - Impostazioni (issue 1203): il pulsante "Traduzione dal vivo" in Impostazioni &gt; Chiamate ora conserva le lingue predefinite come bozza: vengono salvate solo premendo OK o Applica nelle Impostazioni, e Annulla scarta la modifica.
 - Impostazioni (issue 1203): la finestra "Impostazioni audio e video per le chiamate", aperta dalle Impostazioni, ora conserva ciò che scegli come bozza: microfono, altoparlante, fotocamera ed effetti vengono salvati, e cambiano una chiamata in corso, solo premendo OK o Applica nelle Impostazioni, e Annulla li scarta. La finestra aperta durante una chiamata continua a salvare e applicare subito.
 - Impostazioni (issue 1203): i due pulsanti delle chiamate, audio e video, diventano uno solo, "Impostazioni audio e video per le chiamate", che sceglie microfono, altoparlante e fotocamera. L'elenco delle fotocamere si carica ora in background, quindi la finestra si apre subito e l'elenco completo compare al termine della ricerca.
@@ -2756,16 +2792,20 @@ FIXES
 - Appunti: le copie decifrate che WinZapp crea quando copi un file o incolli un'immagine ora vengono eliminate dalla cartella temporanea dopo una settimana, mai finché gli appunti le contengono ancora, e un'immagine incollata che rimuovi prima dell'invio viene eliminata subito. Le copie fatte dalle versioni precedenti quando copiavi un file vengono pulite allo stesso modo.
 - Sicurezza: requests, urllib3, certifi, idna, anyio, cryptography e Pillow sono stati aggiornati a versioni che correggono avvisi di sicurezza noti.
 - Elenco dei messaggi: nella riga di un messaggio con reazioni non c'è più uno spazio di troppo prima del punto che precede le reazioni, né un punto ripetuto.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Build the emoji search index when it is first needed (#1359)
-- Start the Neonize bridge without waiting on closed port probes (#1358)
-- Delete many messages without waiting for the database (#1357)
-- Release the rows of a large closed conversation after a minute (#1360)
-- Add older messages to the list in steps (#1356)
+      <description xml:lang="cs" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
+- Add a standard for reuse and one place for each rule (#1364)
+- Use one flow, dialog and rule set for deleting messages (#1366)
+- Mark the account-switching group as install-wide in Settings (#1365)
+- Offer the automatic transcription as one three-way choice in Settings (#1367)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
 NOVINKY
 
+- Nastavení (issue 1203): na kartě Přepis je automatický přepis hlasových zpráv nyní jeden seznam se třemi volbami: Žádný, Místně s Whisperem nebo Online s poskytovateli AI. Výběr jedné vypne druhou a přepis zpráv libovolného stáří zůstává jen místní.
+- Nastavení (issue 1203): skupina „Co dělat při přepnutí účtu“ nyní uvádí „(všechny účty)“, protože platí pro celou instalaci WinZappu, ne jen pro otevřený účet.
+- Mazání zpráv: klávesa Delete, místní nabídka, zprávy s hvězdičkou i výběr více zpráv nyní používají stejné okno a stejná pravidla a Alt+D v něm maže. Při smíšeném výběru „Smazat pro všechny“ smaže pro všechny zprávy, které to umožňují, a ostatní jen pro vás, a okno to oznámí. Dokud je požadavek na cestě, zpráva ukazuje „Mazání pro všechny“; odmítnutý nebo nezodpovězený požadavek se oznámí a zpráva zůstane, jak byla (PR 1361, autor tareh7z).
+- Nastavení (issue 1203): v Zamčených chatech byl samostatný úvodní text sloučen s tlačítkem, které nyní říká, co odemyká: viditelnost, limit, PIN a kód.
 - Nastavení (issue 1203): tlačítko „Živý překlad“ v Nastavení &gt; Hovory nyní uchovává výchozí jazyky jako koncept: uloží se až po OK nebo Použít v Nastavení a Storno změnu zahodí.
 - Nastavení (issue 1203): okno „Nastavení zvuku a videa hovoru“ otevřené z Nastavení nyní uchovává vaši volbu jako koncept: mikrofon, reproduktor, kamera a efekty se uloží, a změní probíhající hovor, až po OK nebo Použít v Nastavení a Storno je zahodí. Okno otevřené během hovoru stále ukládá a používá změny ihned.
 - Nastavení (issue 1203): dvě tlačítka hovorů, zvuk a video, se spojila v jedno, „Nastavení zvuku a videa hovoru“, které vybírá mikrofon, reproduktor a kameru. Seznam kamer se nyní načítá na pozadí, takže se okno otevře ihned a úplný seznam se objeví po dokončení hledání.
@@ -3061,6 +3101,15 @@ OPRAVY
 - Schránka: dešifrované kopie, které WinZapp vytvoří při kopírování souboru nebo vkládání obrázku, se nyní po týdnu odstraní z dočasné složky, nikdy dokud je schránka ještě obsahuje, a vložený obrázek, který před odesláním odeberete, se odstraní hned. Kopie, které dřívější verze vytvořily při kopírování souboru, se čistí stejně.
 - Zabezpečení: requests, urllib3, certifi, idna, anyio, cryptography a Pillow byly aktualizovány na verze, které opravují známé bezpečnostní problémy.
 - Seznam zpráv: na řádku zprávy s reakcemi už není přebytečná mezera před tečkou, která předchází reakcím, ani zdvojená tečka.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6370alpha/WinZapp-macOS-x86_64.zip" length="391557367" type="application/octet-stream" sparkle:edSignature="RHS0bKORC/ElPJ1CwAolZeDIdnK3+jrW11bItsJ3j8Q8pKhLGbqzQ0jSwDD8GLHZLP6iRXcw/7+hhACfL6QMCQ=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6365alpha</title>
+      <pubDate>Wed, 23 Dec 2026 12:59:35 +0000</pubDate>
+      <sparkle:version>3.1.0.63651</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6365alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6365alpha/WinZapp-macOS-x86_64.zip" length="391529034" type="application/octet-stream" sparkle:edSignature="0uDoWspH+v6YaDtv88FyGGCp4UFwEL69WPkLeZbRM6JMosjP+pbIG1Yohn4UIkGXCQn2L/vzkGRBM6hepMAJDQ=="></enclosure>
     </item>
     <item>
@@ -3089,15 +3138,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6355alpha/WinZapp-macOS-x86_64.zip" length="391794576" type="application/octet-stream" sparkle:edSignature="hnUz5DM2W8E5666GXTODgImsfP+prgJ99rSJb4njZVe/2UYXzSq68Aj+RvbWZ+OqunTFbtrqbB1xD181mJ60Bw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6352alpha</title>
-      <pubDate>Tue, 22 Dec 2026 18:09:49 +0000</pubDate>
-      <sparkle:version>3.1.0.63521</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6352alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6352alpha/WinZapp-macOS-x86_64.zip" length="391644956" type="application/octet-stream" sparkle:edSignature="qSBEyngmeThM/i81pX8gnGjhKNkR0xtluPv2b5rVOYCuanfwzn8ELlBMaEbEGwPn/Xe9Au6Zq6yU9luAM8KhCQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -4215,6 +4255,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: P7VhcAJxB/pQTiLpvHufdIvjWiISvfTq5RG50/o+snuWPSG+5Zd3+a+aJT6uQIxPpnNBnQ1K7qo3AglZmAFzBQ==
-length: 1251123
+edSignature: 9DZ7LpkCCl6kyz0Kyrs44GQX4y5VsHxwmXI5vPvArHrfu0PHaV/5AmuuwuUqmAdd7arc/cFHVOv+2at0sv1CBg==
+length: 1263726
 -->
