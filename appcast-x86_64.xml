@@ -5,22 +5,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6370alpha</title>
-      <pubDate>Wed, 23 Dec 2026 17:03:58 +0000</pubDate>
-      <sparkle:version>3.1.0.63701</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6370alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6372alpha</title>
+      <pubDate>Wed, 23 Dec 2026 22:30:00 +0000</pubDate>
+      <sparkle:version>3.1.0.63721</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6372alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
-- Add a standard for reuse and one place for each rule (#1364)
-- Use one flow, dialog and rule set for deleting messages (#1366)
-- Mark the account-switching group as install-wide in Settings (#1365)
-- Offer the automatic transcription as one three-way choice in Settings (#1367)
+      <description xml:lang="en" sparkle:format="plain-text">- Let a chat with a bot be renamed in WinZapp (#1371)
+- Remove notifications of messages that were read (#1370)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Chats with bots (Meta AI and others): in Chat info, the "Rename chat" button (Alt+R) gives the chat any name you like. The name stays on this computer only; nothing changes on your phone. Leave the field blank to go back to the original name.
 - Settings (issue 1203): on the Transcription tab, the automatic transcription of voice messages is now a single list with three choices: None, Local with Whisper, or Online with the AI providers. Picking one turns the other off, and transcribing messages of any age stays local-only.
 - Settings (issue 1203): the "When switching accounts, what to do" group now says "(all accounts)", because it applies to the whole WinZapp install, not only the open account.
 - Deleting messages: the Delete key, the context menu, starred messages and a selection of several now use the same window and the same rules, and Alt+D deletes inside it. In a mixed selection, "Delete for everyone" takes back the messages that allow it and deletes the others only for you, and the window says so. While the request is on its way the message shows "Deleting for everyone"; a refused or unanswered request is announced and the message stays as it was (PR 1361, by tareh7z).
@@ -319,17 +317,16 @@ FIXES
 - Video messages: the temporary copy of a video message is now deleted when playback ends or stops, and what a crash left behind is removed at a later start.
 - Clipboard: the decrypted copies WinZapp makes when you copy a file or paste an image are now deleted from the temporary folder after a week, never while the clipboard still holds them, and a pasted image you remove before sending is deleted at once. The copies that earlier versions made when you copied a file are cleaned up the same way.
 - Security: requests, urllib3, certifi, idna, anyio, cryptography and Pillow are updated to releases that fix known security advisories.
-- Message list: in the row of a message with reactions, there is no longer a stray space before the full stop that comes before the reactions, nor a repeated full stop.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
-- Add a standard for reuse and one place for each rule (#1364)
-- Use one flow, dialog and rule set for deleting messages (#1366)
-- Mark the account-switching group as install-wide in Settings (#1365)
-- Offer the automatic transcription as one three-way choice in Settings (#1367)
+- Message list: in the row of a message with reactions, there is no longer a stray space before the full stop that comes before the reactions, nor a repeated full stop.
+- Notifications: a chat's notification now goes as soon as the chat is read, even on the phone or another device, and when the message it shows is deleted. Each chat has its own notification, also after WinZapp restarts, and a reply reads as "Name replied to you: text" (PR 1370, by tareh7z).</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Let a chat with a bot be renamed in WinZapp (#1371)
+- Remove notifications of messages that were read (#1370)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Conversas com robôs (Meta AI e outros): nos Dados da conversa, o botão "Renomear conversa" (Alt+M) dá à conversa o nome que você quiser. O nome vale só neste computador; no celular nada muda. Deixe o campo em branco para voltar ao nome original.
 - Configurações (issue 1203): na aba Transcrição, a transcrição automática de mensagens de voz agora é uma única lista com três opções: Nenhuma, Local com o Whisper ou Online com os provedores de IA. Escolher uma desliga a outra e a opção de transcrever mensagens de qualquer idade continua só para a local.
 - Configurações (issue 1203): o grupo "Ao trocar de conta, o que fazer" agora indica "(todas as contas)", porque vale para toda a instalação do WinZapp, não só para a conta aberta.
 - Apagar mensagens: o Delete, o menu de contexto, as mensagens favoritas e a seleção de várias agora usam a mesma janela e as mesmas regras, e Alt+D apaga dentro dela. Numa seleção misturada, "Apagar para todos" apaga para todos as mensagens que permitem isso e as demais só para você, com um aviso na janela. Enquanto o pedido está a caminho a mensagem mostra "Apagando para todos"; um pedido recusado ou sem resposta é avisado e a mensagem continua como estava (PR 1361, de tareh7z).
@@ -628,17 +625,16 @@ CORREÇÕES
 - Mensagens de vídeo: a cópia temporária de uma mensagem de vídeo agora é apagada quando a reprodução termina ou para, e o que uma falha deixou para trás é removido em uma inicialização posterior.
 - Área de transferência: as cópias descriptografadas que o WinZapp faz ao copiar um arquivo ou colar uma imagem agora são apagadas da pasta temporária depois de uma semana, nunca enquanto a área de transferência ainda as contém, e uma imagem colada que você remove antes de enviar é apagada na hora. As cópias que versões anteriores fizeram ao copiar um arquivo são limpas do mesmo modo.
 - Segurança: requests, urllib3, certifi, idna, anyio, cryptography e Pillow foram atualizados para versões que corrigem avisos de segurança conhecidos.
-- Lista de mensagens: na linha de uma mensagem com reações, não há mais um espaço sobrando antes do ponto que vem antes das reações, nem um ponto repetido.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
-- Add a standard for reuse and one place for each rule (#1364)
-- Use one flow, dialog and rule set for deleting messages (#1366)
-- Mark the account-switching group as install-wide in Settings (#1365)
-- Offer the automatic transcription as one three-way choice in Settings (#1367)
+- Lista de mensagens: na linha de uma mensagem com reações, não há mais um espaço sobrando antes do ponto que vem antes das reações, nem um ponto repetido.
+- Notificações: a notificação de uma conversa agora some assim que ela é lida, mesmo no celular ou em outro aparelho, e quando a mensagem mostrada é apagada. Cada conversa tem a sua notificação, inclusive depois de reiniciar o WinZapp, e uma resposta é lida como "Fulano respondeu a você: texto" (PR 1370, de tareh7z).</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Let a chat with a bot be renamed in WinZapp (#1371)
+- Remove notifications of messages that were read (#1370)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Conversas com robots (Meta AI e outros): nos Detalhes da conversa, o botão "Mudar o nome da conversa" (Alt+M) dá à conversa o nome que quiser. O nome fica apenas neste computador; no telemóvel nada muda. Deixe o campo em branco para voltar ao nome original.
 - Definições (issue 1203): no separador Transcrição, a transcrição automática de mensagens de voz passa a ser uma única lista com três opções: Nenhuma, Local com o Whisper ou Online com os fornecedores de IA. Escolher uma desliga a outra e a opção de transcrever mensagens de qualquer idade continua só para a local.
 - Definições (issue 1203): o grupo "Ao mudar de conta, o que fazer" passa a indicar "(todas as contas)", porque vale para toda a instalação do WinZapp, não só para a conta aberta.
 - Eliminar mensagens: o Delete, o menu de contexto, as mensagens favoritas e a seleção de várias usam agora a mesma janela e as mesmas regras, e Alt+D elimina dentro dela. Numa seleção misturada, "Eliminar para todos" elimina para todos as mensagens que o permitem e as restantes só para si, com um aviso na janela. Enquanto o pedido está a caminho a mensagem mostra "A eliminar para todos"; um pedido recusado ou sem resposta é avisado e a mensagem fica como estava (PR 1361, de tareh7z).
@@ -937,17 +933,16 @@ CORREÇÕES
 - Mensagens de vídeo: a cópia temporária de uma mensagem de vídeo passa a ser eliminada quando a reprodução termina ou para, e o que uma falha deixou para trás é removido num arranque posterior.
 - Área de transferência: as cópias desencriptadas que o WinZapp faz ao copiar um ficheiro ou colar uma imagem passam a ser eliminadas da pasta temporária ao fim de uma semana, nunca enquanto a área de transferência ainda as contiver, e uma imagem colada que remova antes de enviar é eliminada logo. As cópias que versões anteriores fizeram ao copiar um ficheiro são limpas da mesma forma.
 - Segurança: requests, urllib3, certifi, idna, anyio, cryptography e Pillow foram atualizados para versões que corrigem avisos de segurança conhecidos.
-- Lista de mensagens: na linha de uma mensagem com reações, já não há um espaço a mais antes do ponto que vem antes das reações, nem um ponto repetido.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
-- Add a standard for reuse and one place for each rule (#1364)
-- Use one flow, dialog and rule set for deleting messages (#1366)
-- Mark the account-switching group as install-wide in Settings (#1365)
-- Offer the automatic transcription as one three-way choice in Settings (#1367)
+- Lista de mensagens: na linha de uma mensagem com reações, já não há um espaço a mais antes do ponto que vem antes das reações, nem um ponto repetido.
+- Notificações: a notificação de uma conversa desaparece agora assim que é lida, mesmo no telemóvel ou noutro dispositivo, e quando a mensagem mostrada é apagada. Cada conversa tem a sua notificação, mesmo depois de reiniciar o WinZapp, e uma resposta é lida como "Fulano respondeu a si: texto" (PR 1370, de tareh7z).</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Let a chat with a bot be renamed in WinZapp (#1371)
+- Remove notifications of messages that were read (#1370)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
 NOVEDADES
 
+- Chats con bots (Meta AI y otros): en Datos del chat, el botón "Cambiar nombre del chat" (Alt+N) pone al chat el nombre que quieras. El nombre solo se guarda en este ordenador; en el teléfono no cambia nada. Deja el campo en blanco para volver al nombre original.
 - Ajustes (issue 1203): en la pestaña Transcripción, la transcripción automática de mensajes de voz es ahora una única lista con tres opciones: Ninguna, Local con Whisper u Online con los proveedores de IA. Elegir una desactiva la otra y transcribir mensajes de cualquier antigüedad sigue siendo solo local.
 - Ajustes (issue 1203): el grupo "Al cambiar de cuenta, qué hacer" ahora indica "(todas las cuentas)", porque vale para toda la instalación de WinZapp y no solo para la cuenta abierta.
 - Eliminar mensajes: la tecla Suprimir, el menú contextual, los mensajes destacados y la selección de varios usan ahora la misma ventana y las mismas reglas, y Alt+D elimina dentro de ella. En una selección mixta, "Eliminar para todos" elimina para todos los mensajes que lo permiten y los demás solo para ti, y la ventana lo avisa. Mientras la petición está en camino el mensaje muestra "Eliminando para todos"; una petición rechazada o sin respuesta se anuncia y el mensaje queda como estaba (PR 1361, de tareh7z).
@@ -1246,17 +1241,16 @@ CORRECCIONES
 - Mensajes de vídeo: la copia temporal de un mensaje de vídeo ahora se elimina cuando la reproducción termina o se detiene, y lo que dejó un fallo se quita en un inicio posterior.
 - Portapapeles: las copias descifradas que WinZapp crea al copiar un archivo o pegar una imagen ahora se eliminan de la carpeta temporal pasada una semana, nunca mientras el portapapeles aún las contiene, y una imagen pegada que quitas antes de enviar se elimina de inmediato. Las copias que hicieron versiones anteriores al copiar un archivo se limpian del mismo modo.
 - Seguridad: requests, urllib3, certifi, idna, anyio, cryptography y Pillow se han actualizado a versiones que corrigen avisos de seguridad conocidos.
-- Lista de mensajes: en la fila de un mensaje con reacciones, ya no sobra un espacio antes del punto que precede a las reacciones, ni se repite el punto.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
-- Add a standard for reuse and one place for each rule (#1364)
-- Use one flow, dialog and rule set for deleting messages (#1366)
-- Mark the account-switching group as install-wide in Settings (#1365)
-- Offer the automatic transcription as one three-way choice in Settings (#1367)
+- Lista de mensajes: en la fila de un mensaje con reacciones, ya no sobra un espacio antes del punto que precede a las reacciones, ni se repite el punto.
+- Notificaciones: la notificación de un chat desaparece ahora en cuanto se lee, también en el teléfono u otro dispositivo, y cuando se elimina el mensaje que muestra. Cada chat tiene su propia notificación, incluso tras reiniciar WinZapp, y una respuesta se lee como "Nombre te ha respondido: texto" (PR 1370, de tareh7z).</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Let a chat with a bot be renamed in WinZapp (#1371)
+- Remove notifications of messages that were read (#1370)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
 NOWOŚCI
 
+- Czaty z botami (Meta AI i innymi): w Informacjach o czacie przycisk "Zmień nazwę czatu" (Alt+M) nadaje czatowi dowolną nazwę. Nazwa pozostaje tylko na tym komputerze; w telefonie nic się nie zmienia. Pozostaw pole puste, aby wrócić do pierwotnej nazwy.
 - Ustawienia (issue 1203): na karcie Transkrypcja automatyczna transkrypcja wiadomości głosowych jest teraz jedną listą z trzema wyborami: Brak, Lokalnie za pomocą Whispera lub Online za pomocą usług AI. Wybór jednej wyłącza drugą, a transkrypcja wiadomości w dowolnym wieku pozostaje tylko lokalna.
 - Ustawienia (issue 1203): grupa „Co zrobić podczas przełączania kont” ma teraz dopisek „(wszystkie konta)”, bo dotyczy całej instalacji WinZapp, a nie tylko otwartego konta.
 - Usuwanie wiadomości: klawisz Delete, menu kontekstowe, wiadomości oznaczone gwiazdką i zaznaczenie wielu wiadomości korzystają teraz z tego samego okna i tych samych zasad, a Alt+D usuwa w tym oknie. Przy mieszanym zaznaczeniu „Usuń u wszystkich” usuwa u wszystkich wiadomości, które na to pozwalają, a pozostałe tylko u Ciebie, i okno o tym informuje. Gdy żądanie jest w drodze, wiadomość pokazuje „Usuwanie u wszystkich”; odrzucone lub pozostawione bez odpowiedzi żądanie jest ogłaszane, a wiadomość pozostaje bez zmian (PR 1361, autor: tareh7z).
@@ -1555,17 +1549,16 @@ POPRAWKI
 - Wiadomości wideo: tymczasowa kopia wiadomości wideo jest teraz usuwana, gdy odtwarzanie się kończy lub zatrzymuje, a to, co zostawiła awaria, jest usuwane przy późniejszym uruchomieniu.
 - Schowek: odszyfrowane kopie, które WinZapp tworzy podczas kopiowania pliku lub wklejania obrazu, są teraz usuwane z folderu tymczasowego po tygodniu, nigdy gdy schowek jeszcze je zawiera, a wklejony obraz usunięty przed wysłaniem jest kasowany od razu. Kopie, które wcześniejsze wersje tworzyły przy kopiowaniu pliku, są czyszczone w ten sam sposób.
 - Bezpieczeństwo: requests, urllib3, certifi, idna, anyio, cryptography i Pillow zaktualizowano do wersji usuwających znane luki bezpieczeństwa.
-- Lista wiadomości: w wierszu wiadomości z reakcjami nie ma już zbędnej spacji przed kropką poprzedzającą reakcje ani powtórzonej kropki.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
-- Add a standard for reuse and one place for each rule (#1364)
-- Use one flow, dialog and rule set for deleting messages (#1366)
-- Mark the account-switching group as install-wide in Settings (#1365)
-- Offer the automatic transcription as one three-way choice in Settings (#1367)
+- Lista wiadomości: w wierszu wiadomości z reakcjami nie ma już zbędnej spacji przed kropką poprzedzającą reakcje ani powtórzonej kropki.
+- Powiadomienia: powiadomienie czatu znika teraz, gdy tylko czat zostanie przeczytany, także na telefonie lub innym urządzeniu, oraz gdy pokazana wiadomość zostanie usunięta. Każdy czat ma własne powiadomienie, również po ponownym uruchomieniu WinZapp, a odpowiedź jest czytana jako "Odpowiedź od Gustavo do Ciebie: tekst" (PR 1370, tareh7z).</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Let a chat with a bot be renamed in WinZapp (#1371)
+- Remove notifications of messages that were read (#1370)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
 YENİLİKLER
 
+- Botlarla sohbetler (Meta AI ve diğerleri): Sohbet bilgisi içindeki "Sohbeti yeniden adlandır" (Alt+A) düğmesi sohbete istediğiniz adı verir. Ad yalnızca bu bilgisayarda kalır; telefonda hiçbir şey değişmez. Özgün ada dönmek için alanı boş bırakın.
 - Ayarlar (issue 1203): Döküm sekmesinde sesli mesajların otomatik dökümü artık üç seçenekli tek bir liste: Yok, Whisper ile yerel veya yapay zekâ sağlayıcılarıyla çevrimiçi. Birini seçmek diğerini kapatır ve her yaştaki mesajı dökme seçeneği yalnızca yerel için kalır.
 - Ayarlar (issue 1203): "Hesap değiştirirken yapılacak işlem" grubu artık "(tüm hesaplar)" ibaresini taşıyor; çünkü yalnızca açık hesabı değil, tüm WinZapp kurulumunu etkiler.
 - Mesaj silme: Delete tuşu, bağlam menüsü, yıldızlı mesajlar ve birden çok mesaj seçimi artık aynı pencereyi ve aynı kuralları kullanıyor; Alt+D pencerede silme yapar. Karışık bir seçimde "Herkesten sil" buna izin veren mesajları herkesten, diğerlerini yalnızca sizden siler ve pencere bunu belirtir. İstek yoldayken mesajda "Herkesten siliniyor" görünür; reddedilen veya yanıtsız kalan istek duyurulur ve mesaj olduğu gibi kalır (PR 1361, tareh7z).
@@ -1864,17 +1857,16 @@ DÜZELTMELER
 - Video mesajları: bir video mesajının geçici kopyası artık oynatma bittiğinde veya durduğunda siliniyor, bir çökmenin geride bıraktıkları da sonraki bir başlatmada kaldırılıyor.
 - Pano: bir dosyayı kopyalarken veya bir görüntüyü yapıştırırken WinZapp'ın oluşturduğu şifresi çözülmüş kopyalar artık bir hafta sonra geçici klasörden siliniyor, pano onları hâlâ içerirken asla silinmiyor, göndermeden önce kaldırdığınız yapıştırılmış görüntü ise hemen siliniyor. Önceki sürümlerin bir dosyayı kopyalarken oluşturduğu kopyalar da aynı şekilde temizleniyor.
 - Güvenlik: requests, urllib3, certifi, idna, anyio, cryptography ve Pillow, bilinen güvenlik uyarılarını gideren sürümlere güncellendi.
-- İleti listesi: tepki almış bir iletinin satırında, tepkilerden önce gelen noktanın önünde artık fazladan bir boşluk ya da yinelenen bir nokta yok.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
-- Add a standard for reuse and one place for each rule (#1364)
-- Use one flow, dialog and rule set for deleting messages (#1366)
-- Mark the account-switching group as install-wide in Settings (#1365)
-- Offer the automatic transcription as one three-way choice in Settings (#1367)
+- İleti listesi: tepki almış bir iletinin satırında, tepkilerden önce gelen noktanın önünde artık fazladan bir boşluk ya da yinelenen bir nokta yok.
+- Bildirimler: bir sohbetin bildirimi artık sohbet okunur okunmaz (telefonda veya başka bir cihazda bile) ve gösterilen ileti silindiğinde kaybolur. WinZapp yeniden başlatıldıktan sonra da her sohbetin kendi bildirimi vardır ve bir yanıt "Ad size yanıt verdi: metin" biçiminde okunur (PR 1370, tareh7z).</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Let a chat with a bot be renamed in WinZapp (#1371)
+- Remove notifications of messages that were read (#1370)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
 NOUTĂȚI
 
+- Conversații cu boți (Meta AI și alții): în Informații despre conversație, butonul "Redenumiți conversația" (Alt+M) dă conversației numele dorit. Numele rămâne doar pe acest computer; pe telefon nu se schimbă nimic. Lăsați câmpul gol pentru a reveni la numele inițial.
 - Setări (issue 1203): în fila Transcriere, transcrierea automată a mesajelor vocale este acum o singură listă cu trei opțiuni: Niciuna, Local cu Whisper sau Online cu furnizorii de IA. Alegerea uneia o dezactivează pe cealaltă, iar transcrierea mesajelor de orice vechime rămâne doar locală.
 - Setări (issue 1203): grupul „Când schimbați conturile, ce trebuie să faceți” indică acum „(toate conturile)”, deoarece se aplică întregii instalări WinZapp, nu doar contului deschis.
 - Ștergerea mesajelor: tasta Delete, meniul contextual, mesajele cu stea și selecția mai multor mesaje folosesc acum aceeași fereastră și aceleași reguli, iar Alt+D șterge din ea. Într-o selecție mixtă, „Șterge pentru toată lumea” șterge pentru toți mesajele care permit acest lucru, iar celelalte doar pentru tine, și fereastra spune asta. Cât timp cererea este în curs, mesajul arată „Se șterge pentru toată lumea”; o cerere refuzată sau fără răspuns este anunțată, iar mesajul rămâne cum era (PR 1361, de tareh7z).
@@ -2173,17 +2165,16 @@ CORECTĂRI
 - Mesaje video: copia temporară a unui mesaj video este acum ștearsă când redarea se termină sau se oprește, iar ce a lăsat în urmă o cădere a programului este eliminat la o pornire ulterioară.
 - Clipboard: copiile decriptate pe care WinZapp le face când copiezi un fișier sau lipești o imagine sunt acum șterse din folderul temporar după o săptămână, niciodată cât timp clipboardul le conține încă, iar o imagine lipită pe care o elimini înainte de trimitere este ștearsă imediat. Copiile făcute de versiunile anterioare la copierea unui fișier sunt curățate la fel.
 - Securitate: requests, urllib3, certifi, idna, anyio, cryptography și Pillow au fost actualizate la versiuni care remediază avertismente de securitate cunoscute.
-- Lista de mesaje: pe rândul unui mesaj cu reacții nu mai există un spațiu în plus înaintea punctului care precedă reacțiile și nici un punct repetat.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
-- Add a standard for reuse and one place for each rule (#1364)
-- Use one flow, dialog and rule set for deleting messages (#1366)
-- Mark the account-switching group as install-wide in Settings (#1365)
-- Offer the automatic transcription as one three-way choice in Settings (#1367)
+- Lista de mesaje: pe rândul unui mesaj cu reacții nu mai există un spațiu în plus înaintea punctului care precedă reacțiile și nici un punct repetat.
+- Notificări: notificarea unei conversații dispare acum imediat ce este citită, chiar și pe telefon sau pe alt dispozitiv, și când mesajul afișat este șters. Fiecare conversație are propria notificare, și după repornirea WinZapp, iar un răspuns se citește ca "Nume v-a răspuns: text" (PR 1370, de la tareh7z).</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Let a chat with a bot be renamed in WinZapp (#1371)
+- Remove notifications of messages that were read (#1370)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
 WHAT'S NEW
 
+- الدردشات مع الروبوتات (Meta AI وغيرها): في «معلومات الدردشة»، يمنح زر «إعادة تسمية الدردشة» (Alt+ش) الدردشة أي اسم تريده. يبقى الاسم على هذا الكمبيوتر فقط، ولا يتغير شيء في الهاتف. اترك الحقل فارغًا للعودة إلى الاسم الأصلي.
 - الإعدادات (issue 1203): في تبويب التفريغ، أصبح التفريغ التلقائي للرسائل الصوتية قائمة واحدة بثلاثة خيارات: بدون، أو محلي بواسطة Whisper، أو عبر الإنترنت بمزودي الذكاء الاصطناعي. اختيار أحدها يوقف الآخر ويبقى تفريغ الرسائل مهما كان عمرها محليًا فقط.
 - الإعدادات (issue 1203): تذكر مجموعة «عند التبديل بين الحسابات، ماذا تفعل» الآن «(كل الحسابات)»، لأنها تسري على تثبيت WinZapp كله وليس على الحساب المفتوح فقط.
 - حذف الرسائل: مفتاح Delete وقائمة السياق والرسائل المميزة بنجمة وتحديد عدة رسائل تستخدم الآن النافذة نفسها والقواعد نفسها، ويحذف Alt+D من داخلها. في التحديد المختلط يحذف «حذف للجميع» للجميع الرسائل التي تسمح بذلك، ويحذف الباقي لك فقط، وتذكر النافذة ذلك. أثناء إرسال الطلب تعرض الرسالة «جارٍ الحذف للجميع»، وإذا رُفض الطلب أو لم يصل رد يُعلَن ذلك وتبقى الرسالة كما كانت (PR 1361، من tareh7z).
@@ -2482,17 +2473,16 @@ FIXES
 - رسائل الفيديو: تُحذف الآن النسخة المؤقتة من رسالة فيديو عند انتهاء التشغيل أو توقفه، ويُزال عند تشغيل لاحق ما خلّفه تعطل البرنامج.
 - الحافظة: تُحذف الآن من المجلد المؤقت، بعد أسبوع، النسخ المفكوكة التشفير التي ينشئها WinZapp عند نسخ ملف أو لصق صورة، ولا تُحذف أبداً ما دامت الحافظة تحتويها، وتُحذف فوراً صورة ملصقة تزيلها قبل الإرسال. وتُنظَّف بالطريقة نفسها النسخ التي أنشأتها الإصدارات السابقة عند نسخ ملف.
 - الأمان: جرى تحديث requests وurllib3 وcertifi وidna وanyio وcryptography وPillow إلى إصدارات تصلح تنبيهات أمان معروفة.
-- قائمة الرسائل: في سطر رسالة عليها ردود فعل، لم تعد هناك مسافة زائدة قبل النقطة التي تسبق ردود الفعل، ولا نقطة مكررة.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
-- Add a standard for reuse and one place for each rule (#1364)
-- Use one flow, dialog and rule set for deleting messages (#1366)
-- Mark the account-switching group as install-wide in Settings (#1365)
-- Offer the automatic transcription as one three-way choice in Settings (#1367)
+- قائمة الرسائل: في سطر رسالة عليها ردود فعل، لم تعد هناك مسافة زائدة قبل النقطة التي تسبق ردود الفعل، ولا نقطة مكررة.
+- الإشعارات: يختفي الآن إشعار الدردشة بمجرد قراءتها، حتى على الهاتف أو على جهاز آخر، وكذلك عند حذف الرسالة المعروضة فيه. لكل دردشة إشعارها الخاص، حتى بعد إعادة تشغيل WinZapp، ويُقرأ الرد بصيغة "رد من الاسم عليك: النص" (PR 1370، من tareh7z).</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Let a chat with a bot be renamed in WinZapp (#1371)
+- Remove notifications of messages that were read (#1370)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Chat con bot (Meta AI e altri): in Informazioni chat, il pulsante "Rinomina chat" (Alt+M) dà alla chat il nome che preferisci. Il nome resta solo su questo computer; sul telefono non cambia nulla. Lascia il campo vuoto per tornare al nome originale.
 - Impostazioni (issue 1203): nella scheda Trascrizione, la trascrizione automatica dei messaggi vocali è ora un unico elenco con tre scelte: Nessuna, Locale con Whisper oppure Online con i provider IA. Sceglierne una disattiva l'altra e la trascrizione di messaggi di qualsiasi età resta solo locale.
 - Impostazioni (issue 1203): il gruppo "Cosa fare quando si passa da un account all'altro" ora indica "(tutti gli account)", perché vale per tutta l'installazione di WinZapp, non solo per l'account aperto.
 - Eliminare messaggi: il tasto Canc, il menu contestuale, i messaggi importanti e la selezione di più messaggi usano ora la stessa finestra e le stesse regole, e Alt+D elimina al suo interno. In una selezione mista, "Elimina per tutti" elimina per tutti i messaggi che lo consentono e gli altri solo per te, e la finestra lo dice. Mentre la richiesta è in corso il messaggio mostra "Eliminazione per tutti in corso"; una richiesta rifiutata o senza risposta viene annunciata e il messaggio resta com'era (PR 1361, di tareh7z).
@@ -2791,17 +2781,16 @@ FIXES
 - Messaggi video: la copia temporanea di un messaggio video ora viene eliminata quando la riproduzione termina o si ferma, e ciò che un arresto anomalo ha lasciato viene rimosso a un avvio successivo.
 - Appunti: le copie decifrate che WinZapp crea quando copi un file o incolli un'immagine ora vengono eliminate dalla cartella temporanea dopo una settimana, mai finché gli appunti le contengono ancora, e un'immagine incollata che rimuovi prima dell'invio viene eliminata subito. Le copie fatte dalle versioni precedenti quando copiavi un file vengono pulite allo stesso modo.
 - Sicurezza: requests, urllib3, certifi, idna, anyio, cryptography e Pillow sono stati aggiornati a versioni che correggono avvisi di sicurezza noti.
-- Elenco dei messaggi: nella riga di un messaggio con reazioni non c'è più uno spazio di troppo prima del punto che precede le reazioni, né un punto ripetuto.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Fold the locked-chats intro text into its settings button (#1363)
-- Add a standard for reuse and one place for each rule (#1364)
-- Use one flow, dialog and rule set for deleting messages (#1366)
-- Mark the account-switching group as install-wide in Settings (#1365)
-- Offer the automatic transcription as one three-way choice in Settings (#1367)
+- Elenco dei messaggi: nella riga di un messaggio con reazioni non c'è più uno spazio di troppo prima del punto che precede le reazioni, né un punto ripetuto.
+- Notifiche: la notifica di una chat ora scompare appena la chat viene letta, anche sul telefono o su un altro dispositivo, e quando il messaggio mostrato viene eliminato. Ogni chat ha la propria notifica, anche dopo il riavvio di WinZapp, e una risposta viene letta come "Nome ti ha risposto: testo" (PR 1370, di tareh7z).</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Let a chat with a bot be renamed in WinZapp (#1371)
+- Remove notifications of messages that were read (#1370)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
 NOVINKY
 
+- Chaty s boty (Meta AI a dalšími): v Informacích o chatu tlačítko "Přejmenovat chat" (Alt+E) dá chatu libovolný název. Název zůstává jen v tomto počítači; v telefonu se nic nemění. Ponecháte-li pole prázdné, vrátí se původní název.
 - Nastavení (issue 1203): na kartě Přepis je automatický přepis hlasových zpráv nyní jeden seznam se třemi volbami: Žádný, Místně s Whisperem nebo Online s poskytovateli AI. Výběr jedné vypne druhou a přepis zpráv libovolného stáří zůstává jen místní.
 - Nastavení (issue 1203): skupina „Co dělat při přepnutí účtu“ nyní uvádí „(všechny účty)“, protože platí pro celou instalaci WinZappu, ne jen pro otevřený účet.
 - Mazání zpráv: klávesa Delete, místní nabídka, zprávy s hvězdičkou i výběr více zpráv nyní používají stejné okno a stejná pravidla a Alt+D v něm maže. Při smíšeném výběru „Smazat pro všechny“ smaže pro všechny zprávy, které to umožňují, a ostatní jen pro vás, a okno to oznámí. Dokud je požadavek na cestě, zpráva ukazuje „Mazání pro všechny“; odmítnutý nebo nezodpovězený požadavek se oznámí a zpráva zůstane, jak byla (PR 1361, autor tareh7z).
@@ -3100,7 +3089,17 @@ OPRAVY
 - Video zprávy: dočasná kopie video zprávy se nyní odstraní, když přehrávání skončí nebo se zastaví, a to, co po sobě nechalo selhání, se odstraní při pozdějším spuštění.
 - Schránka: dešifrované kopie, které WinZapp vytvoří při kopírování souboru nebo vkládání obrázku, se nyní po týdnu odstraní z dočasné složky, nikdy dokud je schránka ještě obsahuje, a vložený obrázek, který před odesláním odeberete, se odstraní hned. Kopie, které dřívější verze vytvořily při kopírování souboru, se čistí stejně.
 - Zabezpečení: requests, urllib3, certifi, idna, anyio, cryptography a Pillow byly aktualizovány na verze, které opravují známé bezpečnostní problémy.
-- Seznam zpráv: na řádku zprávy s reakcemi už není přebytečná mezera před tečkou, která předchází reakcím, ani zdvojená tečka.</description>
+- Seznam zpráv: na řádku zprávy s reakcemi už není přebytečná mezera před tečkou, která předchází reakcím, ani zdvojená tečka.
+- Oznámení: oznámení chatu nyní zmizí, jakmile je chat přečten, i na telefonu nebo jiném zařízení, a také když je zobrazená zpráva smazána. Každý chat má vlastní oznámení, i po restartu WinZappu, a odpověď se čte jako "Odpověď od Gustavo pro vás: text" (PR 1370, od tareh7z).</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6372alpha/WinZapp-macOS-x86_64.zip" length="391204688" type="application/octet-stream" sparkle:edSignature="p4RUWURB7q6mAgsFKsQscv7MveHDzQqRgh6OKuFGqL8RA4I1DA4B9ozZ/tR8R9EgXwvsgqPXzW6L8MrWWs3TDA=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6370alpha</title>
+      <pubDate>Wed, 23 Dec 2026 17:03:58 +0000</pubDate>
+      <sparkle:version>3.1.0.63701</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6370alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6370alpha/WinZapp-macOS-x86_64.zip" length="391557367" type="application/octet-stream" sparkle:edSignature="RHS0bKORC/ElPJ1CwAolZeDIdnK3+jrW11bItsJ3j8Q8pKhLGbqzQ0jSwDD8GLHZLP6iRXcw/7+hhACfL6QMCQ=="></enclosure>
     </item>
     <item>
@@ -3129,15 +3128,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6358alpha/WinZapp-macOS-x86_64.zip" length="391801759" type="application/octet-stream" sparkle:edSignature="sh6EhZjKHMr7H/PUjF1De8A0wRZ9X0zq53c/k1hFJ7grS89lVBucf8heVOp4Ocs7RHxCGjRsaaV2P65R/OaYCw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6355alpha</title>
-      <pubDate>Tue, 22 Dec 2026 18:55:31 +0000</pubDate>
-      <sparkle:version>3.1.0.63551</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6355alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6355alpha/WinZapp-macOS-x86_64.zip" length="391794576" type="application/octet-stream" sparkle:edSignature="hnUz5DM2W8E5666GXTODgImsfP+prgJ99rSJb4njZVe/2UYXzSq68Aj+RvbWZ+OqunTFbtrqbB1xD181mJ60Bw=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -4255,6 +4245,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 9DZ7LpkCCl6kyz0Kyrs44GQX4y5VsHxwmXI5vPvArHrfu0PHaV/5AmuuwuUqmAdd7arc/cFHVOv+2at0sv1CBg==
-length: 1263726
+edSignature: x+CPkgR6zflsAOC9OKEI/Qj663M/+SK9OB0fy0P3ZbvuItu+PQyfi8toURp/H36JLKRWtVWMQ41bSM9pNg9xCA==
+length: 1267434
 -->
