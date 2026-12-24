@@ -40,6 +40,11 @@ on:
         required: false
         type: string
         default: macos-15
+      intel_runner:
+        description: Runner for the Intel build (the watchdog sends rocco-mac-intel, or macos-15-intel when that Mac is away)
+        required: false
+        type: string
+        default: macos-15-intel
 
 permissions:
   contents: write
@@ -103,7 +108,8 @@ jobs:
           # Scheduled runs have no inputs: Rocco's Mac first there too, as the
           # watchdog does (it cancels the run if the Mac is offline or stuck).
           - { runner: "${{ inputs.arm_runner || 'rocco-mac' }}", arch: arm64 }
-          - { runner: macos-15-intel, arch: x86_64 }
+          # rocco-mac-intel: the same Mac's x64 runner, under Rosetta.
+          - { runner: "${{ inputs.intel_runner || 'rocco-mac-intel' }}", arch: x86_64 }
     runs-on: ${{ matrix.target.runner }}
     timeout-minutes: 90
     steps:
