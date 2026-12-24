@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6377alpha</title>
-      <pubDate>Thu, 24 Dec 2026 20:23:11 +0000</pubDate>
-      <sparkle:version>3.1.0.63771</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6377alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6378alpha</title>
+      <pubDate>Thu, 24 Dec 2026 23:23:25 +0000</pubDate>
+      <sparkle:version>3.1.0.63781</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6378alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Sticker picker, expired media, calls, updater guardian, faster settings and WPPConnect fixes (#1375)
+      <description xml:lang="en" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -213,6 +213,7 @@ FIXES
 - Group calls (Neonize, issue 1052): you are no longer dropped from the call after about 20 seconds. Turning on the camera in a group call now works, a call between two people that became a group call can be joined again after you leave it, and a group call whose sound cannot start or stops for good ends instead of staying open in silence.
 - Names (Neonize): people looked up while WinZapp was disconnected from WhatsApp are no longer left without a name as if WhatsApp had answered. WinZapp asks again once it is connected, and F5 also asks again about people without a name.
 - Message translation and online AI: the result of "Get models" and of the tests, or what prevented them, is now spoken, and a missing server address is told apart from an address that is not valid. Message translation through a model server on this computer no longer goes through the system's proxy.
+- Broadcast lists (Neonize): a message a contact sent through a broadcast list appeared in a separate conversation, under their profile name instead of the name saved in your contacts, and you could not reply in it. The message now goes into your conversation with the contact. A separate conversation already created stays in the list and can be deleted.
 - Sending to contacts with an old account: when a contact had registered on WhatsApp again, a message sent or forwarded from WinZapp could go to the old account's address, open a second conversation and stay at one check mark. Before sending, WinZapp now confirms with WhatsApp which address is the number's current one.
 - Forwarding old media (Neonize): a photo, video, audio, document or sticker whose file had already left WhatsApp's servers was forwarded anyway, WinZapp said it was forwarded, and the file opened for nobody. Now, if you have already opened the file in WinZapp, it uploads again the copy kept on this computer; if not, it asks your phone for the file, which can take up to about a minute. If the file cannot be obtained, nothing is sent and WinZapp says why when it knows.
 - Old media (issue 1254): photos, videos, audio files and documents that had already left WhatsApp's servers open again on both engines. WinZapp asks your phone for the file, as before, but the phone was sending it in a way no linked device could open. The file must still be on the phone, and the phone must be online.
@@ -354,7 +355,7 @@ FIXES
 - Notifications: a chat's notification now goes as soon as the chat is read, even on the phone or another device, and when the message it shows is deleted. Each chat has its own notification, also after WinZapp restarts, and a reply reads as "Name replied to you: text" (PR 1370, by tareh7z).
 - Neonize: after the session restarted, the connection could drop on its own a few minutes later, and WinZapp kept refreshing the chats every few minutes. The new session is no longer brought down by the one that was closed.
 - Updates: Windows Defender could report a Trojan while WinZapp was installing an update, because the installation and the notice of an update installed on exit ran hidden PowerShell scripts. Both are now done by a small program of WinZapp's own, without PowerShell.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Sticker picker, expired media, calls, updater guardian, faster settings and WPPConnect fixes (#1375)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -556,6 +557,7 @@ CORREÇÕES
 - Ligações em grupo (Neonize, issue 1052): você não é mais desconectado da ligação depois de cerca de 20 segundos. Ligar a câmera numa ligação em grupo agora funciona, uma ligação entre duas pessoas que virou ligação em grupo pode ser retomada depois que você sai dela, e uma ligação em grupo cujo som não consegue começar ou para de vez é encerrada, em vez de continuar aberta em silêncio.
 - Nomes (Neonize): pessoas consultadas enquanto o WinZapp estava desconectado do WhatsApp não ficam mais sem nome, como se o WhatsApp tivesse respondido. O WinZapp pergunta de novo quando estiver conectado, e o F5 também volta a perguntar sobre quem está sem nome.
 - Tradução de mensagens e IA online: o resultado de "Buscar modelos", de "Obter modelos" e dos testes, ou o que os impediu, agora é falado, e a falta do endereço do servidor é diferenciada de um endereço inválido. A tradução de mensagens por um servidor de modelos neste computador não passa mais pelo proxy do sistema.
+- Listas de transmissão (Neonize): uma mensagem que um contato enviava por lista de transmissão aparecia numa conversa separada, com o nome de perfil dele em vez do nome salvo nos seus contatos, e não dava para responder nela. Agora a mensagem entra na sua conversa com o contato. Uma conversa separada que já tenha sido criada continua na lista e pode ser apagada.
 - Envio para contatos com conta antiga: quando o contato tinha refeito o cadastro no WhatsApp, a mensagem enviada ou encaminhada pelo WinZapp podia ir para o endereço da conta antiga, abrir uma segunda conversa e ficar com um só tique. Antes de enviar, o WinZapp agora confirma com o WhatsApp qual é o endereço atual do número.
 - Encaminhar mídias antigas (Neonize): uma foto, vídeo, áudio, documento ou figurinha cujo arquivo já saiu dos servidores do WhatsApp era encaminhado mesmo assim, o WinZapp dizia "encaminhada" e o arquivo não abria para ninguém. Agora, se você já abriu o arquivo no WinZapp, ele envia de novo a cópia guardada neste computador; se não, pede o arquivo ao seu celular, o que pode levar até cerca de um minuto. Se não for possível obter o arquivo, nada é enviado e o WinZapp diz o motivo quando o conhece.
 - Mídias antigas (issue 1254): fotos, vídeos, áudios e documentos que já saíram dos servidores do WhatsApp voltam a abrir nos dois motores. O WinZapp pede o arquivo ao seu celular, como antes, mas o celular o enviava de um jeito que nenhum aparelho conectado conseguia abrir. O arquivo ainda precisa estar no celular, e o celular precisa estar conectado.
@@ -697,7 +699,7 @@ CORREÇÕES
 - Notificações: a notificação de uma conversa agora some assim que ela é lida, mesmo no celular ou em outro aparelho, e quando a mensagem mostrada é apagada. Cada conversa tem a sua notificação, inclusive depois de reiniciar o WinZapp, e uma resposta é lida como "Fulano respondeu a você: texto" (PR 1370, de tareh7z).
 - Neonize: depois de a sessão ser reiniciada, a conexão podia cair sozinha alguns minutos depois, e o WinZapp voltava a atualizar as conversas a cada poucos minutos. A sessão nova não é mais derrubada pela que foi encerrada.
 - Atualizações: o Windows Defender podia acusar um cavalo de Troia enquanto o WinZapp instalava uma atualização, porque a instalação e o aviso de atualização instalada ao sair usavam scripts ocultos do PowerShell. Agora os dois são feitos por um pequeno programa do próprio WinZapp, sem PowerShell.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Sticker picker, expired media, calls, updater guardian, faster settings and WPPConnect fixes (#1375)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -899,6 +901,7 @@ CORREÇÕES
 - Chamadas de grupo (Neonize, issue 1052): já não é desligado da chamada ao fim de cerca de 20 segundos. Ligar a câmara numa chamada de grupo passa a funcionar, uma chamada entre duas pessoas que se tornou chamada de grupo pode ser retomada depois de sair dela, e uma chamada de grupo cujo som não consegue começar ou para de vez termina, em vez de continuar aberta em silêncio.
 - Nomes (Neonize): as pessoas consultadas enquanto o WinZapp estava desligado do WhatsApp já não ficam sem nome, como se o WhatsApp tivesse respondido. O WinZapp volta a perguntar quando estiver ligado, e o F5 também volta a perguntar por quem está sem nome.
 - Tradução de mensagens e IA online: o resultado de "Obter modelos" e dos testes, ou o que os impediu, agora é falado, e a falta do endereço do servidor é distinguida de um endereço inválido. A tradução de mensagens através de um servidor de modelos neste computador já não passa pelo proxy do sistema.
+- Listas de difusão (Neonize): uma mensagem que um contacto enviava por uma lista de difusão aparecia numa conversa à parte, com o nome de perfil em vez do nome guardado nos seus contactos, e não era possível responder nela. Agora a mensagem entra na sua conversa com o contacto. Uma conversa à parte já criada continua na lista e pode ser apagada.
 - Envio para contactos com conta antiga: quando o contacto tinha refeito o registo no WhatsApp, a mensagem enviada ou reencaminhada pelo WinZapp podia ir para o endereço da conta antiga, abrir uma segunda conversa e ficar só com um visto. Antes de enviar, o WinZapp passa a confirmar com o WhatsApp qual é o endereço atual do número.
 - Reencaminhar multimédia antiga (Neonize): uma fotografia, vídeo, áudio, documento ou sticker cujo ficheiro já tinha saído dos servidores do WhatsApp era reencaminhado mesmo assim, o WinZapp dizia que tinha sido reencaminhado e o ficheiro não abria para ninguém. Agora, se já abriu o ficheiro no WinZapp, este envia novamente a cópia guardada neste computador; caso contrário, pede o ficheiro ao seu telemóvel, o que pode demorar até cerca de um minuto. Se não for possível obter o ficheiro, nada é enviado e o WinZapp diz o motivo quando o conhece.
 - Multimédia antiga (issue 1254): fotografias, vídeos, áudios e documentos que já tinham saído dos servidores do WhatsApp voltam a abrir nos dois motores. O WinZapp pede o ficheiro ao seu telemóvel, como antes, mas o telemóvel enviava-o de uma forma que nenhum dispositivo associado conseguia abrir. O ficheiro ainda tem de estar no telemóvel, e o telemóvel tem de estar ligado à Internet.
@@ -1040,7 +1043,7 @@ CORREÇÕES
 - Notificações: a notificação de uma conversa desaparece agora assim que é lida, mesmo no telemóvel ou noutro dispositivo, e quando a mensagem mostrada é apagada. Cada conversa tem a sua notificação, mesmo depois de reiniciar o WinZapp, e uma resposta é lida como "Fulano respondeu a si: texto" (PR 1370, de tareh7z).
 - Neonize: depois de a sessão ser reiniciada, a ligação podia cair sozinha alguns minutos depois, e o WinZapp voltava a atualizar as conversas a cada poucos minutos. A nova sessão já não é derrubada pela que foi encerrada.
 - Atualizações: o Windows Defender podia acusar um cavalo de Troia enquanto o WinZapp instalava uma atualização, porque a instalação e o aviso de atualização instalada ao sair usavam scripts ocultos do PowerShell. Agora os dois são feitos por um pequeno programa do próprio WinZapp, sem PowerShell.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Sticker picker, expired media, calls, updater guardian, faster settings and WPPConnect fixes (#1375)
+      <description xml:lang="es" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1242,6 +1245,7 @@ CORRECCIONES
 - Llamadas de grupo (Neonize, issue 1052): ya no se te desconecta de la llamada a los 20 segundos aproximadamente. Activar la cámara en una llamada de grupo ahora funciona, puedes volver a unirte a una llamada entre dos personas que pasó a ser de grupo después de salir de ella, y una llamada de grupo cuyo sonido no puede empezar o se corta del todo termina, en lugar de quedarse abierta en silencio.
 - Nombres (Neonize): las personas consultadas mientras WinZapp estaba desconectado de WhatsApp ya no se quedan sin nombre, como si WhatsApp hubiera respondido. WinZapp vuelve a preguntar cuando está conectado, y F5 también vuelve a preguntar por quienes no tienen nombre.
 - Traducción de mensajes e IA en línea: el resultado de "Obtener modelos" y de las pruebas, o lo que las impidió, ahora se anuncia, y la falta de la dirección del servidor se distingue de una dirección no válida. La traducción de mensajes con un servidor de modelos en este ordenador ya no pasa por el proxy del sistema.
+- Listas de difusión (Neonize): un mensaje que un contacto enviaba por una lista de difusión aparecía en una conversación aparte, con su nombre de perfil en lugar del nombre guardado en tus contactos, y no se podía responder en ella. Ahora el mensaje entra en tu conversación con el contacto. Una conversación aparte ya creada sigue en la lista y se puede eliminar.
 - Envío a contactos con una cuenta antigua: cuando el contacto había vuelto a registrarse en WhatsApp, un mensaje enviado o reenviado desde WinZapp podía ir a la dirección de la cuenta antigua, abrir una segunda conversación y quedarse con una sola marca. Antes de enviar, WinZapp ahora confirma con WhatsApp cuál es la dirección actual del número.
 - Reenviar multimedia antigua (Neonize): una foto, un vídeo, un audio, un documento o un sticker cuyo archivo ya no estaba en los servidores de WhatsApp se reenviaba de todos modos, WinZapp decía que se había reenviado y el archivo no se abría para nadie. Ahora, si ya abriste el archivo en WinZapp, se sube de nuevo la copia guardada en este ordenador; si no, WinZapp pide el archivo a tu móvil, lo que puede tardar hasta cerca de un minuto. Si no se puede obtener el archivo, no se envía nada y WinZapp dice el motivo cuando lo conoce.
 - Multimedia antigua (issue 1254): las fotos, los vídeos, los audios y los documentos que ya no estaban en los servidores de WhatsApp vuelven a abrirse en los dos motores. WinZapp pide el archivo a tu móvil, como antes, pero el móvil lo enviaba de una forma que ningún dispositivo vinculado podía abrir. El archivo debe seguir en el móvil y el móvil debe estar conectado.
@@ -1383,7 +1387,7 @@ CORRECCIONES
 - Notificaciones: la notificación de un chat desaparece ahora en cuanto se lee, también en el teléfono u otro dispositivo, y cuando se elimina el mensaje que muestra. Cada chat tiene su propia notificación, incluso tras reiniciar WinZapp, y una respuesta se lee como "Nombre te ha respondido: texto" (PR 1370, de tareh7z).
 - Neonize: después de reiniciarse la sesión, la conexión podía caerse sola unos minutos más tarde y WinZapp volvía a actualizar los chats cada pocos minutos. La sesión nueva ya no se cae por culpa de la que se cerró.
 - Actualizaciones: Windows Defender podía detectar un troyano mientras WinZapp instalaba una actualización, porque la instalación y el aviso de actualización instalada al salir usaban scripts ocultos de PowerShell. Ahora los dos los hace un pequeño programa del propio WinZapp, sin PowerShell.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Sticker picker, expired media, calls, updater guardian, faster settings and WPPConnect fixes (#1375)
+      <description xml:lang="pl" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1585,6 +1589,7 @@ POPRAWKI
 - Połączenia grupowe (Neonize, issue 1052): połączenie nie rozłącza cię już po około 20 sekundach. Włączenie kamery w połączeniu grupowym teraz działa, do połączenia dwóch osób, które stało się grupowe, można wrócić po jego opuszczeniu, a połączenie grupowe, w którym dźwięk nie może się uruchomić lub zanika na stałe, kończy się, zamiast pozostawać otwarte w ciszy.
 - Nazwy (Neonize): osoby, o które WinZapp pytał bez połączenia z WhatsAppem, nie pozostają już bez nazwy, jakby WhatsApp odpowiedział. WinZapp pyta ponownie po nawiązaniu połączenia, a F5 także ponawia pytanie o osoby bez nazwy.
 - Tłumaczenie wiadomości i AI online: wynik poleceń "Pobierz modele" i "Pobierz listę modeli" oraz testów albo przyczyna ich niepowodzenia są teraz odczytywane, a brak adresu serwera jest odróżniany od nieprawidłowego adresu. Tłumaczenie wiadomości przez serwer modeli na tym komputerze nie przechodzi już przez systemowy serwer proxy.
+- Listy nadawcze (Neonize): wiadomość wysłana przez kontakt za pomocą listy nadawczej pojawiała się w osobnym czacie, pod nazwą z jego profilu zamiast nazwy zapisanej w Twoich kontaktach, i nie można było w nim odpowiedzieć. Teraz wiadomość trafia do Twojego czatu z tym kontaktem. Już utworzony osobny czat pozostaje na liście i można go usunąć.
 - Wysyłanie do kontaktów ze starym kontem: gdy kontakt ponownie zarejestrował się w WhatsApp, wiadomość wysłana lub przekazana z WinZapp mogła trafić na adres starego konta, otworzyć drugi czat i pozostać z jednym znacznikiem. Przed wysłaniem WinZapp sprawdza teraz w WhatsApp, który adres numeru jest aktualny.
 - Przekazywanie starych multimediów (Neonize): zdjęcie, film, nagranie audio, dokument lub naklejka, których pliku nie było już na serwerach WhatsApp, i tak były przekazywane, WinZapp informował o przekazaniu, a plik nikomu się nie otwierał. Teraz, jeśli plik był już otwierany w WinZappie, WinZapp przesyła ponownie kopię zapisaną na tym komputerze; w przeciwnym razie prosi telefon o ten plik, co może potrwać do około minuty. Jeśli pliku nie da się uzyskać, nic nie zostaje wysłane, a WinZapp podaje przyczynę, gdy ją zna.
 - Stare multimedia (issue 1254): zdjęcia, filmy, nagrania audio i dokumenty, których nie było już na serwerach WhatsApp, znów się otwierają w obu silnikach. WinZapp prosi telefon o plik tak jak wcześniej, ale telefon wysyłał go w sposób, którego żadne połączone urządzenie nie potrafiło otworzyć. Plik musi nadal być na telefonie, a telefon musi mieć połączenie z internetem.
@@ -1726,7 +1731,7 @@ POPRAWKI
 - Powiadomienia: powiadomienie czatu znika teraz, gdy tylko czat zostanie przeczytany, także na telefonie lub innym urządzeniu, oraz gdy pokazana wiadomość zostanie usunięta. Każdy czat ma własne powiadomienie, również po ponownym uruchomieniu WinZapp, a odpowiedź jest czytana jako "Odpowiedź od Gustavo do Ciebie: tekst" (PR 1370, tareh7z).
 - Neonize: po ponownym uruchomieniu sesji połączenie mogło samo zerwać się kilka minut później, a WinZapp co kilka minut ponownie odświeżał czaty. Nowa sesja nie jest już zamykana przez tę, która została zakończona.
 - Aktualizacje: Windows Defender mógł zgłaszać trojana podczas instalowania aktualizacji przez WinZapp, ponieważ instalacja i powiadomienie o aktualizacji zainstalowanej przy zamykaniu korzystały z ukrytych skryptów PowerShell. Teraz oba zadania wykonuje mały program samego WinZapp, bez PowerShell.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Sticker picker, expired media, calls, updater guardian, faster settings and WPPConnect fixes (#1375)
+      <description xml:lang="tr" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1928,6 +1933,7 @@ DÜZELTMELER
 - Grup aramaları (Neonize, issue 1052): yaklaşık 20 saniye sonra aramadan düşürülmüyorsunuz. Grup aramasında kamerayı açmak artık çalışıyor, iki kişilik bir arama grup aramasına dönüştüyse ayrıldıktan sonra yeniden katılabiliyorsunuz ve sesi başlayamayan veya tamamen kesilen bir grup araması sessizce açık kalmak yerine sona eriyor.
 - Adlar (Neonize): WinZapp'ın WhatsApp bağlantısı yokken sorulan kişiler, WhatsApp yanıt vermiş gibi adsız kalmıyor. WinZapp bağlanınca yeniden soruyor, F5 de adı olmayan kişileri yeniden soruyor.
 - Mesaj çevirisi ve çevrimiçi yapay zekâ: "Modelleri getir" ve denemelerin sonucu veya bunları engelleyen neden artık seslendiriliyor, eksik sunucu adresi de geçersiz adresten ayırt ediliyor. Bu bilgisayardaki bir model sunucusuyla mesaj çevirisi artık sistemin vekil sunucusundan geçmiyor.
+- Toplu mesaj listeleri (Neonize): bir kişinin toplu mesaj listesiyle gönderdiği mesaj, kişilerinizde kayıtlı ad yerine profil adıyla ayrı bir sohbette görünüyor ve o sohbette yanıt verilemiyordu. Mesaj artık o kişiyle olan sohbetinize geliyor. Daha önce oluşmuş ayrı sohbet listede kalır ve silinebilir.
 - Eski hesabı olan kişilere gönderim: bir kişi WhatsApp'a yeniden kaydolduysa, WinZapp'ten gönderilen veya iletilen mesaj eski hesabın adresine gidebiliyor, ikinci bir sohbet açıyor ve tek tikte kalıyordu. WinZapp artık göndermeden önce numaranın güncel adresini WhatsApp'tan doğruluyor.
 - Eski medyayı iletme (Neonize): dosyası WhatsApp sunucularından silinmiş bir fotoğraf, video, ses, belge veya çıkartma yine de iletiliyor, WinZapp iletildiğini söylüyor, ama dosya kimsede açılmıyordu. Artık dosyayı WinZapp'ta daha önce açtıysanız bu bilgisayarda saklanan kopya yeniden yükleniyor; açmadıysanız WinZapp dosyayı telefonunuzdan istiyor, bu yaklaşık bir dakikaya kadar sürebilir. Dosya alınamazsa hiçbir şey gönderilmez ve WinZapp nedenini biliyorsa söyler.
 - Eski medya (issue 1254): WhatsApp sunucularından silinmiş fotoğraflar, videolar, sesler ve belgeler her iki motorda da yeniden açılıyor. WinZapp dosyayı eskisi gibi telefonunuzdan istiyor, ancak telefon onu hiçbir bağlı cihazın açamayacağı bir biçimde gönderiyordu. Dosyanın hâlâ telefonda olması ve telefonun internete bağlı olması gerekir.
@@ -2069,7 +2075,7 @@ DÜZELTMELER
 - Bildirimler: bir sohbetin bildirimi artık sohbet okunur okunmaz (telefonda veya başka bir cihazda bile) ve gösterilen ileti silindiğinde kaybolur. WinZapp yeniden başlatıldıktan sonra da her sohbetin kendi bildirimi vardır ve bir yanıt "Ad size yanıt verdi: metin" biçiminde okunur (PR 1370, tareh7z).
 - Neonize: oturum yeniden başlatıldıktan sonra bağlantı birkaç dakika içinde kendiliğinden kopabiliyor ve WinZapp sohbetleri birkaç dakikada bir yeniden yeniliyordu. Yeni oturum artık kapatılan oturum yüzünden düşmüyor.
 - Güncellemeler: WinZapp bir güncellemeyi yüklerken Windows Defender truva atı uyarısı verebiliyordu, çünkü yükleme ve çıkışta yüklenen güncelleme bildirimi gizli PowerShell betikleri kullanıyordu. Artık ikisini de WinZapp'in kendi küçük programı, PowerShell olmadan yapıyor.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Sticker picker, expired media, calls, updater guardian, faster settings and WPPConnect fixes (#1375)
+      <description xml:lang="ro" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2271,6 +2277,7 @@ CORECTĂRI
 - Apeluri de grup (Neonize, issue 1052): nu mai sunteți deconectat din apel după aproximativ 20 de secunde. Pornirea camerei într-un apel de grup funcționează acum, puteți reveni într-un apel între două persoane devenit apel de grup după ce l-ați părăsit, iar un apel de grup al cărui sunet nu poate porni sau se oprește definitiv se încheie, în loc să rămână deschis în tăcere.
 - Nume (Neonize): persoanele căutate cât timp WinZapp era deconectat de la WhatsApp nu mai rămân fără nume, ca și cum WhatsApp ar fi răspuns. WinZapp întreabă din nou după conectare, iar F5 întreabă și el din nou despre persoanele fără nume.
 - Traducerea mesajelor și AI online: rezultatul comenzii "Obține modelele" și al testelor, sau ce le-a împiedicat, este acum anunțat, iar lipsa adresei serverului este deosebită de o adresă nevalidă. Traducerea mesajelor printr-un server de modele de pe acest computer nu mai trece prin proxy-ul sistemului.
+- Liste de difuzare (Neonize): un mesaj trimis de un contact printr-o listă de difuzare apărea într-o conversație separată, cu numele din profil în locul numelui salvat în contactele dvs., și nu se putea răspunde în ea. Acum mesajul intră în conversația dvs. cu acel contact. O conversație separată deja creată rămâne în listă și poate fi ștearsă.
 - Trimiterea către contacte cu un cont vechi: când un contact se înregistrase din nou pe WhatsApp, un mesaj trimis sau redirecționat din WinZapp putea ajunge la adresa contului vechi, deschidea o a doua conversație și rămânea cu o singură bifă. Înainte de trimitere, WinZapp confirmă acum cu WhatsApp care este adresa actuală a numărului.
 - Redirecționarea fișierelor media vechi (Neonize): o fotografie, un videoclip, un fișier audio, un document sau un autocolant al cărui fișier nu mai era pe serverele WhatsApp era redirecționat oricum, WinZapp spunea că a fost redirecționat, iar fișierul nu se deschidea pentru nimeni. Acum, dacă ați deschis deja fișierul în WinZapp, acesta încarcă din nou copia păstrată pe acest computer; dacă nu, cere fișierul de la telefonul dumneavoastră, ceea ce poate dura până la aproximativ un minut. Dacă fișierul nu poate fi obținut, nu se trimite nimic, iar WinZapp spune motivul atunci când îl cunoaște.
 - Fișiere media vechi (issue 1254): fotografiile, videoclipurile, fișierele audio și documentele care nu mai erau pe serverele WhatsApp se deschid din nou cu ambele motoare. WinZapp cere fișierul de la telefonul dumneavoastră, ca înainte, dar telefonul îl trimitea într-un mod pe care niciun dispozitiv conectat nu îl putea deschide. Fișierul trebuie să fie încă pe telefon, iar telefonul trebuie să fie conectat la internet.
@@ -2412,7 +2419,7 @@ CORECTĂRI
 - Notificări: notificarea unei conversații dispare acum imediat ce este citită, chiar și pe telefon sau pe alt dispozitiv, și când mesajul afișat este șters. Fiecare conversație are propria notificare, și după repornirea WinZapp, iar un răspuns se citește ca "Nume v-a răspuns: text" (PR 1370, de la tareh7z).
 - Neonize: după repornirea sesiunii, conexiunea putea să cadă singură câteva minute mai târziu, iar WinZapp reîmprospăta conversațiile la fiecare câteva minute. Sesiunea nouă nu mai este închisă de cea care s-a încheiat.
 - Actualizări: Windows Defender putea semnala un troian în timp ce WinZapp instala o actualizare, deoarece instalarea și anunțul despre actualizarea instalată la ieșire foloseau scripturi PowerShell ascunse. Acum amândouă sunt făcute de un mic program al WinZapp, fără PowerShell.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Sticker picker, expired media, calls, updater guardian, faster settings and WPPConnect fixes (#1375)
+      <description xml:lang="ar" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2614,6 +2621,7 @@ CORECTĂRI
 - المكالمات الجماعية (Neonize، issue 1052): لم يعد يُقطع اتصالك بالمكالمة بعد نحو 20 ثانية. وصار تشغيل الكاميرا في مكالمة جماعية يعمل، ويمكنك الانضمام مجددًا إلى مكالمة بين شخصين تحوّلت إلى جماعية بعد مغادرتها، أما المكالمة الجماعية التي يتعذّر بدء صوتها أو يتوقف نهائيًا فتنتهي بدل أن تبقى مفتوحة في صمت.
 - الأسماء (Neonize): الأشخاص الذين سُئل عنهم أثناء انقطاع WinZapp عن واتساب لم يعودوا يبقون بلا اسم كأن واتساب قد أجاب. يسأل WinZapp مجددًا بعد الاتصال، كما أن F5 يسأل مجددًا عمّن لا اسم لهم.
 - ترجمة الرسائل والذكاء الاصطناعي عبر الإنترنت: تُنطق الآن نتيجة "جلب النماذج" و"احصل على النماذج" والاختبارات، أو ما منعها، ويُميَّز غياب عنوان الخادم عن العنوان غير الصالح. ولم تعد ترجمة الرسائل عبر خادم نماذج على هذا الكمبيوتر تمر عبر وكيل النظام (proxy).
+- قوائم البث (Neonize): كانت الرسالة التي ترسلها جهة اتصال عبر قائمة بث تظهر في محادثة منفصلة، باسم ملفها الشخصي بدلًا من الاسم المحفوظ في جهات اتصالك، ولم يكن الرد ممكنًا فيها. أصبحت الرسالة تدخل الآن في محادثتك مع جهة الاتصال. أما المحادثة المنفصلة التي أُنشئت من قبل فتبقى في القائمة ويمكن حذفها.
 - الإرسال إلى جهات اتصال لها حساب قديم: عندما تكون جهة الاتصال قد سجّلت في WhatsApp من جديد، كانت الرسالة المرسلة أو المعاد توجيهها من WinZapp قد تذهب إلى عنوان الحساب القديم، فتفتح محادثة ثانية وتبقى بعلامة صح واحدة. أصبح WinZapp يتأكد من WhatsApp قبل الإرسال من العنوان الحالي للرقم.
 - إعادة توجيه الوسائط القديمة (Neonize): كانت الصورة أو الفيديو أو الصوت أو المستند أو الملصق الذي لم يعد ملفه موجودًا على خوادم واتساب يُعاد توجيهه رغم ذلك، ويقول WinZapp إنه أعيد توجيهه، بينما لا يُفتح الملف لدى أي أحد. الآن، إذا سبق أن فتحت الملف في WinZapp، فإنه يرفع مرة أخرى النسخة المحفوظة على هذا الكمبيوتر؛ وإلا فإنه يطلب الملف من هاتفك، وقد يستغرق ذلك نحو دقيقة. وإذا تعذّر الحصول على الملف فلا يُرسل أي شيء، ويذكر WinZapp السبب إذا كان يعرفه.
 - الوسائط القديمة (issue 1254): الصور ومقاطع الفيديو والملفات الصوتية والمستندات التي لم تعد موجودة على خوادم واتساب تُفتح من جديد مع كلا المحركين. يطلب WinZapp الملف من هاتفك كما في السابق، لكن الهاتف كان يرسله بطريقة لا يستطيع أي جهاز مرتبط فتحها. يجب أن يكون الملف لا يزال على الهاتف وأن يكون الهاتف متصلًا بالإنترنت.
@@ -2755,7 +2763,7 @@ CORECTĂRI
 - الإشعارات: يختفي الآن إشعار الدردشة بمجرد قراءتها، حتى على الهاتف أو على جهاز آخر، وكذلك عند حذف الرسالة المعروضة فيه. لكل دردشة إشعارها الخاص، حتى بعد إعادة تشغيل WinZapp، ويُقرأ الرد بصيغة "رد من الاسم عليك: النص" (PR 1370، من tareh7z).
 - Neonize: بعد إعادة تشغيل الجلسة، كان الاتصال قد ينقطع من تلقاء نفسه بعد بضع دقائق، وكان WinZapp يعيد تحديث الدردشات كل بضع دقائق. لم تعد الجلسة الجديدة تُغلق بسبب الجلسة التي انتهت.
 - التحديثات: كان مكافح الفيروسات في ويندوز (Windows Defender) قد يبلغ عن حصان طروادة أثناء تثبيت WinZapp لتحديث، لأن التثبيت وإشعار التحديث المثبت عند الخروج كانا يستخدمان نصوص PowerShell مخفية. أصبح كلاهما الآن يتم عبر برنامج صغير خاص بـ WinZapp، دون PowerShell.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Sticker picker, expired media, calls, updater guardian, faster settings and WPPConnect fixes (#1375)
+      <description xml:lang="it" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
@@ -2957,6 +2965,7 @@ CORREZIONI
 - Chiamate di gruppo (Neonize, issue 1052): non vieni più disconnesso dalla chiamata dopo circa 20 secondi. Attivare la fotocamera in una chiamata di gruppo ora funziona, puoi rientrare in una chiamata tra due persone diventata di gruppo dopo averla lasciata, e una chiamata di gruppo il cui audio non riesce ad avviarsi o si interrompe del tutto termina, invece di restare aperta in silenzio.
 - Nomi (Neonize): le persone cercate mentre WinZapp era disconnesso da WhatsApp non restano più senza nome, come se WhatsApp avesse risposto. WinZapp lo chiede di nuovo quando è connesso, e anche F5 chiede di nuovo di chi è senza nome.
 - Traduzione dei messaggi e IA online: il risultato di "Ottieni modelli" e delle prove, o ciò che le ha impedite, ora viene annunciato, e un indirizzo del server mancante è distinto da uno non valido. La traduzione dei messaggi con un server di modelli su questo computer non passa più dal proxy di sistema.
+- Liste broadcast (Neonize): un messaggio inviato da un contatto tramite una lista broadcast compariva in una conversazione separata, con il nome del suo profilo invece del nome salvato nei tuoi contatti, e non era possibile rispondere lì. Ora il messaggio entra nella tua conversazione con il contatto. Una conversazione separata già creata resta nell'elenco e può essere eliminata.
 - Invio a contatti con un vecchio account: quando un contatto si era registrato di nuovo su WhatsApp, un messaggio inviato o inoltrato da WinZapp poteva andare all'indirizzo del vecchio account, aprire una seconda conversazione e restare con una sola spunta. Prima di inviare, ora WinZapp verifica con WhatsApp qual è l'indirizzo attuale del numero.
 - Inoltro di file multimediali vecchi (Neonize): una foto, un video, un audio, un documento o un adesivo il cui file non era più sui server di WhatsApp veniva inoltrato lo stesso, WinZapp diceva che era stato inoltrato e il file non si apriva per nessuno. Ora, se hai già aperto il file in WinZapp, viene caricata di nuovo la copia conservata su questo computer; altrimenti WinZapp chiede il file al tuo telefono, il che può richiedere fino a circa un minuto. Se non è possibile ottenere il file, non viene inviato nulla e WinZapp dice il motivo quando lo conosce.
 - File multimediali vecchi (issue 1254): foto, video, audio e documenti che non erano più sui server di WhatsApp si aprono di nuovo con entrambi i motori. WinZapp chiede il file al tuo telefono, come prima, ma il telefono lo inviava in un modo che nessun dispositivo collegato riusciva ad aprire. Il file deve essere ancora sul telefono e il telefono deve essere connesso.
@@ -3098,7 +3107,7 @@ CORREZIONI
 - Notifiche: la notifica di una chat ora scompare appena la chat viene letta, anche sul telefono o su un altro dispositivo, e quando il messaggio mostrato viene eliminato. Ogni chat ha la propria notifica, anche dopo il riavvio di WinZapp, e una risposta viene letta come "Nome ti ha risposto: testo" (PR 1370, di tareh7z).
 - Neonize: dopo il riavvio della sessione, la connessione poteva cadere da sola qualche minuto dopo e WinZapp continuava ad aggiornare le chat ogni pochi minuti. La nuova sessione non viene più chiusa da quella terminata.
 - Aggiornamenti: Windows Defender poteva segnalare un trojan mentre WinZapp installava un aggiornamento, perché l'installazione e l'avviso di aggiornamento installato all'uscita usavano script nascosti di PowerShell. Ora entrambi sono svolti da un piccolo programma di WinZapp, senza PowerShell.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Sticker picker, expired media, calls, updater guardian, faster settings and WPPConnect fixes (#1375)
+      <description xml:lang="cs" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -3300,6 +3309,7 @@ OPRAVY
 - Skupinové hovory (Neonize, issue 1052): hovor vás už po přibližně 20 sekundách neodpojí. Zapnutí kamery ve skupinovém hovoru nyní funguje, k hovoru dvou lidí, ze kterého se stal skupinový, se po odchodu můžete znovu připojit, a skupinový hovor, jehož zvuk se nespustí nebo se natrvalo přeruší, skončí, místo aby zůstal otevřený v tichu.
 - Jména (Neonize): lidé, na které se WinZapp ptal bez připojení k WhatsAppu, už nezůstávají beze jména, jako by WhatsApp odpověděl. WinZapp se po připojení zeptá znovu a na lidi beze jména se znovu ptá i klávesa F5.
 - Překlad zpráv a online AI: výsledek "Načíst modely" a testů, nebo to, co jim zabránilo, se nyní oznamuje a chybějící adresa serveru se odlišuje od neplatné. Překlad zpráv přes server modelů v tomto počítači už neprochází systémovým proxy serverem.
+- Rozesílací seznamy (Neonize): zpráva, kterou kontakt poslal přes rozesílací seznam, se objevila v samostatném chatu pod jeho profilovým jménem místo jména uloženého ve vašich kontaktech a nešlo na ni v něm odpovědět. Zpráva nyní přijde do vašeho chatu s kontaktem. Už vytvořený samostatný chat v seznamu zůstane a lze ho smazat.
 - Odesílání kontaktům se starým účtem: když se kontakt na WhatsAppu zaregistroval znovu, zpráva odeslaná nebo přeposlaná z WinZapp mohla jít na adresu starého účtu, otevřít druhý chat a zůstat s jednou fajfkou. Před odesláním si nyní WinZapp u WhatsAppu ověří, která adresa čísla je aktuální.
 - Přeposílání starých médií (Neonize): fotka, video, zvuk, dokument nebo samolepka, jejichž soubor už na serverech WhatsAppu nebyl, se přesto přeposlaly, WinZapp oznámil přeposlání a soubor se nikomu neotevřel. Pokud jste soubor ve WinZappu už otevřeli, WinZapp teď znovu nahraje kopii uloženou v tomto počítači; jinak o soubor požádá váš telefon, což může trvat až asi minutu. Pokud soubor nelze získat, nic se neodešle a WinZapp řekne důvod, pokud ho zná.
 - Stará média (issue 1254): fotky, videa, zvuky a dokumenty, které už na serverech WhatsAppu nebyly, se v obou enginech znovu otevírají. WinZapp o soubor žádá váš telefon jako dřív, ale telefon ho posílal způsobem, který žádné propojené zařízení nedokázalo otevřít. Soubor musí být stále v telefonu a telefon musí být připojený k internetu.
@@ -3441,6 +3451,15 @@ OPRAVY
 - Oznámení: oznámení chatu nyní zmizí, jakmile je chat přečten, i na telefonu nebo jiném zařízení, a také když je zobrazená zpráva smazána. Každý chat má vlastní oznámení, i po restartu WinZappu, a odpověď se čte jako "Odpověď od Gustavo pro vás: text" (PR 1370, od tareh7z).
 - Neonize: po restartu relace se připojení mohlo o několik minut později samo přerušit a WinZapp každých pár minut znovu obnovoval chaty. Novou relaci už neukončí ta, která byla zavřena.
 - Aktualizace: Windows Defender mohl během instalace aktualizace WinZappu hlásit trojského koně, protože instalace a upozornění na aktualizaci nainstalovanou při ukončení používaly skryté skripty PowerShellu. Obojí teď zajišťuje malý program samotného WinZappu, bez PowerShellu.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6378alpha/WinZapp-macOS-x86_64.zip" length="390320972" type="application/octet-stream" sparkle:edSignature="TCOUOje9FEvXgPUjlCSHFbC+kW+/jzPkzNjsIbfftOt23A/EaubUYHcKNmOlqebfK4HZEd928+y+b7cTOMtDBg=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6377alpha</title>
+      <pubDate>Thu, 24 Dec 2026 20:23:11 +0000</pubDate>
+      <sparkle:version>3.1.0.63771</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6377alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6377alpha/WinZapp-macOS-x86_64.zip" length="390348409" type="application/octet-stream" sparkle:edSignature="FJlugsoNqj3B5TrGrDrrReLF0a9mFcYp9Runr4MODSwJhIbfM9U+dVbJq1nHP9BonliWX5E2DdzgmeesXMyrDg=="></enclosure>
     </item>
     <item>
@@ -3469,15 +3488,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6374alpha/WinZapp-macOS-x86_64.zip" length="391208999" type="application/octet-stream" sparkle:edSignature="d9Mdo5HwjZAWq7cLFwTef0c53nk3dAAH6Nd6dp3pClIyM6XXF7E2dCZdUw74zLhT0fn4Lj2Uhw0BwY7UiAm1BQ=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6373alpha</title>
-      <pubDate>Wed, 23 Dec 2026 23:40:44 +0000</pubDate>
-      <sparkle:version>3.1.0.63731</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6373alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6373alpha/WinZapp-macOS-x86_64.zip" length="391204483" type="application/octet-stream" sparkle:edSignature="h9dtQIR7hB40EPx7ZnlqPthOup6RtWURP4s0HKyGdQAkvk+Xvr0uJjQJTAsVVEws8ywVOQTUDgcfFT/V0uCFDA=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -4595,6 +4605,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: wnWrQSoykj7tN8zlD+cCRmThAAE0yV48GbiIN/oC2PuwT0xhSGO9741ngs+1mkRYWedXo6GNmL2l2sKe666cCA==
-length: 1390513
+edSignature: eNB/66J2KlfsWjSLqJIz1TaxIMxGp8KLjemZbIOjXVq/UApkqQhYqKLLIbvu4IAjh2YccffbIGdXugIh4gamCQ==
+length: 1394095
 -->
