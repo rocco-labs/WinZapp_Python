@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6374alpha</title>
-      <pubDate>Thu, 24 Dec 2026 00:32:08 +0000</pubDate>
-      <sparkle:version>3.1.0.63741</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6374alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6375alpha</title>
+      <pubDate>Thu, 24 Dec 2026 17:48:54 +0000</pubDate>
+      <sparkle:version>3.1.0.63751</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6375alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Send to the number's current @lid instead of an old account's (#1373)
+      <description xml:lang="en" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -189,6 +189,9 @@ WHAT'S NEW
 FIXES
 
 - Sending to contacts with an old account: when a contact had registered on WhatsApp again, a message sent or forwarded from WinZapp could go to the old account's address, open a second conversation and stay at one check mark. Before sending, WinZapp now confirms with WhatsApp which address is the number's current one.
+- Muse, Meta AI's chat, on Neonize: your messages to it are sent, and its spoken replies play. The line of a spoken reply starts with the audio and its length, followed by the text; Enter or Space plays and pauses it, and Alt+C shows the text.
+- Fewer freezes: large files, opening a link and messages arriving in archived chats no longer hold the window, and sending a message in a long chat no longer removes many old messages from the list at once.
+- Voice status on Neonize: a voice status posted from WinZapp is now sent with a background color, like the ones recorded on the phone.
 - Deleting messages: when "Delete for me" cannot delete the message on your phone (no connection, for example), WinZapp now says so. Before, the message disappeared from WinZapp and stayed on the phone without any warning (issue 1185).
 - Tab navigation: in the main window, moving through the controls with Tab and Shift+Tab is now faster with a screen reader. The buttons, the search field and the message list now give their shortcut or name through annotations built into Windows, and what is announced stays the same.
 - Neonize: when you open WinZapp after some time offline, the messages that arrived in the meantime now come in batches of 200, requested from WhatsApp the way WhatsApp Web does, instead of a few at a time. Before, about 6,000 waiting messages took around 7 minutes to arrive. The Neonize bridge also writes each received message and receipt to disk once, instead of two to four times.
@@ -319,7 +322,7 @@ FIXES
 - Security: requests, urllib3, certifi, idna, anyio, cryptography and Pillow are updated to releases that fix known security advisories.
 - Message list: in the row of a message with reactions, there is no longer a stray space before the full stop that comes before the reactions, nor a repeated full stop.
 - Notifications: a chat's notification now goes as soon as the chat is read, even on the phone or another device, and when the message it shows is deleted. Each chat has its own notification, also after WinZapp restarts, and a reply reads as "Name replied to you: text" (PR 1370, by tareh7z).</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Send to the number's current @lid instead of an old account's (#1373)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -497,6 +500,9 @@ NOVIDADES
 CORREÇÕES
 
 - Envio para contatos com conta antiga: quando o contato tinha refeito o cadastro no WhatsApp, a mensagem enviada ou encaminhada pelo WinZapp podia ir para o endereço da conta antiga, abrir uma segunda conversa e ficar com um só tique. Antes de enviar, o WinZapp agora confirma com o WhatsApp qual é o endereço atual do número.
+- Muse, a conversa da Meta AI, no Neonize: as suas mensagens para ela são enviadas, e as respostas em áudio dela tocam. A linha de uma resposta falada começa com o áudio e a duração, seguidos do texto; Enter ou Espaço toca e pausa, e Alt+C mostra o texto.
+- Menos travamentos: arquivos grandes, abrir um link e mensagens que chegam em conversas arquivadas não prendem mais a janela, e enviar uma mensagem em uma conversa longa não retira mais muitas mensagens antigas da lista de uma vez.
+- Status de voz no Neonize: um status de voz publicado pelo WinZapp agora é enviado com uma cor de fundo, como os gravados no celular.
 - Apagar mensagens: quando "Apagar para mim" não consegue apagar a mensagem no seu celular (sem conexão, por exemplo), o WinZapp agora avisa. Antes, a mensagem sumia do WinZapp e continuava no celular sem nenhum aviso (issue 1185).
 - Navegação com Tab: na janela principal, passar pelos controles com Tab e Shift+Tab ficou mais rápido com o leitor de tela. Os botões, o campo de pesquisa e a lista de mensagens passaram a informar o atalho ou o nome por anotações do próprio Windows, e o que é anunciado continua o mesmo.
 - Neonize: ao abrir o WinZapp depois de um tempo desconectado, as mensagens que chegaram nesse meio-tempo agora vêm em lotes de 200, pedidos ao WhatsApp como o WhatsApp Web faz, em vez de poucas por vez. Antes, umas 6 mil mensagens acumuladas levavam cerca de 7 minutos para chegar. A ponte do Neonize também passou a gravar cada mensagem e cada confirmação recebida no disco de uma vez só, em vez de duas a quatro.
@@ -627,7 +633,7 @@ CORREÇÕES
 - Segurança: requests, urllib3, certifi, idna, anyio, cryptography e Pillow foram atualizados para versões que corrigem avisos de segurança conhecidos.
 - Lista de mensagens: na linha de uma mensagem com reações, não há mais um espaço sobrando antes do ponto que vem antes das reações, nem um ponto repetido.
 - Notificações: a notificação de uma conversa agora some assim que ela é lida, mesmo no celular ou em outro aparelho, e quando a mensagem mostrada é apagada. Cada conversa tem a sua notificação, inclusive depois de reiniciar o WinZapp, e uma resposta é lida como "Fulano respondeu a você: texto" (PR 1370, de tareh7z).</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Send to the number's current @lid instead of an old account's (#1373)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -805,6 +811,9 @@ NOVIDADES
 CORREÇÕES
 
 - Envio para contactos com conta antiga: quando o contacto tinha refeito o registo no WhatsApp, a mensagem enviada ou reencaminhada pelo WinZapp podia ir para o endereço da conta antiga, abrir uma segunda conversa e ficar só com um visto. Antes de enviar, o WinZapp passa a confirmar com o WhatsApp qual é o endereço atual do número.
+- Muse, a conversa da Meta AI, no Neonize: as suas mensagens para ela são enviadas, e as respostas em áudio dela são reproduzidas. A linha de uma resposta falada começa com o áudio e a duração, seguidos do texto; Enter ou Espaço reproduz e pausa, e Alt+C mostra o texto.
+- Menos bloqueios: ficheiros grandes, abrir um link e mensagens que chegam a conversas arquivadas já não prendem a janela, e enviar uma mensagem numa conversa longa já não retira muitas mensagens antigas da lista de uma só vez.
+- Estado de voz no Neonize: um estado de voz publicado pelo WinZapp é agora enviado com uma cor de fundo, como os gravados no telemóvel.
 - Eliminar mensagens: quando "Eliminar para mim" não consegue eliminar a mensagem no seu telemóvel (sem ligação, por exemplo), o WinZapp agora avisa. Antes, a mensagem desaparecia do WinZapp e continuava no telemóvel sem qualquer aviso (issue 1185).
 - Navegação com Tab: na janela principal, passar pelos controlos com Tab e Shift+Tab ficou mais rápido com o leitor de ecrã. Os botões, o campo de pesquisa e a lista de mensagens passaram a indicar o atalho ou o nome através de anotações do próprio Windows, e o que é anunciado mantém-se igual.
 - Neonize: ao abrir o WinZapp depois de algum tempo desligado, as mensagens que chegaram entretanto vêm agora em lotes de 200, pedidos ao WhatsApp como o WhatsApp Web faz, em vez de poucas de cada vez. Antes, cerca de 6 mil mensagens acumuladas demoravam uns 7 minutos a chegar. A ponte do Neonize também passou a gravar cada mensagem e cada confirmação recebida no disco de uma só vez, em vez de duas a quatro.
@@ -935,7 +944,7 @@ CORREÇÕES
 - Segurança: requests, urllib3, certifi, idna, anyio, cryptography e Pillow foram atualizados para versões que corrigem avisos de segurança conhecidos.
 - Lista de mensagens: na linha de uma mensagem com reações, já não há um espaço a mais antes do ponto que vem antes das reações, nem um ponto repetido.
 - Notificações: a notificação de uma conversa desaparece agora assim que é lida, mesmo no telemóvel ou noutro dispositivo, e quando a mensagem mostrada é apagada. Cada conversa tem a sua notificação, mesmo depois de reiniciar o WinZapp, e uma resposta é lida como "Fulano respondeu a si: texto" (PR 1370, de tareh7z).</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Send to the number's current @lid instead of an old account's (#1373)
+      <description xml:lang="es" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1113,6 +1122,9 @@ NOVEDADES
 CORRECCIONES
 
 - Envío a contactos con una cuenta antigua: cuando el contacto había vuelto a registrarse en WhatsApp, un mensaje enviado o reenviado desde WinZapp podía ir a la dirección de la cuenta antigua, abrir una segunda conversación y quedarse con una sola marca. Antes de enviar, WinZapp ahora confirma con WhatsApp cuál es la dirección actual del número.
+- Muse, el chat de Meta AI, en Neonize: tus mensajes se envían y sus respuestas en audio se reproducen. La línea de una respuesta hablada empieza con el audio y su duración, seguidos del texto; Intro o Espacio la reproduce y la pausa, y Alt+C muestra el texto.
+- Menos bloqueos: los archivos grandes, abrir un enlace y los mensajes que llegan a chats archivados ya no detienen la ventana, y enviar un mensaje en un chat largo ya no quita muchos mensajes antiguos de la lista de una vez.
+- Estado de voz en Neonize: un estado de voz publicado desde WinZapp ahora se envía con un color de fondo, como los grabados en el teléfono.
 - Eliminar mensajes: cuando "Eliminar para mí" no puede eliminar el mensaje en tu teléfono (sin conexión, por ejemplo), WinZapp ahora lo avisa. Antes, el mensaje desaparecía de WinZapp y seguía en el teléfono sin ningún aviso (issue 1185).
 - Navegación con Tab: en la ventana principal, pasar por los controles con Tab y Mayús+Tab ahora es más rápido con el lector de pantalla. Los botones, el campo de búsqueda y la lista de mensajes indican su atajo o su nombre mediante anotaciones del propio Windows, y lo que se anuncia sigue siendo lo mismo.
 - Neonize: al abrir WinZapp después de un tiempo desconectado, los mensajes que llegaron mientras tanto ahora vienen en lotes de 200, pedidos a WhatsApp como lo hace WhatsApp Web, en vez de unos pocos cada vez. Antes, unos 6000 mensajes acumulados tardaban unos 7 minutos en llegar. El puente de Neonize también graba cada mensaje y cada confirmación recibidos en el disco una sola vez, en vez de dos a cuatro.
@@ -1243,7 +1255,7 @@ CORRECCIONES
 - Seguridad: requests, urllib3, certifi, idna, anyio, cryptography y Pillow se han actualizado a versiones que corrigen avisos de seguridad conocidos.
 - Lista de mensajes: en la fila de un mensaje con reacciones, ya no sobra un espacio antes del punto que precede a las reacciones, ni se repite el punto.
 - Notificaciones: la notificación de un chat desaparece ahora en cuanto se lee, también en el teléfono u otro dispositivo, y cuando se elimina el mensaje que muestra. Cada chat tiene su propia notificación, incluso tras reiniciar WinZapp, y una respuesta se lee como "Nombre te ha respondido: texto" (PR 1370, de tareh7z).</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Send to the number's current @lid instead of an old account's (#1373)
+      <description xml:lang="pl" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1421,6 +1433,9 @@ NOWOŚCI
 POPRAWKI
 
 - Wysyłanie do kontaktów ze starym kontem: gdy kontakt ponownie zarejestrował się w WhatsApp, wiadomość wysłana lub przekazana z WinZapp mogła trafić na adres starego konta, otworzyć drugi czat i pozostać z jednym znacznikiem. Przed wysłaniem WinZapp sprawdza teraz w WhatsApp, który adres numeru jest aktualny.
+- Muse, czat Meta AI, w Neonize: Twoje wiadomości są wysyłane, a jej odpowiedzi głosowe są odtwarzane. Wiersz odpowiedzi głosowej zaczyna się od dźwięku i czasu trwania, a po nich następuje tekst; Enter lub Spacja odtwarza i wstrzymuje, a Alt+C pokazuje tekst.
+- Mniej zawieszeń: duże pliki, otwieranie linku i wiadomości przychodzące do zarchiwizowanych czatów nie blokują już okna, a wysłanie wiadomości w długim czacie nie usuwa już z listy wielu starych wiadomości naraz.
+- Status głosowy w Neonize: status głosowy opublikowany z WinZapp jest teraz wysyłany z kolorem tła, tak jak statusy nagrane na telefonie.
 - Usuwanie wiadomości: gdy opcja „Usuń u mnie” nie może usunąć wiadomości w telefonie (na przykład bez połączenia), WinZapp teraz o tym informuje. Wcześniej wiadomość znikała z WinZapp i zostawała w telefonie bez żadnego ostrzeżenia (issue 1185).
 - Nawigacja klawiszem Tab: w oknie głównym przechodzenie między kontrolkami klawiszami Tab i Shift+Tab jest teraz szybsze z czytnikiem ekranu. Przyciski, pole wyszukiwania i lista wiadomości podają skrót lub nazwę za pomocą adnotacji systemu Windows, a odczytywane informacje pozostają takie same.
 - Neonize: po otwarciu WinZapp po pewnym czasie offline wiadomości, które w tym czasie przyszły, przychodzą teraz w paczkach po 200, o które WinZapp prosi WhatsApp tak jak WhatsApp Web, zamiast po kilka naraz. Wcześniej około 6000 oczekujących wiadomości docierało przez mniej więcej 7 minut. Mostek Neonize zapisuje też każdą odebraną wiadomość i każde potwierdzenie na dysku raz, a nie od dwóch do czterech razy.
@@ -1551,7 +1566,7 @@ POPRAWKI
 - Bezpieczeństwo: requests, urllib3, certifi, idna, anyio, cryptography i Pillow zaktualizowano do wersji usuwających znane luki bezpieczeństwa.
 - Lista wiadomości: w wierszu wiadomości z reakcjami nie ma już zbędnej spacji przed kropką poprzedzającą reakcje ani powtórzonej kropki.
 - Powiadomienia: powiadomienie czatu znika teraz, gdy tylko czat zostanie przeczytany, także na telefonie lub innym urządzeniu, oraz gdy pokazana wiadomość zostanie usunięta. Każdy czat ma własne powiadomienie, również po ponownym uruchomieniu WinZapp, a odpowiedź jest czytana jako "Odpowiedź od Gustavo do Ciebie: tekst" (PR 1370, tareh7z).</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Send to the number's current @lid instead of an old account's (#1373)
+      <description xml:lang="tr" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1729,6 +1744,9 @@ YENİLİKLER
 DÜZELTMELER
 
 - Eski hesabı olan kişilere gönderim: bir kişi WhatsApp'a yeniden kaydolduysa, WinZapp'ten gönderilen veya iletilen mesaj eski hesabın adresine gidebiliyor, ikinci bir sohbet açıyor ve tek tikte kalıyordu. WinZapp artık göndermeden önce numaranın güncel adresini WhatsApp'tan doğruluyor.
+- Neonize'de Meta AI'nin sohbeti Muse: ona yazdığınız mesajlar gönderilir ve sesli yanıtları oynatılır. Sesli bir yanıtın satırı ses ve süresiyle başlar, ardından metin gelir; Enter veya Boşluk oynatır ve duraklatır, Alt+C metni gösterir.
+- Daha az donma: büyük dosyalar, bağlantı açma ve arşivlenmiş sohbetlere gelen mesajlar artık pencereyi kilitlemez; uzun bir sohbette mesaj göndermek de artık listeden birçok eski mesajı bir anda kaldırmaz.
+- Neonize'de sesli durum: WinZapp'tan paylaşılan sesli durum artık telefonda kaydedilenler gibi bir arka plan rengiyle gönderilir.
 - Mesaj silme: "Benden sil" mesajı telefonunuzdan silemediğinde (örneğin bağlantı yokken) WinZapp artık bunu bildiriyor. Önceden mesaj WinZapp'tan kayboluyor ve hiçbir uyarı olmadan telefonda kalıyordu (issue 1185).
 - Tab ile gezinme: ana pencerede Tab ve Shift+Tab ile denetimler arasında geçiş yapmak artık ekran okuyucuyla daha hızlı. Düğmeler, arama alanı ve mesaj listesi kısayolunu veya adını Windows'un kendi ek açıklamalarıyla bildiriyor; duyurulanlar ise aynı kalıyor.
 - Neonize: WinZapp'i bir süre çevrimdışı kaldıktan sonra açtığınızda, bu arada gelen mesajlar artık birkaçar birkaçar değil, WhatsApp Web'in yaptığı gibi WhatsApp'tan 200'lük gruplar hâlinde istenerek geliyor. Önceden bekleyen yaklaşık 6.000 mesajın gelmesi 7 dakika kadar sürüyordu. Neonize köprüsü de alınan her mesajı ve onayı diske iki ila dört kez yerine bir kez yazıyor.
@@ -1859,7 +1877,7 @@ DÜZELTMELER
 - Güvenlik: requests, urllib3, certifi, idna, anyio, cryptography ve Pillow, bilinen güvenlik uyarılarını gideren sürümlere güncellendi.
 - İleti listesi: tepki almış bir iletinin satırında, tepkilerden önce gelen noktanın önünde artık fazladan bir boşluk ya da yinelenen bir nokta yok.
 - Bildirimler: bir sohbetin bildirimi artık sohbet okunur okunmaz (telefonda veya başka bir cihazda bile) ve gösterilen ileti silindiğinde kaybolur. WinZapp yeniden başlatıldıktan sonra da her sohbetin kendi bildirimi vardır ve bir yanıt "Ad size yanıt verdi: metin" biçiminde okunur (PR 1370, tareh7z).</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Send to the number's current @lid instead of an old account's (#1373)
+      <description xml:lang="ro" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2037,6 +2055,9 @@ NOUTĂȚI
 CORECTĂRI
 
 - Trimiterea către contacte cu un cont vechi: când un contact se înregistrase din nou pe WhatsApp, un mesaj trimis sau redirecționat din WinZapp putea ajunge la adresa contului vechi, deschidea o a doua conversație și rămânea cu o singură bifă. Înainte de trimitere, WinZapp confirmă acum cu WhatsApp care este adresa actuală a numărului.
+- Muse, conversația Meta AI, pe Neonize: mesajele dvs. sunt trimise, iar răspunsurile ei vocale sunt redate. Rândul unui răspuns vocal începe cu audio și durata, urmate de text; Enter sau Spațiu îl redă și îl pune pe pauză, iar Alt+C afișează textul.
+- Mai puține blocaje: fișierele mari, deschiderea unui link și mesajele primite în conversațiile arhivate nu mai blochează fereastra, iar trimiterea unui mesaj într-o conversație lungă nu mai elimină deodată multe mesaje vechi din listă.
+- Stare vocală pe Neonize: o stare vocală publicată din WinZapp este acum trimisă cu o culoare de fundal, ca cele înregistrate pe telefon.
 - Ștergerea mesajelor: când „Șterge pentru mine” nu poate șterge mesajul de pe telefon (fără conexiune, de exemplu), WinZapp anunță acum acest lucru. Înainte, mesajul dispărea din WinZapp și rămânea pe telefon fără niciun avertisment (issue 1185).
 - Navigarea cu Tab: în fereastra principală, trecerea prin controale cu Tab și Shift+Tab este acum mai rapidă cu cititorul de ecran. Butoanele, câmpul de căutare și lista de mesaje își comunică scurtătura sau numele prin adnotări ale sistemului Windows, iar ceea ce se anunță rămâne neschimbat.
 - Neonize: când deschideți WinZapp după un timp deconectat, mesajele sosite între timp vin acum în loturi de câte 200, cerute de la WhatsApp așa cum face WhatsApp Web, în loc de câteva o dată. Înainte, aproximativ 6.000 de mesaje în așteptare ajungeau în circa 7 minute. Puntea Neonize scrie acum și fiecare mesaj și confirmare primite pe disc o singură dată, în loc de două până la patru ori.
@@ -2167,7 +2188,7 @@ CORECTĂRI
 - Securitate: requests, urllib3, certifi, idna, anyio, cryptography și Pillow au fost actualizate la versiuni care remediază avertismente de securitate cunoscute.
 - Lista de mesaje: pe rândul unui mesaj cu reacții nu mai există un spațiu în plus înaintea punctului care precedă reacțiile și nici un punct repetat.
 - Notificări: notificarea unei conversații dispare acum imediat ce este citită, chiar și pe telefon sau pe alt dispozitiv, și când mesajul afișat este șters. Fiecare conversație are propria notificare, și după repornirea WinZapp, iar un răspuns se citește ca "Nume v-a răspuns: text" (PR 1370, de la tareh7z).</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Send to the number's current @lid instead of an old account's (#1373)
+      <description xml:lang="ar" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2345,6 +2366,9 @@ WHAT'S NEW
 FIXES
 
 - الإرسال إلى جهات اتصال لها حساب قديم: عندما تكون جهة الاتصال قد سجّلت في WhatsApp من جديد، كانت الرسالة المرسلة أو المعاد توجيهها من WinZapp قد تذهب إلى عنوان الحساب القديم، فتفتح محادثة ثانية وتبقى بعلامة صح واحدة. أصبح WinZapp يتأكد من WhatsApp قبل الإرسال من العنوان الحالي للرقم.
+- محادثة Muse من Meta AI على Neonize: تُرسل رسائلك إليها، وتعمل ردودها الصوتية. يبدأ سطر الرد الصوتي بالصوت ومدته، ثم يليه النص؛ يشغّله Enter أو مفتاح المسافة ويوقفه مؤقتًا، ويعرض Alt+C النص.
+- تجمّد أقل: لم تعد الملفات الكبيرة وفتح الروابط والرسائل الواردة إلى الدردشات المؤرشفة توقف النافذة، ولم يعد إرسال رسالة في دردشة طويلة يزيل رسائل قديمة كثيرة من القائمة دفعة واحدة.
+- الحالة الصوتية على Neonize: تُرسل الحالة الصوتية المنشورة من WinZapp الآن مع لون خلفية، مثل الحالات المسجلة على الهاتف.
 - حذف الرسائل: عندما يتعذّر على "حذف لي" حذف الرسالة من هاتفك (بلا اتصال مثلًا)، ينبّهك WinZapp الآن. في السابق كانت الرسالة تختفي من WinZapp وتبقى على الهاتف دون أي تنبيه (issue 1185).
 - التنقل بمفتاح Tab: في النافذة الرئيسية، أصبح الانتقال بين عناصر التحكم باستخدام Tab وShift+Tab أسرع مع قارئ الشاشة. أصبحت الأزرار وحقل البحث وقائمة الرسائل تقدّم الاختصار أو الاسم عبر تعليقات توضيحية من Windows نفسه، وما يُعلَن لم يتغير.
 - Neonize: عند فتح WinZapp بعد فترة دون اتصال، صارت الرسائل التي وصلت خلال تلك الفترة تأتي على دفعات من 200 رسالة يطلبها WinZapp من WhatsApp كما يفعل WhatsApp Web، بدلًا من بضع رسائل في كل مرة. في السابق كان وصول نحو 6000 رسالة منتظرة يستغرق قرابة 7 دقائق. كما صار جسر Neonize يكتب كل رسالة وكل إشعار استلام على القرص مرة واحدة بدلًا من مرتين إلى أربع مرات.
@@ -2475,7 +2499,7 @@ FIXES
 - الأمان: جرى تحديث requests وurllib3 وcertifi وidna وanyio وcryptography وPillow إلى إصدارات تصلح تنبيهات أمان معروفة.
 - قائمة الرسائل: في سطر رسالة عليها ردود فعل، لم تعد هناك مسافة زائدة قبل النقطة التي تسبق ردود الفعل، ولا نقطة مكررة.
 - الإشعارات: يختفي الآن إشعار الدردشة بمجرد قراءتها، حتى على الهاتف أو على جهاز آخر، وكذلك عند حذف الرسالة المعروضة فيه. لكل دردشة إشعارها الخاص، حتى بعد إعادة تشغيل WinZapp، ويُقرأ الرد بصيغة "رد من الاسم عليك: النص" (PR 1370، من tareh7z).</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Send to the number's current @lid instead of an old account's (#1373)
+      <description xml:lang="it" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -2653,6 +2677,9 @@ WHAT'S NEW
 FIXES
 
 - Invio a contatti con un vecchio account: quando un contatto si era registrato di nuovo su WhatsApp, un messaggio inviato o inoltrato da WinZapp poteva andare all'indirizzo del vecchio account, aprire una seconda conversazione e restare con una sola spunta. Prima di inviare, ora WinZapp verifica con WhatsApp qual è l'indirizzo attuale del numero.
+- Muse, la chat di Meta AI, su Neonize: i tuoi messaggi vengono inviati e le sue risposte vocali vengono riprodotte. La riga di una risposta vocale inizia con l'audio e la durata, seguiti dal testo; Invio o Spazio la riproduce e la mette in pausa, e Alt+C mostra il testo.
+- Meno blocchi: i file grandi, l'apertura di un link e i messaggi che arrivano nelle chat archiviate non bloccano più la finestra, e inviare un messaggio in una chat lunga non toglie più molti vecchi messaggi dall'elenco in una volta.
+- Stato vocale su Neonize: uno stato vocale pubblicato da WinZapp ora viene inviato con un colore di sfondo, come quelli registrati sul telefono.
 - Eliminazione dei messaggi: quando "Elimina per me" non riesce a eliminare il messaggio sul telefono (senza connessione, per esempio), WinZapp ora lo segnala. Prima il messaggio spariva da WinZapp e restava sul telefono senza alcun avviso (issue 1185).
 - Navigazione con Tab: nella finestra principale, passare tra i controlli con Tab e Maiusc+Tab ora è più veloce con lo screen reader. I pulsanti, il campo di ricerca e l'elenco dei messaggi comunicano la scorciatoia o il nome tramite annotazioni di Windows, e ciò che viene annunciato resta invariato.
 - Neonize: when you open WinZapp after some time offline, the messages that arrived in the meantime now come in batches of 200, requested from WhatsApp the way WhatsApp Web does, instead of a few at a time. Before, about 6,000 waiting messages took around 7 minutes to arrive. The Neonize bridge also writes each received message and receipt to disk once, instead of two to four times.
@@ -2783,7 +2810,7 @@ FIXES
 - Sicurezza: requests, urllib3, certifi, idna, anyio, cryptography e Pillow sono stati aggiornati a versioni che correggono avvisi di sicurezza noti.
 - Elenco dei messaggi: nella riga di un messaggio con reazioni non c'è più uno spazio di troppo prima del punto che precede le reazioni, né un punto ripetuto.
 - Notifiche: la notifica di una chat ora scompare appena la chat viene letta, anche sul telefono o su un altro dispositivo, e quando il messaggio mostrato viene eliminato. Ogni chat ha la propria notifica, anche dopo il riavvio di WinZapp, e una risposta viene letta come "Nome ti ha risposto: testo" (PR 1370, di tareh7z).</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Send to the number's current @lid instead of an old account's (#1373)
+      <description xml:lang="cs" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -2961,6 +2988,9 @@ NOVINKY
 OPRAVY
 
 - Odesílání kontaktům se starým účtem: když se kontakt na WhatsAppu zaregistroval znovu, zpráva odeslaná nebo přeposlaná z WinZapp mohla jít na adresu starého účtu, otevřít druhý chat a zůstat s jednou fajfkou. Před odesláním si nyní WinZapp u WhatsAppu ověří, která adresa čísla je aktuální.
+- Muse, chat Meta AI, v Neonize: vaše zprávy se odesílají a její mluvené odpovědi se přehrávají. Řádek mluvené odpovědi začíná zvukem a jeho délkou, za nimi následuje text; Enter nebo mezerník ji přehraje a pozastaví a Alt+C zobrazí text.
+- Méně zamrznutí: velké soubory, otevření odkazu a zprávy přicházející do archivovaných chatů už neblokují okno a odeslání zprávy v dlouhém chatu už neodebere ze seznamu mnoho starých zpráv najednou.
+- Hlasový stav v Neonize: hlasový stav zveřejněný z WinZapp se nyní odesílá s barvou pozadí, stejně jako stavy nahrané v telefonu.
 - Mazání zpráv: když volba „Smazat pro mě“ nemůže zprávu smazat v telefonu (například bez připojení), WinZapp to nyní oznámí. Dříve zpráva z WinZapp zmizela a v telefonu zůstala bez jakéhokoli upozornění (issue 1185).
 - Navigace klávesou Tab: v hlavním okně je procházení ovládacích prvků klávesami Tab a Shift+Tab se čtečkou obrazovky rychlejší. Tlačítka, vyhledávací pole a seznam zpráv sdělují klávesovou zkratku nebo název pomocí anotací systému Windows a oznamované informace zůstávají stejné.
 - Neonize: když WinZapp otevřete po nějaké době offline, zprávy, které mezitím přišly, teď chodí po dávkách 200, vyžádaných od WhatsAppu stejně jako to dělá WhatsApp Web, místo po několika najednou. Dříve trvalo asi 6 000 čekajících zpráv kolem 7 minut. Most Neonize také zapisuje každou přijatou zprávu a potvrzení na disk jen jednou, místo dvakrát až čtyřikrát.
@@ -3091,6 +3121,15 @@ OPRAVY
 - Zabezpečení: requests, urllib3, certifi, idna, anyio, cryptography a Pillow byly aktualizovány na verze, které opravují známé bezpečnostní problémy.
 - Seznam zpráv: na řádku zprávy s reakcemi už není přebytečná mezera před tečkou, která předchází reakcím, ani zdvojená tečka.
 - Oznámení: oznámení chatu nyní zmizí, jakmile je chat přečten, i na telefonu nebo jiném zařízení, a také když je zobrazená zpráva smazána. Každý chat má vlastní oznámení, i po restartu WinZappu, a odpověď se čte jako "Odpověď od Gustavo pro vás: text" (PR 1370, od tareh7z).</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6375alpha/WinZapp-macOS-x86_64.zip" length="389881843" type="application/octet-stream" sparkle:edSignature="kHNUJhO2dhlgqssRKWgEVtDD96CxtDc2Q129JI4dp8ryfnU4hERXjKax09xmh5tMnqb6h9n4RBxkuV/Rp6ylAQ=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6374alpha</title>
+      <pubDate>Thu, 24 Dec 2026 00:32:08 +0000</pubDate>
+      <sparkle:version>3.1.0.63741</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6374alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6374alpha/WinZapp-macOS-x86_64.zip" length="391208999" type="application/octet-stream" sparkle:edSignature="d9Mdo5HwjZAWq7cLFwTef0c53nk3dAAH6Nd6dp3pClIyM6XXF7E2dCZdUw74zLhT0fn4Lj2Uhw0BwY7UiAm1BQ=="></enclosure>
     </item>
     <item>
@@ -3119,15 +3158,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6370alpha/WinZapp-macOS-x86_64.zip" length="391557367" type="application/octet-stream" sparkle:edSignature="RHS0bKORC/ElPJ1CwAolZeDIdnK3+jrW11bItsJ3j8Q8pKhLGbqzQ0jSwDD8GLHZLP6iRXcw/7+hhACfL6QMCQ=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6365alpha</title>
-      <pubDate>Wed, 23 Dec 2026 12:59:35 +0000</pubDate>
-      <sparkle:version>3.1.0.63651</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6365alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6365alpha/WinZapp-macOS-x86_64.zip" length="391529034" type="application/octet-stream" sparkle:edSignature="0uDoWspH+v6YaDtv88FyGGCp4UFwEL69WPkLeZbRM6JMosjP+pbIG1Yohn4UIkGXCQn2L/vzkGRBM6hepMAJDQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -4245,6 +4275,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ur0MUnzGs27TPnJpx6/VPdkVgqrVzeWd/q/TDJRLYjIxUG8Bx8DbuXbQXITajWZuQkNRDqxRf+MtzuP6kO/SAg==
-length: 1270529
+edSignature: yY2n3GURf6mEgaxuV2lIksXZ09XlrU7mnAJ6Uc8Xd/gDyzQghewKytT0PdliU480UsqQXS0vP6IdAX+kPZPsCw==
+length: 1276990
 -->
