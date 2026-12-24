@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6375alpha</title>
-      <pubDate>Thu, 24 Dec 2026 17:48:54 +0000</pubDate>
-      <sparkle:version>3.1.0.63751</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6375alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6376alpha</title>
+      <pubDate>Thu, 24 Dec 2026 19:45:30 +0000</pubDate>
+      <sparkle:version>3.1.0.63761</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6376alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
+      <description xml:lang="en" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.115 (#1376)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -322,7 +322,7 @@ FIXES
 - Security: requests, urllib3, certifi, idna, anyio, cryptography and Pillow are updated to releases that fix known security advisories.
 - Message list: in the row of a message with reactions, there is no longer a stray space before the full stop that comes before the reactions, nor a repeated full stop.
 - Notifications: a chat's notification now goes as soon as the chat is read, even on the phone or another device, and when the message it shows is deleted. Each chat has its own notification, also after WinZapp restarts, and a reply reads as "Name replied to you: text" (PR 1370, by tareh7z).</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.115 (#1376)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -633,7 +633,7 @@ CORREÇÕES
 - Segurança: requests, urllib3, certifi, idna, anyio, cryptography e Pillow foram atualizados para versões que corrigem avisos de segurança conhecidos.
 - Lista de mensagens: na linha de uma mensagem com reações, não há mais um espaço sobrando antes do ponto que vem antes das reações, nem um ponto repetido.
 - Notificações: a notificação de uma conversa agora some assim que ela é lida, mesmo no celular ou em outro aparelho, e quando a mensagem mostrada é apagada. Cada conversa tem a sua notificação, inclusive depois de reiniciar o WinZapp, e uma resposta é lida como "Fulano respondeu a você: texto" (PR 1370, de tareh7z).</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.115 (#1376)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -944,7 +944,7 @@ CORREÇÕES
 - Segurança: requests, urllib3, certifi, idna, anyio, cryptography e Pillow foram atualizados para versões que corrigem avisos de segurança conhecidos.
 - Lista de mensagens: na linha de uma mensagem com reações, já não há um espaço a mais antes do ponto que vem antes das reações, nem um ponto repetido.
 - Notificações: a notificação de uma conversa desaparece agora assim que é lida, mesmo no telemóvel ou noutro dispositivo, e quando a mensagem mostrada é apagada. Cada conversa tem a sua notificação, mesmo depois de reiniciar o WinZapp, e uma resposta é lida como "Fulano respondeu a si: texto" (PR 1370, de tareh7z).</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
+      <description xml:lang="es" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.115 (#1376)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1255,7 +1255,7 @@ CORRECCIONES
 - Seguridad: requests, urllib3, certifi, idna, anyio, cryptography y Pillow se han actualizado a versiones que corrigen avisos de seguridad conocidos.
 - Lista de mensajes: en la fila de un mensaje con reacciones, ya no sobra un espacio antes del punto que precede a las reacciones, ni se repite el punto.
 - Notificaciones: la notificación de un chat desaparece ahora en cuanto se lee, también en el teléfono u otro dispositivo, y cuando se elimina el mensaje que muestra. Cada chat tiene su propia notificación, incluso tras reiniciar WinZapp, y una respuesta se lee como "Nombre te ha respondido: texto" (PR 1370, de tareh7z).</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
+      <description xml:lang="pl" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.115 (#1376)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1566,7 +1566,7 @@ POPRAWKI
 - Bezpieczeństwo: requests, urllib3, certifi, idna, anyio, cryptography i Pillow zaktualizowano do wersji usuwających znane luki bezpieczeństwa.
 - Lista wiadomości: w wierszu wiadomości z reakcjami nie ma już zbędnej spacji przed kropką poprzedzającą reakcje ani powtórzonej kropki.
 - Powiadomienia: powiadomienie czatu znika teraz, gdy tylko czat zostanie przeczytany, także na telefonie lub innym urządzeniu, oraz gdy pokazana wiadomość zostanie usunięta. Każdy czat ma własne powiadomienie, również po ponownym uruchomieniu WinZapp, a odpowiedź jest czytana jako "Odpowiedź od Gustavo do Ciebie: tekst" (PR 1370, tareh7z).</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
+      <description xml:lang="tr" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.115 (#1376)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1877,7 +1877,7 @@ DÜZELTMELER
 - Güvenlik: requests, urllib3, certifi, idna, anyio, cryptography ve Pillow, bilinen güvenlik uyarılarını gideren sürümlere güncellendi.
 - İleti listesi: tepki almış bir iletinin satırında, tepkilerden önce gelen noktanın önünde artık fazladan bir boşluk ya da yinelenen bir nokta yok.
 - Bildirimler: bir sohbetin bildirimi artık sohbet okunur okunmaz (telefonda veya başka bir cihazda bile) ve gösterilen ileti silindiğinde kaybolur. WinZapp yeniden başlatıldıktan sonra da her sohbetin kendi bildirimi vardır ve bir yanıt "Ad size yanıt verdi: metin" biçiminde okunur (PR 1370, tareh7z).</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
+      <description xml:lang="ro" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.115 (#1376)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2188,7 +2188,7 @@ CORECTĂRI
 - Securitate: requests, urllib3, certifi, idna, anyio, cryptography și Pillow au fost actualizate la versiuni care remediază avertismente de securitate cunoscute.
 - Lista de mesaje: pe rândul unui mesaj cu reacții nu mai există un spațiu în plus înaintea punctului care precedă reacțiile și nici un punct repetat.
 - Notificări: notificarea unei conversații dispare acum imediat ce este citită, chiar și pe telefon sau pe alt dispozitiv, și când mesajul afișat este șters. Fiecare conversație are propria notificare, și după repornirea WinZapp, iar un răspuns se citește ca "Nume v-a răspuns: text" (PR 1370, de la tareh7z).</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
+      <description xml:lang="ar" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.115 (#1376)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2499,7 +2499,7 @@ FIXES
 - الأمان: جرى تحديث requests وurllib3 وcertifi وidna وanyio وcryptography وPillow إلى إصدارات تصلح تنبيهات أمان معروفة.
 - قائمة الرسائل: في سطر رسالة عليها ردود فعل، لم تعد هناك مسافة زائدة قبل النقطة التي تسبق ردود الفعل، ولا نقطة مكررة.
 - الإشعارات: يختفي الآن إشعار الدردشة بمجرد قراءتها، حتى على الهاتف أو على جهاز آخر، وكذلك عند حذف الرسالة المعروضة فيه. لكل دردشة إشعارها الخاص، حتى بعد إعادة تشغيل WinZapp، ويُقرأ الرد بصيغة "رد من الاسم عليك: النص" (PR 1370، من tareh7z).</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
+      <description xml:lang="it" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.115 (#1376)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -2810,7 +2810,7 @@ FIXES
 - Sicurezza: requests, urllib3, certifi, idna, anyio, cryptography e Pillow sono stati aggiornati a versioni che correggono avvisi di sicurezza noti.
 - Elenco dei messaggi: nella riga di un messaggio con reazioni non c'è più uno spazio di troppo prima del punto che precede le reazioni, né un punto ripetuto.
 - Notifiche: la notifica di una chat ora scompare appena la chat viene letta, anche sul telefono o su un altro dispositivo, e quando il messaggio mostrato viene eliminato. Ogni chat ha la propria notifica, anche dopo il riavvio di WinZapp, e una risposta viene letta come "Nome ti ha risposto: testo" (PR 1370, di tareh7z).</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Reduce window freezes and make Muse work on Neonize (#1374)
+      <description xml:lang="cs" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.115 (#1376)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -3121,6 +3121,15 @@ OPRAVY
 - Zabezpečení: requests, urllib3, certifi, idna, anyio, cryptography a Pillow byly aktualizovány na verze, které opravují známé bezpečnostní problémy.
 - Seznam zpráv: na řádku zprávy s reakcemi už není přebytečná mezera před tečkou, která předchází reakcím, ani zdvojená tečka.
 - Oznámení: oznámení chatu nyní zmizí, jakmile je chat přečten, i na telefonu nebo jiném zařízení, a také když je zobrazená zpráva smazána. Každý chat má vlastní oznámení, i po restartu WinZappu, a odpověď se čte jako "Odpověď od Gustavo pro vás: text" (PR 1370, od tareh7z).</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6376alpha/WinZapp-macOS-x86_64.zip" length="389879332" type="application/octet-stream" sparkle:edSignature="c35n5gLVn78vFRtTMnCBnL6oGj9txhi2Xqv1QNVJyapXO59dmo3imc4T0/r5dIpPcrcFA6Mwj2cuN0cK7nZ9Bg=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6375alpha</title>
+      <pubDate>Thu, 24 Dec 2026 17:48:54 +0000</pubDate>
+      <sparkle:version>3.1.0.63751</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6375alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6375alpha/WinZapp-macOS-x86_64.zip" length="389881843" type="application/octet-stream" sparkle:edSignature="kHNUJhO2dhlgqssRKWgEVtDD96CxtDc2Q129JI4dp8ryfnU4hERXjKax09xmh5tMnqb6h9n4RBxkuV/Rp6ylAQ=="></enclosure>
     </item>
     <item>
@@ -3149,15 +3158,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6372alpha/WinZapp-macOS-x86_64.zip" length="391204688" type="application/octet-stream" sparkle:edSignature="p4RUWURB7q6mAgsFKsQscv7MveHDzQqRgh6OKuFGqL8RA4I1DA4B9ozZ/tR8R9EgXwvsgqPXzW6L8MrWWs3TDA=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6370alpha</title>
-      <pubDate>Wed, 23 Dec 2026 17:03:58 +0000</pubDate>
-      <sparkle:version>3.1.0.63701</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6370alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6370alpha/WinZapp-macOS-x86_64.zip" length="391557367" type="application/octet-stream" sparkle:edSignature="RHS0bKORC/ElPJ1CwAolZeDIdnK3+jrW11bItsJ3j8Q8pKhLGbqzQ0jSwDD8GLHZLP6iRXcw/7+hhACfL6QMCQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -4275,6 +4275,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: yY2n3GURf6mEgaxuV2lIksXZ09XlrU7mnAJ6Uc8Xd/gDyzQghewKytT0PdliU480UsqQXS0vP6IdAX+kPZPsCw==
-length: 1276990
+edSignature: HTxNaPfaadYRs2UVnq4Qt3jFymtM3WKE/qG0+2kOkIY1qs9YarrCkbZGGZywi5rLT7mhuNGjKf0zl/4KDjLWCA==
+length: 1276820
 -->
