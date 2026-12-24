@@ -100,7 +100,9 @@ jobs:
       matrix:
         tag: ${{ fromJson(needs.plan.outputs.tags) }}
         target:
-          - { runner: "${{ inputs.arm_runner || 'macos-15' }}", arch: arm64 }
+          # Scheduled runs have no inputs: Rocco's Mac first there too, as the
+          # watchdog does (it cancels the run if the Mac is offline or stuck).
+          - { runner: "${{ inputs.arm_runner || 'rocco-mac' }}", arch: arm64 }
           - { runner: macos-15-intel, arch: x86_64 }
     runs-on: ${{ matrix.target.runner }}
     timeout-minutes: 90
