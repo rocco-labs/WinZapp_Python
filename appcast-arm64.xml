@@ -5,18 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6390alpha</title>
-      <pubDate>Fri, 25 Dec 2026 18:39:33 +0000</pubDate>
-      <sparkle:version>3.1.0.63901</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6390alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6407alpha</title>
+      <pubDate>Fri, 25 Dec 2026 21:23:54 +0000</pubDate>
+      <sparkle:version>3.1.0.64071</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6407alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Name the group of a ringing Neonize group call (#1378) (#1383)
-- Make "Listen from here" start a voice message that is not playing (#1385)
-- Show the link preview when posting in a channel (#1387)
-- Neonize 0.15.0: port the patches and approve the release (#1382)
-- Changelog: new pairing code when the phone asks for one (Neonize) (#1389)
-- Start the Neonize bridge on another port when the configured one is taken (#1388)
+      <description xml:lang="en" sparkle:format="plain-text">- Decide the sound and banner of a message in one place (#1384)
+- Fix the flaky UI watchdog no-stall test that failed the alpha (#1391)
+- Probe the GPU in a child process so the card can sleep after transcribing (#1390)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -362,13 +359,14 @@ FIXES
 - Updates: Windows Defender could report a Trojan while WinZapp was installing an update, because the installation and the notice of an update installed on exit ran hidden PowerShell scripts. Both are now done by a small program of WinZapp's own, without PowerShell.
 - Group calls (Neonize, issue 1378): when WhatsApp invited you to a group call without saying which group it was, it rang as a private call from whoever started it. Now, as soon as WinZapp finds out the group, the call's alert and window show and speak its name.
 - Channels: when you paste or type a link into an update of a channel you administer, WinZapp now generates the link preview, as in chats, with the "Remove link preview" button.
-- Pairing by phone number (Neonize): when the phone asks for a new code during pairing, WinZapp now shows the new code in the window, with the sound and the screen reader announcement. Before, the old code stayed on screen but no longer worked.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Name the group of a ringing Neonize group call (#1378) (#1383)
-- Make "Listen from here" start a voice message that is not playing (#1385)
-- Show the link preview when posting in a channel (#1387)
-- Neonize 0.15.0: port the patches and approve the release (#1382)
-- Changelog: new pairing code when the phone asks for one (Neonize) (#1389)
-- Start the Neonize bridge on another port when the configured one is taken (#1388)
+- Pairing by phone number (Neonize): when the phone asks for a new code during pairing, WinZapp now shows the new code in the window, with the sound and the screen reader announcement. Before, the old code stayed on screen but no longer worked.
+- Notifications: the limit of notifications per second now applies to each chat, and groups and private chats are counted apart, so a very busy group no longer silences a private message. When many chats receive messages at the same time, only the first ones make a sound, a few more show a notification without sound and the rest stay in the list as unread (PR 1380, by tareh7z).
+- Notifications: with Windows Do Not Disturb on, WinZapp silences only its own sound and speech, and the notification itself is left to Windows, which shows it or keeps it in the notification center (PR 1380, by tareh7z).
+- Notifications: a message that a sync saved just before it arrived live made no sound and no notification. It is now announced like the others, only once (PR 1380, by tareh7z).
+- Transcription (issue 1386): on computers with an NVIDIA card, the card no longer stays powered on, with the fans running, until you close WinZapp. The card check made before transcribing now runs in a separate process that ends right after. After transcribing on the card itself with faster-whisper, or translating on it with a local model, it still stays on until you close WinZapp.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Decide the sound and banner of a message in one place (#1384)
+- Fix the flaky UI watchdog no-stall test that failed the alpha (#1391)
+- Probe the GPU in a child process so the card can sleep after transcribing (#1390)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -714,13 +712,14 @@ CORREÇÕES
 - Atualizações: o Windows Defender podia acusar um cavalo de Troia enquanto o WinZapp instalava uma atualização, porque a instalação e o aviso de atualização instalada ao sair usavam scripts ocultos do PowerShell. Agora os dois são feitos por um pequeno programa do próprio WinZapp, sem PowerShell.
 - Ligações em grupo (Neonize, issue 1378): quando o WhatsApp convidava para uma ligação em grupo sem dizer qual era o grupo, ela tocava como uma ligação particular de quem iniciou. Agora, assim que o WinZapp descobre o grupo, o aviso e a janela da ligação passam a mostrar e falar o nome dele.
 - Canais: ao colar ou digitar um link numa atualização de um canal que você administra, o WinZapp agora gera a prévia do link, como nas conversas, com o botão "Remover prévia do link".
-- Pareamento por número (Neonize): quando o celular pede um código novo durante o pareamento, o WinZapp mostra o código novo na janela, com o som e o aviso do leitor de tela. Antes, o código antigo continuava na tela, mas já não servia.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Name the group of a ringing Neonize group call (#1378) (#1383)
-- Make "Listen from here" start a voice message that is not playing (#1385)
-- Show the link preview when posting in a channel (#1387)
-- Neonize 0.15.0: port the patches and approve the release (#1382)
-- Changelog: new pairing code when the phone asks for one (Neonize) (#1389)
-- Start the Neonize bridge on another port when the configured one is taken (#1388)
+- Pareamento por número (Neonize): quando o celular pede um código novo durante o pareamento, o WinZapp mostra o código novo na janela, com o som e o aviso do leitor de tela. Antes, o código antigo continuava na tela, mas já não servia.
+- Notificações: o limite de notificações por segundo agora vale para cada conversa, e grupos e conversas particulares são contados à parte, então um grupo muito ativo não silencia mais uma mensagem particular. Quando muitas conversas recebem mensagens ao mesmo tempo, só as primeiras tocam o som, mais algumas mostram a notificação sem som e as demais ficam na lista como não lidas (PR 1380, de tareh7z).
+- Notificações: com o Não perturbe do Windows ligado, o WinZapp silencia só o próprio som e a fala, e a notificação em si fica por conta do Windows, que a mostra ou a guarda na central de notificações (PR 1380, de tareh7z).
+- Notificações: uma mensagem que a sincronização salvava um instante antes de ela chegar ao vivo não tocava som nem notificava. Agora ela é avisada como as outras, uma única vez (PR 1380, de tareh7z).
+- Transcrição (issue 1386): em computadores com placa NVIDIA, a placa não fica mais ligada, com os ventiladores girando, até você fechar o WinZapp. A verificação da placa feita antes de transcrever agora roda num processo separado que termina em seguida. Ao transcrever na própria placa com o faster-whisper ou traduzir nela com um modelo local, ela ainda fica ligada até fechar o WinZapp.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Decide the sound and banner of a message in one place (#1384)
+- Fix the flaky UI watchdog no-stall test that failed the alpha (#1391)
+- Probe the GPU in a child process so the card can sleep after transcribing (#1390)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -1066,13 +1065,14 @@ CORREÇÕES
 - Atualizações: o Windows Defender podia acusar um cavalo de Troia enquanto o WinZapp instalava uma atualização, porque a instalação e o aviso de atualização instalada ao sair usavam scripts ocultos do PowerShell. Agora os dois são feitos por um pequeno programa do próprio WinZapp, sem PowerShell.
 - Chamadas de grupo (Neonize, issue 1378): quando o WhatsApp convidava para uma chamada de grupo sem indicar o grupo, ela tocava como uma chamada particular de quem a iniciou. Agora, assim que o WinZapp descobre o grupo, o aviso e a janela da chamada passam a mostrar e a anunciar o nome dele.
 - Canais: ao colar ou escrever uma ligação numa atualização de um canal que administra, o WinZapp gera agora a pré-visualização da ligação, como nas conversas, com o botão "Remover pré-visualização do link".
-- Emparelhamento por número (Neonize): quando o telemóvel pede um código novo durante o emparelhamento, o WinZapp mostra o código novo na janela, com o som e o aviso do leitor de ecrã. Antes, o código antigo continuava no ecrã, mas já não servia.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Name the group of a ringing Neonize group call (#1378) (#1383)
-- Make "Listen from here" start a voice message that is not playing (#1385)
-- Show the link preview when posting in a channel (#1387)
-- Neonize 0.15.0: port the patches and approve the release (#1382)
-- Changelog: new pairing code when the phone asks for one (Neonize) (#1389)
-- Start the Neonize bridge on another port when the configured one is taken (#1388)
+- Emparelhamento por número (Neonize): quando o telemóvel pede um código novo durante o emparelhamento, o WinZapp mostra o código novo na janela, com o som e o aviso do leitor de ecrã. Antes, o código antigo continuava no ecrã, mas já não servia.
+- Notificações: o limite de notificações por segundo passa a valer para cada conversa, e os grupos e as conversas particulares são contados à parte, por isso um grupo muito ativo deixa de silenciar uma mensagem particular. Quando muitas conversas recebem mensagens ao mesmo tempo, só as primeiras tocam o som, mais algumas mostram a notificação sem som e as restantes ficam na lista como não lidas (PR 1380, de tareh7z).
+- Notificações: com o Não incomodar do Windows ativado, o WinZapp silencia apenas o próprio som e a fala, e a notificação em si fica a cargo do Windows, que a mostra ou a guarda no centro de notificações (PR 1380, de tareh7z).
+- Notificações: uma mensagem que a sincronização guardava um instante antes de ela chegar em direto não tocava som nem notificava. Agora é avisada como as outras, uma única vez (PR 1380, de tareh7z).
+- Transcrição (issue 1386): em computadores com placa NVIDIA, a placa já não fica ligada, com as ventoinhas a rodar, até fechar o WinZapp. A verificação da placa feita antes de transcrever corre agora num processo separado que termina logo a seguir. Ao transcrever na própria placa com o faster-whisper ou ao traduzir nela com um modelo local, a placa ainda fica ligada até fechar o WinZapp.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Decide the sound and banner of a message in one place (#1384)
+- Fix the flaky UI watchdog no-stall test that failed the alpha (#1391)
+- Probe the GPU in a child process so the card can sleep after transcribing (#1390)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1418,13 +1418,14 @@ CORRECCIONES
 - Actualizaciones: Windows Defender podía detectar un troyano mientras WinZapp instalaba una actualización, porque la instalación y el aviso de actualización instalada al salir usaban scripts ocultos de PowerShell. Ahora los dos los hace un pequeño programa del propio WinZapp, sin PowerShell.
 - Llamadas de grupo (Neonize, issue 1378): cuando WhatsApp invitaba a una llamada de grupo sin indicar de qué grupo era, sonaba como una llamada privada de quien la había iniciado. Ahora, en cuanto WinZapp averigua el grupo, el aviso y la ventana de la llamada muestran y anuncian su nombre.
 - Canales: al pegar o escribir un enlace en una novedad de un canal que administras, WinZapp ahora genera la vista previa del enlace, como en los chats, con el botón "Eliminar vista previa del enlace".
-- Emparejamiento por número (Neonize): cuando el teléfono pide un código nuevo durante el emparejamiento, WinZapp muestra el código nuevo en la ventana, con el sonido y el aviso del lector de pantalla. Antes, el código antiguo seguía en pantalla, pero ya no servía.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Name the group of a ringing Neonize group call (#1378) (#1383)
-- Make "Listen from here" start a voice message that is not playing (#1385)
-- Show the link preview when posting in a channel (#1387)
-- Neonize 0.15.0: port the patches and approve the release (#1382)
-- Changelog: new pairing code when the phone asks for one (Neonize) (#1389)
-- Start the Neonize bridge on another port when the configured one is taken (#1388)
+- Emparejamiento por número (Neonize): cuando el teléfono pide un código nuevo durante el emparejamiento, WinZapp muestra el código nuevo en la ventana, con el sonido y el aviso del lector de pantalla. Antes, el código antiguo seguía en pantalla, pero ya no servía.
+- Notificaciones: el límite de notificaciones por segundo ahora se aplica a cada chat, y los grupos y los chats privados se cuentan por separado, así que un grupo muy activo ya no silencia un mensaje privado. Cuando muchos chats reciben mensajes a la vez, solo los primeros suenan, algunos más muestran la notificación sin sonido y el resto queda en la lista como no leído (PR 1380, de tareh7z).
+- Notificaciones: con No molestar de Windows activado, WinZapp silencia solo su propio sonido y la lectura en voz alta, y la notificación en sí queda en manos de Windows, que la muestra o la guarda en el centro de notificaciones (PR 1380, de tareh7z).
+- Notificaciones: un mensaje que la sincronización guardaba un instante antes de que llegara en directo no sonaba ni notificaba. Ahora se avisa como los demás, una sola vez (PR 1380, de tareh7z).
+- Transcripción (issue 1386): en equipos con tarjeta NVIDIA, la tarjeta ya no se queda encendida, con los ventiladores girando, hasta que cierras WinZapp. La comprobación de la tarjeta que se hace antes de transcribir ahora se ejecuta en un proceso aparte que termina enseguida. Al transcribir en la propia tarjeta con faster-whisper o traducir en ella con un modelo local, sigue encendida hasta que cierras WinZapp.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Decide the sound and banner of a message in one place (#1384)
+- Fix the flaky UI watchdog no-stall test that failed the alpha (#1391)
+- Probe the GPU in a child process so the card can sleep after transcribing (#1390)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1770,13 +1771,14 @@ POPRAWKI
 - Aktualizacje: Windows Defender mógł zgłaszać trojana podczas instalowania aktualizacji przez WinZapp, ponieważ instalacja i powiadomienie o aktualizacji zainstalowanej przy zamykaniu korzystały z ukrytych skryptów PowerShell. Teraz oba zadania wykonuje mały program samego WinZapp, bez PowerShell.
 - Połączenia grupowe (Neonize, issue 1378): gdy WhatsApp zapraszał do połączenia grupowego bez wskazania grupy, dzwoniło ono jak prywatne połączenie od osoby, która je rozpoczęła. Teraz, gdy tylko WinZapp ustali grupę, powiadomienie i okno połączenia pokazują i odczytują jej nazwę.
 - Kanały: po wklejeniu lub wpisaniu linku w aktualizacji kanału, którym administrujesz, WinZapp tworzy teraz podgląd linku, tak jak w czatach, z przyciskiem „Usuń podgląd linku”.
-- Parowanie przez numer telefonu (Neonize): gdy telefon poprosi o nowy kod w trakcie parowania, WinZapp pokazuje nowy kod w oknie, z dźwiękiem i komunikatem czytnika ekranu. Wcześniej stary kod zostawał na ekranie, ale już nie działał.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Name the group of a ringing Neonize group call (#1378) (#1383)
-- Make "Listen from here" start a voice message that is not playing (#1385)
-- Show the link preview when posting in a channel (#1387)
-- Neonize 0.15.0: port the patches and approve the release (#1382)
-- Changelog: new pairing code when the phone asks for one (Neonize) (#1389)
-- Start the Neonize bridge on another port when the configured one is taken (#1388)
+- Parowanie przez numer telefonu (Neonize): gdy telefon poprosi o nowy kod w trakcie parowania, WinZapp pokazuje nowy kod w oknie, z dźwiękiem i komunikatem czytnika ekranu. Wcześniej stary kod zostawał na ekranie, ale już nie działał.
+- Powiadomienia: limit powiadomień na sekundę obowiązuje teraz osobno dla każdego czatu, a grupy i czaty prywatne są liczone osobno, więc bardzo aktywna grupa nie wycisza już wiadomości prywatnej. Gdy wiele czatów dostaje wiadomości w tym samym czasie, tylko pierwsze odtwarzają dźwięk, kilka kolejnych pokazuje powiadomienie bez dźwięku, a reszta zostaje na liście jako nieprzeczytane (PR 1380, autor: tareh7z).
+- Powiadomienia: gdy w systemie Windows włączone jest Nie przeszkadzać, WinZapp wycisza tylko własny dźwięk i mowę, a samo powiadomienie zostaje w gestii systemu Windows, który je pokazuje albo zachowuje w centrum powiadomień (PR 1380, autor: tareh7z).
+- Powiadomienia: wiadomość, którą synchronizacja zapisała tuż przed jej nadejściem na żywo, nie odtwarzała dźwięku ani nie dawała powiadomienia. Teraz jest zgłaszana jak inne, tylko raz (PR 1380, autor: tareh7z).
+- Transkrypcja (issue 1386): na komputerach z kartą NVIDIA karta nie pozostaje już włączona, z pracującymi wentylatorami, aż do zamknięcia WinZappa. Sprawdzanie karty wykonywane przed transkrypcją działa teraz w osobnym procesie, który zaraz potem się kończy. Po transkrypcji na samej karcie za pomocą faster-whisper lub tłumaczeniu na niej lokalnym modelem karta nadal pozostaje włączona do zamknięcia WinZappa.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Decide the sound and banner of a message in one place (#1384)
+- Fix the flaky UI watchdog no-stall test that failed the alpha (#1391)
+- Probe the GPU in a child process so the card can sleep after transcribing (#1390)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -2122,13 +2124,14 @@ DÜZELTMELER
 - Güncellemeler: WinZapp bir güncellemeyi yüklerken Windows Defender truva atı uyarısı verebiliyordu, çünkü yükleme ve çıkışta yüklenen güncelleme bildirimi gizli PowerShell betikleri kullanıyordu. Artık ikisini de WinZapp'in kendi küçük programı, PowerShell olmadan yapıyor.
 - Grup aramaları (Neonize, issue 1378): WhatsApp hangi grup olduğunu belirtmeden bir grup aramasına davet ettiğinde, arama onu başlatan kişiden gelen özel bir arama gibi çalıyordu. Artık WinZapp grubu öğrenir öğrenmez arama uyarısı ve penceresi grubun adını gösteriyor ve sesli olarak söylüyor.
 - Kanallar: yönettiğiniz bir kanalın güncellemesine bağlantı yapıştırdığınızda veya yazdığınızda, WinZapp artık sohbetlerdeki gibi bağlantı önizlemesini oluşturur ve "Bağlantı önizlemesini kaldır" düğmesini gösterir.
-- Telefon numarasıyla eşleştirme (Neonize): eşleştirme sırasında telefon yeni bir kod istediğinde WinZapp yeni kodu pencerede gösterir; ses çalar ve ekran okuyucu duyurur. Önceden eski kod ekranda kalıyordu ama artık çalışmıyordu.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Name the group of a ringing Neonize group call (#1378) (#1383)
-- Make "Listen from here" start a voice message that is not playing (#1385)
-- Show the link preview when posting in a channel (#1387)
-- Neonize 0.15.0: port the patches and approve the release (#1382)
-- Changelog: new pairing code when the phone asks for one (Neonize) (#1389)
-- Start the Neonize bridge on another port when the configured one is taken (#1388)
+- Telefon numarasıyla eşleştirme (Neonize): eşleştirme sırasında telefon yeni bir kod istediğinde WinZapp yeni kodu pencerede gösterir; ses çalar ve ekran okuyucu duyurur. Önceden eski kod ekranda kalıyordu ama artık çalışmıyordu.
+- Bildirimler: saniyedeki bildirim sınırı artık her sohbet için ayrı uygulanır; gruplar ve özel sohbetler ayrı sayılır, böylece çok etkin bir grup artık özel bir mesajı susturmaz. Çok sayıda sohbet aynı anda mesaj aldığında yalnızca ilk sohbetler ses çalar, birkaçı daha sessiz bildirim gösterir, kalanlar ise listede okunmamış olarak kalır (PR 1380, tareh7z tarafından).
+- Bildirimler: Windows'ta Rahatsız Etmeyin açıkken WinZapp yalnızca kendi sesini ve konuşmasını susturur; bildirimin kendisi Windows'a bırakılır, Windows onu gösterir veya bildirim merkezinde tutar (PR 1380, tareh7z tarafından).
+- Bildirimler: eşitlemenin, canlı olarak gelmeden hemen önce kaydettiği bir mesaj ne ses çalıyor ne de bildirim veriyordu. Artık diğerleri gibi, yalnızca bir kez duyurulur (PR 1380, tareh7z tarafından).
+- Yazıya dökme (issue 1386): NVIDIA kartı olan bilgisayarlarda kart artık WinZapp kapatılana kadar fanlar dönerek açık kalmıyor. Yazıya dökmeden önce yapılan kart denetimi artık hemen ardından kapanan ayrı bir işlemde çalışıyor. faster-whisper ile doğrudan kartta yazıya döktükten veya yerel bir modelle kartta çeviri yaptıktan sonra kart WinZapp kapatılana kadar yine açık kalır.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Decide the sound and banner of a message in one place (#1384)
+- Fix the flaky UI watchdog no-stall test that failed the alpha (#1391)
+- Probe the GPU in a child process so the card can sleep after transcribing (#1390)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2474,13 +2477,14 @@ CORECTĂRI
 - Actualizări: Windows Defender putea semnala un troian în timp ce WinZapp instala o actualizare, deoarece instalarea și anunțul despre actualizarea instalată la ieșire foloseau scripturi PowerShell ascunse. Acum amândouă sunt făcute de un mic program al WinZapp, fără PowerShell.
 - Apeluri de grup (Neonize, issue 1378): când WhatsApp vă invita la un apel de grup fără să spună despre ce grup este vorba, acesta suna ca un apel privat de la persoana care l-a început. Acum, imediat ce WinZapp află grupul, alerta și fereastra apelului îi afișează și îi rostesc numele.
 - Canale: când lipiți sau scrieți un link într-o actualizare a unui canal pe care îl administrați, WinZapp generează acum previzualizarea linkului, ca în conversații, cu butonul „Eliminați previzualizarea linkului”.
-- Asocierea prin număr de telefon (Neonize): când telefonul cere un cod nou în timpul asocierii, WinZapp arată codul nou în fereastră, cu sunetul și anunțul cititorului de ecran. Înainte, codul vechi rămânea pe ecran, dar nu mai funcționa.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Name the group of a ringing Neonize group call (#1378) (#1383)
-- Make "Listen from here" start a voice message that is not playing (#1385)
-- Show the link preview when posting in a channel (#1387)
-- Neonize 0.15.0: port the patches and approve the release (#1382)
-- Changelog: new pairing code when the phone asks for one (Neonize) (#1389)
-- Start the Neonize bridge on another port when the configured one is taken (#1388)
+- Asocierea prin număr de telefon (Neonize): când telefonul cere un cod nou în timpul asocierii, WinZapp arată codul nou în fereastră, cu sunetul și anunțul cititorului de ecran. Înainte, codul vechi rămânea pe ecran, dar nu mai funcționa.
+- Notificări: limita de notificări pe secundă se aplică acum fiecărei conversații, iar grupurile și conversațiile private sunt numărate separat, astfel că un grup foarte activ nu mai reduce la tăcere un mesaj privat. Când multe conversații primesc mesaje în același timp, doar primele redau sunetul, câteva în plus afișează notificarea fără sunet, iar restul rămân în listă ca necitite (PR 1380, de tareh7z).
+- Notificări: cu Nu deranja din Windows activat, WinZapp reduce la tăcere doar propriul sunet și vorbirea, iar notificarea în sine rămâne în grija Windows, care o afișează sau o păstrează în centrul de notificări (PR 1380, de tareh7z).
+- Notificări: un mesaj pe care sincronizarea îl salva cu o clipă înainte să sosească în direct nu reda sunet și nu afișa notificare. Acum este anunțat ca celelalte, o singură dată (PR 1380, de tareh7z).
+- Transcriere (issue 1386): pe calculatoarele cu placă NVIDIA, placa nu mai rămâne pornită, cu ventilatoarele în funcțiune, până când închideți WinZapp. Verificarea plăcii făcută înainte de transcriere rulează acum într-un proces separat, care se încheie imediat după. După o transcriere chiar pe placă cu faster-whisper sau o traducere pe ea cu un model local, placa rămâne încă pornită până când închideți WinZapp.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Decide the sound and banner of a message in one place (#1384)
+- Fix the flaky UI watchdog no-stall test that failed the alpha (#1391)
+- Probe the GPU in a child process so the card can sleep after transcribing (#1390)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2826,13 +2830,14 @@ CORECTĂRI
 - التحديثات: كان مكافح الفيروسات في ويندوز (Windows Defender) قد يبلغ عن حصان طروادة أثناء تثبيت WinZapp لتحديث، لأن التثبيت وإشعار التحديث المثبت عند الخروج كانا يستخدمان نصوص PowerShell مخفية. أصبح كلاهما الآن يتم عبر برنامج صغير خاص بـ WinZapp، دون PowerShell.
 - المكالمات الجماعية (Neonize، issue 1378): عندما كان WhatsApp يدعو إلى مكالمة جماعية دون تحديد المجموعة، كانت ترن كأنها مكالمة خاصة ممن بدأها. الآن، بمجرد أن يعرف WinZapp المجموعة، يعرض تنبيه المكالمة ونافذتها اسمها وينطقانه.
 - القنوات: عند لصق رابط أو كتابته في تحديث لقناة تديرها، ينشئ WinZapp الآن معاينة الرابط كما في المحادثات، مع زر «إزالة معاينة الرابط».
-- الاقتران برقم الهاتف (Neonize): عندما يطلب الهاتف رمزًا جديدًا أثناء الاقتران، يعرض WinZapp الرمز الجديد في النافذة مع الصوت وإعلان قارئ الشاشة. في السابق كان الرمز القديم يبقى على الشاشة لكنه لا يعمل بعد الآن.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Name the group of a ringing Neonize group call (#1378) (#1383)
-- Make "Listen from here" start a voice message that is not playing (#1385)
-- Show the link preview when posting in a channel (#1387)
-- Neonize 0.15.0: port the patches and approve the release (#1382)
-- Changelog: new pairing code when the phone asks for one (Neonize) (#1389)
-- Start the Neonize bridge on another port when the configured one is taken (#1388)
+- الاقتران برقم الهاتف (Neonize): عندما يطلب الهاتف رمزًا جديدًا أثناء الاقتران، يعرض WinZapp الرمز الجديد في النافذة مع الصوت وإعلان قارئ الشاشة. في السابق كان الرمز القديم يبقى على الشاشة لكنه لا يعمل بعد الآن.
+- الإشعارات: يُطبَّق حد الإشعارات في الثانية الآن على كل دردشة على حدة، وتُحتسب المجموعات والدردشات الخاصة كلٌّ على حدة، فلم تعد مجموعة نشطة جدًا تُسكت رسالة خاصة. عندما تتلقى دردشات كثيرة رسائل في الوقت نفسه، يصدر الصوت للأولى فقط، ويظهر لعدد قليل آخر إشعار بلا صوت، وتبقى البقية في القائمة غير مقروءة (PR 1380، بواسطة tareh7z).
+- الإشعارات: عند تشغيل «عدم الإزعاج» في Windows يُسكت WinZapp صوته ونطقه فقط، ويُترك الإشعار نفسه لـ Windows، الذي يعرضه أو يحتفظ به في مركز الإشعارات (PR 1380، بواسطة tareh7z).
+- الإشعارات: الرسالة التي كانت المزامنة تحفظها قبل وصولها المباشر بلحظة لم يكن يصدر لها صوت ولا إشعار. أصبحت الآن تُعلن مثل غيرها، مرة واحدة فقط (PR 1380، بواسطة tareh7z).
+- النسخ إلى نص (issue 1386): في الحواسيب المزوّدة ببطاقة NVIDIA، لم تعد البطاقة تبقى مشغّلة والمراوح تدور إلى أن تغلق WinZapp. أصبح فحص البطاقة الذي يسبق النسخ يجري في عملية منفصلة تنتهي بعده مباشرة. أما بعد النسخ على البطاقة نفسها باستخدام faster-whisper أو الترجمة عليها بنموذج محلي، فتبقى مشغّلة إلى أن تغلق WinZapp.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Decide the sound and banner of a message in one place (#1384)
+- Fix the flaky UI watchdog no-stall test that failed the alpha (#1391)
+- Probe the GPU in a child process so the card can sleep after transcribing (#1390)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
@@ -3178,13 +3183,14 @@ CORREZIONI
 - Aggiornamenti: Windows Defender poteva segnalare un trojan mentre WinZapp installava un aggiornamento, perché l'installazione e l'avviso di aggiornamento installato all'uscita usavano script nascosti di PowerShell. Ora entrambi sono svolti da un piccolo programma di WinZapp, senza PowerShell.
 - Chiamate di gruppo (Neonize, issue 1378): quando WhatsApp invitava a una chiamata di gruppo senza indicare il gruppo, squillava come una chiamata privata di chi l'aveva avviata. Ora, appena WinZapp scopre il gruppo, l'avviso e la finestra della chiamata ne mostrano e annunciano il nome.
 - Canali: quando incolli o scrivi un link in un aggiornamento di un canale che amministri, WinZapp ora genera l'anteprima del link, come nelle chat, con il pulsante "Rimuovi l'anteprima del link".
-- Abbinamento con il numero (Neonize): quando il telefono chiede un nuovo codice durante l'abbinamento, WinZapp mostra il nuovo codice nella finestra, con il suono e l'annuncio dello screen reader. Prima il vecchio codice restava sullo schermo, ma non funzionava più.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Name the group of a ringing Neonize group call (#1378) (#1383)
-- Make "Listen from here" start a voice message that is not playing (#1385)
-- Show the link preview when posting in a channel (#1387)
-- Neonize 0.15.0: port the patches and approve the release (#1382)
-- Changelog: new pairing code when the phone asks for one (Neonize) (#1389)
-- Start the Neonize bridge on another port when the configured one is taken (#1388)
+- Abbinamento con il numero (Neonize): quando il telefono chiede un nuovo codice durante l'abbinamento, WinZapp mostra il nuovo codice nella finestra, con il suono e l'annuncio dello screen reader. Prima il vecchio codice restava sullo schermo, ma non funzionava più.
+- Notifiche: il limite di notifiche al secondo ora vale per ogni chat, e gruppi e chat private sono contati a parte, quindi un gruppo molto attivo non silenzia più un messaggio privato. Quando molte chat ricevono messaggi nello stesso momento, solo le prime suonano, qualche altra mostra la notifica senza suono e le restanti rimangono nell'elenco come non lette (PR 1380, di tareh7z).
+- Notifiche: con Non disturbare di Windows attivo, WinZapp silenzia solo il proprio suono e la lettura vocale, e la notifica in sé è lasciata a Windows, che la mostra o la conserva nel centro notifiche (PR 1380, di tareh7z).
+- Notifiche: un messaggio che la sincronizzazione salvava un istante prima che arrivasse in diretta non emetteva suono né notifica. Ora viene segnalato come gli altri, una sola volta (PR 1380, di tareh7z).
+- Trascrizione (issue 1386): sui computer con scheda NVIDIA, la scheda non resta più accesa, con le ventole in funzione, finché non chiudi WinZapp. Il controllo della scheda fatto prima di trascrivere ora viene eseguito in un processo separato che termina subito dopo. Dopo aver trascritto sulla scheda stessa con faster-whisper, o tradotto su di essa con un modello locale, resta ancora accesa finché non chiudi WinZapp.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Decide the sound and banner of a message in one place (#1384)
+- Fix the flaky UI watchdog no-stall test that failed the alpha (#1391)
+- Probe the GPU in a child process so the card can sleep after transcribing (#1390)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -3530,7 +3536,20 @@ OPRAVY
 - Aktualizace: Windows Defender mohl během instalace aktualizace WinZappu hlásit trojského koně, protože instalace a upozornění na aktualizaci nainstalovanou při ukončení používaly skryté skripty PowerShellu. Obojí teď zajišťuje malý program samotného WinZappu, bez PowerShellu.
 - Skupinové hovory (Neonize, issue 1378): když WhatsApp pozval na skupinový hovor a neuvedl skupinu, vyzváněl jako soukromý hovor od toho, kdo ho zahájil. Nyní, jakmile WinZapp skupinu zjistí, upozornění i okno hovoru zobrazí a přečtou její název.
 - Kanály: když do aktualizace kanálu, který spravujete, vložíte nebo napíšete odkaz, WinZapp nyní vytvoří náhled odkazu jako v chatech, s tlačítkem „Odebrat náhled odkazu“.
-- Párování přes telefonní číslo (Neonize): když telefon během párování požádá o nový kód, WinZapp ho ukáže v okně se zvukem a hlášením čtečky obrazovky. Dříve na obrazovce zůstal starý kód, který už nefungoval.</description>
+- Párování přes telefonní číslo (Neonize): když telefon během párování požádá o nový kód, WinZapp ho ukáže v okně se zvukem a hlášením čtečky obrazovky. Dříve na obrazovce zůstal starý kód, který už nefungoval.
+- Oznámení: limit oznámení za sekundu se nyní uplatňuje pro každý chat zvlášť a skupiny a soukromé chaty se počítají zvlášť, takže velmi aktivní skupina už neztiší soukromou zprávu. Když dostane zprávy mnoho chatů najednou, zvuk přehrají jen první, několik dalších zobrazí oznámení bez zvuku a ostatní zůstanou v seznamu jako nepřečtené (PR 1380, od tareh7z).
+- Oznámení: když je v systému Windows zapnuto Nerušit, WinZapp ztiší jen vlastní zvuk a hlas, a samotné oznámení nechá na Windows, které ho zobrazí nebo uloží do centra oznámení (PR 1380, od tareh7z).
+- Oznámení: zpráva, kterou synchronizace uložila těsně před jejím živým doručením, nepřehrála zvuk a nezobrazila oznámení. Nyní se ohlásí jako ostatní, jen jednou (PR 1380, od tareh7z).
+- Přepis (issue 1386): na počítačích s kartou NVIDIA už karta nezůstává zapnutá, s běžícími ventilátory, dokud WinZapp nezavřete. Kontrola karty prováděná před přepisem teď běží v samostatném procesu, který hned potom skončí. Po přepisu přímo na kartě pomocí faster-whisper nebo po překladu na ní místním modelem zůstává karta stále zapnutá, dokud WinZapp nezavřete.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6407alpha/WinZapp-macOS-arm64.zip" length="350464590" type="application/octet-stream" sparkle:edSignature="dCrcfRwR7Ktlosr6GJ3/lhGhhR5nUsWe7K48csQoRjYelWKFw5r6++e9+foXx1n71+LocriPK+GRtPcMdQqXBQ=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6390alpha</title>
+      <pubDate>Fri, 25 Dec 2026 18:39:33 +0000</pubDate>
+      <sparkle:version>3.1.0.63901</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6390alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6390alpha/WinZapp-macOS-arm64.zip" length="350465071" type="application/octet-stream" sparkle:edSignature="4e1Vli7OEUCgULk3XK7zJ/5TUpRrzwsoyJL3ezXOg9UKaoJGJZyP2ANh6EvcYeF0cUqfyej/ER6aJE9nevLECQ=="></enclosure>
     </item>
     <item>
@@ -3559,15 +3578,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6377alpha/WinZapp-macOS-arm64.zip" length="350581395" type="application/octet-stream" sparkle:edSignature="R5MHN4QsjgZd9Zmvj3sZZxOje8k2Bn2Fs1dpCJtQ/UFoYnVV0LM+xlOf+C5jyS/V1v/VaLs9KQzh5tTTUuENAw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6376alpha</title>
-      <pubDate>Thu, 24 Dec 2026 19:45:29 +0000</pubDate>
-      <sparkle:version>3.1.0.63761</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6376alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6376alpha/WinZapp-macOS-arm64.zip" length="350110943" type="application/octet-stream" sparkle:edSignature="xyAzRy3paw24MCZ7SQZRxscqjWHmmKyUS4fLRx8bBxlvVDdfqugZ1SXkvnWQqA3uc/cRWwCSLdEcm1tJx/PXDA=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -4685,6 +4695,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: c/JUz5FnlPQL7ttJ7o27sFFxRT4U5OcFHJJNbqRTJlDYlpmw5coIAp2xBEHVb/EssNS2kStLcwWOVpZgsnfPCg==
-length: 1407484
+edSignature: O/kmlSWIxSApeAUeZ6vQDQ6VBHFF+tQXbHlcwdlmqcOhourPj+46Asv6NeqtngjQHTCVmb3a4x0hLXSKpolZDg==
+length: 1418541
 -->
