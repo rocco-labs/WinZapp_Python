@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6378alpha</title>
-      <pubDate>Thu, 24 Dec 2026 23:23:25 +0000</pubDate>
-      <sparkle:version>3.1.0.63781</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6378alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6379alpha</title>
+      <pubDate>Fri, 25 Dec 2026 16:55:24 +0000</pubDate>
+      <sparkle:version>3.1.0.63791</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6379alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
+      <description xml:lang="en" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.116 and 2.10.117 (#1381)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -355,7 +355,7 @@ FIXES
 - Notifications: a chat's notification now goes as soon as the chat is read, even on the phone or another device, and when the message it shows is deleted. Each chat has its own notification, also after WinZapp restarts, and a reply reads as "Name replied to you: text" (PR 1370, by tareh7z).
 - Neonize: after the session restarted, the connection could drop on its own a few minutes later, and WinZapp kept refreshing the chats every few minutes. The new session is no longer brought down by the one that was closed.
 - Updates: Windows Defender could report a Trojan while WinZapp was installing an update, because the installation and the notice of an update installed on exit ran hidden PowerShell scripts. Both are now done by a small program of WinZapp's own, without PowerShell.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.116 and 2.10.117 (#1381)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -699,7 +699,7 @@ CORREÇÕES
 - Notificações: a notificação de uma conversa agora some assim que ela é lida, mesmo no celular ou em outro aparelho, e quando a mensagem mostrada é apagada. Cada conversa tem a sua notificação, inclusive depois de reiniciar o WinZapp, e uma resposta é lida como "Fulano respondeu a você: texto" (PR 1370, de tareh7z).
 - Neonize: depois de a sessão ser reiniciada, a conexão podia cair sozinha alguns minutos depois, e o WinZapp voltava a atualizar as conversas a cada poucos minutos. A sessão nova não é mais derrubada pela que foi encerrada.
 - Atualizações: o Windows Defender podia acusar um cavalo de Troia enquanto o WinZapp instalava uma atualização, porque a instalação e o aviso de atualização instalada ao sair usavam scripts ocultos do PowerShell. Agora os dois são feitos por um pequeno programa do próprio WinZapp, sem PowerShell.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.116 and 2.10.117 (#1381)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -1043,7 +1043,7 @@ CORREÇÕES
 - Notificações: a notificação de uma conversa desaparece agora assim que é lida, mesmo no telemóvel ou noutro dispositivo, e quando a mensagem mostrada é apagada. Cada conversa tem a sua notificação, mesmo depois de reiniciar o WinZapp, e uma resposta é lida como "Fulano respondeu a si: texto" (PR 1370, de tareh7z).
 - Neonize: depois de a sessão ser reiniciada, a ligação podia cair sozinha alguns minutos depois, e o WinZapp voltava a atualizar as conversas a cada poucos minutos. A nova sessão já não é derrubada pela que foi encerrada.
 - Atualizações: o Windows Defender podia acusar um cavalo de Troia enquanto o WinZapp instalava uma atualização, porque a instalação e o aviso de atualização instalada ao sair usavam scripts ocultos do PowerShell. Agora os dois são feitos por um pequeno programa do próprio WinZapp, sem PowerShell.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
+      <description xml:lang="es" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.116 and 2.10.117 (#1381)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1387,7 +1387,7 @@ CORRECCIONES
 - Notificaciones: la notificación de un chat desaparece ahora en cuanto se lee, también en el teléfono u otro dispositivo, y cuando se elimina el mensaje que muestra. Cada chat tiene su propia notificación, incluso tras reiniciar WinZapp, y una respuesta se lee como "Nombre te ha respondido: texto" (PR 1370, de tareh7z).
 - Neonize: después de reiniciarse la sesión, la conexión podía caerse sola unos minutos más tarde y WinZapp volvía a actualizar los chats cada pocos minutos. La sesión nueva ya no se cae por culpa de la que se cerró.
 - Actualizaciones: Windows Defender podía detectar un troyano mientras WinZapp instalaba una actualización, porque la instalación y el aviso de actualización instalada al salir usaban scripts ocultos de PowerShell. Ahora los dos los hace un pequeño programa del propio WinZapp, sin PowerShell.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
+      <description xml:lang="pl" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.116 and 2.10.117 (#1381)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1731,7 +1731,7 @@ POPRAWKI
 - Powiadomienia: powiadomienie czatu znika teraz, gdy tylko czat zostanie przeczytany, także na telefonie lub innym urządzeniu, oraz gdy pokazana wiadomość zostanie usunięta. Każdy czat ma własne powiadomienie, również po ponownym uruchomieniu WinZapp, a odpowiedź jest czytana jako "Odpowiedź od Gustavo do Ciebie: tekst" (PR 1370, tareh7z).
 - Neonize: po ponownym uruchomieniu sesji połączenie mogło samo zerwać się kilka minut później, a WinZapp co kilka minut ponownie odświeżał czaty. Nowa sesja nie jest już zamykana przez tę, która została zakończona.
 - Aktualizacje: Windows Defender mógł zgłaszać trojana podczas instalowania aktualizacji przez WinZapp, ponieważ instalacja i powiadomienie o aktualizacji zainstalowanej przy zamykaniu korzystały z ukrytych skryptów PowerShell. Teraz oba zadania wykonuje mały program samego WinZapp, bez PowerShell.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
+      <description xml:lang="tr" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.116 and 2.10.117 (#1381)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -2075,7 +2075,7 @@ DÜZELTMELER
 - Bildirimler: bir sohbetin bildirimi artık sohbet okunur okunmaz (telefonda veya başka bir cihazda bile) ve gösterilen ileti silindiğinde kaybolur. WinZapp yeniden başlatıldıktan sonra da her sohbetin kendi bildirimi vardır ve bir yanıt "Ad size yanıt verdi: metin" biçiminde okunur (PR 1370, tareh7z).
 - Neonize: oturum yeniden başlatıldıktan sonra bağlantı birkaç dakika içinde kendiliğinden kopabiliyor ve WinZapp sohbetleri birkaç dakikada bir yeniden yeniliyordu. Yeni oturum artık kapatılan oturum yüzünden düşmüyor.
 - Güncellemeler: WinZapp bir güncellemeyi yüklerken Windows Defender truva atı uyarısı verebiliyordu, çünkü yükleme ve çıkışta yüklenen güncelleme bildirimi gizli PowerShell betikleri kullanıyordu. Artık ikisini de WinZapp'in kendi küçük programı, PowerShell olmadan yapıyor.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
+      <description xml:lang="ro" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.116 and 2.10.117 (#1381)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2419,7 +2419,7 @@ CORECTĂRI
 - Notificări: notificarea unei conversații dispare acum imediat ce este citită, chiar și pe telefon sau pe alt dispozitiv, și când mesajul afișat este șters. Fiecare conversație are propria notificare, și după repornirea WinZapp, iar un răspuns se citește ca "Nume v-a răspuns: text" (PR 1370, de la tareh7z).
 - Neonize: după repornirea sesiunii, conexiunea putea să cadă singură câteva minute mai târziu, iar WinZapp reîmprospăta conversațiile la fiecare câteva minute. Sesiunea nouă nu mai este închisă de cea care s-a încheiat.
 - Actualizări: Windows Defender putea semnala un troian în timp ce WinZapp instala o actualizare, deoarece instalarea și anunțul despre actualizarea instalată la ieșire foloseau scripturi PowerShell ascunse. Acum amândouă sunt făcute de un mic program al WinZapp, fără PowerShell.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
+      <description xml:lang="ar" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.116 and 2.10.117 (#1381)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2763,7 +2763,7 @@ CORECTĂRI
 - الإشعارات: يختفي الآن إشعار الدردشة بمجرد قراءتها، حتى على الهاتف أو على جهاز آخر، وكذلك عند حذف الرسالة المعروضة فيه. لكل دردشة إشعارها الخاص، حتى بعد إعادة تشغيل WinZapp، ويُقرأ الرد بصيغة "رد من الاسم عليك: النص" (PR 1370، من tareh7z).
 - Neonize: بعد إعادة تشغيل الجلسة، كان الاتصال قد ينقطع من تلقاء نفسه بعد بضع دقائق، وكان WinZapp يعيد تحديث الدردشات كل بضع دقائق. لم تعد الجلسة الجديدة تُغلق بسبب الجلسة التي انتهت.
 - التحديثات: كان مكافح الفيروسات في ويندوز (Windows Defender) قد يبلغ عن حصان طروادة أثناء تثبيت WinZapp لتحديث، لأن التثبيت وإشعار التحديث المثبت عند الخروج كانا يستخدمان نصوص PowerShell مخفية. أصبح كلاهما الآن يتم عبر برنامج صغير خاص بـ WinZapp، دون PowerShell.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
+      <description xml:lang="it" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.116 and 2.10.117 (#1381)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
@@ -3107,7 +3107,7 @@ CORREZIONI
 - Notifiche: la notifica di una chat ora scompare appena la chat viene letta, anche sul telefono o su un altro dispositivo, e quando il messaggio mostrato viene eliminato. Ogni chat ha la propria notifica, anche dopo il riavvio di WinZapp, e una risposta viene letta come "Nome ti ha risposto: testo" (PR 1370, di tareh7z).
 - Neonize: dopo il riavvio della sessione, la connessione poteva cadere da sola qualche minuto dopo e WinZapp continuava ad aggiornare le chat ogni pochi minuti. La nuova sessione non viene più chiusa da quella terminata.
 - Aggiornamenti: Windows Defender poteva segnalare un trojan mentre WinZapp installava un aggiornamento, perché l'installazione e l'avviso di aggiornamento installato all'uscita usavano script nascosti di PowerShell. Ora entrambi sono svolti da un piccolo programma di WinZapp, senza PowerShell.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- File a contact's broadcast list message in their conversation (Neonize) (#1379)
+      <description xml:lang="cs" sparkle:format="plain-text">- Approve WPPConnect Server 2.10.116 and 2.10.117 (#1381)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -3451,6 +3451,15 @@ OPRAVY
 - Oznámení: oznámení chatu nyní zmizí, jakmile je chat přečten, i na telefonu nebo jiném zařízení, a také když je zobrazená zpráva smazána. Každý chat má vlastní oznámení, i po restartu WinZappu, a odpověď se čte jako "Odpověď od Gustavo pro vás: text" (PR 1370, od tareh7z).
 - Neonize: po restartu relace se připojení mohlo o několik minut později samo přerušit a WinZapp každých pár minut znovu obnovoval chaty. Novou relaci už neukončí ta, která byla zavřena.
 - Aktualizace: Windows Defender mohl během instalace aktualizace WinZappu hlásit trojského koně, protože instalace a upozornění na aktualizaci nainstalovanou při ukončení používaly skryté skripty PowerShellu. Obojí teď zajišťuje malý program samotného WinZappu, bez PowerShellu.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6379alpha/WinZapp-macOS-x86_64.zip" length="390192111" type="application/octet-stream" sparkle:edSignature="xtFq+6C72ZqMRY3BytHpGlNDqE+HffREWc/pRrYbx4mgeq7ZooDjhfIlBEw7oMlb3ntsrhKhL/I2eA7LSLFPAg=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6378alpha</title>
+      <pubDate>Thu, 24 Dec 2026 23:23:25 +0000</pubDate>
+      <sparkle:version>3.1.0.63781</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6378alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6378alpha/WinZapp-macOS-x86_64.zip" length="390320972" type="application/octet-stream" sparkle:edSignature="TCOUOje9FEvXgPUjlCSHFbC+kW+/jzPkzNjsIbfftOt23A/EaubUYHcKNmOlqebfK4HZEd928+y+b7cTOMtDBg=="></enclosure>
     </item>
     <item>
@@ -3479,15 +3488,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6375alpha/WinZapp-macOS-x86_64.zip" length="389881843" type="application/octet-stream" sparkle:edSignature="kHNUJhO2dhlgqssRKWgEVtDD96CxtDc2Q129JI4dp8ryfnU4hERXjKax09xmh5tMnqb6h9n4RBxkuV/Rp6ylAQ=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6374alpha</title>
-      <pubDate>Thu, 24 Dec 2026 00:32:08 +0000</pubDate>
-      <sparkle:version>3.1.0.63741</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6374alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6374alpha/WinZapp-macOS-x86_64.zip" length="391208999" type="application/octet-stream" sparkle:edSignature="d9Mdo5HwjZAWq7cLFwTef0c53nk3dAAH6Nd6dp3pClIyM6XXF7E2dCZdUw74zLhT0fn4Lj2Uhw0BwY7UiAm1BQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -4605,6 +4605,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: eNB/66J2KlfsWjSLqJIz1TaxIMxGp8KLjemZbIOjXVq/UApkqQhYqKLLIbvu4IAjh2YccffbIGdXugIh4gamCQ==
-length: 1394095
+edSignature: BCFwuHOLhJAsCbTkE00oUQqYY1Wdr1jzBVRcMYZ1FVUitKzJEU+R+4sR8IpQOe+4VU/+MaWLe0KKF98roYVECg==
+length: 1393855
 -->
