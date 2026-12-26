@@ -5,13 +5,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6418alpha</title>
-      <pubDate>Sat, 26 Dec 2026 01:55:18 +0000</pubDate>
-      <sparkle:version>3.1.0.64181</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6418alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6428alpha</title>
+      <pubDate>Sat, 26 Dec 2026 03:17:01 +0000</pubDate>
+      <sparkle:version>3.1.0.64281</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6428alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
+      <description xml:lang="en" sparkle:format="plain-text">- Stop counting a deleted message as unread (#1396)
+- Say when a recorded voice message has no sound (#1397)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -198,6 +199,7 @@ WHAT'S NEW
 
 FIXES
 
+- Silent voice messages: when a recording captures no sound at all, WinZapp now says that the recorded audio has no sound, in chats and in status, so you can check your microphone. If noise reduction erases all the sound of a recording that had audio, it counts as a failed reduction (the message is sent without it or kept pending, as you chose). The log now also records which microphone was used and how loud the recording was.
 - Security: with WPPConnect, photos, videos, audio and other received files are now only ever downloaded from WhatsApp's own servers. Before, a specially crafted message could make WinZapp connect to an address chosen by the sender.
 - Calls (Neonize): closing WinZapp or disconnecting the account during a call now hangs up first. Before, the other person could stay in a silent call until WhatsApp ended it. Disconnecting the account, on either engine, also closes the call window and the microphone, and a call still ringing here stops ringing.
 - Forwarding: a chat you selected before searching now still gets the message when the search hides it. Before, it was left out without any warning. WinZapp says the names of the selected chats that the search is not showing.
@@ -363,8 +365,10 @@ FIXES
 - Notifications: with Windows Do Not Disturb on, WinZapp silences only its own sound and speech, and the notification itself is left to Windows, which shows it or keeps it in the notification center (PR 1380, by tareh7z).
 - Notifications: a message that a sync saved just before it arrived live made no sound and no notification. It is now announced like the others, only once (PR 1380, by tareh7z).
 - Transcription (issue 1386): on computers with an NVIDIA card, the card no longer stays powered on, with the fans running, until you close WinZapp. The card check made before transcribing now runs in a separate process that ends right after. The same goes for a faster-whisper or local translation model that uses the card: it now runs in a separate process, and the card goes back to sleep when the model is released (after a few idle minutes; with keeping the model loaded turned on, the transcription one stays on the card).
-- Calls (issue 1378): the WinZapp log now records what asked to hang up a call (button, shortcut, global key or closing the window), to investigate calls that seem to drop on their own.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
+- Calls (issue 1378): the WinZapp log now records what asked to hang up a call (button, shortcut, global key or closing the window), to investigate calls that seem to drop on their own.
+- Unread separator: when someone deletes for everyone a message you hadn't read yet, it no longer counts as unread. Before, the chat kept 1 unread message and the separator appeared above a message you had already read.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Stop counting a deleted message as unread (#1396)
+- Say when a recorded voice message has no sound (#1397)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -551,6 +555,7 @@ NOVIDADES
 
 CORREÇÕES
 
+- Mensagens de voz sem som: quando a gravação não capta nenhum áudio, o WinZapp agora avisa que o áudio está sem som, no chat e no status, para você conferir o microfone. Se a redução de ruído apagar todo o som de uma gravação que tinha áudio, isso conta como falha da redução (a mensagem é enviada sem ela ou fica pendente, conforme a sua escolha). O log também passa a registrar o microfone usado e o volume gravado.
 - Segurança: com o WPPConnect, fotos, vídeos, áudios e outros arquivos recebidos agora só são baixados dos servidores do próprio WhatsApp. Antes, uma mensagem preparada de propósito podia fazer o WinZapp se conectar a um endereço escolhido por quem a enviou.
 - Ligações (Neonize): fechar o WinZapp ou desconectar a conta durante uma ligação agora desliga a ligação primeiro. Antes, a outra pessoa podia ficar numa ligação muda até o WhatsApp encerrá-la. Desconectar a conta, em qualquer um dos motores, também fecha a janela da ligação e o microfone, e uma ligação que ainda esteja tocando aqui para de tocar.
 - Encaminhar: uma conversa que você marcou antes de pesquisar agora recebe a mensagem mesmo quando a pesquisa a esconde. Antes, ela ficava de fora sem nenhum aviso. O WinZapp fala os nomes das conversas marcadas que a pesquisa não está mostrando.
@@ -716,8 +721,10 @@ CORREÇÕES
 - Notificações: com o Não perturbe do Windows ligado, o WinZapp silencia só o próprio som e a fala, e a notificação em si fica por conta do Windows, que a mostra ou a guarda na central de notificações (PR 1380, de tareh7z).
 - Notificações: uma mensagem que a sincronização salvava um instante antes de ela chegar ao vivo não tocava som nem notificava. Agora ela é avisada como as outras, uma única vez (PR 1380, de tareh7z).
 - Transcrição (issue 1386): em computadores com placa NVIDIA, a placa não fica mais ligada, com os ventiladores girando, até você fechar o WinZapp. A verificação da placa feita antes de transcrever agora roda num processo separado que termina em seguida. O mesmo vale para o modelo do faster-whisper ou de tradução local que usa a placa: ele agora roda num processo separado, e a placa volta a dormir quando o modelo é liberado (depois de alguns minutos sem uso; com "Manter o modelo carregado na memória" ligado, o da transcrição continua na placa).
-- Ligações (issue 1378): o log do WinZapp agora registra o que pediu para desligar uma ligação (botão, atalho, tecla global ou fechar a janela), para investigar ligações que parecem cair sozinhas.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
+- Ligações (issue 1378): o log do WinZapp agora registra o que pediu para desligar uma ligação (botão, atalho, tecla global ou fechar a janela), para investigar ligações que parecem cair sozinhas.
+- Separador de não lidas: quando alguém apaga para todos uma mensagem que você ainda não tinha lido, ela deixa de contar como não lida. Antes, a conversa continuava com 1 mensagem não lida e o separador aparecia antes de uma mensagem que você já tinha lido.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Stop counting a deleted message as unread (#1396)
+- Say when a recorded voice message has no sound (#1397)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -904,6 +911,7 @@ NOVIDADES
 
 CORREÇÕES
 
+- Mensagens de voz sem som: quando a gravação não capta nenhum áudio, o WinZapp passa a avisar que o áudio não tem som, nas conversas e no estado, para verificar o microfone. Se a redução de ruído apagar todo o som de uma gravação que tinha áudio, isso conta como falha da redução (a mensagem é enviada sem ela ou fica pendente, conforme a sua escolha). O registo passa também a indicar o microfone usado e o volume gravado.
 - Segurança: com o WPPConnect, fotografias, vídeos, áudios e outros ficheiros recebidos passam a ser descarregados apenas dos servidores do próprio WhatsApp. Antes, uma mensagem preparada de propósito podia fazer o WinZapp ligar-se a um endereço escolhido por quem a enviou.
 - Chamadas (Neonize): fechar o WinZapp ou desconectar a conta durante uma chamada agora desliga primeiro a chamada. Antes, a outra pessoa podia ficar numa chamada em silêncio até o WhatsApp a terminar. Desconectar a conta, em qualquer um dos motores, também fecha a janela da chamada e o microfone, e uma chamada que ainda esteja a tocar aqui deixa de tocar.
 - Reencaminhar: uma conversa que selecionou antes de pesquisar recebe agora a mensagem mesmo quando a pesquisa a esconde. Antes, ficava de fora sem qualquer aviso. O WinZapp diz os nomes das conversas selecionadas que a pesquisa não está a mostrar.
@@ -1069,8 +1077,10 @@ CORREÇÕES
 - Notificações: com o Não incomodar do Windows ativado, o WinZapp silencia apenas o próprio som e a fala, e a notificação em si fica a cargo do Windows, que a mostra ou a guarda no centro de notificações (PR 1380, de tareh7z).
 - Notificações: uma mensagem que a sincronização guardava um instante antes de ela chegar em direto não tocava som nem notificava. Agora é avisada como as outras, uma única vez (PR 1380, de tareh7z).
 - Transcrição (issue 1386): em computadores com placa NVIDIA, a placa já não fica ligada, com as ventoinhas a rodar, até fechar o WinZapp. A verificação da placa feita antes de transcrever corre agora num processo separado que termina logo a seguir. O mesmo se aplica ao modelo do faster-whisper ou de tradução local que usa a placa: corre agora num processo separado, e a placa volta a suspender-se quando o modelo é libertado (após alguns minutos sem uso; com a opção de manter o modelo carregado ligada, o da transcrição continua na placa).
-- Chamadas (issue 1378): o registo do WinZapp passa a indicar o que pediu para desligar uma chamada (botão, atalho, tecla global ou fechar a janela), para investigar chamadas que parecem cair sozinhas.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
+- Chamadas (issue 1378): o registo do WinZapp passa a indicar o que pediu para desligar uma chamada (botão, atalho, tecla global ou fechar a janela), para investigar chamadas que parecem cair sozinhas.
+- Separador de mensagens por ler: quando alguém elimina para todos uma mensagem que ainda não tinha lido, ela deixa de contar como por ler. Antes, a conversa continuava com 1 mensagem por ler e o separador aparecia antes de uma mensagem que já tinha lido.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Stop counting a deleted message as unread (#1396)
+- Say when a recorded voice message has no sound (#1397)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1257,6 +1267,7 @@ NOVEDADES
 
 CORRECCIONES
 
+- Mensajes de voz sin sonido: cuando una grabación no capta ningún audio, WinZapp ahora avisa de que el audio grabado no tiene sonido, en los chats y en los estados, para que compruebes el micrófono. Si la reducción de ruido borra todo el sonido de una grabación que tenía audio, cuenta como un fallo de la reducción (el mensaje se envía sin ella o queda pendiente, según lo que hayas elegido). El registro también indica el micrófono usado y el volumen grabado.
 - Seguridad: con WPPConnect, las fotos, los vídeos, los audios y los demás archivos recibidos se descargan ahora solo de los servidores del propio WhatsApp. Antes, un mensaje preparado a propósito podía hacer que WinZapp se conectara a una dirección elegida por quien lo enviaba.
 - Llamadas (Neonize): cerrar WinZapp o desconectar la cuenta durante una llamada ahora cuelga primero. Antes, la otra persona podía quedarse en una llamada en silencio hasta que WhatsApp la terminaba. Desconectar la cuenta, en cualquiera de los dos motores, también cierra la ventana de la llamada y el micrófono, y una llamada que todavía esté sonando aquí deja de sonar.
 - Reenviar: un chat que seleccionaste antes de buscar recibe ahora el mensaje aunque la búsqueda lo oculte. Antes se quedaba fuera sin ningún aviso. WinZapp dice los nombres de los chats seleccionados que la búsqueda no muestra.
@@ -1422,8 +1433,10 @@ CORRECCIONES
 - Notificaciones: con No molestar de Windows activado, WinZapp silencia solo su propio sonido y la lectura en voz alta, y la notificación en sí queda en manos de Windows, que la muestra o la guarda en el centro de notificaciones (PR 1380, de tareh7z).
 - Notificaciones: un mensaje que la sincronización guardaba un instante antes de que llegara en directo no sonaba ni notificaba. Ahora se avisa como los demás, una sola vez (PR 1380, de tareh7z).
 - Transcripción (issue 1386): en equipos con tarjeta NVIDIA, la tarjeta ya no se queda encendida, con los ventiladores girando, hasta que cierras WinZapp. La comprobación de la tarjeta que se hace antes de transcribir ahora se ejecuta en un proceso aparte que termina enseguida. Lo mismo vale para el modelo de faster-whisper o de traducción local que usa la tarjeta: ahora se ejecuta en un proceso aparte y la tarjeta vuelve a suspenderse cuando el modelo se libera (tras unos minutos sin uso; con la opción de mantener el modelo cargado activada, el de transcripción sigue en la tarjeta).
-- Llamadas (issue 1378): el registro de WinZapp ahora anota qué pidió colgar una llamada (botón, atajo, tecla global o cerrar la ventana), para investigar llamadas que parecen cortarse solas.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
+- Llamadas (issue 1378): el registro de WinZapp ahora anota qué pidió colgar una llamada (botón, atajo, tecla global o cerrar la ventana), para investigar llamadas que parecen cortarse solas.
+- Separador de no leídos: cuando alguien elimina para todos un mensaje que aún no habías leído, deja de contar como no leído. Antes, el chat seguía con 1 mensaje no leído y el separador aparecía antes de un mensaje que ya habías leído.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Stop counting a deleted message as unread (#1396)
+- Say when a recorded voice message has no sound (#1397)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1610,6 +1623,7 @@ NOWOŚCI
 
 POPRAWKI
 
+- Wiadomości głosowe bez dźwięku: gdy nagranie nie zawiera żadnego dźwięku, WinZapp informuje teraz, że nagrany dźwięk jest pusty, w czatach i w statusie, aby można było sprawdzić mikrofon. Jeśli redukcja szumów usunie cały dźwięk z nagrania, które go miało, jest to traktowane jak nieudana redukcja (wiadomość zostanie wysłana bez niej lub pozostanie oczekująca, zgodnie z wyborem). Dziennik zapisuje też użyty mikrofon i głośność nagrania.
 - Bezpieczeństwo: w WPPConnect odebrane zdjęcia, filmy, pliki audio i inne pliki są teraz pobierane wyłącznie z serwerów WhatsApp. Wcześniej specjalnie przygotowana wiadomość mogła sprawić, że WinZapp łączył się z adresem wybranym przez nadawcę.
 - Połączenia (Neonize): zamknięcie WinZapp lub rozłączenie konta podczas rozmowy najpierw kończy teraz połączenie. Wcześniej druga osoba mogła pozostać w niemym połączeniu, dopóki WhatsApp go nie zakończył. Rozłączenie konta, na obu silnikach, zamyka też okno połączenia i mikrofon oraz ucisza połączenie, które jeszcze dzwoni.
 - Przekazywanie: czat zaznaczony przed wyszukiwaniem otrzymuje teraz wiadomość także wtedy, gdy wyszukiwanie go ukrywa. Wcześniej był pomijany bez żadnego ostrzeżenia. WinZapp odczytuje nazwy zaznaczonych czatów, których wyszukiwanie nie pokazuje.
@@ -1775,8 +1789,10 @@ POPRAWKI
 - Powiadomienia: gdy w systemie Windows włączone jest Nie przeszkadzać, WinZapp wycisza tylko własny dźwięk i mowę, a samo powiadomienie zostaje w gestii systemu Windows, który je pokazuje albo zachowuje w centrum powiadomień (PR 1380, autor: tareh7z).
 - Powiadomienia: wiadomość, którą synchronizacja zapisała tuż przed jej nadejściem na żywo, nie odtwarzała dźwięku ani nie dawała powiadomienia. Teraz jest zgłaszana jak inne, tylko raz (PR 1380, autor: tareh7z).
 - Transkrypcja (issue 1386): na komputerach z kartą NVIDIA karta nie pozostaje już włączona, z pracującymi wentylatorami, aż do zamknięcia WinZappa. Sprawdzanie karty wykonywane przed transkrypcją działa teraz w osobnym procesie, który zaraz potem się kończy. To samo dotyczy modelu faster-whisper lub lokalnego modelu tłumaczenia używającego karty: działa on teraz w osobnym procesie, a karta usypia, gdy model zostaje zwolniony (po kilku minutach bezczynności; przy włączonym utrzymywaniu modelu w pamięci model transkrypcji zostaje na karcie).
-- Połączenia (issue 1378): dziennik WinZapp zapisuje teraz, co zażądało rozłączenia (przycisk, skrót, klawisz globalny lub zamknięcie okna), aby można było zbadać połączenia, które wyglądają na samoczynnie zerwane.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
+- Połączenia (issue 1378): dziennik WinZapp zapisuje teraz, co zażądało rozłączenia (przycisk, skrót, klawisz globalny lub zamknięcie okna), aby można było zbadać połączenia, które wyglądają na samoczynnie zerwane.
+- Separator nieprzeczytanych: gdy ktoś usuwa u wszystkich wiadomość, której jeszcze nie przeczytano, przestaje ona liczyć się jako nieprzeczytana. Wcześniej czat nadal miał 1 nieprzeczytaną wiadomość, a separator pojawiał się przed wiadomością już przeczytaną.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Stop counting a deleted message as unread (#1396)
+- Say when a recorded voice message has no sound (#1397)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1963,6 +1979,7 @@ YENİLİKLER
 
 DÜZELTMELER
 
+- Sessiz sesli mesajlar: bir kayıt hiç ses yakalamadığında WinZapp artık sohbetlerde ve durumda kaydedilen seste hiç ses olmadığını söyler, böylece mikrofonunuzu kontrol edebilirsiniz. Gürültü azaltma, sesi olan bir kaydın tüm sesini silerse bu başarısız azaltma sayılır (seçiminize göre mesaj azaltma uygulanmadan gönderilir veya beklemede kalır). Günlük artık kullanılan mikrofonu ve kayıt düzeyini de yazar.
 - Güvenlik: WPPConnect ile alınan fotoğraflar, videolar, sesler ve diğer dosyalar artık yalnızca WhatsApp'ın kendi sunucularından indiriliyor. Önceden özel olarak hazırlanmış bir mesaj, WinZapp'in gönderenin seçtiği bir adrese bağlanmasına yol açabiliyordu.
 - Aramalar (Neonize): arama sırasında WinZapp'i kapatmak veya hesabın bağlantısını kesmek artık önce aramayı sonlandırıyor. Önceden karşıdaki kişi, WhatsApp aramayı bitirene kadar sessiz bir aramada kalabiliyordu. Hesabın bağlantısını kesmek, her iki motorda da, arama penceresini ve mikrofonu da kapatır, hâlâ çalan bir aramayı da susturur.
 - İletme: aramadan önce seçtiğiniz bir sohbet, arama onu gizlese de artık mesajı alıyor. Önceden hiçbir uyarı olmadan dışarıda kalıyordu. WinZapp, aramanın göstermediği seçili sohbetlerin adlarını söyler.
@@ -2128,8 +2145,10 @@ DÜZELTMELER
 - Bildirimler: Windows'ta Rahatsız Etmeyin açıkken WinZapp yalnızca kendi sesini ve konuşmasını susturur; bildirimin kendisi Windows'a bırakılır, Windows onu gösterir veya bildirim merkezinde tutar (PR 1380, tareh7z tarafından).
 - Bildirimler: eşitlemenin, canlı olarak gelmeden hemen önce kaydettiği bir mesaj ne ses çalıyor ne de bildirim veriyordu. Artık diğerleri gibi, yalnızca bir kez duyurulur (PR 1380, tareh7z tarafından).
 - Yazıya dökme (issue 1386): NVIDIA kartı olan bilgisayarlarda kart artık WinZapp kapatılana kadar fanlar dönerek açık kalmıyor. Yazıya dökmeden önce yapılan kart denetimi artık hemen ardından kapanan ayrı bir işlemde çalışıyor. Aynısı kartı kullanan faster-whisper veya yerel çeviri modeli için de geçerli: model artık ayrı bir işlemde çalışıyor ve serbest bırakıldığında kart yeniden uykuya geçiyor (birkaç dakika kullanılmadıktan sonra; modeli bellekte tutma açıksa yazıya dökme modeli kartta kalır).
-- Aramalar (issue 1378): WinZapp günlüğü artık aramayı neyin kapatmak istediğini kaydediyor (düğme, kısayol, genel tuş veya pencereyi kapatma); böylece kendiliğinden kesiliyor gibi görünen aramalar incelenebilir.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
+- Aramalar (issue 1378): WinZapp günlüğü artık aramayı neyin kapatmak istediğini kaydediyor (düğme, kısayol, genel tuş veya pencereyi kapatma); böylece kendiliğinden kesiliyor gibi görünen aramalar incelenebilir.
+- Okunmamış ayırıcısı: biri henüz okumadığınız bir mesajı herkesten sildiğinde, mesaj artık okunmamış sayılmıyor. Önceden sohbette 1 okunmamış mesaj kalıyor ve ayırıcı, zaten okuduğunuz bir mesajın önünde görünüyordu.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Stop counting a deleted message as unread (#1396)
+- Say when a recorded voice message has no sound (#1397)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2316,6 +2335,7 @@ NOUTĂȚI
 
 CORECTĂRI
 
+- Mesaje vocale fără sunet: când o înregistrare nu captează niciun sunet, WinZapp anunță acum că sunetul înregistrat este mut, în conversații și în stare, ca să verificați microfonul. Dacă reducerea zgomotului șterge tot sunetul unei înregistrări care avea audio, se consideră o reducere eșuată (mesajul se trimite fără ea sau rămâne în așteptare, după alegerea dvs.). Jurnalul notează acum și microfonul folosit și volumul înregistrat.
 - Securitate: cu WPPConnect, fotografiile, videoclipurile, fișierele audio și celelalte fișiere primite sunt descărcate acum numai de pe serverele WhatsApp. Înainte, un mesaj pregătit special putea face WinZapp să se conecteze la o adresă aleasă de expeditor.
 - Apeluri (Neonize): închiderea WinZapp sau deconectarea contului în timpul unui apel încheie acum mai întâi apelul. Înainte, cealaltă persoană putea rămâne într-un apel mut până când WhatsApp îl încheia. Deconectarea contului, cu oricare dintre motoare, închide și fereastra apelului și microfonul, iar un apel care încă sună aici încetează să mai sune.
 - Redirecționare: o conversație selectată înainte de căutare primește acum mesajul chiar dacă rezultatele căutării o ascund. Înainte era lăsată deoparte fără niciun avertisment. WinZapp spune numele conversațiilor selectate pe care căutarea nu le afișează.
@@ -2481,8 +2501,10 @@ CORECTĂRI
 - Notificări: cu Nu deranja din Windows activat, WinZapp reduce la tăcere doar propriul sunet și vorbirea, iar notificarea în sine rămâne în grija Windows, care o afișează sau o păstrează în centrul de notificări (PR 1380, de tareh7z).
 - Notificări: un mesaj pe care sincronizarea îl salva cu o clipă înainte să sosească în direct nu reda sunet și nu afișa notificare. Acum este anunțat ca celelalte, o singură dată (PR 1380, de tareh7z).
 - Transcriere (issue 1386): pe calculatoarele cu placă NVIDIA, placa nu mai rămâne pornită, cu ventilatoarele în funcțiune, până când închideți WinZapp. Verificarea plăcii făcută înainte de transcriere rulează acum într-un proces separat, care se încheie imediat după. Același lucru este valabil pentru modelul faster-whisper sau de traducere locală care folosește placa: rulează acum într-un proces separat, iar placa intră din nou în repaus când modelul este eliberat (după câteva minute de inactivitate; cu păstrarea modelului în memorie activată, cel de transcriere rămâne pe placă).
-- Apeluri (issue 1378): jurnalul WinZapp înregistrează acum ce a cerut închiderea unui apel (buton, scurtătură, tastă globală sau închiderea ferestrei), pentru a investiga apelurile care par să se întrerupă singure.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
+- Apeluri (issue 1378): jurnalul WinZapp înregistrează acum ce a cerut închiderea unui apel (buton, scurtătură, tastă globală sau închiderea ferestrei), pentru a investiga apelurile care par să se întrerupă singure.
+- Separatorul de mesaje necitite: când cineva șterge pentru toată lumea un mesaj pe care nu l-ați citit încă, acesta nu mai este numărat ca necitit. Înainte, conversația rămânea cu 1 mesaj necitit, iar separatorul apărea înaintea unui mesaj deja citit.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Stop counting a deleted message as unread (#1396)
+- Say when a recorded voice message has no sound (#1397)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2669,6 +2691,7 @@ CORECTĂRI
 
 الإصلاحات
 
+- رسائل صوتية بلا صوت: عندما لا يلتقط التسجيل أي صوت، صار WinZapp ينبّهك إلى أن الصوت المسجَّل لا يحتوي على أي صوت، في الدردشات وفي الحالة، لتتحقق من الميكروفون. وإذا محا تقليل الضوضاء كل صوت تسجيل كان فيه صوت، يُعدّ ذلك فشلًا لتقليل الضوضاء (تُرسل الرسالة من دونه أو تبقى معلقة حسب اختيارك). ويذكر السجل أيضًا الميكروفون المستخدم ومستوى صوت التسجيل.
 - الأمان: مع WPPConnect، لا تُنزَّل الآن الصور ومقاطع الفيديو والمقاطع الصوتية وسائر الملفات المستلمة إلا من خوادم واتساب نفسها. من قبل كان بإمكان رسالة مُعدّة خصيصًا أن تجعل WinZapp يتصل بعنوان يختاره المرسل.
 - المكالمات (Neonize): إغلاق WinZapp أو قطع اتصال الحساب أثناء مكالمة يُنهي الآن المكالمة أولًا. من قبل كان الطرف الآخر قد يبقى في مكالمة صامتة إلى أن ينهيها واتساب. قطع اتصال الحساب، على أي من المحركين، يغلق أيضًا نافذة المكالمة والميكروفون، وتتوقف عن الرنين هنا أي مكالمة لا تزال ترن.
 - إعادة التوجيه: الدردشة التي حددتها قبل البحث تستلم الرسالة الآن حتى إذا أخفاها البحث. كانت تُستبعد سابقًا دون أي تنبيه. ويذكر WinZapp أسماء الدردشات المحددة التي لا يعرضها البحث.
@@ -2834,8 +2857,10 @@ CORECTĂRI
 - الإشعارات: عند تشغيل «عدم الإزعاج» في Windows يُسكت WinZapp صوته ونطقه فقط، ويُترك الإشعار نفسه لـ Windows، الذي يعرضه أو يحتفظ به في مركز الإشعارات (PR 1380، بواسطة tareh7z).
 - الإشعارات: الرسالة التي كانت المزامنة تحفظها قبل وصولها المباشر بلحظة لم يكن يصدر لها صوت ولا إشعار. أصبحت الآن تُعلن مثل غيرها، مرة واحدة فقط (PR 1380، بواسطة tareh7z).
 - النسخ إلى نص (issue 1386): في الحواسيب المزوّدة ببطاقة NVIDIA، لم تعد البطاقة تبقى مشغّلة والمراوح تدور إلى أن تغلق WinZapp. أصبح فحص البطاقة الذي يسبق النسخ يجري في عملية منفصلة تنتهي بعده مباشرة. وينطبق الأمر نفسه على نموذج faster-whisper أو نموذج الترجمة المحلي الذي يستخدم البطاقة: فهو يعمل الآن في عملية منفصلة، وتعود البطاقة إلى السكون عند تحرير النموذج (بعد بضع دقائق من عدم الاستخدام؛ ومع تفعيل إبقاء النموذج محمّلاً في الذاكرة يبقى نموذج النسخ على البطاقة).
-- المكالمات (issue 1378): يسجّل سجل WinZapp الآن ما طلب إنهاء المكالمة (زر أو اختصار أو مفتاح عام أو إغلاق النافذة)، للتحقيق في المكالمات التي تبدو أنها تنقطع من تلقاء نفسها.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
+- المكالمات (issue 1378): يسجّل سجل WinZapp الآن ما طلب إنهاء المكالمة (زر أو اختصار أو مفتاح عام أو إغلاق النافذة)، للتحقيق في المكالمات التي تبدو أنها تنقطع من تلقاء نفسها.
+- فاصل الرسائل غير المقروءة: عندما يحذف شخص للجميع رسالة لم تقرأها بعد، لم تعد تُحتسب غير مقروءة. في السابق كانت المحادثة تبقى برسالة غير مقروءة واحدة ويظهر الفاصل قبل رسالة قرأتها بالفعل.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Stop counting a deleted message as unread (#1396)
+- Say when a recorded voice message has no sound (#1397)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
@@ -3022,6 +3047,7 @@ NOVITÀ
 
 CORREZIONI
 
+- Messaggi vocali senza suono: quando una registrazione non cattura alcun audio, WinZapp ora avvisa che l'audio registrato non ha suono, nelle chat e nello stato, così puoi controllare il microfono. Se la riduzione del rumore cancella tutto il suono di una registrazione che aveva audio, conta come una riduzione non riuscita (il messaggio viene inviato senza o resta in sospeso, secondo la tua scelta). Il registro ora indica anche il microfono usato e il volume registrato.
 - Sicurezza: con WPPConnect, foto, video, audio e altri file ricevuti vengono ora scaricati solo dai server di WhatsApp. Prima, un messaggio preparato appositamente poteva far connettere WinZapp a un indirizzo scelto da chi lo inviava.
 - Chiamate (Neonize): chiudere WinZapp o disconnettere l'account durante una chiamata ora riaggancia prima la chiamata. Prima, l'altra persona poteva restare in una chiamata muta finché WhatsApp non la terminava. Disconnettere l'account, con entrambi i motori, chiude anche la finestra della chiamata e il microfono, e una chiamata che sta ancora squillando qui smette di squillare.
 - Inoltro: una chat selezionata prima di cercare ora riceve il messaggio anche quando la ricerca la nasconde. Prima veniva esclusa senza alcun avviso. WinZapp dice i nomi delle chat selezionate che la ricerca non mostra.
@@ -3187,8 +3213,10 @@ CORREZIONI
 - Notifiche: con Non disturbare di Windows attivo, WinZapp silenzia solo il proprio suono e la lettura vocale, e la notifica in sé è lasciata a Windows, che la mostra o la conserva nel centro notifiche (PR 1380, di tareh7z).
 - Notifiche: un messaggio che la sincronizzazione salvava un istante prima che arrivasse in diretta non emetteva suono né notifica. Ora viene segnalato come gli altri, una sola volta (PR 1380, di tareh7z).
 - Trascrizione (issue 1386): sui computer con scheda NVIDIA, la scheda non resta più accesa, con le ventole in funzione, finché non chiudi WinZapp. Il controllo della scheda fatto prima di trascrivere ora viene eseguito in un processo separato che termina subito dopo. Lo stesso vale per il modello faster-whisper o di traduzione locale che usa la scheda: ora viene eseguito in un processo separato e la scheda torna in sospensione quando il modello viene rilasciato (dopo alcuni minuti di inattività; con l'opzione di tenere il modello caricato attiva, quello di trascrizione resta sulla scheda).
-- Chiamate (issue 1378): il registro di WinZapp ora annota che cosa ha chiesto di chiudere una chiamata (pulsante, scorciatoia, tasto globale o chiusura della finestra), per indagare sulle chiamate che sembrano cadere da sole.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
+- Chiamate (issue 1378): il registro di WinZapp ora annota che cosa ha chiesto di chiudere una chiamata (pulsante, scorciatoia, tasto globale o chiusura della finestra), per indagare sulle chiamate che sembrano cadere da sole.
+- Separatore dei non letti: quando qualcuno elimina per tutti un messaggio che non avevi ancora letto, il messaggio non conta più come non letto. Prima, la chat restava con 1 messaggio non letto e il separatore compariva prima di un messaggio già letto.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Stop counting a deleted message as unread (#1396)
+- Say when a recorded voice message has no sound (#1397)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -3375,6 +3403,7 @@ NOVINKY
 
 OPRAVY
 
+- Hlasové zprávy bez zvuku: když nahrávka nezachytí žádný zvuk, WinZapp nyní oznámí, že nahraný zvuk je tichý, v chatech i ve stavu, abyste mohli zkontrolovat mikrofon. Pokud redukce šumu vymaže veškerý zvuk z nahrávky, která ho měla, počítá se to jako selhání redukce (zpráva se odešle bez ní, nebo zůstane čekat, podle vaší volby). Do protokolu se nově zapisuje i použitý mikrofon a hlasitost nahrávky.
 - Zabezpečení: s WPPConnectem se přijaté fotky, videa, zvuky a další soubory teď stahují jen ze serverů samotného WhatsAppu. Dříve mohla záměrně připravená zpráva přimět WinZapp připojit se na adresu, kterou zvolil odesílatel.
 - Hovory (Neonize): zavření WinZappu nebo odpojení účtu během hovoru teď hovor nejdřív zavěsí. Dříve mohl druhý člověk zůstat v němém hovoru, dokud ho WhatsApp neukončil. Odpojení účtu, s oběma enginy, zavře také okno hovoru a mikrofon a ztiší hovor, který ještě vyzvání.
 - Přeposílání: chat vybraný před hledáním teď zprávu dostane, i když ho hledání skryje. Dříve byl bez jakéhokoli upozornění vynechán. WinZapp řekne názvy vybraných chatů, které hledání nezobrazuje.
@@ -3540,7 +3569,17 @@ OPRAVY
 - Oznámení: když je v systému Windows zapnuto Nerušit, WinZapp ztiší jen vlastní zvuk a hlas, a samotné oznámení nechá na Windows, které ho zobrazí nebo uloží do centra oznámení (PR 1380, od tareh7z).
 - Oznámení: zpráva, kterou synchronizace uložila těsně před jejím živým doručením, nepřehrála zvuk a nezobrazila oznámení. Nyní se ohlásí jako ostatní, jen jednou (PR 1380, od tareh7z).
 - Přepis (issue 1386): na počítačích s kartou NVIDIA už karta nezůstává zapnutá, s běžícími ventilátory, dokud WinZapp nezavřete. Kontrola karty prováděná před přepisem teď běží v samostatném procesu, který hned potom skončí. Totéž platí pro model faster-whisper nebo místní překladový model, který kartu používá: běží teď v samostatném procesu a karta se znovu uspí, když se model uvolní (po několika minutách nečinnosti; se zapnutým ponecháním modelu v paměti zůstává přepisový model na kartě).
-- Hovory (issue 1378): protokol WinZapp nyní zaznamenává, co si vyžádalo zavěšení hovoru (tlačítko, klávesová zkratka, globální klávesa nebo zavření okna), aby bylo možné prozkoumat hovory, které zdánlivě končí samy.</description>
+- Hovory (issue 1378): protokol WinZapp nyní zaznamenává, co si vyžádalo zavěšení hovoru (tlačítko, klávesová zkratka, globální klávesa nebo zavření okna), aby bylo možné prozkoumat hovory, které zdánlivě končí samy.
+- Oddělovač nepřečtených: když někdo smaže pro všechny zprávu, kterou jste ještě nečetli, už se nepočítá jako nepřečtená. Dříve v konverzaci zůstávala 1 nepřečtená zpráva a oddělovač se objevil před zprávou, kterou jste už četli.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6428alpha/WinZapp-macOS-x86_64.zip" length="390230541" type="application/octet-stream" sparkle:edSignature="gZPX/mquDVnStwer6nhQSXH0/H0VGSPus7YmOtGKpT+YC3tGPTHbpB3KjyEjEumDLTIPxoKZF/nWHMGzxkkTCA=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6418alpha</title>
+      <pubDate>Sat, 26 Dec 2026 01:55:18 +0000</pubDate>
+      <sparkle:version>3.1.0.64181</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6418alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6418alpha/WinZapp-macOS-x86_64.zip" length="390222761" type="application/octet-stream" sparkle:edSignature="DZ+13t1RymuEz/N+1f6Sg1N7cswRZIBdusEMIy6joQokCghMX7YkXbaljHIw0Yvz+m2ZgTxYSC12vYZbfilnDA=="></enclosure>
     </item>
     <item>
@@ -3569,15 +3608,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6410alpha/WinZapp-macOS-x86_64.zip" length="390245184" type="application/octet-stream" sparkle:edSignature="oSUvS33uYH5yIa7vF8VQh2awqy2Pos3n3XBvacuGjFyufG4Sonw0tNe6UqrbliQn5QRp9sXoa8XeZ4d6RoSyBA=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6407alpha</title>
-      <pubDate>Fri, 25 Dec 2026 21:23:54 +0000</pubDate>
-      <sparkle:version>3.1.0.64071</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6407alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6407alpha/WinZapp-macOS-x86_64.zip" length="390234407" type="application/octet-stream" sparkle:edSignature="iulE5JL5XHRDq8MLThfl8lU/jIIaJoNFF3d5J2YXTAaysVyG/h1N5Gh1Po1BIz0H9AwUGRC5CxV8FUeIcQtRAA=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -4695,6 +4725,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: LAgeg1x5gs1Aw+mmYbTD9WrswshByN5eWeWiqRd91M4NFobRgeuw6y7ZzYKi2vAFddAw42Xny1Tphsjh5OzaAQ==
-length: 1424615
+edSignature: WBstHmR4ZBTvxla20wNYuP2KuY194X1oZZS+TadF6uGQ5NQnZF2UeWLN/6rvhaaCDq3Yr3khY8SEeZUqG7Z6Cg==
+length: 1432544
 -->
