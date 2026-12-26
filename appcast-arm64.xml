@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6417alpha</title>
-      <pubDate>Fri, 25 Dec 2026 23:48:20 +0000</pubDate>
-      <sparkle:version>3.1.0.64171</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6417alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6418alpha</title>
+      <pubDate>Sat, 26 Dec 2026 01:55:17 +0000</pubDate>
+      <sparkle:version>3.1.0.64181</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6418alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Never notify archived chats by default (#1394)
+      <description xml:lang="en" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -362,8 +362,9 @@ FIXES
 - Notifications: the limit of notifications per second now applies to each chat, and groups and private chats are counted apart, so a very busy group no longer silences a private message. When many chats receive messages at the same time, only the first ones make a sound, a few more show a notification without sound and the rest stay in the list as unread (PR 1380, by tareh7z).
 - Notifications: with Windows Do Not Disturb on, WinZapp silences only its own sound and speech, and the notification itself is left to Windows, which shows it or keeps it in the notification center (PR 1380, by tareh7z).
 - Notifications: a message that a sync saved just before it arrived live made no sound and no notification. It is now announced like the others, only once (PR 1380, by tareh7z).
-- Transcription (issue 1386): on computers with an NVIDIA card, the card no longer stays powered on, with the fans running, until you close WinZapp. The card check made before transcribing now runs in a separate process that ends right after. The same goes for a faster-whisper or local translation model that uses the card: it now runs in a separate process, and the card goes back to sleep when the model is released (after a few idle minutes; with keeping the model loaded turned on, the transcription one stays on the card).</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Never notify archived chats by default (#1394)
+- Transcription (issue 1386): on computers with an NVIDIA card, the card no longer stays powered on, with the fans running, until you close WinZapp. The card check made before transcribing now runs in a separate process that ends right after. The same goes for a faster-whisper or local translation model that uses the card: it now runs in a separate process, and the card goes back to sleep when the model is released (after a few idle minutes; with keeping the model loaded turned on, the transcription one stays on the card).
+- Calls (issue 1378): the WinZapp log now records what asked to hang up a call (button, shortcut, global key or closing the window), to investigate calls that seem to drop on their own.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -714,8 +715,9 @@ CORREÇÕES
 - Notificações: o limite de notificações por segundo agora vale para cada conversa, e grupos e conversas particulares são contados à parte, então um grupo muito ativo não silencia mais uma mensagem particular. Quando muitas conversas recebem mensagens ao mesmo tempo, só as primeiras tocam o som, mais algumas mostram a notificação sem som e as demais ficam na lista como não lidas (PR 1380, de tareh7z).
 - Notificações: com o Não perturbe do Windows ligado, o WinZapp silencia só o próprio som e a fala, e a notificação em si fica por conta do Windows, que a mostra ou a guarda na central de notificações (PR 1380, de tareh7z).
 - Notificações: uma mensagem que a sincronização salvava um instante antes de ela chegar ao vivo não tocava som nem notificava. Agora ela é avisada como as outras, uma única vez (PR 1380, de tareh7z).
-- Transcrição (issue 1386): em computadores com placa NVIDIA, a placa não fica mais ligada, com os ventiladores girando, até você fechar o WinZapp. A verificação da placa feita antes de transcrever agora roda num processo separado que termina em seguida. O mesmo vale para o modelo do faster-whisper ou de tradução local que usa a placa: ele agora roda num processo separado, e a placa volta a dormir quando o modelo é liberado (depois de alguns minutos sem uso; com "Manter o modelo carregado na memória" ligado, o da transcrição continua na placa).</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Never notify archived chats by default (#1394)
+- Transcrição (issue 1386): em computadores com placa NVIDIA, a placa não fica mais ligada, com os ventiladores girando, até você fechar o WinZapp. A verificação da placa feita antes de transcrever agora roda num processo separado que termina em seguida. O mesmo vale para o modelo do faster-whisper ou de tradução local que usa a placa: ele agora roda num processo separado, e a placa volta a dormir quando o modelo é liberado (depois de alguns minutos sem uso; com "Manter o modelo carregado na memória" ligado, o da transcrição continua na placa).
+- Ligações (issue 1378): o log do WinZapp agora registra o que pediu para desligar uma ligação (botão, atalho, tecla global ou fechar a janela), para investigar ligações que parecem cair sozinhas.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -1066,8 +1068,9 @@ CORREÇÕES
 - Notificações: o limite de notificações por segundo passa a valer para cada conversa, e os grupos e as conversas particulares são contados à parte, por isso um grupo muito ativo deixa de silenciar uma mensagem particular. Quando muitas conversas recebem mensagens ao mesmo tempo, só as primeiras tocam o som, mais algumas mostram a notificação sem som e as restantes ficam na lista como não lidas (PR 1380, de tareh7z).
 - Notificações: com o Não incomodar do Windows ativado, o WinZapp silencia apenas o próprio som e a fala, e a notificação em si fica a cargo do Windows, que a mostra ou a guarda no centro de notificações (PR 1380, de tareh7z).
 - Notificações: uma mensagem que a sincronização guardava um instante antes de ela chegar em direto não tocava som nem notificava. Agora é avisada como as outras, uma única vez (PR 1380, de tareh7z).
-- Transcrição (issue 1386): em computadores com placa NVIDIA, a placa já não fica ligada, com as ventoinhas a rodar, até fechar o WinZapp. A verificação da placa feita antes de transcrever corre agora num processo separado que termina logo a seguir. O mesmo se aplica ao modelo do faster-whisper ou de tradução local que usa a placa: corre agora num processo separado, e a placa volta a suspender-se quando o modelo é libertado (após alguns minutos sem uso; com a opção de manter o modelo carregado ligada, o da transcrição continua na placa).</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Never notify archived chats by default (#1394)
+- Transcrição (issue 1386): em computadores com placa NVIDIA, a placa já não fica ligada, com as ventoinhas a rodar, até fechar o WinZapp. A verificação da placa feita antes de transcrever corre agora num processo separado que termina logo a seguir. O mesmo se aplica ao modelo do faster-whisper ou de tradução local que usa a placa: corre agora num processo separado, e a placa volta a suspender-se quando o modelo é libertado (após alguns minutos sem uso; com a opção de manter o modelo carregado ligada, o da transcrição continua na placa).
+- Chamadas (issue 1378): o registo do WinZapp passa a indicar o que pediu para desligar uma chamada (botão, atalho, tecla global ou fechar a janela), para investigar chamadas que parecem cair sozinhas.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1418,8 +1421,9 @@ CORRECCIONES
 - Notificaciones: el límite de notificaciones por segundo ahora se aplica a cada chat, y los grupos y los chats privados se cuentan por separado, así que un grupo muy activo ya no silencia un mensaje privado. Cuando muchos chats reciben mensajes a la vez, solo los primeros suenan, algunos más muestran la notificación sin sonido y el resto queda en la lista como no leído (PR 1380, de tareh7z).
 - Notificaciones: con No molestar de Windows activado, WinZapp silencia solo su propio sonido y la lectura en voz alta, y la notificación en sí queda en manos de Windows, que la muestra o la guarda en el centro de notificaciones (PR 1380, de tareh7z).
 - Notificaciones: un mensaje que la sincronización guardaba un instante antes de que llegara en directo no sonaba ni notificaba. Ahora se avisa como los demás, una sola vez (PR 1380, de tareh7z).
-- Transcripción (issue 1386): en equipos con tarjeta NVIDIA, la tarjeta ya no se queda encendida, con los ventiladores girando, hasta que cierras WinZapp. La comprobación de la tarjeta que se hace antes de transcribir ahora se ejecuta en un proceso aparte que termina enseguida. Lo mismo vale para el modelo de faster-whisper o de traducción local que usa la tarjeta: ahora se ejecuta en un proceso aparte y la tarjeta vuelve a suspenderse cuando el modelo se libera (tras unos minutos sin uso; con la opción de mantener el modelo cargado activada, el de transcripción sigue en la tarjeta).</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Never notify archived chats by default (#1394)
+- Transcripción (issue 1386): en equipos con tarjeta NVIDIA, la tarjeta ya no se queda encendida, con los ventiladores girando, hasta que cierras WinZapp. La comprobación de la tarjeta que se hace antes de transcribir ahora se ejecuta en un proceso aparte que termina enseguida. Lo mismo vale para el modelo de faster-whisper o de traducción local que usa la tarjeta: ahora se ejecuta en un proceso aparte y la tarjeta vuelve a suspenderse cuando el modelo se libera (tras unos minutos sin uso; con la opción de mantener el modelo cargado activada, el de transcripción sigue en la tarjeta).
+- Llamadas (issue 1378): el registro de WinZapp ahora anota qué pidió colgar una llamada (botón, atajo, tecla global o cerrar la ventana), para investigar llamadas que parecen cortarse solas.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1770,8 +1774,9 @@ POPRAWKI
 - Powiadomienia: limit powiadomień na sekundę obowiązuje teraz osobno dla każdego czatu, a grupy i czaty prywatne są liczone osobno, więc bardzo aktywna grupa nie wycisza już wiadomości prywatnej. Gdy wiele czatów dostaje wiadomości w tym samym czasie, tylko pierwsze odtwarzają dźwięk, kilka kolejnych pokazuje powiadomienie bez dźwięku, a reszta zostaje na liście jako nieprzeczytane (PR 1380, autor: tareh7z).
 - Powiadomienia: gdy w systemie Windows włączone jest Nie przeszkadzać, WinZapp wycisza tylko własny dźwięk i mowę, a samo powiadomienie zostaje w gestii systemu Windows, który je pokazuje albo zachowuje w centrum powiadomień (PR 1380, autor: tareh7z).
 - Powiadomienia: wiadomość, którą synchronizacja zapisała tuż przed jej nadejściem na żywo, nie odtwarzała dźwięku ani nie dawała powiadomienia. Teraz jest zgłaszana jak inne, tylko raz (PR 1380, autor: tareh7z).
-- Transkrypcja (issue 1386): na komputerach z kartą NVIDIA karta nie pozostaje już włączona, z pracującymi wentylatorami, aż do zamknięcia WinZappa. Sprawdzanie karty wykonywane przed transkrypcją działa teraz w osobnym procesie, który zaraz potem się kończy. To samo dotyczy modelu faster-whisper lub lokalnego modelu tłumaczenia używającego karty: działa on teraz w osobnym procesie, a karta usypia, gdy model zostaje zwolniony (po kilku minutach bezczynności; przy włączonym utrzymywaniu modelu w pamięci model transkrypcji zostaje na karcie).</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Never notify archived chats by default (#1394)
+- Transkrypcja (issue 1386): na komputerach z kartą NVIDIA karta nie pozostaje już włączona, z pracującymi wentylatorami, aż do zamknięcia WinZappa. Sprawdzanie karty wykonywane przed transkrypcją działa teraz w osobnym procesie, który zaraz potem się kończy. To samo dotyczy modelu faster-whisper lub lokalnego modelu tłumaczenia używającego karty: działa on teraz w osobnym procesie, a karta usypia, gdy model zostaje zwolniony (po kilku minutach bezczynności; przy włączonym utrzymywaniu modelu w pamięci model transkrypcji zostaje na karcie).
+- Połączenia (issue 1378): dziennik WinZapp zapisuje teraz, co zażądało rozłączenia (przycisk, skrót, klawisz globalny lub zamknięcie okna), aby można było zbadać połączenia, które wyglądają na samoczynnie zerwane.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -2122,8 +2127,9 @@ DÜZELTMELER
 - Bildirimler: saniyedeki bildirim sınırı artık her sohbet için ayrı uygulanır; gruplar ve özel sohbetler ayrı sayılır, böylece çok etkin bir grup artık özel bir mesajı susturmaz. Çok sayıda sohbet aynı anda mesaj aldığında yalnızca ilk sohbetler ses çalar, birkaçı daha sessiz bildirim gösterir, kalanlar ise listede okunmamış olarak kalır (PR 1380, tareh7z tarafından).
 - Bildirimler: Windows'ta Rahatsız Etmeyin açıkken WinZapp yalnızca kendi sesini ve konuşmasını susturur; bildirimin kendisi Windows'a bırakılır, Windows onu gösterir veya bildirim merkezinde tutar (PR 1380, tareh7z tarafından).
 - Bildirimler: eşitlemenin, canlı olarak gelmeden hemen önce kaydettiği bir mesaj ne ses çalıyor ne de bildirim veriyordu. Artık diğerleri gibi, yalnızca bir kez duyurulur (PR 1380, tareh7z tarafından).
-- Yazıya dökme (issue 1386): NVIDIA kartı olan bilgisayarlarda kart artık WinZapp kapatılana kadar fanlar dönerek açık kalmıyor. Yazıya dökmeden önce yapılan kart denetimi artık hemen ardından kapanan ayrı bir işlemde çalışıyor. Aynısı kartı kullanan faster-whisper veya yerel çeviri modeli için de geçerli: model artık ayrı bir işlemde çalışıyor ve serbest bırakıldığında kart yeniden uykuya geçiyor (birkaç dakika kullanılmadıktan sonra; modeli bellekte tutma açıksa yazıya dökme modeli kartta kalır).</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Never notify archived chats by default (#1394)
+- Yazıya dökme (issue 1386): NVIDIA kartı olan bilgisayarlarda kart artık WinZapp kapatılana kadar fanlar dönerek açık kalmıyor. Yazıya dökmeden önce yapılan kart denetimi artık hemen ardından kapanan ayrı bir işlemde çalışıyor. Aynısı kartı kullanan faster-whisper veya yerel çeviri modeli için de geçerli: model artık ayrı bir işlemde çalışıyor ve serbest bırakıldığında kart yeniden uykuya geçiyor (birkaç dakika kullanılmadıktan sonra; modeli bellekte tutma açıksa yazıya dökme modeli kartta kalır).
+- Aramalar (issue 1378): WinZapp günlüğü artık aramayı neyin kapatmak istediğini kaydediyor (düğme, kısayol, genel tuş veya pencereyi kapatma); böylece kendiliğinden kesiliyor gibi görünen aramalar incelenebilir.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2474,8 +2480,9 @@ CORECTĂRI
 - Notificări: limita de notificări pe secundă se aplică acum fiecărei conversații, iar grupurile și conversațiile private sunt numărate separat, astfel că un grup foarte activ nu mai reduce la tăcere un mesaj privat. Când multe conversații primesc mesaje în același timp, doar primele redau sunetul, câteva în plus afișează notificarea fără sunet, iar restul rămân în listă ca necitite (PR 1380, de tareh7z).
 - Notificări: cu Nu deranja din Windows activat, WinZapp reduce la tăcere doar propriul sunet și vorbirea, iar notificarea în sine rămâne în grija Windows, care o afișează sau o păstrează în centrul de notificări (PR 1380, de tareh7z).
 - Notificări: un mesaj pe care sincronizarea îl salva cu o clipă înainte să sosească în direct nu reda sunet și nu afișa notificare. Acum este anunțat ca celelalte, o singură dată (PR 1380, de tareh7z).
-- Transcriere (issue 1386): pe calculatoarele cu placă NVIDIA, placa nu mai rămâne pornită, cu ventilatoarele în funcțiune, până când închideți WinZapp. Verificarea plăcii făcută înainte de transcriere rulează acum într-un proces separat, care se încheie imediat după. Același lucru este valabil pentru modelul faster-whisper sau de traducere locală care folosește placa: rulează acum într-un proces separat, iar placa intră din nou în repaus când modelul este eliberat (după câteva minute de inactivitate; cu păstrarea modelului în memorie activată, cel de transcriere rămâne pe placă).</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Never notify archived chats by default (#1394)
+- Transcriere (issue 1386): pe calculatoarele cu placă NVIDIA, placa nu mai rămâne pornită, cu ventilatoarele în funcțiune, până când închideți WinZapp. Verificarea plăcii făcută înainte de transcriere rulează acum într-un proces separat, care se încheie imediat după. Același lucru este valabil pentru modelul faster-whisper sau de traducere locală care folosește placa: rulează acum într-un proces separat, iar placa intră din nou în repaus când modelul este eliberat (după câteva minute de inactivitate; cu păstrarea modelului în memorie activată, cel de transcriere rămâne pe placă).
+- Apeluri (issue 1378): jurnalul WinZapp înregistrează acum ce a cerut închiderea unui apel (buton, scurtătură, tastă globală sau închiderea ferestrei), pentru a investiga apelurile care par să se întrerupă singure.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2826,8 +2833,9 @@ CORECTĂRI
 - الإشعارات: يُطبَّق حد الإشعارات في الثانية الآن على كل دردشة على حدة، وتُحتسب المجموعات والدردشات الخاصة كلٌّ على حدة، فلم تعد مجموعة نشطة جدًا تُسكت رسالة خاصة. عندما تتلقى دردشات كثيرة رسائل في الوقت نفسه، يصدر الصوت للأولى فقط، ويظهر لعدد قليل آخر إشعار بلا صوت، وتبقى البقية في القائمة غير مقروءة (PR 1380، بواسطة tareh7z).
 - الإشعارات: عند تشغيل «عدم الإزعاج» في Windows يُسكت WinZapp صوته ونطقه فقط، ويُترك الإشعار نفسه لـ Windows، الذي يعرضه أو يحتفظ به في مركز الإشعارات (PR 1380، بواسطة tareh7z).
 - الإشعارات: الرسالة التي كانت المزامنة تحفظها قبل وصولها المباشر بلحظة لم يكن يصدر لها صوت ولا إشعار. أصبحت الآن تُعلن مثل غيرها، مرة واحدة فقط (PR 1380، بواسطة tareh7z).
-- النسخ إلى نص (issue 1386): في الحواسيب المزوّدة ببطاقة NVIDIA، لم تعد البطاقة تبقى مشغّلة والمراوح تدور إلى أن تغلق WinZapp. أصبح فحص البطاقة الذي يسبق النسخ يجري في عملية منفصلة تنتهي بعده مباشرة. وينطبق الأمر نفسه على نموذج faster-whisper أو نموذج الترجمة المحلي الذي يستخدم البطاقة: فهو يعمل الآن في عملية منفصلة، وتعود البطاقة إلى السكون عند تحرير النموذج (بعد بضع دقائق من عدم الاستخدام؛ ومع تفعيل إبقاء النموذج محمّلاً في الذاكرة يبقى نموذج النسخ على البطاقة).</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Never notify archived chats by default (#1394)
+- النسخ إلى نص (issue 1386): في الحواسيب المزوّدة ببطاقة NVIDIA، لم تعد البطاقة تبقى مشغّلة والمراوح تدور إلى أن تغلق WinZapp. أصبح فحص البطاقة الذي يسبق النسخ يجري في عملية منفصلة تنتهي بعده مباشرة. وينطبق الأمر نفسه على نموذج faster-whisper أو نموذج الترجمة المحلي الذي يستخدم البطاقة: فهو يعمل الآن في عملية منفصلة، وتعود البطاقة إلى السكون عند تحرير النموذج (بعد بضع دقائق من عدم الاستخدام؛ ومع تفعيل إبقاء النموذج محمّلاً في الذاكرة يبقى نموذج النسخ على البطاقة).
+- المكالمات (issue 1378): يسجّل سجل WinZapp الآن ما طلب إنهاء المكالمة (زر أو اختصار أو مفتاح عام أو إغلاق النافذة)، للتحقيق في المكالمات التي تبدو أنها تنقطع من تلقاء نفسها.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
@@ -3178,8 +3186,9 @@ CORREZIONI
 - Notifiche: il limite di notifiche al secondo ora vale per ogni chat, e gruppi e chat private sono contati a parte, quindi un gruppo molto attivo non silenzia più un messaggio privato. Quando molte chat ricevono messaggi nello stesso momento, solo le prime suonano, qualche altra mostra la notifica senza suono e le restanti rimangono nell'elenco come non lette (PR 1380, di tareh7z).
 - Notifiche: con Non disturbare di Windows attivo, WinZapp silenzia solo il proprio suono e la lettura vocale, e la notifica in sé è lasciata a Windows, che la mostra o la conserva nel centro notifiche (PR 1380, di tareh7z).
 - Notifiche: un messaggio che la sincronizzazione salvava un istante prima che arrivasse in diretta non emetteva suono né notifica. Ora viene segnalato come gli altri, una sola volta (PR 1380, di tareh7z).
-- Trascrizione (issue 1386): sui computer con scheda NVIDIA, la scheda non resta più accesa, con le ventole in funzione, finché non chiudi WinZapp. Il controllo della scheda fatto prima di trascrivere ora viene eseguito in un processo separato che termina subito dopo. Lo stesso vale per il modello faster-whisper o di traduzione locale che usa la scheda: ora viene eseguito in un processo separato e la scheda torna in sospensione quando il modello viene rilasciato (dopo alcuni minuti di inattività; con l'opzione di tenere il modello caricato attiva, quello di trascrizione resta sulla scheda).</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Never notify archived chats by default (#1394)
+- Trascrizione (issue 1386): sui computer con scheda NVIDIA, la scheda non resta più accesa, con le ventole in funzione, finché non chiudi WinZapp. Il controllo della scheda fatto prima di trascrivere ora viene eseguito in un processo separato che termina subito dopo. Lo stesso vale per il modello faster-whisper o di traduzione locale che usa la scheda: ora viene eseguito in un processo separato e la scheda torna in sospensione quando il modello viene rilasciato (dopo alcuni minuti di inattività; con l'opzione di tenere il modello caricato attiva, quello di trascrizione resta sulla scheda).
+- Chiamate (issue 1378): il registro di WinZapp ora annota che cosa ha chiesto di chiudere una chiamata (pulsante, scorciatoia, tasto globale o chiusura della finestra), per indagare sulle chiamate che sembrano cadere da sole.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Log which control hangs up a call (#1378) (#1395)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -3530,7 +3539,17 @@ OPRAVY
 - Oznámení: limit oznámení za sekundu se nyní uplatňuje pro každý chat zvlášť a skupiny a soukromé chaty se počítají zvlášť, takže velmi aktivní skupina už neztiší soukromou zprávu. Když dostane zprávy mnoho chatů najednou, zvuk přehrají jen první, několik dalších zobrazí oznámení bez zvuku a ostatní zůstanou v seznamu jako nepřečtené (PR 1380, od tareh7z).
 - Oznámení: když je v systému Windows zapnuto Nerušit, WinZapp ztiší jen vlastní zvuk a hlas, a samotné oznámení nechá na Windows, které ho zobrazí nebo uloží do centra oznámení (PR 1380, od tareh7z).
 - Oznámení: zpráva, kterou synchronizace uložila těsně před jejím živým doručením, nepřehrála zvuk a nezobrazila oznámení. Nyní se ohlásí jako ostatní, jen jednou (PR 1380, od tareh7z).
-- Přepis (issue 1386): na počítačích s kartou NVIDIA už karta nezůstává zapnutá, s běžícími ventilátory, dokud WinZapp nezavřete. Kontrola karty prováděná před přepisem teď běží v samostatném procesu, který hned potom skončí. Totéž platí pro model faster-whisper nebo místní překladový model, který kartu používá: běží teď v samostatném procesu a karta se znovu uspí, když se model uvolní (po několika minutách nečinnosti; se zapnutým ponecháním modelu v paměti zůstává přepisový model na kartě).</description>
+- Přepis (issue 1386): na počítačích s kartou NVIDIA už karta nezůstává zapnutá, s běžícími ventilátory, dokud WinZapp nezavřete. Kontrola karty prováděná před přepisem teď běží v samostatném procesu, který hned potom skončí. Totéž platí pro model faster-whisper nebo místní překladový model, který kartu používá: běží teď v samostatném procesu a karta se znovu uspí, když se model uvolní (po několika minutách nečinnosti; se zapnutým ponecháním modelu v paměti zůstává přepisový model na kartě).
+- Hovory (issue 1378): protokol WinZapp nyní zaznamenává, co si vyžádalo zavěšení hovoru (tlačítko, klávesová zkratka, globální klávesa nebo zavření okna), aby bylo možné prozkoumat hovory, které zdánlivě končí samy.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6418alpha/WinZapp-macOS-arm64.zip" length="350452060" type="application/octet-stream" sparkle:edSignature="Km2JdTLbjomBV6EaqL0GsiiozUV6rBMFNv1Hg4IqRZBY6MnJj4MOUipSmX6vN+GDqthIIuTEYuRdAgD+YeENBQ=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6417alpha</title>
+      <pubDate>Fri, 25 Dec 2026 23:48:20 +0000</pubDate>
+      <sparkle:version>3.1.0.64171</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6417alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6417alpha/WinZapp-macOS-arm64.zip" length="350480951" type="application/octet-stream" sparkle:edSignature="zThJr6nbBJhKsem7U0MXMuhKFOjQeNMpJEAiDHAr/627VxSlncejiSVt9kaHgnGYmibUQ9094dOQ8HZPh9DnBQ=="></enclosure>
     </item>
     <item>
@@ -3559,15 +3578,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6407alpha/WinZapp-macOS-arm64.zip" length="350464590" type="application/octet-stream" sparkle:edSignature="dCrcfRwR7Ktlosr6GJ3/lhGhhR5nUsWe7K48csQoRjYelWKFw5r6++e9+foXx1n71+LocriPK+GRtPcMdQqXBQ=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6390alpha</title>
-      <pubDate>Fri, 25 Dec 2026 18:39:33 +0000</pubDate>
-      <sparkle:version>3.1.0.63901</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6390alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6390alpha/WinZapp-macOS-arm64.zip" length="350465071" type="application/octet-stream" sparkle:edSignature="4e1Vli7OEUCgULk3XK7zJ/5TUpRrzwsoyJL3ezXOg9UKaoJGJZyP2ANh6EvcYeF0cUqfyej/ER6aJE9nevLECQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -4685,6 +4695,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Zoi45BPod87Zamm0+2HSWsow+fskr2oE4WxqtczoKKUop53TdNn9rhOKR0iqi5w3dYZLLWt84W1JYuGDf8XLBA==
-length: 1422337
+edSignature: G2v0tDMpIJWBOPZr0uGOcf2a1JURx1H6C6nq5bXMSNJbPvS9TJAHfAQwmXLlf/DZs/6yCQtL9D24IcaVHa5TBA==
+length: 1424606
 -->
