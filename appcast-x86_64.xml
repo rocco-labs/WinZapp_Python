@@ -5,14 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6455alpha</title>
-      <pubDate>Sun, 27 Dec 2026 03:40:44 +0000</pubDate>
-      <sparkle:version>3.1.0.64551</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6455alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6468alpha</title>
+      <pubDate>Sun, 27 Dec 2026 15:59:58 +0000</pubDate>
+      <sparkle:version>3.1.0.64681</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6468alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Add free disk space and a Leftovers tab to the Storage manager (#1405)
-- Offer to move a shortcut already in use, and filter shortcuts from the archived list (#1406)
+      <description xml:lang="en" sparkle:format="plain-text">- Status viewers (WPPConnect): fix the wrong wa-js query (#1408)
+- Interpret live calls as a stream instead of waiting for pauses (#1409)
+- Read the pointed message under the mouse in the WhatsApp-style layout (#1413)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -247,7 +248,7 @@ FIXES
 
 - Settings, online AI, "Tasks...": changing the task with the arrow keys in the combo box, or clearing the counters in "AI usage and failures...", showed an error instead of speaking the summary; WinZapp announces it again. The same error was fixed in the notice that the usage guide is unavailable.
 
-- Live call translation (experimental): in one-to-one calls, the interpretation no longer restarts its initial buffering after a short gap between translated parts, and the interpretation the other person is hearing finishes before your microphone returns, without stopping your speech from reaching the translator.
+- Live call translation (experimental): in one-to-one calls, the other person now hears the interpretation while you are still talking, over your lowered voice, instead of waiting for you to pause. The interpretation you hear no longer breaks up in the middle of words while WinZapp is busy, has fewer gaps when it arrives unevenly, no longer loses words when a lot of it arrives at once, catches up by shortening its pauses, and is not cut when Gemini replaces the connection.
 
 - Notifications: when two messages arrive a few seconds apart, the newer one now replaces the banner of the previous one at once, instead of waiting for the previous one to disappear. When you return to the WinZapp window with a conversation already open, that conversation's notification is also removed from the Windows Notification Center, without marking anything as read.
 
@@ -371,9 +372,11 @@ FIXES
 - Pinned messages: the pinned messages button now appears only in a chat that has pinned messages, and it no longer shows or reads out a count of 0.
 - Message rows: a row now separates the message from its time, status, quoted message and reactions with natural punctuation, with no space before commas or full stops, and the quoted message is its own sentence, "Quoted message: ...". The message text, what you copy and what is sent do not change. The quoted message and the reactions each sit on their own line, inside the same list item.
 - Storage manager: the summary now shows the free space of the disks where your data, the program and the temporary files are, and a new Leftovers tab measures and removes the old update packages and temporary copies WinZapp left in the temporary folder.
-- Archived chats: the chat filter shortcuts (all, unread, groups, individual and going to the filters) now work from the archived list, taking you back to the main list with the filter applied.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Add free disk space and a Leftovers tab to the Storage manager (#1405)
-- Offer to move a shortcut already in use, and filter shortcuts from the archived list (#1406)
+- Archived chats: the chat filter shortcuts (all, unread, groups, individual and going to the filters) now work from the archived list, taking you back to the main list with the filter applied.
+- WhatsApp-style layout: when you move the mouse over the messages of a chat, NVDA now reads the message under it. Before, moving from one bubble to another was not announced.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Status viewers (WPPConnect): fix the wrong wa-js query (#1408)
+- Interpret live calls as a stream instead of waiting for pauses (#1409)
+- Read the pointed message under the mouse in the WhatsApp-style layout (#1413)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -608,7 +611,7 @@ CORREÇÕES
 
 - Configurações, IA online, "Tarefas...": trocar de tarefa com as setas na caixa de combinação, ou zerar os contadores em "Uso e falhas da IA...", mostrava um erro em vez de falar o resumo; o WinZapp volta a anunciar. O mesmo erro foi corrigido no aviso de que o guia de uso não está disponível.
 
-- Tradução ao vivo de ligações (experimental): em ligações individuais, a interpretação não recomeça a espera inicial numa pequena pausa entre trechos traduzidos, e a interpretação que o outro lado está ouvindo termina antes de o seu microfone voltar, sem interromper o envio da sua fala ao tradutor.
+- Tradução ao vivo de ligações (experimental): em ligações individuais, a outra pessoa agora ouve a interpretação enquanto você ainda está falando, por cima da sua voz mais baixa, em vez de esperar você fazer uma pausa. A interpretação que você ouve não picota mais no meio das palavras quando o WinZapp está ocupado, tem menos cortes quando chega de forma irregular, não perde mais palavras quando chega muita de uma vez, recupera o atraso encurtando as pausas e não é cortada quando o Gemini troca a conexão.
 
 - Notificações: quando duas mensagens chegam com poucos segundos de diferença, a mais nova agora substitui na hora o banner da anterior, em vez de esperar a anterior sumir. Ao voltar para a janela do WinZapp com uma conversa já aberta, a notificação dessa conversa também sai da Central de Notificações do Windows, sem marcar nada como lido.
 
@@ -732,9 +735,11 @@ CORREÇÕES
 - Mensagens fixadas: o botão de mensagens fixadas agora aparece só em uma conversa que tem mensagens fixadas e não mostra nem lê mais a quantidade 0.
 - Linhas das mensagens: a linha de cada mensagem agora separa o texto do horário, do status, da mensagem citada e das reações com pontuação natural, sem espaço antes de vírgulas e pontos, e a mensagem citada passa a ser uma frase própria, "Mensagem citada: ...". O texto da mensagem, o que você copia e o que é enviado não mudam. A mensagem citada e as reações ficam cada uma em sua própria linha, dentro do mesmo item da lista.
 - Gerenciador de armazenamento: o resumo agora mostra o espaço livre dos discos com seus dados, o programa e os arquivos temporários, e uma nova aba Resíduos mede e remove os pacotes de atualização antigos e as cópias temporárias que o WinZapp deixou na pasta temporária.
-- Conversas arquivadas: os atalhos de filtro (todas, não lidas, grupos, individuais e ir para os filtros) agora funcionam na lista de arquivadas, voltando para a lista principal com o filtro aplicado.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Add free disk space and a Leftovers tab to the Storage manager (#1405)
-- Offer to move a shortcut already in use, and filter shortcuts from the archived list (#1406)
+- Conversas arquivadas: os atalhos de filtro (todas, não lidas, grupos, individuais e ir para os filtros) agora funcionam na lista de arquivadas, voltando para a lista principal com o filtro aplicado.
+- Layout no estilo do WhatsApp: ao passar o mouse sobre as mensagens de uma conversa, o NVDA agora lê a mensagem apontada. Antes, passar de um balão para outro não era anunciado.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Status viewers (WPPConnect): fix the wrong wa-js query (#1408)
+- Interpret live calls as a stream instead of waiting for pauses (#1409)
+- Read the pointed message under the mouse in the WhatsApp-style layout (#1413)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -969,7 +974,7 @@ CORREÇÕES
 
 - Definições, IA online, "Tarefas...": mudar de tarefa com as setas na caixa de combinação, ou repor os contadores em "Utilização e falhas da IA...", mostrava um erro em vez de falar o resumo; o WinZapp volta a anunciar. O mesmo erro foi corrigido no aviso de que o guia de utilização não está disponível.
 
-- Tradução em direto de chamadas (experimental): em chamadas individuais, a interpretação não recomeça a espera inicial numa pequena pausa entre trechos traduzidos, e a interpretação que o outro lado está a ouvir termina antes de o seu microfone voltar, sem interromper o envio da sua fala ao tradutor.
+- Tradução em direto de chamadas (experimental): em chamadas individuais, a outra pessoa ouve agora a interpretação enquanto você ainda está a falar, por cima da sua voz mais baixa, em vez de esperar que faça uma pausa. A interpretação que ouve já não falha a meio das palavras quando o WinZapp está ocupado, tem menos cortes quando chega de forma irregular, já não perde palavras quando chega muita de uma vez, recupera o atraso encurtando as pausas e não é cortada quando o Gemini troca a ligação.
 
 - Notificações: quando duas mensagens chegam com poucos segundos de diferença, a mais recente passa a substituir logo o banner da anterior, em vez de esperar que a anterior desapareça. Ao voltar à janela do WinZapp com uma conversa já aberta, a notificação dessa conversa também sai do Centro de Notificações do Windows, sem marcar nada como lido.
 
@@ -1093,9 +1098,11 @@ CORREÇÕES
 - Mensagens afixadas: o botão de mensagens afixadas passa a aparecer apenas numa conversa que tem mensagens afixadas e já não mostra nem lê a quantidade 0.
 - Linhas das mensagens: a linha de cada mensagem passa a separar o texto da hora, do estado, da mensagem citada e das reações com pontuação natural, sem espaço antes de vírgulas e pontos, e a mensagem citada passa a ser uma frase própria, "Mensagem citada: ...". O texto da mensagem, o que copia e o que é enviado não mudam. A mensagem citada e as reações ficam cada uma na sua própria linha, dentro do mesmo item da lista.
 - Gestor de armazenamento: o resumo passa a mostrar o espaço livre dos discos com os seus dados, o programa e os ficheiros temporários, e um novo separador Resíduos mede e remove os pacotes de atualização antigos e as cópias temporárias que o WinZapp deixou na pasta temporária.
-- Conversas arquivadas: os atalhos de filtro (todas, não lidas, grupos, individuais e ir para os filtros) agora funcionam na lista de arquivadas, voltando à lista principal com o filtro aplicado.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Add free disk space and a Leftovers tab to the Storage manager (#1405)
-- Offer to move a shortcut already in use, and filter shortcuts from the archived list (#1406)
+- Conversas arquivadas: os atalhos de filtro (todas, não lidas, grupos, individuais e ir para os filtros) agora funcionam na lista de arquivadas, voltando à lista principal com o filtro aplicado.
+- Disposição ao estilo do WhatsApp: ao passar o rato sobre as mensagens de uma conversa, o NVDA agora lê a mensagem apontada. Antes, passar de um balão para outro não era anunciado.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Status viewers (WPPConnect): fix the wrong wa-js query (#1408)
+- Interpret live calls as a stream instead of waiting for pauses (#1409)
+- Read the pointed message under the mouse in the WhatsApp-style layout (#1413)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1330,7 +1337,7 @@ CORRECCIONES
 
 - Configuración, IA en línea, "Proveedores por tarea...": cambiar de tarea con las flechas en el cuadro combinado, o restablecer los contadores en la ventana de uso y fallos de la IA, mostraba un error en lugar de leer el resumen; WinZapp vuelve a anunciarlo. El mismo error se corrigió en el aviso de que no se pudo abrir la guía de uso.
 
-- Traducción en directo de llamadas (experimental): en llamadas individuales, la interpretación ya no reinicia la espera inicial tras una pequeña pausa entre fragmentos traducidos, y la interpretación que escucha la otra persona termina antes de que vuelva su micrófono, sin dejar de enviar su voz al traductor.
+- Traducción en directo de llamadas (experimental): en llamadas individuales, la otra persona oye ahora la interpretación mientras usted sigue hablando, sobre su voz atenuada, en lugar de esperar a que haga una pausa. La interpretación que oye usted ya no se entrecorta en mitad de las palabras cuando WinZapp está ocupado, tiene menos cortes cuando llega de forma irregular, ya no pierde palabras cuando llega mucha de golpe, recupera el retraso acortando sus pausas y no se corta cuando Gemini cambia la conexión.
 
 - Notificaciones: cuando llegan dos mensajes con pocos segundos de diferencia, el más nuevo ahora sustituye al instante el aviso del anterior, en lugar de esperar a que el anterior desaparezca. Al volver a la ventana de WinZapp con una conversación ya abierta, la notificación de esa conversación también se quita del Centro de notificaciones de Windows, sin marcar nada como leído.
 
@@ -1454,9 +1461,11 @@ CORRECCIONES
 - Mensajes fijados: el botón de mensajes fijados ahora aparece solo en un chat que tiene mensajes fijados, y ya no muestra ni lee un número 0.
 - Filas de mensajes: ahora la fila separa el mensaje de su hora, estado, mensaje citado y reacciones con puntuación natural, sin espacio antes de las comas y los puntos, y el mensaje citado es una frase propia, "Mensaje citado: ...". El texto del mensaje, lo que copias y lo que se envía no cambian. El mensaje citado y las reacciones van cada uno en su propia línea, dentro del mismo elemento de la lista.
 - Administrador de almacenamiento: el resumen muestra ahora el espacio libre de los discos donde están sus datos, el programa y los archivos temporales, y una nueva pestaña Restos mide y elimina los paquetes de actualización antiguos y las copias temporales que WinZapp dejó en la carpeta temporal.
-- Chats archivados: los atajos de filtro (todos, no leídos, grupos, individuales e ir a los filtros) funcionan ahora en la lista de archivados y vuelven a la lista principal con el filtro aplicado.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Add free disk space and a Leftovers tab to the Storage manager (#1405)
-- Offer to move a shortcut already in use, and filter shortcuts from the archived list (#1406)
+- Chats archivados: los atajos de filtro (todos, no leídos, grupos, individuales e ir a los filtros) funcionan ahora en la lista de archivados y vuelven a la lista principal con el filtro aplicado.
+- Diseño al estilo de WhatsApp: al pasar el ratón por los mensajes de un chat, NVDA ahora lee el mensaje señalado. Antes, pasar de una burbuja a otra no se anunciaba.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Status viewers (WPPConnect): fix the wrong wa-js query (#1408)
+- Interpret live calls as a stream instead of waiting for pauses (#1409)
+- Read the pointed message under the mouse in the WhatsApp-style layout (#1413)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1691,7 +1700,7 @@ POPRAWKI
 
 - W ustawieniach „AI online: transkrypcje i opisy” WinZapp ponownie odczytuje podsumowanie po zmianie zadania strzałkami w oknie „Dostawcy według zadań...” oraz po wyzerowaniu liczników w oknie statystyk wykorzystania AI. Naprawiono też odczyt komunikatu o niedostępnym przewodniku użytkownika.
 
-- Eksperymentalne tłumaczenie połączeń na żywo: w połączeniu indywidualnym krótka przerwa między fragmentami tłumaczenia nie powoduje ponownego wstępnego buforowania. Twój rozmówca słyszy tłumaczenie do końca, zanim znów usłyszy dźwięk z Twojego mikrofonu. W tym czasie Twoja mowa nadal trafia do usługi tłumaczenia.
+- Eksperymentalne tłumaczenie połączeń na żywo: w połączeniu indywidualnym rozmówca słyszy teraz tłumaczenie już w trakcie Twojej wypowiedzi, na tle Twojego ściszonego głosu, zamiast czekać na przerwę w mówieniu. Tłumaczenie, które słyszysz, nie rwie się już w połowie słów, gdy WinZapp jest zajęty, ma mniej przerw, gdy dociera nierównomiernie, nie gubi słów, gdy dociera dużo naraz, nadrabia opóźnienie, skracając pauzy, i nie urywa się, gdy Gemini nawiązuje nowe połączenie.
 
 - Powiadomienia: jeśli dwie wiadomości przyjdą w odstępie kilku sekund, powiadomienie o nowszej od razu zastąpi poprzednie. Gdy wrócisz do okna WinZappa z otwartym czatem, powiadomienie tego czatu zostanie usunięte także z Centrum powiadomień systemu Windows. Samo usunięcie powiadomienia nie zmienia stanu przeczytania wiadomości.
 
@@ -1815,9 +1824,11 @@ POPRAWKI
 - Przypięte wiadomości: przycisk przypiętych wiadomości pojawia się teraz tylko w czacie, który ma przypięte wiadomości, i nie pokazuje ani nie odczytuje już liczby 0.
 - Wiersze wiadomości: wiersz oddziela teraz wiadomość od godziny, stanu, cytowanej wiadomości i reakcji naturalną interpunkcją, bez spacji przed przecinkami i kropkami, a cytowana wiadomość jest osobnym zdaniem: "Cytowana wiadomość: ...". Treść wiadomości, to, co kopiujesz, i to, co jest wysyłane, się nie zmieniają. Cytowana wiadomość i reakcje są każde w osobnym wierszu, wewnątrz tej samej pozycji listy.
 - Menedżer pamięci: podsumowanie podaje teraz wolne miejsce na dyskach z Twoimi danymi, programem i plikami tymczasowymi, a nowa karta Pozostałości mierzy i usuwa stare pakiety aktualizacji oraz tymczasowe kopie, które WinZapp zostawił w folderze tymczasowym.
-- Zarchiwizowane czaty: skróty filtrów (wszystkie, nieprzeczytane, grupy, indywidualne i przejście do filtrów) działają teraz na liście zarchiwizowanych i przenoszą na listę główną z włączonym filtrem.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Add free disk space and a Leftovers tab to the Storage manager (#1405)
-- Offer to move a shortcut already in use, and filter shortcuts from the archived list (#1406)
+- Zarchiwizowane czaty: skróty filtrów (wszystkie, nieprzeczytane, grupy, indywidualne i przejście do filtrów) działają teraz na liście zarchiwizowanych i przenoszą na listę główną z włączonym filtrem.
+- Układ w stylu WhatsApp: po najechaniu myszą na wiadomości w czacie NVDA odczytuje teraz wskazaną wiadomość. Wcześniej przejście z jednego dymka na drugi nie było ogłaszane.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Status viewers (WPPConnect): fix the wrong wa-js query (#1408)
+- Interpret live calls as a stream instead of waiting for pauses (#1409)
+- Read the pointed message under the mouse in the WhatsApp-style layout (#1413)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -2052,7 +2063,7 @@ DÜZELTMELER
 
 - Ayarlar, çevrimiçi yapay zekâ, "Görev başına sağlayıcılar...": açılır kutuda oku tuşlarıyla görev değiştirmek veya yapay zekâ kullanımı ve hataları penceresinde sayaçları sıfırlamak, özeti okumak yerine bir hata gösteriyordu; WinZapp özeti yeniden duyuruyor. Aynı hata, kullanım kılavuzunun açılamadığını bildiren iletide de düzeltildi.
 
-- Canlı arama çevirisi (deneysel): birebir aramalarda, çevrilen bölümler arasındaki kısa bir boşluktan sonra yorumlama artık baştaki beklemeyi yeniden başlatmaz; karşı tarafın duyduğu yorumlama, mikrofonunuz geri geldiğinde önce biter ve konuşmanız çevirmene gönderilmeye devam eder.
+- Canlı arama çevirisi (deneysel): birebir aramalarda karşı taraf artık yorumlamayı, siz durana kadar beklemek yerine, siz hâlâ konuşurken kısılmış sesinizin üzerinde duyar. Sizin duyduğunuz yorumlama WinZapp meşgulken artık sözcüklerin ortasında kesilmez, düzensiz geldiğinde daha az kesilir, bir anda çok geldiğinde artık sözcük kaybetmez, gecikmeyi duraklamaları kısaltarak kapatır ve Gemini bağlantıyı değiştirdiğinde kesilmez.
 
 - Bildirimler: iki ileti birkaç saniye arayla geldiğinde, yeni olan artık öncekinin kaybolmasını beklemeden önceki bildirimin yerini hemen alıyor. Zaten açık bir sohbetle WinZapp penceresine döndüğünüzde, o sohbetin bildirimi de hiçbir şeyi okundu olarak işaretlemeden Windows Bildirim Merkezi'nden kaldırılır.
 
@@ -2176,9 +2187,11 @@ DÜZELTMELER
 - Sabitlenmiş mesajlar: sabitlenmiş mesajlar düğmesi artık yalnızca sabitlenmiş mesajı olan bir sohbette görünür ve 0 sayısını artık göstermez ve okumaz.
 - Mesaj satırları: satır artık mesajı saatten, durumdan, alıntılanan mesajdan ve tepkilerden doğal noktalama ile ayırıyor; virgül ve noktadan önce boşluk kalmıyor ve alıntılanan mesaj ayrı bir cümle oluyor: "Alıntılanan mesaj: ...". Mesajın metni, kopyaladığınız şey ve gönderilen şey değişmez. Alıntılanan mesaj ve tepkiler, aynı liste öğesinin içinde ayrı satırlarda yer alır.
 - Depolama yöneticisi: özet artık verilerinizin, programın ve geçici dosyaların bulunduğu disklerin boş alanını gösterir ve yeni Artıklar sekmesi, WinZapp'ın geçici klasörde bıraktığı eski güncelleme paketlerini ve geçici kopyaları ölçüp kaldırır.
-- Arşivlenmiş sohbetler: sohbet filtresi kısayolları (tümü, okunmamış, gruplar, bireysel ve filtrelere gitme) artık arşiv listesinde de çalışıyor ve filtre uygulanmış olarak ana listeye dönüyor.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Add free disk space and a Leftovers tab to the Storage manager (#1405)
-- Offer to move a shortcut already in use, and filter shortcuts from the archived list (#1406)
+- Arşivlenmiş sohbetler: sohbet filtresi kısayolları (tümü, okunmamış, gruplar, bireysel ve filtrelere gitme) artık arşiv listesinde de çalışıyor ve filtre uygulanmış olarak ana listeye dönüyor.
+- WhatsApp tarzı düzen: fareyi bir sohbetteki iletilerin üzerinde gezdirdiğinizde NVDA artık gösterilen iletiyi okuyor. Önceden bir baloncuktan diğerine geçmek duyurulmuyordu.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Status viewers (WPPConnect): fix the wrong wa-js query (#1408)
+- Interpret live calls as a stream instead of waiting for pauses (#1409)
+- Read the pointed message under the mouse in the WhatsApp-style layout (#1413)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2413,7 +2426,7 @@ CORECTĂRI
 
 - Setări, IA online, „Furnizori pe sarcini...”: schimbarea sarcinii cu săgețile în caseta combinată sau resetarea contoarelor în fereastra de utilizare și erori IA afișa o eroare în loc să citească rezumatul; WinZapp îl anunță din nou. Aceeași eroare a fost corectată în mesajul că ghidul de utilizare nu a putut fi deschis.
 
-- Traducerea apelurilor în timp real (experimental): în apelurile unu-la-unu, interpretarea nu mai reia așteptarea inițială după o scurtă pauză între părțile traduse, iar interpretarea pe care o aude cealaltă persoană se termină înainte să revină microfonul tău, fără a opri trimiterea vocii tale către traducător.
+- Traducerea apelurilor în timp real (experimental): în apelurile unu-la-unu, cealaltă persoană aude acum interpretarea în timp ce încă vorbești, peste vocea ta redusă, în loc să aștepte să faci o pauză. Interpretarea pe care o auzi tu nu se mai fragmentează în mijlocul cuvintelor când WinZapp este ocupat, are mai puține întreruperi când sosește neregulat, nu mai pierde cuvinte când sosește mult deodată, recuperează întârzierea scurtând pauzele și nu este tăiată când Gemini schimbă conexiunea.
 
 - Notificări: când două mesaje sosesc la câteva secunde distanță, cel mai nou înlocuiește acum imediat bannerul celui anterior, în loc să aștepte ca cel anterior să dispară. La revenirea în fereastra WinZapp cu o conversație deja deschisă, notificarea acelei conversații este scoasă și din Centrul de notificări Windows, fără a marca nimic ca citit.
 
@@ -2537,9 +2550,11 @@ CORECTĂRI
 - Mesaje fixate: butonul de mesaje fixate apare acum doar într-o conversație care are mesaje fixate și nu mai afișează și nu mai citește numărul 0.
 - Rândurile mesajelor: rândul separă acum mesajul de oră, stare, mesajul citat și reacții prin punctuație naturală, fără spațiu înaintea virgulelor și a punctelor, iar mesajul citat este o propoziție separată: "Mesaj citat: ...". Textul mesajului, ce copiezi și ce se trimite nu se schimbă. Mesajul citat și reacțiile sunt fiecare pe propriul rând, în același element al listei.
 - Manager de stocare: rezumatul arată acum spațiul liber al discurilor cu datele dvs., programul și fișierele temporare, iar o filă nouă Resturi măsoară și elimină pachetele de actualizare vechi și copiile temporare lăsate de WinZapp în folderul temporar.
-- Conversații arhivate: comenzile rapide pentru filtre (toate, necitite, grupuri, individuale și mersul la filtre) funcționează acum și în lista arhivată, revenind la lista principală cu filtrul aplicat.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Add free disk space and a Leftovers tab to the Storage manager (#1405)
-- Offer to move a shortcut already in use, and filter shortcuts from the archived list (#1406)
+- Conversații arhivate: comenzile rapide pentru filtre (toate, necitite, grupuri, individuale și mersul la filtre) funcționează acum și în lista arhivată, revenind la lista principală cu filtrul aplicat.
+- Aspect în stil WhatsApp: când treceți cu mouse-ul peste mesajele unei conversații, NVDA citește acum mesajul indicat. Înainte, trecerea de la un balon la altul nu era anunțată.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Status viewers (WPPConnect): fix the wrong wa-js query (#1408)
+- Interpret live calls as a stream instead of waiting for pauses (#1409)
+- Read the pointed message under the mouse in the WhatsApp-style layout (#1413)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2774,7 +2789,7 @@ CORECTĂRI
 
 - الإعدادات، الذكاء الاصطناعي عبر الإنترنت، "الموفّرون حسب نوع المهمة…": كان تغيير المهمة بمفاتيح الأسهم في القائمة المنسدلة، أو إعادة تعيين العدّادات في نافذة استخدام الذكاء الاصطناعي وإخفاقاته، يعرض خطأً بدل نطق الملخص؛ يعلن WinZapp الآن الملخص من جديد. وأُصلح الخطأ نفسه في إشعار تعذّر فتح دليل الاستخدام.
 
-- الترجمة الحية للمكالمات (تجريبية): في المكالمات الفردية، لم تعد الترجمة الفورية تعيد الانتظار الأولي بعد فجوة قصيرة بين الأجزاء المترجمة، وتنتهي الترجمة التي يسمعها الطرف الآخر قبل عودة الميكروفون الخاص بك، دون إيقاف وصول كلامك إلى المترجم.
+- الترجمة الحية للمكالمات (تجريبية): في المكالمات الفردية، يسمع الطرف الآخر الترجمة الآن وأنت ما زلت تتكلم، فوق صوتك المخفّض، بدلًا من انتظار توقفك عن الكلام. والترجمة التي تسمعها أنت لم تعد تتقطع وسط الكلمات عندما ينشغل WinZapp، وهي أقل تقطعًا عندما تصل بشكل غير منتظم، ولا تضيع منها كلمات عندما يصل جزء كبير منها دفعة واحدة، وتعوّض التأخير بتقصير فترات الصمت فيها، ولا تنقطع عندما يبدّل Gemini الاتصال.
 
 - الإشعارات: عندما تصل رسالتان بفارق ثوانٍ قليلة، تحلّ الأحدث الآن فورًا محل شعار السابقة بدل انتظار اختفاء السابقة. وعند العودة إلى نافذة WinZapp مع محادثة مفتوحة أصلًا، يُزال إشعار تلك المحادثة أيضًا من مركز الإشعارات في Windows، دون وضع علامة مقروء على أي شيء.
 
@@ -2898,9 +2913,11 @@ CORECTĂRI
 - الرسائل المثبتة: يظهر زر الرسائل المثبتة الآن فقط في دردشة تحتوي على رسائل مثبتة، ولم يعد يعرض العدد 0 ولا ينطق به.
 - صفوف الرسائل: يفصل الصف الآن الرسالة عن وقتها وحالتها والرسالة المقتبسة والتفاعلات بعلامات ترقيم طبيعية، دون مسافة قبل الفواصل والنقاط، وتصبح الرسالة المقتبسة جملة مستقلة: "رسالة مقتبسة: ...". لا يتغير نص الرسالة ولا ما تنسخه ولا ما يُرسل. يظهر الاقتباس وردود الفعل كلٌّ في سطر خاص به داخل العنصر نفسه في القائمة.
 - مدير التخزين: يعرض الملخص الآن المساحة الحرة في الأقراص التي توجد عليها بياناتك والبرنامج والملفات المؤقتة، وتقيس علامة تبويب جديدة باسم المخلفات حزم التحديث القديمة والنسخ المؤقتة التي تركها WinZapp في المجلد المؤقت وتزيلها.
-- المحادثات المؤرشفة: تعمل اختصارات تصفية المحادثات (الكل، وغير المقروءة، والمجموعات، والفردية، والانتقال إلى عوامل التصفية) الآن من قائمة المؤرشفة، وتعيدك إلى القائمة الرئيسية مع تطبيق التصفية.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Add free disk space and a Leftovers tab to the Storage manager (#1405)
-- Offer to move a shortcut already in use, and filter shortcuts from the archived list (#1406)
+- المحادثات المؤرشفة: تعمل اختصارات تصفية المحادثات (الكل، وغير المقروءة، والمجموعات، والفردية، والانتقال إلى عوامل التصفية) الآن من قائمة المؤرشفة، وتعيدك إلى القائمة الرئيسية مع تطبيق التصفية.
+- تخطيط بنمط WhatsApp: عند تمرير الفأرة فوق رسائل الدردشة، أصبح NVDA يقرأ الرسالة المشار إليها. وفي السابق لم يكن الانتقال من فقاعة إلى أخرى يُعلن عنه.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Status viewers (WPPConnect): fix the wrong wa-js query (#1408)
+- Interpret live calls as a stream instead of waiting for pauses (#1409)
+- Read the pointed message under the mouse in the WhatsApp-style layout (#1413)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
@@ -3135,7 +3152,7 @@ CORREZIONI
 
 - Impostazioni, IA online, "Provider per compito...": cambiare compito con le frecce nella casella combinata, o azzerare i contatori nella finestra di uso e errori dell'IA, mostrava un errore invece di leggere il riepilogo; WinZapp torna ad annunciarlo. Lo stesso errore è stato corretto nell'avviso che la guida all'uso non si può aprire.
 
-- Traduzione dal vivo delle chiamate (sperimentale): nelle chiamate singole, l'interpretazione non riavvia più l'attesa iniziale dopo una breve pausa tra parti tradotte, e l'interpretazione che l'altra persona sta ascoltando termina prima che torni il tuo microfono, senza smettere di inviare la tua voce al traduttore.
+- Traduzione dal vivo delle chiamate (sperimentale): nelle chiamate singole, l'altra persona ora sente l'interpretazione mentre stai ancora parlando, sopra la tua voce abbassata, invece di aspettare una tua pausa. L'interpretazione che senti tu non si spezza più a metà parola quando WinZapp è occupato, ha meno interruzioni quando arriva in modo irregolare, non perde più parole quando ne arriva molta in una volta, recupera il ritardo accorciando le pause e non si interrompe quando Gemini cambia la connessione.
 
 - Notifiche: quando due messaggi arrivano a pochi secondi di distanza, il più recente ora sostituisce subito il banner del precedente, invece di aspettare che il precedente scompaia. Tornando alla finestra di WinZapp con una conversazione già aperta, anche la notifica di quella conversazione viene rimossa dal Centro notifiche di Windows, senza segnare nulla come letto.
 
@@ -3259,9 +3276,11 @@ CORREZIONI
 - Messaggi fissati: il pulsante dei messaggi fissati compare ora solo in una chat che ha messaggi fissati e non mostra né legge più il numero 0.
 - Righe dei messaggi: ora la riga separa il messaggio da ora, stato, messaggio citato e reazioni con una punteggiatura naturale, senza spazio prima di virgole e punti, e il messaggio citato è una frase a sé, "Messaggio citato: ...". Il testo del messaggio, ciò che copi e ciò che viene inviato non cambiano. Il messaggio citato e le reazioni stanno ciascuno su una riga propria, dentro lo stesso elemento dell'elenco.
 - Gestione archiviazione: il riepilogo mostra ora lo spazio libero dei dischi con i tuoi dati, il programma e i file temporanei, e una nuova scheda Residui misura e rimuove i vecchi pacchetti di aggiornamento e le copie temporanee che WinZapp ha lasciato nella cartella temporanea.
-- Chat archiviate: le scorciatoie dei filtri (tutte, non lette, gruppi, individuali e vai ai filtri) ora funzionano nell'elenco delle archiviate e riportano all'elenco principale con il filtro applicato.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Add free disk space and a Leftovers tab to the Storage manager (#1405)
-- Offer to move a shortcut already in use, and filter shortcuts from the archived list (#1406)
+- Chat archiviate: le scorciatoie dei filtri (tutte, non lette, gruppi, individuali e vai ai filtri) ora funzionano nell'elenco delle archiviate e riportano all'elenco principale con il filtro applicato.
+- Layout in stile WhatsApp: passando il mouse sui messaggi di una chat, NVDA ora legge il messaggio indicato. Prima, il passaggio da un fumetto all'altro non veniva annunciato.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Status viewers (WPPConnect): fix the wrong wa-js query (#1408)
+- Interpret live calls as a stream instead of waiting for pauses (#1409)
+- Read the pointed message under the mouse in the WhatsApp-style layout (#1413)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -3496,7 +3515,7 @@ OPRAVY
 
 - Nastavení, online AI, „Poskytovatelé pro jednotlivé úkoly...“: změna úkolu šipkami v rozbalovacím seznamu nebo vynulování počítadel v okně využití a selhání AI zobrazila chybu místo přečtení shrnutí; WinZapp ho opět oznámí. Stejná chyba byla opravena i v oznámení, že se návod k použití nepodařilo otevřít.
 
-- Živý překlad hovorů (experimentální): v hovorech jeden na jednoho tlumočení po krátké pauze mezi přeloženými úseky už znovu nezačíná počáteční čekání a tlumočení, které druhá strana slyší, skončí dříve, než se vrátí váš mikrofon, aniž by se přestala posílat vaše řeč překladači.
+- Živý překlad hovorů (experimentální): v hovorech jeden na jednoho nyní druhá strana slyší tlumočení, zatímco ještě mluvíte, přes váš ztišený hlas, a nečeká, až se odmlčíte. Tlumočení, které slyšíte vy, se už netrhá uprostřed slov, když je WinZapp zaneprázdněný, má méně mezer, když přichází nepravidelně, neztrácí slova, když ho přijde hodně najednou, dohání zpoždění zkrácením pauz a nepřeruší se, když Gemini vymění spojení.
 
 - Oznámení: když dvě zprávy přijdou během několika sekund po sobě, novější teď okamžitě nahradí banner té předchozí, místo aby čekala, až předchozí zmizí. Po návratu do okna WinZapp s již otevřenou konverzací se oznámení této konverzace také odstraní z Centra oznámení Windows, aniž by se cokoli označilo jako přečtené.
 
@@ -3620,7 +3639,17 @@ OPRAVY
 - Připnuté zprávy: tlačítko připnutých zpráv se nyní zobrazí jen v chatu, který má připnuté zprávy, a už neukazuje ani nečte počet 0.
 - Řádky zpráv: řádek nyní odděluje zprávu od času, stavu, citované zprávy a reakcí přirozenou interpunkcí, bez mezery před čárkami a tečkami, a citovaná zpráva je samostatná věta "Citovaná zpráva: ...". Text zprávy, to, co kopírujete, a to, co se odesílá, se nemění. Citovaná zpráva a reakce jsou každá na vlastním řádku uvnitř téže položky seznamu.
 - Správce úložiště: přehled nyní ukazuje volné místo na discích, kde jsou vaše data, program a dočasné soubory, a nová karta Zbytky změří a odstraní staré balíčky aktualizací a dočasné kopie, které WinZapp nechal v dočasné složce.
-- Archivované chaty: zkratky filtrů chatů (všechny, nepřečtené, skupiny, jednotlivci a přechod na filtry) nyní fungují i v seznamu archivovaných a vrátí vás do hlavního seznamu s použitým filtrem.</description>
+- Archivované chaty: zkratky filtrů chatů (všechny, nepřečtené, skupiny, jednotlivci a přechod na filtry) nyní fungují i v seznamu archivovaných a vrátí vás do hlavního seznamu s použitým filtrem.
+- Rozvržení ve stylu WhatsApp: když přejedete myší přes zprávy v chatu, NVDA nyní přečte zprávu pod ukazatelem. Dříve se přechod z jedné bubliny na druhou neohlašoval.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6468alpha/WinZapp-macOS-x86_64.zip" length="334894390" type="application/octet-stream" sparkle:edSignature="AjvtLQl1PnDjyUQsHuNfrj7ybtH20nZb3ANE5+Bk6KL1fweht3P7mGGr5G3hR7KZHeH5scWs/F9sLdcDEA71CA=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6455alpha</title>
+      <pubDate>Sun, 27 Dec 2026 03:40:44 +0000</pubDate>
+      <sparkle:version>3.1.0.64551</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6455alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6455alpha/WinZapp-macOS-x86_64.zip" length="334881774" type="application/octet-stream" sparkle:edSignature="UnXWfhluuFyUDTIZG8L7EVEO1eENqU33SWe7ndk2tmfc7gAOCiWHB0SGjFil1CWrGMdPvc6r3pE1YP9wR7A4DQ=="></enclosure>
     </item>
     <item>
@@ -3649,15 +3678,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6418alpha/WinZapp-macOS-x86_64.zip" length="390222761" type="application/octet-stream" sparkle:edSignature="DZ+13t1RymuEz/N+1f6Sg1N7cswRZIBdusEMIy6joQokCghMX7YkXbaljHIw0Yvz+m2ZgTxYSC12vYZbfilnDA=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6417alpha</title>
-      <pubDate>Fri, 25 Dec 2026 23:48:20 +0000</pubDate>
-      <sparkle:version>3.1.0.64171</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6417alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6417alpha/WinZapp-macOS-x86_64.zip" length="390251714" type="application/octet-stream" sparkle:edSignature="pKr92+KMAILYid95T2pRdPpvcnbIOIymDgXRFC3PCjc/Zm5NoGGcnnscX8vSIG5qHmDStuN9KdbA6ChjJhcKDQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -4775,6 +4795,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: hxtEMZiRYwoNdBJ7XD49gq/T8db21YudtXwQydKJmh/pfS4n3vVojBlj6wQp970YIUPPLQcwxaMgg0/ZV+RnCA==
-length: 1447582
+edSignature: h0WpkBl27lc4R7ccW0VuC6bmxWJyWmjHfMyoF+u4wTyOHaYC8kt9vHuTFyYf0V0rOh2Qap1idu0j17D6gdTXDw==
+length: 1451941
 -->
