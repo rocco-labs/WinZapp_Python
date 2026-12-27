@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6474alpha</title>
-      <pubDate>Sun, 27 Dec 2026 16:40:46 +0000</pubDate>
-      <sparkle:version>3.1.0.64741</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6474alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6475alpha</title>
+      <pubDate>Sun, 27 Dec 2026 19:53:34 +0000</pubDate>
+      <sparkle:version>3.1.0.64751</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6475alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Count operations instead of timing the notification retire test (#1412)
+      <description xml:lang="en" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -372,7 +372,7 @@ FIXES
 - Storage manager: the summary now shows the free space of the disks where your data, the program and the temporary files are, and a new Leftovers tab measures and removes the old update packages and temporary copies WinZapp left in the temporary folder.
 - Archived chats: the chat filter shortcuts (all, unread, groups, individual and going to the filters) now work from the archived list, taking you back to the main list with the filter applied.
 - WhatsApp-style layout: when you move the mouse over the messages of a chat, NVDA now reads the message under it. Before, moving from one bubble to another was not announced.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Count operations instead of timing the notification retire test (#1412)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -733,7 +733,7 @@ CORREÇÕES
 - Gerenciador de armazenamento: o resumo agora mostra o espaço livre dos discos com seus dados, o programa e os arquivos temporários, e uma nova aba Resíduos mede e remove os pacotes de atualização antigos e as cópias temporárias que o WinZapp deixou na pasta temporária.
 - Conversas arquivadas: os atalhos de filtro (todas, não lidas, grupos, individuais e ir para os filtros) agora funcionam na lista de arquivadas, voltando para a lista principal com o filtro aplicado.
 - Layout no estilo do WhatsApp: ao passar o mouse sobre as mensagens de uma conversa, o NVDA agora lê a mensagem apontada. Antes, passar de um balão para outro não era anunciado.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Count operations instead of timing the notification retire test (#1412)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -1094,7 +1094,7 @@ CORREÇÕES
 - Gestor de armazenamento: o resumo passa a mostrar o espaço livre dos discos com os seus dados, o programa e os ficheiros temporários, e um novo separador Resíduos mede e remove os pacotes de atualização antigos e as cópias temporárias que o WinZapp deixou na pasta temporária.
 - Conversas arquivadas: os atalhos de filtro (todas, não lidas, grupos, individuais e ir para os filtros) agora funcionam na lista de arquivadas, voltando à lista principal com o filtro aplicado.
 - Disposição ao estilo do WhatsApp: ao passar o rato sobre as mensagens de uma conversa, o NVDA agora lê a mensagem apontada. Antes, passar de um balão para outro não era anunciado.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Count operations instead of timing the notification retire test (#1412)
+      <description xml:lang="es" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1455,7 +1455,7 @@ CORRECCIONES
 - Administrador de almacenamiento: el resumen muestra ahora el espacio libre de los discos donde están sus datos, el programa y los archivos temporales, y una nueva pestaña Restos mide y elimina los paquetes de actualización antiguos y las copias temporales que WinZapp dejó en la carpeta temporal.
 - Chats archivados: los atajos de filtro (todos, no leídos, grupos, individuales e ir a los filtros) funcionan ahora en la lista de archivados y vuelven a la lista principal con el filtro aplicado.
 - Diseño al estilo de WhatsApp: al pasar el ratón por los mensajes de un chat, NVDA ahora lee el mensaje señalado. Antes, pasar de una burbuja a otra no se anunciaba.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Count operations instead of timing the notification retire test (#1412)
+      <description xml:lang="pl" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1816,7 +1816,7 @@ POPRAWKI
 - Menedżer pamięci: podsumowanie podaje teraz wolne miejsce na dyskach z Twoimi danymi, programem i plikami tymczasowymi, a nowa karta Pozostałości mierzy i usuwa stare pakiety aktualizacji oraz tymczasowe kopie, które WinZapp zostawił w folderze tymczasowym.
 - Zarchiwizowane czaty: skróty filtrów (wszystkie, nieprzeczytane, grupy, indywidualne i przejście do filtrów) działają teraz na liście zarchiwizowanych i przenoszą na listę główną z włączonym filtrem.
 - Układ w stylu WhatsApp: po najechaniu myszą na wiadomości w czacie NVDA odczytuje teraz wskazaną wiadomość. Wcześniej przejście z jednego dymka na drugi nie było ogłaszane.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Count operations instead of timing the notification retire test (#1412)
+      <description xml:lang="tr" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -2177,7 +2177,7 @@ DÜZELTMELER
 - Depolama yöneticisi: özet artık verilerinizin, programın ve geçici dosyaların bulunduğu disklerin boş alanını gösterir ve yeni Artıklar sekmesi, WinZapp'ın geçici klasörde bıraktığı eski güncelleme paketlerini ve geçici kopyaları ölçüp kaldırır.
 - Arşivlenmiş sohbetler: sohbet filtresi kısayolları (tümü, okunmamış, gruplar, bireysel ve filtrelere gitme) artık arşiv listesinde de çalışıyor ve filtre uygulanmış olarak ana listeye dönüyor.
 - WhatsApp tarzı düzen: fareyi bir sohbetteki iletilerin üzerinde gezdirdiğinizde NVDA artık gösterilen iletiyi okuyor. Önceden bir baloncuktan diğerine geçmek duyurulmuyordu.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Count operations instead of timing the notification retire test (#1412)
+      <description xml:lang="ro" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2538,7 +2538,7 @@ CORECTĂRI
 - Manager de stocare: rezumatul arată acum spațiul liber al discurilor cu datele dvs., programul și fișierele temporare, iar o filă nouă Resturi măsoară și elimină pachetele de actualizare vechi și copiile temporare lăsate de WinZapp în folderul temporar.
 - Conversații arhivate: comenzile rapide pentru filtre (toate, necitite, grupuri, individuale și mersul la filtre) funcționează acum și în lista arhivată, revenind la lista principală cu filtrul aplicat.
 - Aspect în stil WhatsApp: când treceți cu mouse-ul peste mesajele unei conversații, NVDA citește acum mesajul indicat. Înainte, trecerea de la un balon la altul nu era anunțată.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Count operations instead of timing the notification retire test (#1412)
+      <description xml:lang="ar" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2899,7 +2899,7 @@ CORECTĂRI
 - مدير التخزين: يعرض الملخص الآن المساحة الحرة في الأقراص التي توجد عليها بياناتك والبرنامج والملفات المؤقتة، وتقيس علامة تبويب جديدة باسم المخلفات حزم التحديث القديمة والنسخ المؤقتة التي تركها WinZapp في المجلد المؤقت وتزيلها.
 - المحادثات المؤرشفة: تعمل اختصارات تصفية المحادثات (الكل، وغير المقروءة، والمجموعات، والفردية، والانتقال إلى عوامل التصفية) الآن من قائمة المؤرشفة، وتعيدك إلى القائمة الرئيسية مع تطبيق التصفية.
 - تخطيط بنمط WhatsApp: عند تمرير الفأرة فوق رسائل الدردشة، أصبح NVDA يقرأ الرسالة المشار إليها. وفي السابق لم يكن الانتقال من فقاعة إلى أخرى يُعلن عنه.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Count operations instead of timing the notification retire test (#1412)
+      <description xml:lang="it" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
@@ -3260,7 +3260,7 @@ CORREZIONI
 - Gestione archiviazione: il riepilogo mostra ora lo spazio libero dei dischi con i tuoi dati, il programma e i file temporanei, e una nuova scheda Residui misura e rimuove i vecchi pacchetti di aggiornamento e le copie temporanee che WinZapp ha lasciato nella cartella temporanea.
 - Chat archiviate: le scorciatoie dei filtri (tutte, non lette, gruppi, individuali e vai ai filtri) ora funzionano nell'elenco delle archiviate e riportano all'elenco principale con il filtro applicato.
 - Layout in stile WhatsApp: passando il mouse sui messaggi di una chat, NVDA ora legge il messaggio indicato. Prima, il passaggio da un fumetto all'altro non veniva annunciato.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Count operations instead of timing the notification retire test (#1412)
+      <description xml:lang="cs" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -3621,6 +3621,15 @@ OPRAVY
 - Správce úložiště: přehled nyní ukazuje volné místo na discích, kde jsou vaše data, program a dočasné soubory, a nová karta Zbytky změří a odstraní staré balíčky aktualizací a dočasné kopie, které WinZapp nechal v dočasné složce.
 - Archivované chaty: zkratky filtrů chatů (všechny, nepřečtené, skupiny, jednotlivci a přechod na filtry) nyní fungují i v seznamu archivovaných a vrátí vás do hlavního seznamu s použitým filtrem.
 - Rozvržení ve stylu WhatsApp: když přejedete myší přes zprávy v chatu, NVDA nyní přečte zprávu pod ukazatelem. Dříve se přechod z jedné bubliny na druhou neohlašoval.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6475alpha/WinZapp-macOS-x86_64.zip" length="337342207" type="application/octet-stream" sparkle:edSignature="MRyCalReURIDi3M/iSkpdSiAOxezQuajl/zEgdU2cCoMV3C3w9XveTICTzbT4yACpItuSIaxchGyyuysIfBXCQ=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6474alpha</title>
+      <pubDate>Sun, 27 Dec 2026 16:40:46 +0000</pubDate>
+      <sparkle:version>3.1.0.64741</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6474alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6474alpha/WinZapp-macOS-x86_64.zip" length="334890896" type="application/octet-stream" sparkle:edSignature="T0s/Dxq20C4ALp/b6INu61fyxph0NE3MpM8KtC3XRA8BXo/97Z3OTBT1KzkHh5SuP5BVmPT+b3ECcu1KWtaFDg=="></enclosure>
     </item>
     <item>
@@ -3649,15 +3658,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6437alpha/WinZapp-macOS-x86_64.zip" length="334838294" type="application/octet-stream" sparkle:edSignature="Avj4/4jP1LAXdPHkxWOjp7MbpEarPnCSCpAJr8bTkegdTM0uPRe2H6yhhEGtf/XikM+5eMycr/wDSTpyIQZIAg=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6428alpha</title>
-      <pubDate>Sat, 26 Dec 2026 03:17:01 +0000</pubDate>
-      <sparkle:version>3.1.0.64281</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6428alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6428alpha/WinZapp-macOS-x86_64.zip" length="390230541" type="application/octet-stream" sparkle:edSignature="gZPX/mquDVnStwer6nhQSXH0/H0VGSPus7YmOtGKpT+YC3tGPTHbpB3KjyEjEumDLTIPxoKZF/nWHMGzxkkTCA=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -4775,6 +4775,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 0sGyRaPLgH9eCqxrYZS/a1EWFH8/rWELCG4LUaDt+ZLsOswlCNbbKGKlfe4Q1pDuRZnTwitL/1bqn7DIy+6MDg==
-length: 1450501
+edSignature: TAULQUixkoV/rI5wDeJ5S5iSafVlDL+PDwaekYrv7CgIUjUWm6jTUpSHUiMSEBI4LFh08zbAOfBLfXkiEM2pBw==
+length: 1450591
 -->
