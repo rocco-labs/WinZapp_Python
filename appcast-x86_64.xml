@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6479alpha</title>
-      <pubDate>Mon, 28 Dec 2026 20:54:17 +0000</pubDate>
-      <sparkle:version>3.1.0.64791</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6479alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6553alpha</title>
+      <pubDate>Mon, 28 Dec 2026 21:38:50 +0000</pubDate>
+      <sparkle:version>3.1.0.65531</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6553alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Update polish translation (#1415)
+      <description xml:lang="en" sparkle:format="plain-text">- General fixes: option group shortcuts, chat export, member tags, safe imports and merges, Neonize group calls (#1416)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -196,6 +196,10 @@ WHAT'S NEW
 - Exit: when you exit WinZapp with messages still waiting to be sent, it now asks first, and the default button keeps WinZapp open. Hiding to the tray and the end of the Windows session never ask.
 - Copying messages: after you copy several selected text messages, WinZapp now announces how many were copied.
 - Keyboard shortcuts: when the key you choose for a command is already used by another one, WinZapp now asks whether to take it from the other command and use it here, instead of making you remove it there first. Anything but Yes keeps everything as it was, and the change only takes effect with OK or Apply.
+- Chat info (issue 258): the "Overview" tab of a person's chat now also says the username, the blue verified badge and, for a business, its category, description, opening hours, address, email, websites and since when it is on WhatsApp. It says when advanced chat privacy is on, in groups too, and when the business uses Meta or other companies to manage the chat.
+- Chat info (issue 258): two new buttons in a person's chat. "Security code..." shows the 60 digits to compare with that person's phone, and can copy them. "Report contact..." sends the last 5 messages received in the chat to WhatsApp, after asking you, and can also block the contact.
+- Member tags in groups: the "Group info" window now says each participant's tag, the short text a person writes about themselves in the group, after their name. The button "My tag in this group…", in the Participants tab, sets, changes or removes yours; it is also in the context menu of your own row. It works with both engines. With Neonize, an account connected before this version only knows the tags changed from now on.
+- Export a chat: the new item "Export chat…" in the context menu of a conversation or group saves its messages as a text file, the whole chat or only a period. The file can be imported back into WinZapp. As on WhatsApp, photos, videos and voice messages are only mentioned, view once and disappearing messages stay out, and a chat with advanced chat privacy on cannot be exported.
 
 FIXES
 
@@ -371,8 +375,26 @@ FIXES
 - Message rows: the extra separation between the parts of a row is now optional and off, so a row is read with commas again, as before. In Settings &gt; Accessibility &gt; Spoken content, the list "Extra pauses in message rows" has one box for each pause: Between the message text and the time; Before the quoted message (on a separate line); Before the reactions (on a separate line); Between the word Reactions and the first reaction. A row no longer has a stray space before commas. The message text, what you copy and what is sent do not change.
 - Storage manager: the summary now shows the free space of the disks where your data, the program and the temporary files are, and a new Leftovers tab measures and removes the old update packages and temporary copies WinZapp left in the temporary folder.
 - Archived chats: the chat filter shortcuts (all, unread, groups, individual and going to the filters) now work from the archived list, taking you back to the main list with the filter applied.
-- WhatsApp-style layout: when you move the mouse over the messages of a chat, NVDA now reads the message under it. Before, moving from one bubble to another was not announced.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Update polish translation (#1415)
+- Statuses: a status deleted by the person who posted it now leaves the list. Before, it stayed there until its 24 hours ended.
+- Opening WinZapp: deleted and edited messages, reactions and group changes that arrive before the window is ready are no longer lost. With Neonize this includes what arrives while the engine starts again by itself after a crash.
+- Neonize (issues 1185 and 1176): deleting a chat in WinZapp now also removes it from the phone when its last message never reached WinZapp.
+- Sending messages (issue 1091): when WhatsApp refuses a message, WinZapp now says so, with the error code, instead of saying it was not confirmed. When several messages in a row are not confirmed, it says what to do. WinZapp also no longer goes through the Windows proxy to reach its own engine, which could stop messages from being sent.
+- Voice messages, files and contacts no longer arrive twice when WinZapp's engine loses WhatsApp's answer. The message stays as not confirmed, and "Try sending again" is up to you. A message already delivered is also no longer announced as not confirmed. A message that failed or was not confirmed now stays in its conversation until WinZapp is closed, and voice messages, contacts and polls can be sent again too.
+- Group calls (Neonize, issues 1378 and 1052): when another person joins or WhatsApp moves the call to another server, WinZapp now looks for the sound on the other servers and follows the call's new audio format, instead of leaving the call silent.
+- Group calls (Neonize): when the connection to the call drops and WinZapp reconnects by itself, your microphone keeps being sent. Before, you went on hearing everyone but nobody could hear you.
+- Status tab: when a status arrives, is deleted or expires, the list no longer empties and goes back to "My status". You stay on the same contact, and a status you are viewing is no longer closed.
+- Deleting or clearing a chat: when the change does not reach your phone, WinZapp now says so. Before, the chat stayed on the phone without any notice.
+- Copying: a Pix key, a group's invitation link, a translation, an AI answer and live captions now stay available to paste after WinZapp is closed. When a channel's or a group invitation's link, a translation or an AI answer cannot be copied, WinZapp now says so.
+- Deleted messages: a message deleted while WinZapp was still saving it, or fetching the chat's messages, no longer comes back.
+- Forwarding: a file forwarded with its caption is no longer announced as forwarded when it could not be sent.
+- Read chats (Neonize): reading a chat in WinZapp now also reaches the phone when the last thing in it is a group notice, and a chat read on the phone no longer stays unread when WhatsApp names it by another address.
+- Updating: an update interrupted halfway, or with a file in use, no longer leaves WinZapp with files of two versions, which made it close at startup with the error "The _imaging extension was built for another version of Pillow or PIL". The previous version comes back if the new one cannot be put in place, and if the program files do end up mixed, WinZapp says so when it opens and explains how to repair them.
+- Small windows that ask for a text (the name of a chat list, a message label, a channel link or invitation, a note on an order): the OK and Cancel buttons are now in the language of WinZapp instead of always in English.
+- Changes in WhatsApp Web (WPPConnect): a recent WhatsApp Web version had stopped WinZapp from adding participants to a call, showing which vote in a poll and which answer to an event were yours, answering list messages and confirming the information of an order. They work again.
+- WhatsApp-style layout: when you move the mouse over the messages of a chat, NVDA now reads the message under it. Before, moving from one bubble to another was not announced.
+- Dark mode (PR 1410, by tareh7z): check boxes and radio buttons again tell the screen reader what they are and whether they are checked. Before, that information was lost with dark mode on. For this, WinZapp now uses wxPython 4.4.0.
+- Shortcuts of option groups: Alt plus the letter in the name of a group of radio buttons, such as those in the Notifications category of Settings, now moves the focus to the chosen option of the group, and NVDA reads that shortcut together with the name of the group. Before, the letter did nothing and was not read. The shortcut of the chat list filter, in the archived list too, is now read as well.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- General fixes: option group shortcuts, chat export, member tags, safe imports and merges, Neonize group calls (#1416)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -557,6 +579,10 @@ NOVIDADES
 - Saída: ao sair do WinZapp com mensagens ainda à espera de envio, ele agora pergunta antes, e o botão padrão mantém o WinZapp aberto. Ocultar na bandeja e o fim da sessão do Windows nunca perguntam.
 - Copiar mensagens: depois de copiar várias mensagens de texto selecionadas, o WinZapp agora anuncia quantas foram copiadas.
 - Atalhos de teclado: quando a tecla escolhida para uma função já é usada por outra, o WinZapp agora pergunta se deve tirá-la da outra função e usá-la aqui, em vez de exigir que você a remova lá primeiro. Qualquer resposta diferente de Sim mantém tudo como estava, e a troca só vale com OK ou Aplicar.
+- Dados da conversa (issue 258): a aba "Visão geral" da conversa com uma pessoa agora também informa o nome de usuário, o selo azul de conta verificada e, no caso de uma empresa, a categoria, a descrição, o horário de funcionamento, o endereço, o e-mail, os sites e desde quando ela está no WhatsApp. Ela diz quando a privacidade avançada da conversa está ativada, também nos grupos, e quando a empresa usa a Meta ou outras empresas para gerenciar a conversa.
+- Dados da conversa (issue 258): dois botões novos na conversa com uma pessoa. "Código de segurança..." mostra os 60 números para comparar com o celular dela e permite copiá-los. "Denunciar contato..." envia ao WhatsApp as últimas 5 mensagens recebidas na conversa, depois de perguntar, e também pode bloquear o contato.
+- Etiquetas de membro nos grupos: a janela "Dados do grupo" agora diz a etiqueta de cada participante, o texto curto que a pessoa escreve sobre si no grupo, depois do nome. O botão "Minha etiqueta neste grupo…", na aba Participantes, define, muda ou remove a sua; ele também está no menu de contexto da sua própria linha. Funciona nos dois motores. No Neonize, uma conta conectada antes desta versão só conhece as etiquetas alteradas daqui em diante.
+- Exportar conversa: o novo item "Exportar conversa…" do menu de contexto de uma conversa ou grupo salva as mensagens em um arquivo de texto, a conversa toda ou só um período. O arquivo pode ser importado de volta no WinZapp. Como no WhatsApp, fotos, vídeos e mensagens de voz são apenas mencionados, as mensagens de visualização única e temporárias ficam de fora e uma conversa com a privacidade avançada ativada não pode ser exportada.
 
 CORREÇÕES
 
@@ -732,8 +758,26 @@ CORREÇÕES
 - Linhas das mensagens: a separação extra entre as partes de uma linha agora é opcional e vem desligada, então a linha volta a ser lida com vírgulas, como antes. Em Configurações &gt; Acessibilidade &gt; Conteúdo falado, a lista "Pausas extras nas linhas das mensagens" tem uma caixa para cada pausa: Entre o texto da mensagem e o horário; Antes da mensagem citada (em linha separada); Antes das reações (em linha separada); Entre a palavra Reações e a primeira reação. A linha deixou de ter espaço sobrando antes das vírgulas. O texto da mensagem, o que você copia e o que é enviado não mudam.
 - Gerenciador de armazenamento: o resumo agora mostra o espaço livre dos discos com seus dados, o programa e os arquivos temporários, e uma nova aba Resíduos mede e remove os pacotes de atualização antigos e as cópias temporárias que o WinZapp deixou na pasta temporária.
 - Conversas arquivadas: os atalhos de filtro (todas, não lidas, grupos, individuais e ir para os filtros) agora funcionam na lista de arquivadas, voltando para a lista principal com o filtro aplicado.
-- Layout no estilo do WhatsApp: ao passar o mouse sobre as mensagens de uma conversa, o NVDA agora lê a mensagem apontada. Antes, passar de um balão para outro não era anunciado.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Update polish translation (#1415)
+- Status: um status apagado por quem o publicou agora sai da lista. Antes, ele continuava lá até completar as 24 horas.
+- Abertura do WinZapp: mensagens apagadas e editadas, reações e mudanças em grupos que chegam antes de a janela estar pronta não se perdem mais. No Neonize, isso inclui o que chega enquanto o motor volta sozinho depois de uma falha.
+- Neonize (issues 1185 e 1176): apagar uma conversa no WinZapp agora também a remove do celular quando a última mensagem dela nunca chegou ao WinZapp.
+- Envio de mensagens (issue 1091): quando o WhatsApp recusa uma mensagem, o WinZapp agora diz isso, com o código do erro, em vez de dizer que ela não foi confirmada. Quando várias mensagens seguidas não são confirmadas, ele diz o que fazer. O WinZapp também não passa mais pelo proxy do Windows para falar com o próprio motor, o que podia impedir o envio.
+- Mensagens de voz, arquivos e contatos não chegam mais em dobro quando o motor do WinZapp perde a resposta do WhatsApp. A mensagem fica como não confirmada, e tentar enviar de novo é decisão sua. Uma mensagem já entregue também não é mais anunciada como não confirmada. Uma mensagem que falhou ou não foi confirmada agora continua na conversa até o WinZapp ser fechado, e mensagens de voz, contatos e enquetes também podem ser enviados de novo.
+- Ligações em grupo (Neonize, issues 1378 e 1052): quando outra pessoa entra ou o WhatsApp muda a ligação de servidor, o WinZapp agora procura o som nos outros servidores e acompanha o novo formato de áudio da ligação, em vez de deixá-la em silêncio.
+- Ligações em grupo (Neonize): quando a conexão da ligação cai e o WinZapp se reconecta sozinho, o seu microfone continua sendo enviado. Antes, você continuava ouvindo todo mundo, mas ninguém mais ouvia você.
+- Aba Status: quando um status chega, é apagado ou expira, a lista não se esvazia mais nem volta para "Meu status". Você continua no mesmo contato, e o status que estiver vendo não é mais fechado.
+- Apagar ou limpar uma conversa: quando a mudança não chega ao celular, o WinZapp agora avisa. Antes, a conversa continuava no celular sem nenhum aviso.
+- Copiar: a chave Pix, o link de convite de um grupo, a tradução, a resposta da IA e as legendas ao vivo agora continuam disponíveis para colar depois que o WinZapp é fechado. Quando o link de um canal ou de um convite de grupo, uma tradução ou uma resposta da IA não pode ser copiado, o WinZapp agora avisa.
+- Mensagens apagadas: uma mensagem apagada enquanto o WinZapp ainda a salvava, ou buscava as mensagens da conversa, não volta mais a aparecer.
+- Encaminhar: um arquivo encaminhado com a legenda não é mais anunciado como encaminhado quando não pôde ser enviado.
+- Conversas lidas (Neonize): ler uma conversa no WinZapp agora também chega ao celular quando a última coisa nela é um aviso do grupo, e uma conversa lida no celular não continua mais como não lida quando o WhatsApp a identifica por outro endereço.
+- Atualização: uma atualização interrompida no meio, ou com um arquivo em uso, não deixa mais o WinZapp com arquivos de duas versões, o que o fazia fechar ao abrir com o erro "The _imaging extension was built for another version of Pillow or PIL". A versão anterior volta se a nova não puder ser colocada no lugar, e, se mesmo assim os arquivos ficarem misturados, o WinZapp avisa ao abrir e explica como reparar.
+- Janelinhas que pedem um texto (nome de lista de conversas, etiqueta de mensagem, link ou convite de canal, observação de pedido): os botões OK e Cancelar agora aparecem no idioma do WinZapp, em vez de sempre em inglês.
+- Mudanças no WhatsApp Web (WPPConnect): uma versão recente do WhatsApp Web impedia o WinZapp de adicionar participantes a uma chamada, de mostrar qual voto em uma enquete e qual resposta a um evento eram seus, de responder a mensagens de lista e de confirmar as informações de um pedido. Tudo isso voltou a funcionar.
+- Layout no estilo do WhatsApp: ao passar o mouse sobre as mensagens de uma conversa, o NVDA agora lê a mensagem apontada. Antes, passar de um balão para outro não era anunciado.
+- Modo escuro (PR 1410, de tareh7z): as caixas de seleção e os botões de opção voltam a informar ao leitor de tela o que são e se estão marcados. Antes, com o modo escuro ligado, essa informação se perdia. Para isso, o WinZapp passou a usar o wxPython 4.4.0.
+- Atalhos dos grupos de opções: Alt mais a letra do nome de um grupo de botões de opção, como os da categoria Notificações das Configurações, agora leva o foco à opção escolhida do grupo, e o NVDA lê esse atalho junto com o nome do grupo. Antes, a letra não fazia nada e não era lida. O filtro da lista de conversas, inclusive na lista das arquivadas, também passa a ter o seu atalho lido.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- General fixes: option group shortcuts, chat export, member tags, safe imports and merges, Neonize group calls (#1416)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -918,6 +962,10 @@ NOVIDADES
 - Saída: ao sair do WinZapp com mensagens ainda à espera de envio, passa a perguntar primeiro, e o botão predefinido mantém o WinZapp aberto. Ocultar na área de notificação e o fim da sessão do Windows nunca perguntam.
 - Copiar mensagens: depois de copiar várias mensagens de texto selecionadas, o WinZapp passa a anunciar quantas foram copiadas.
 - Atalhos de teclado: quando a tecla escolhida para uma função já é usada por outra, o WinZapp agora pergunta se deve retirá-la da outra função e usá-la aqui, em vez de exigir que a remova primeiro lá. Qualquer resposta diferente de Sim mantém tudo como estava, e a troca só é aplicada com OK ou Aplicar.
+- Detalhes da conversa (issue 258): o separador "Geral" da conversa com uma pessoa passa a indicar também o nome de utilizador, o selo azul de conta verificada e, no caso de uma empresa, a categoria, a descrição, o horário de funcionamento, a morada, o e-mail, os sites e desde quando está no WhatsApp. Indica quando a privacidade avançada da conversa está ativada, também nos grupos, e quando a empresa usa a Meta ou outras empresas para gerir a conversa.
+- Detalhes da conversa (issue 258): dois botões novos na conversa com uma pessoa. "Código de segurança..." mostra os 60 números para comparar com o telemóvel dela e permite copiá-los. "Denunciar contacto..." envia ao WhatsApp as últimas 5 mensagens recebidas na conversa, depois de perguntar, e também pode bloquear o contacto.
+- Etiquetas de membro nos grupos: a janela "Detalhes do grupo" diz agora a etiqueta de cada membro, o texto curto que a pessoa escreve sobre si no grupo, depois do nome. O botão "A minha etiqueta neste grupo…", no separador Membros, define, altera ou remove a sua; também está no menu de contexto da sua própria linha. Funciona com os dois motores. No Neonize, uma conta ligada antes desta versão só conhece as etiquetas alteradas a partir de agora.
+- Exportar conversa: o novo item "Exportar conversa…" do menu de contexto de uma conversa ou grupo guarda as mensagens num ficheiro de texto, a conversa toda ou apenas um período. O ficheiro pode ser importado de volta no WinZapp. Como no WhatsApp, fotografias, vídeos e mensagens de voz são apenas mencionados, as mensagens de visualização única e temporárias ficam de fora e uma conversa com a privacidade avançada ativada não pode ser exportada.
 
 CORREÇÕES
 
@@ -1093,8 +1141,26 @@ CORREÇÕES
 - Linhas das mensagens: a separação extra entre as partes de uma linha passa a ser opcional e vem desligada, por isso a linha volta a ser lida com vírgulas, como antes. Em Configurações &gt; Acessibilidade, na parte do conteúdo falado, a lista "Pausas extra nas linhas das mensagens" tem uma caixa para cada pausa: Entre o texto da mensagem e a hora; Antes da mensagem citada (numa linha separada); Antes das reações (numa linha separada); Entre a palavra Reações e a primeira reação. A linha deixou de ter um espaço a mais antes das vírgulas. O texto da mensagem, o que copia e o que é enviado não mudam.
 - Gestor de armazenamento: o resumo passa a mostrar o espaço livre dos discos com os seus dados, o programa e os ficheiros temporários, e um novo separador Resíduos mede e remove os pacotes de atualização antigos e as cópias temporárias que o WinZapp deixou na pasta temporária.
 - Conversas arquivadas: os atalhos de filtro (todas, não lidas, grupos, individuais e ir para os filtros) agora funcionam na lista de arquivadas, voltando à lista principal com o filtro aplicado.
-- Disposição ao estilo do WhatsApp: ao passar o rato sobre as mensagens de uma conversa, o NVDA agora lê a mensagem apontada. Antes, passar de um balão para outro não era anunciado.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Update polish translation (#1415)
+- Estados: um estado eliminado por quem o publicou passa a sair da lista. Antes, continuava lá até completar as 24 horas.
+- Abertura do WinZapp: mensagens eliminadas e editadas, reações e alterações em grupos que chegam antes de a janela estar pronta já não se perdem. No Neonize, isto inclui o que chega enquanto o motor volta sozinho depois de uma falha.
+- Neonize (issues 1185 e 1176): eliminar uma conversa no WinZapp passa a removê-la também do telemóvel quando a última mensagem dela nunca chegou ao WinZapp.
+- Envio de mensagens (issue 1091): quando o WhatsApp recusa uma mensagem, o WinZapp passa a dizê-lo, com o código do erro, em vez de dizer que não foi confirmada. Quando várias mensagens seguidas não são confirmadas, diz o que fazer. O WinZapp também já não passa pelo proxy do Windows para comunicar com o próprio motor, o que podia impedir o envio.
+- As mensagens de voz, os ficheiros e os contactos já não chegam em duplicado quando o motor do WinZapp perde a resposta do WhatsApp. A mensagem fica como não confirmada, e tentar enviar de novo é uma decisão sua. Uma mensagem já entregue também deixou de ser anunciada como não confirmada. Uma mensagem que falhou ou não foi confirmada continua agora na conversa até o WinZapp ser fechado, e as mensagens de voz, os contactos e as sondagens também podem ser enviados de novo.
+- Chamadas de grupo (Neonize, issues 1378 e 1052): quando outra pessoa entra ou o WhatsApp muda a chamada de servidor, o WinZapp passa a procurar o som nos outros servidores e a acompanhar o novo formato de áudio da chamada, em vez de a deixar em silêncio.
+- Chamadas de grupo (Neonize): quando a ligação à chamada cai e o WinZapp volta a ligar-se sozinho, o seu microfone continua a ser enviado. Antes, continuava a ouvir toda a gente, mas ninguém o ouvia.
+- Separador Estado: quando um estado chega, é eliminado ou expira, a lista deixa de se esvaziar e de voltar a "O meu estado". Continua no mesmo contacto, e o estado que estiver a ver deixa de ser fechado.
+- Eliminar ou limpar uma conversa: quando a alteração não chega ao telemóvel, o WinZapp passa a avisar. Antes, a conversa continuava no telemóvel sem qualquer aviso.
+- Copiar: a chave Pix, a ligação de convite de um grupo, a tradução, a resposta da IA e as legendas em direto passam a continuar disponíveis para colar depois de fechar o WinZapp. Quando a ligação de um canal ou de um convite de grupo, uma tradução ou uma resposta da IA não pode ser copiada, o WinZapp passa a avisar.
+- Mensagens apagadas: uma mensagem apagada enquanto o WinZapp ainda a guardava, ou obtinha as mensagens da conversa, já não volta a aparecer.
+- Reencaminhar: um ficheiro reencaminhado com a legenda já não é anunciado como reencaminhado quando não pôde ser enviado.
+- Conversas lidas (Neonize): ler uma conversa no WinZapp passa a chegar também ao telemóvel quando a última coisa nela é um aviso do grupo, e uma conversa lida no telemóvel já não continua como não lida quando o WhatsApp a identifica por outro endereço.
+- Atualização: uma atualização interrompida a meio, ou com um ficheiro em uso, já não deixa o WinZapp com ficheiros de duas versões, o que o fazia fechar ao abrir com o erro "The _imaging extension was built for another version of Pillow or PIL". A versão anterior volta se a nova não puder ser colocada no lugar, e, se mesmo assim os ficheiros ficarem misturados, o WinZapp avisa ao abrir e explica como reparar.
+- Pequenas janelas que pedem um texto (nome de lista de conversas, etiqueta de mensagem, ligação ou convite de canal, nota de encomenda): os botões OK e Cancelar aparecem agora no idioma do WinZapp, em vez de sempre em inglês.
+- Alterações no WhatsApp Web (WPPConnect): uma versão recente do WhatsApp Web impedia o WinZapp de adicionar participantes a uma chamada, de mostrar qual o voto numa sondagem e qual a resposta a um evento que eram seus, de responder a mensagens de lista e de confirmar as informações de uma encomenda. Tudo isto voltou a funcionar.
+- Disposição ao estilo do WhatsApp: ao passar o rato sobre as mensagens de uma conversa, o NVDA agora lê a mensagem apontada. Antes, passar de um balão para outro não era anunciado.
+- Modo escuro (PR 1410, de tareh7z): as caixas de verificação e os botões de opção voltam a indicar ao leitor de ecrã o que são e se estão marcados. Antes, com o modo escuro ligado, essa informação perdia-se. Para isso, o WinZapp passou a usar o wxPython 4.4.0.
+- Atalhos dos grupos de opções: Alt mais a letra do nome de um grupo de botões de opção, como os da categoria Notificações das Definições, leva agora o foco à opção escolhida do grupo, e o NVDA lê esse atalho juntamente com o nome do grupo. Antes, a letra não fazia nada e não era lida. O filtro da lista de conversas, incluindo na lista das arquivadas, passa também a ter o seu atalho lido.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- General fixes: option group shortcuts, chat export, member tags, safe imports and merges, Neonize group calls (#1416)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1279,6 +1345,10 @@ NOVEDADES
 - Salida: al salir de WinZapp con mensajes aún pendientes de enviar, ahora pregunta antes, y el botón predeterminado mantiene WinZapp abierto. Ocultar en la bandeja y el fin de la sesión de Windows nunca preguntan.
 - Copiar mensajes: después de copiar varios mensajes de texto seleccionados, WinZapp ahora anuncia cuántos se han copiado.
 - Atajos de teclado: cuando la tecla elegida para una función ya la usa otra, WinZapp pregunta ahora si debe quitársela a la otra función y usarla aquí, en lugar de obligarle a quitarla allí primero. Cualquier respuesta distinta de Sí deja todo como estaba, y el cambio solo se aplica con Aceptar o Aplicar.
+- Datos del chat (issue 258): la pestaña "Resumen" del chat con una persona ahora también indica el nombre de usuario, la insignia azul de cuenta verificada y, si es una empresa, su categoría, descripción, horario, dirección, correo electrónico, sitios web y desde cuándo está en WhatsApp. Indica cuándo está activada la privacidad avanzada del chat, también en los grupos, y cuándo la empresa usa Meta u otras empresas para gestionar el chat.
+- Datos del chat (issue 258): dos botones nuevos en el chat con una persona. "Código de seguridad..." muestra los 60 números para compararlos con el teléfono de esa persona y permite copiarlos. "Reportar contacto..." envía a WhatsApp los últimos 5 mensajes recibidos en el chat, después de preguntarte, y también puede bloquear el contacto.
+- Etiquetas de miembro en los grupos: la ventana "Datos del grupo" ahora dice la etiqueta de cada participante, el texto corto que la persona escribe sobre sí misma en el grupo, después del nombre. El botón "Mi etiqueta en este grupo…", en la pestaña Participantes, pone, cambia o quita la tuya; también está en el menú contextual de tu propia fila. Funciona con los dos motores. Con Neonize, una cuenta conectada antes de esta versión solo conoce las etiquetas que cambien a partir de ahora.
+- Exportar un chat: el nuevo elemento "Exportar chat…" del menú contextual de un chat o grupo guarda sus mensajes en un archivo de texto, el chat entero o solo un período. El archivo se puede volver a importar en WinZapp. Como en WhatsApp, las fotos, los vídeos y los mensajes de voz solo se mencionan, los mensajes de visualización única y temporales quedan fuera y un chat con la privacidad avanzada activada no se puede exportar.
 
 CORRECCIONES
 
@@ -1454,8 +1524,26 @@ CORRECCIONES
 - Filas de mensajes: la separación extra entre las partes de una fila ahora es opcional y viene desactivada, así que la fila vuelve a leerse con comas, como antes. En Configuración &gt; Accesibilidad, en el contenido hablado, la lista "Pausas adicionales en las filas de mensajes" tiene una casilla para cada pausa: Entre el texto del mensaje y la hora; Antes del mensaje citado (en una línea aparte); Antes de las reacciones (en una línea aparte); Entre la palabra Reacciones y la primera reacción. La fila ya no tiene un espacio sobrante antes de las comas. El texto del mensaje, lo que copias y lo que se envía no cambian.
 - Administrador de almacenamiento: el resumen muestra ahora el espacio libre de los discos donde están sus datos, el programa y los archivos temporales, y una nueva pestaña Restos mide y elimina los paquetes de actualización antiguos y las copias temporales que WinZapp dejó en la carpeta temporal.
 - Chats archivados: los atajos de filtro (todos, no leídos, grupos, individuales e ir a los filtros) funcionan ahora en la lista de archivados y vuelven a la lista principal con el filtro aplicado.
-- Diseño al estilo de WhatsApp: al pasar el ratón por los mensajes de un chat, NVDA ahora lee el mensaje señalado. Antes, pasar de una burbuja a otra no se anunciaba.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Update polish translation (#1415)
+- Estados: un estado eliminado por quien lo publicó ahora sale de la lista. Antes, seguía ahí hasta cumplir sus 24 horas.
+- Al abrir WinZapp: los mensajes eliminados y editados, las reacciones y los cambios de grupos que llegan antes de que la ventana esté lista ya no se pierden. Con Neonize esto incluye lo que llega mientras el motor vuelve a iniciarse solo tras un fallo.
+- Neonize (issues 1185 y 1176): eliminar un chat en WinZapp ahora también lo quita del teléfono cuando su último mensaje nunca llegó a WinZapp.
+- Envío de mensajes (issue 1091): cuando WhatsApp rechaza un mensaje, WinZapp ahora lo dice, con el código de error, en lugar de decir que no se confirmó. Cuando varios mensajes seguidos no se confirman, dice qué hacer. WinZapp tampoco pasa ya por el proxy de Windows para comunicarse con su propio motor, lo que podía impedir el envío.
+- Los mensajes de voz, los archivos y los contactos ya no llegan dos veces cuando el motor de WinZapp pierde la respuesta de WhatsApp. El mensaje queda como no confirmado y tú decides si intentas enviarlo de nuevo. Un mensaje ya entregado tampoco se anuncia ya como no confirmado. Un mensaje que falló o no se confirmó ahora sigue en su conversación hasta que se cierra WinZapp, y los mensajes de voz, los contactos y las encuestas también se pueden enviar de nuevo.
+- Llamadas de grupo (Neonize, issues 1378 y 1052): cuando otra persona se une o WhatsApp cambia la llamada de servidor, WinZapp ahora busca el sonido en los demás servidores y sigue el nuevo formato de audio de la llamada, en lugar de dejarla en silencio.
+- Llamadas de grupo (Neonize): cuando se corta la conexión de la llamada y WinZapp se reconecta solo, tu micrófono se sigue enviando. Antes seguías oyendo a todos, pero nadie te oía a ti.
+- Pestaña Estado: cuando un estado llega, se elimina o caduca, la lista ya no se vacía ni vuelve a "Mi estado". Te quedas en el mismo contacto, y el estado que estés viendo ya no se cierra.
+- Eliminar o vaciar un chat: cuando el cambio no llega al teléfono, WinZapp ahora lo dice. Antes, el chat seguía en el teléfono sin ningún aviso.
+- Copiar: la clave Pix, el enlace de invitación de un grupo, la traducción, la respuesta de la IA y los subtítulos en directo ahora siguen disponibles para pegar después de cerrar WinZapp. Cuando el enlace de un canal o de una invitación a un grupo, una traducción o una respuesta de la IA no se puede copiar, WinZapp ahora lo dice.
+- Mensajes eliminados: un mensaje eliminado mientras WinZapp todavía lo guardaba, o buscaba los mensajes del chat, ya no vuelve a aparecer.
+- Reenviar: un archivo reenviado con su descripción ya no se anuncia como reenviado cuando no se pudo enviar.
+- Chats leídos (Neonize): leer un chat en WinZapp ahora también llega al teléfono cuando lo último en él es un aviso del grupo, y un chat leído en el teléfono ya no sigue como no leído cuando WhatsApp lo identifica con otra dirección.
+- Actualización: una actualización interrumpida a medias, o con un archivo en uso, ya no deja WinZapp con archivos de dos versiones, lo que lo cerraba al abrir con el error "The _imaging extension was built for another version of Pillow or PIL". La versión anterior vuelve si la nueva no se puede colocar en su sitio, y, si aun así los archivos quedan mezclados, WinZapp lo avisa al abrirse y explica cómo repararlos.
+- Ventanas pequeñas que piden un texto (el nombre de una lista de chats, la etiqueta de un mensaje, el enlace o la invitación de un canal, la nota de un pedido): los botones OK y Cancelar están ahora en el idioma de WinZapp, en lugar de siempre en inglés.
+- Cambios en WhatsApp Web (WPPConnect): una versión reciente de WhatsApp Web impedía a WinZapp añadir participantes a una llamada, mostrar qué voto de una encuesta y qué respuesta a un evento eran tuyos, responder a mensajes de lista y confirmar la información de un pedido. Todo vuelve a funcionar.
+- Diseño al estilo de WhatsApp: al pasar el ratón por los mensajes de un chat, NVDA ahora lee el mensaje señalado. Antes, pasar de una burbuja a otra no se anunciaba.
+- Modo oscuro (PR 1410, de tareh7z): las casillas y los botones de opción vuelven a indicar al lector de pantalla qué son y si están marcados. Antes, con el modo oscuro activado, esa información se perdía. Para ello, WinZapp usa ahora wxPython 4.4.0.
+- Atajos de los grupos de opciones: Alt más la letra del nombre de un grupo de botones de opción, como los de la categoría Notificaciones de Configuración, ahora lleva el foco a la opción elegida del grupo, y NVDA lee ese atajo junto con el nombre del grupo. Antes, la letra no hacía nada y no se leía. También se lee ahora el atajo del filtro de la lista de chats, incluida la de archivados.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- General fixes: option group shortcuts, chat export, member tags, safe imports and merges, Neonize group calls (#1416)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1640,6 +1728,10 @@ NOWOŚCI
 - Zamykanie: gdy kończysz pracę WinZapp, a wiadomości nadal czekają na wysłanie, program najpierw pyta, a domyślny przycisk zostawia WinZapp otwarty. Ukrycie w zasobniku i koniec sesji Windows nigdy nie pytają.
 - Kopiowanie wiadomości: po skopiowaniu kilku zaznaczonych wiadomości tekstowych WinZapp ogłasza teraz, ile ich skopiowano.
 - Skróty klawiszowe: gdy nowa kombinacja koliduje z innym poleceniem, WinZapp pyta, czy odebrać ją temu poleceniu i przypisać do obecnie wybranego. Tylko odpowiedź „Tak” zatwierdza wybór w tym oknie. Zmiana obowiązuje po wybraniu „OK” lub „Zastosuj” w ustawieniach.
+- Informacje o czacie (issue 258): karta "Przegląd" czatu z osobą podaje teraz także nazwę użytkownika, niebieską odznakę zweryfikowanego konta, a w przypadku firmy jej kategorię, opis, godziny otwarcia, adres, e-mail, strony internetowe i od kiedy jest w WhatsApp. Informuje, gdy zaawansowana prywatność czatu jest włączona, także w grupach, oraz gdy firma korzysta z Meta lub innych firm do zarządzania czatem.
+- Informacje o czacie (issue 258): dwa nowe przyciski w czacie z osobą. "Kod bezpieczeństwa..." pokazuje 60 cyfr do porównania z telefonem tej osoby i pozwala je skopiować. "Zgłoś kontakt..." po potwierdzeniu wysyła do WhatsApp 5 ostatnich wiadomości otrzymanych w czacie i może też zablokować kontakt.
+- Tagi członków w grupach: okno "Informacje o grupie" podaje teraz po nazwie tag każdego członka, czyli krótki tekst, który dana osoba pisze o sobie w grupie. Przycisk "Mój tag w tej grupie…" na karcie Członkowie ustawia, zmienia lub usuwa Twój tag; jest też w menu kontekstowym Twojego własnego wiersza. Działa z oboma silnikami. W Neonize konto połączone przed tą wersją zna tylko tagi zmienione od teraz.
+- Eksport czatu: nowa pozycja "Eksportuj czat…" w menu kontekstowym czatu lub grupy zapisuje wiadomości w pliku tekstowym, cały czat albo tylko wybrany okres. Plik można z powrotem zaimportować do WinZappa. Tak jak w WhatsApp zdjęcia, filmy i wiadomości głosowe są tylko wspomniane, wiadomości do jednorazowego wyświetlenia i znikające są pomijane, a czatu z włączoną zaawansowaną prywatnością nie można wyeksportować.
 
 POPRAWKI
 
@@ -1815,8 +1907,26 @@ POPRAWKI
 - Wiersze wiadomości: dodatkowe oddzielanie części wiersza jest teraz opcjonalne i domyślnie wyłączone, więc wiersz znów jest odczytywany z przecinkami, jak wcześniej. W Ustawieniach &gt; Dostępność, przy treściach mówionych, lista "Dodatkowe pauzy w wierszach wiadomości" ma pole wyboru dla każdej pauzy: Między tekstem wiadomości a godziną; Przed cytowaną wiadomością (w osobnym wierszu); Przed reakcjami (w osobnym wierszu); Między słowem Reakcje a pierwszą reakcją. W wierszu nie ma już zbędnej spacji przed przecinkami. Treść wiadomości, to, co kopiujesz, i to, co jest wysyłane, się nie zmieniają.
 - Menedżer pamięci: podsumowanie pokazuje wolne miejsce na dyskach z danymi, programem i folderem tymczasowym. Karta „Pozostałości” mierzy stare pakiety aktualizacji i kopie tymczasowe pozostawione przez WinZappa. Pozwala usunąć je po potwierdzeniu.
 - Zarchiwizowane czaty: na tej liście skróty filtrów przenoszą do głównej listy. Możesz włączyć filtr „Wszystkie”, „Nieprzeczytane”, „Grupy” lub „Osobiste” albo przejść do listy filtrów.
-- Układ w stylu WhatsApp: po najechaniu myszą na wiadomości w czacie NVDA odczytuje teraz wskazaną wiadomość. Wcześniej przejście z jednego dymka na drugi nie było ogłaszane.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Update polish translation (#1415)
+- Statusy: status usunięty przez osobę, która go opublikowała, znika teraz z listy. Wcześniej pozostawał na niej do końca swoich 24 godzin.
+- Uruchamianie WinZapp: usunięte i edytowane wiadomości, reakcje i zmiany w grupach, które nadchodzą, zanim okno będzie gotowe, nie giną już. W Neonize obejmuje to także to, co nadchodzi, gdy silnik sam uruchamia się ponownie po awarii.
+- Neonize (issue 1185 i 1176): usunięcie czatu w WinZapp usuwa go teraz także z telefonu, gdy jego ostatnia wiadomość nigdy nie dotarła do WinZapp.
+- Wysyłanie wiadomości (issue 1091): gdy WhatsApp odrzuci wiadomość, WinZapp mówi o tym i podaje kod błędu, zamiast informować o braku potwierdzenia. Gdy kilka wiadomości z rzędu pozostaje bez potwierdzenia, podpowiada, co zrobić. WinZapp nie łączy się też już ze swoim silnikiem przez serwer proxy systemu Windows, co mogło uniemożliwiać wysyłanie.
+- Wiadomości głosowe, pliki i kontakty nie docierają już dwa razy, gdy silnik WinZapp utraci odpowiedź WhatsAppa. Wiadomość pozostaje niepotwierdzona, a ponowna próba wysłania zależy od Ciebie. Wiadomość już dostarczona nie jest też ogłaszana jako niepotwierdzona. Wiadomość, której wysłanie się nie powiodło lub nie zostało potwierdzone, pozostaje teraz w czacie do zamknięcia WinZapp, a wiadomości głosowe, kontakty i ankiety też można wysłać ponownie.
+- Połączenia grupowe (Neonize, issue 1378 i 1052): gdy dołącza kolejna osoba lub WhatsApp przenosi połączenie na inny serwer, WinZapp szuka teraz dźwięku na pozostałych serwerach i dostosowuje się do nowego formatu dźwięku, zamiast pozostawiać połączenie w ciszy.
+- Połączenia grupowe (Neonize): gdy łączność w trakcie rozmowy zostanie zerwana, a WinZapp sam ją wznowi, dźwięk z mikrofonu jest nadal wysyłany. Wcześniej było słychać wszystkich, ale nikt nie słyszał ciebie.
+- Karta Status: gdy status przychodzi, zostaje usunięty lub wygasa, lista nie jest już opróżniana i nie wraca do pozycji "Mój status". Pozostajesz na tym samym kontakcie, a oglądany status nie jest już zamykany.
+- Usuwanie lub czyszczenie czatu: gdy zmiana nie dotrze do telefonu, WinZapp teraz o tym informuje. Wcześniej czat pozostawał w telefonie bez żadnej informacji.
+- Kopiowanie: klucz Pix, link zaproszenia do grupy, tłumaczenie, odpowiedź AI i napisy na żywo można teraz wkleić także po zamknięciu WinZapp. Gdy nie można skopiować linku kanału lub zaproszenia do grupy, tłumaczenia albo odpowiedzi AI, WinZapp teraz o tym informuje.
+- Usunięte wiadomości: wiadomość usunięta, gdy WinZapp jeszcze ją zapisywał lub pobierał wiadomości czatu, już nie wraca.
+- Przekazywanie: plik przekazany z podpisem nie jest już ogłaszany jako przekazany, gdy nie udało się go wysłać.
+- Przeczytane czaty (Neonize): przeczytanie czatu w WinZapp dociera teraz do telefonu także wtedy, gdy ostatnią rzeczą w czacie jest powiadomienie grupy, a czat przeczytany na telefonie nie pozostaje już nieprzeczytany, gdy WhatsApp podaje go pod innym adresem.
+- Aktualizacja: aktualizacja przerwana w połowie lub trafiająca na plik w użyciu nie zostawia już WinZappa z plikami dwóch wersji, przez co zamykał się przy uruchamianiu z błędem "The _imaging extension was built for another version of Pillow or PIL". Jeśli nowej wersji nie da się wstawić, wraca poprzednia, a jeśli pliki programu mimo to się pomieszają, WinZapp informuje o tym przy uruchamianiu i wyjaśnia, jak je naprawić.
+- Małe okna z polem na tekst (nazwa listy czatów, etykieta wiadomości, link lub zaproszenie do kanału, uwaga do zamówienia): przyciski OK i Anuluj są teraz w języku WinZappa, a nie zawsze po angielsku.
+- Zmiany w WhatsApp Web (WPPConnect): przez niedawną wersję WhatsApp Web WinZapp nie mógł dodawać uczestników do połączenia, pokazywać, który głos w ankiecie i która odpowiedź na wydarzenie są Twoje, odpowiadać na wiadomości z listą ani potwierdzać informacji o zamówieniu. Wszystko to znów działa.
+- Układ w stylu WhatsApp: po najechaniu myszą na wiadomości w czacie NVDA odczytuje teraz wskazaną wiadomość. Wcześniej przejście z jednego dymka na drugi nie było ogłaszane.
+- Tryb ciemny (PR 1410, autor: tareh7z): pola wyboru i przyciski opcji znów przekazują czytnikowi ekranu, czym są i czy są zaznaczone. Wcześniej przy włączonym trybie ciemnym ta informacja ginęła. W tym celu WinZapp korzysta teraz z wxPython 4.4.0.
+- Skróty grup opcji: Alt i litera z nazwy grupy przycisków opcji, takiej jak te w kategorii Powiadomienia w Ustawieniach, przenosi teraz fokus na wybraną opcję grupy, a NVDA odczytuje ten skrót razem z nazwą grupy. Wcześniej litera nic nie robiła i nie była odczytywana. Odczytywany jest teraz także skrót filtra listy czatów, również na liście zarchiwizowanych.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- General fixes: option group shortcuts, chat export, member tags, safe imports and merges, Neonize group calls (#1416)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -2001,6 +2111,10 @@ YENİLİKLER
 - Çıkış: WinZapp'tan gönderilmeyi bekleyen mesajlar varken çıktığınızda artık önce soruyor ve varsayılan düğme WinZapp'ı açık tutuyor. Sistem tepsisine gizleme ve Windows oturumunun sona ermesi hiçbir zaman sormaz.
 - Mesajları kopyalama: seçili birkaç metin mesajını kopyaladığınızda WinZapp artık kaç mesajın kopyalandığını duyuruyor.
 - Klavye kısayolları: bir komut için seçtiğiniz tuş başka bir komut tarafından kullanılıyorsa, WinZapp artık önce oradan kaldırmanızı istemek yerine tuşun diğer komuttan alınıp burada kullanılıp kullanılmayacağını soruyor. Evet dışındaki her yanıt her şeyi olduğu gibi bırakır ve değişiklik ancak Tamam veya Uygula ile geçerli olur.
+- Sohbet bilgisi (issue 258): bir kişiyle olan sohbetin "Genel bakış" sekmesi artık kullanıcı adını, mavi doğrulama rozetini ve işletmeler için kategoriyi, açıklamayı, çalışma saatlerini, adresi, e-postayı, web sitelerini ve ne zamandan beri WhatsApp'ta olduğunu da söylüyor. Gelişmiş sohbet gizliliğinin açık olduğunu, gruplarda da, ve işletmenin sohbeti yönetmek için Meta'yı veya başka şirketleri kullandığını belirtiyor.
+- Sohbet bilgisi (issue 258): bir kişiyle olan sohbette iki yeni düğme var. "Güvenlik kodu..." o kişinin telefonuyla karşılaştırılacak 60 rakamı gösterir ve kopyalayabilir. "Kişiyi şikayet et..." size sorduktan sonra sohbette alınan son 5 mesajı WhatsApp'a gönderir ve isterseniz kişiyi engeller.
+- Gruplarda üye etiketleri: "Grup bilgisi" penceresi artık her katılımcının etiketini, yani kişinin grupta kendisi hakkında yazdığı kısa metni, adından sonra söylüyor. Katılımcılar sekmesindeki "Bu gruptaki etiketim…" düğmesi sizinkini belirler, değiştirir veya kaldırır; kendi satırınızın bağlam menüsünde de vardır. İki motorla da çalışır. Neonize'da bu sürümden önce bağlanan bir hesap yalnızca bundan sonra değişen etiketleri bilir.
+- Sohbeti dışa aktarma: bir sohbetin veya grubun bağlam menüsündeki yeni "Sohbeti dışa aktar…" öğesi mesajları bir metin dosyasına kaydeder; sohbetin tamamını veya yalnızca bir dönemi. Dosya WinZapp'a geri aktarılabilir. WhatsApp'ta olduğu gibi fotoğraflar, videolar ve sesli mesajlar yalnızca belirtilir, bir kez görüntülenebilen ve kaybolan mesajlar alınmaz ve gelişmiş sohbet gizliliği açık olan bir sohbet dışa aktarılamaz.
 
 DÜZELTMELER
 
@@ -2176,8 +2290,26 @@ DÜZELTMELER
 - Mesaj satırları: satırın bölümleri arasındaki ek ayırma artık isteğe bağlı ve kapalı, böylece satır eskisi gibi yine virgüllerle okunur. Ayarlar &gt; Erişilebilirlik altındaki sesli içerik bölümünde "Mesaj satırlarında ek duraklamalar" listesinde her duraklama için bir onay kutusu vardır: Mesaj metni ile saat arasında; Alıntılanan mesajdan önce (ayrı satırda); Tepkilerden önce (ayrı satırda); Tepkiler sözcüğü ile ilk tepki arasında. Satırda virgüllerden önce artık fazladan boşluk yok. Mesaj metni, kopyaladığınız ve gönderilen şey değişmez.
 - Depolama yöneticisi: özet artık verilerinizin, programın ve geçici dosyaların bulunduğu disklerin boş alanını gösterir ve yeni Artıklar sekmesi, WinZapp'ın geçici klasörde bıraktığı eski güncelleme paketlerini ve geçici kopyaları ölçüp kaldırır.
 - Arşivlenmiş sohbetler: sohbet filtresi kısayolları (tümü, okunmamış, gruplar, bireysel ve filtrelere gitme) artık arşiv listesinde de çalışıyor ve filtre uygulanmış olarak ana listeye dönüyor.
-- WhatsApp tarzı düzen: fareyi bir sohbetteki iletilerin üzerinde gezdirdiğinizde NVDA artık gösterilen iletiyi okuyor. Önceden bir baloncuktan diğerine geçmek duyurulmuyordu.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Update polish translation (#1415)
+- Durumlar: paylaşan kişinin sildiği bir durum artık listeden çıkıyor. Önceden 24 saati dolana kadar listede kalıyordu.
+- WinZapp açılırken: pencere hazır olmadan gelen silinen ve düzenlenen mesajlar, tepkiler ve grup değişiklikleri artık kaybolmuyor. Neonize ile buna, motor bir çökmeden sonra kendiliğinden yeniden başlarken gelenler de dahil.
+- Neonize (issue 1185 ve 1176): son mesajı WinZapp'a hiç ulaşmamış bir sohbeti WinZapp'ta silmek artık onu telefondan da kaldırıyor.
+- Mesaj gönderme (issue 1091): WhatsApp bir mesajı reddettiğinde WinZapp artık doğrulanmadığını söylemek yerine bunu hata koduyla birlikte söylüyor. Art arda birkaç mesaj doğrulanmazsa ne yapılacağını söylüyor. WinZapp ayrıca kendi motoruna ulaşmak için artık Windows proxy'sinden geçmiyor; bu, mesajların gönderilmesini engelleyebiliyordu.
+- WinZapp'ın motoru WhatsApp'ın yanıtını kaçırdığında sesli mesajlar, dosyalar ve kişiler artık iki kez ulaşmıyor. Mesaj doğrulanmamış olarak kalır; yeniden göndermeyi denemek size kalmıştır. Zaten iletilmiş bir mesaj da artık doğrulanmamış olarak duyurulmuyor. Başarısız olan veya doğrulanmayan bir mesaj artık WinZapp kapatılana kadar sohbetinde kalıyor; sesli mesajlar, kişiler ve anketler de yeniden gönderilebiliyor.
+- Grup aramaları (Neonize, issue 1378 ve 1052): başka biri katıldığında veya WhatsApp aramayı başka bir sunucuya taşıdığında WinZapp artık aramayı sessiz bırakmak yerine sesi diğer sunucularda arıyor ve aramanın yeni ses biçimine uyuyor.
+- Grup aramaları (Neonize): aramanın bağlantısı kopup WinZapp kendiliğinden yeniden bağlandığında mikrofonunuz iletilmeye devam ediyor. Önceden siz herkesi duymayı sürdürüyordunuz, ama kimse sizi duymuyordu.
+- Durum sekmesi: bir durum geldiğinde, silindiğinde veya süresi dolduğunda liste artık boşalmıyor ve "Durumum" satırına dönmüyor. Aynı kişide kalırsınız ve görüntülediğiniz durum artık kapanmıyor.
+- Sohbet silme veya temizleme: değişiklik telefona ulaşmadığında WinZapp artık bunu söylüyor. Önceden sohbet hiçbir uyarı olmadan telefonda kalıyordu.
+- Kopyalama: Pix anahtarı, grup davet bağlantısı, çeviri, yapay zekâ yanıtı ve canlı altyazılar artık WinZapp kapatıldıktan sonra da yapıştırılabiliyor. Bir kanalın veya grup davetinin bağlantısı, bir çeviri ya da bir yapay zekâ yanıtı kopyalanamadığında WinZapp artık bunu söylüyor.
+- Silinen mesajlar: WinZapp hâlâ kaydederken veya sohbetin mesajlarını alırken silinen bir mesaj artık yeniden görünmüyor.
+- İletme: açıklamasıyla iletilen bir dosya, gönderilemediğinde artık iletildi olarak duyurulmuyor.
+- Okunan sohbetler (Neonize): bir sohbeti WinZapp'ta okumak, sohbetteki son şey bir grup bildirimi olduğunda da artık telefona ulaşıyor; telefonda okunan bir sohbet de WhatsApp onu başka bir adresle belirttiğinde artık okunmamış kalmıyor.
+- Güncelleme: yarıda kesilen veya kullanımdaki bir dosyaya denk gelen bir güncelleme artık WinZapp'ı iki sürümün dosyalarıyla bırakmıyor; bu, açılışta "The _imaging extension was built for another version of Pillow or PIL" hatasıyla kapanmasına yol açıyordu. Yeni sürüm yerine konamazsa önceki sürüm geri gelir; dosyalar yine de karışırsa WinZapp açılışta bunu söyler ve nasıl onarılacağını açıklar.
+- Metin isteyen küçük pencereler (sohbet listesinin adı, mesaj etiketi, kanal bağlantısı veya daveti, sipariş notu): Tamam ve İptal düğmeleri artık her zaman İngilizce değil, WinZapp'ın dilinde.
+- WhatsApp Web değişiklikleri (WPPConnect): yeni bir WhatsApp Web sürümü yüzünden WinZapp bir aramaya katılımcı ekleyemiyor, bir anketteki hangi oyun ve bir etkinliğe verilen hangi yanıtın size ait olduğunu gösteremiyor, liste mesajlarını yanıtlayamıyor ve sipariş bilgilerini onaylayamıyordu. Bunların hepsi yeniden çalışıyor.
+- WhatsApp tarzı düzen: fareyi bir sohbetteki iletilerin üzerinde gezdirdiğinizde NVDA artık gösterilen iletiyi okuyor. Önceden bir baloncuktan diğerine geçmek duyurulmuyordu.
+- Koyu mod (PR 1410, tareh7z'den): onay kutuları ve seçenek düğmeleri, ekran okuyucuya ne olduklarını ve işaretli olup olmadıklarını yeniden bildiriyor. Önceden koyu mod açıkken bu bilgi kayboluyordu. Bunun için WinZapp artık wxPython 4.4.0 kullanıyor.
+- Seçenek gruplarının kısayolları: Ayarlar'ın Bildirimler kategorisindekiler gibi bir seçenek düğmesi grubunun adındaki harf, Alt ile birlikte basıldığında artık odağı grubun seçili seçeneğine taşıyor ve NVDA bu kısayolu grubun adıyla birlikte okuyor. Önceden harf hiçbir şey yapmıyor ve okunmuyordu. Arşivlenenler listesindeki de dahil olmak üzere sohbet listesi filtresinin kısayolu da artık okunuyor.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- General fixes: option group shortcuts, chat export, member tags, safe imports and merges, Neonize group calls (#1416)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2362,6 +2494,10 @@ NOUTĂȚI
 - Ieșire: când ieși din WinZapp cu mesaje încă în așteptarea trimiterii, acum întreabă mai întâi, iar butonul implicit păstrează WinZapp deschis. Ascunderea în zona de notificare și sfârșitul sesiunii Windows nu întreabă niciodată.
 - Copierea mesajelor: după ce copiezi mai multe mesaje text selectate, WinZapp anunță acum câte au fost copiate.
 - Comenzi rapide: când tasta aleasă pentru o funcție este deja folosită de alta, WinZapp întreabă acum dacă să o ia de la cealaltă funcție și să o folosească aici, în loc să vă ceară să o eliminați mai întâi de acolo. Orice alt răspuns decât Da lasă totul cum era, iar schimbarea se aplică doar cu OK sau Aplicare.
+- Informații despre conversație (issue 258): fila "Prezentare generală" a conversației cu o persoană spune acum și numele de utilizator, insigna albastră de cont verificat și, pentru o companie, categoria, descrierea, programul, adresa, e-mailul, site-urile web și de când este pe WhatsApp. Spune când confidențialitatea avansată a conversației este activată, și în grupuri, și când compania folosește Meta sau alte companii pentru a gestiona conversația.
+- Informații despre conversație (issue 258): două butoane noi în conversația cu o persoană. "Cod de securitate..." arată cele 60 de cifre de comparat cu telefonul acelei persoane și le poate copia. "Raportați contactul..." trimite la WhatsApp, după ce vă întreabă, ultimele 5 mesaje primite în conversație și poate bloca și contactul.
+- Etichete de membru în grupuri: fereastra "Informații despre grup" spune acum, după nume, eticheta fiecărui participant, adică textul scurt pe care persoana îl scrie despre sine în grup. Butonul "Eticheta mea în acest grup…", din fila Participanți, o setează, o schimbă sau o elimină pe a ta; este și în meniul contextual al propriului rând. Funcționează cu ambele motoare. Cu Neonize, un cont conectat înainte de această versiune cunoaște doar etichetele schimbate de acum înainte.
+- Exportarea unei conversații: noul element "Exportă conversația…" din meniul contextual al unei conversații sau al unui grup salvează mesajele într-un fișier text, toată conversația sau doar o perioadă. Fișierul poate fi importat înapoi în WinZapp. Ca în WhatsApp, fotografiile, videoclipurile și mesajele vocale sunt doar menționate, mesajele cu vizualizare unică și cele care dispar nu sunt incluse, iar o conversație cu confidențialitatea avansată activată nu poate fi exportată.
 
 CORECTĂRI
 
@@ -2537,8 +2673,26 @@ CORECTĂRI
 - Rândurile mesajelor: separarea suplimentară dintre părțile unui rând este acum opțională și dezactivată, așa că rândul se citește din nou cu virgule, ca înainte. În Setări &gt; Accesibilitate, la conținutul rostit, lista "Pauze suplimentare în rândurile mesajelor" are o casetă pentru fiecare pauză: Între textul mesajului și oră; Înaintea mesajului citat (pe un rând separat); Înaintea reacțiilor (pe un rând separat); Între cuvântul Reacții și prima reacție. Rândul nu mai are un spațiu în plus înaintea virgulelor. Textul mesajului, ce copiezi și ce se trimite nu se schimbă.
 - Manager de stocare: rezumatul arată acum spațiul liber al discurilor cu datele dvs., programul și fișierele temporare, iar o filă nouă Resturi măsoară și elimină pachetele de actualizare vechi și copiile temporare lăsate de WinZapp în folderul temporar.
 - Conversații arhivate: comenzile rapide pentru filtre (toate, necitite, grupuri, individuale și mersul la filtre) funcționează acum și în lista arhivată, revenind la lista principală cu filtrul aplicat.
-- Aspect în stil WhatsApp: când treceți cu mouse-ul peste mesajele unei conversații, NVDA citește acum mesajul indicat. Înainte, trecerea de la un balon la altul nu era anunțată.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Update polish translation (#1415)
+- Stări: o stare ștearsă de persoana care a publicat-o dispare acum din listă. Înainte, rămânea acolo până la împlinirea celor 24 de ore.
+- La deschiderea WinZapp: mesajele șterse și editate, reacțiile și modificările de grup care sosesc înainte ca fereastra să fie gata nu se mai pierd. Cu Neonize, aceasta include ce sosește în timp ce motorul repornește singur după o blocare.
+- Neonize (issue 1185 și 1176): ștergerea unei conversații în WinZapp o elimină acum și de pe telefon când ultimul ei mesaj nu a ajuns niciodată la WinZapp.
+- Trimiterea mesajelor (issue 1091): când WhatsApp refuză un mesaj, WinZapp spune acum acest lucru, cu codul de eroare, în loc să spună că nu a fost confirmat. Când mai multe mesaje la rând nu sunt confirmate, spune ce este de făcut. De asemenea, WinZapp nu mai trece prin proxy-ul Windows pentru a comunica cu propriul motor, ceea ce putea împiedica trimiterea.
+- Mesajele vocale, fișierele și contactele nu mai ajung de două ori când motorul WinZapp pierde răspunsul WhatsApp. Mesajul rămâne neconfirmat, iar dumneavoastră hotărâți dacă încercați să îl trimiteți din nou. De asemenea, un mesaj deja livrat nu mai este anunțat ca neconfirmat. Un mesaj care a eșuat sau nu a fost confirmat rămâne acum în conversația lui până la închiderea WinZapp, iar mesajele vocale, contactele și sondajele pot fi și ele trimise din nou.
+- Apeluri de grup (Neonize, issue 1378 și 1052): când intră o altă persoană sau WhatsApp mută apelul pe alt server, WinZapp caută acum sunetul pe celelalte servere și urmează noul format audio al apelului, în loc să îl lase în tăcere.
+- Apeluri de grup (Neonize): când conexiunea apelului cade și WinZapp se reconectează singur, microfonul dumneavoastră continuă să fie transmis. Înainte îi auzeați în continuare pe toți, dar nimeni nu vă mai auzea.
+- Fila Stare: când o stare sosește, este ștearsă sau expiră, lista nu se mai golește și nu mai revine la "Starea mea". Rămâneți pe același contact, iar starea pe care o vizualizați nu mai este închisă.
+- Ștergerea sau golirea unei conversații: când modificarea nu ajunge pe telefon, WinZapp anunță acum acest lucru. Înainte, conversația rămânea pe telefon fără niciun anunț.
+- Copiere: cheia Pix, linkul de invitație al unui grup, traducerea, răspunsul IA și subtitrările în timp real rămân acum disponibile pentru lipire după închiderea WinZapp. Când linkul unui canal sau al unei invitații în grup, o traducere sau un răspuns IA nu poate fi copiat, WinZapp anunță acum acest lucru.
+- Mesaje șterse: un mesaj șters în timp ce WinZapp încă îl salva sau prelua mesajele conversației nu mai reapare.
+- Redirecționare: un fișier redirecționat cu descrierea lui nu mai este anunțat ca redirecționat când nu a putut fi trimis.
+- Conversații citite (Neonize): citirea unei conversații în WinZapp ajunge acum la telefon și când ultimul lucru din ea este o notificare a grupului, iar o conversație citită pe telefon nu mai rămâne necitită când WhatsApp o identifică printr-o altă adresă.
+- Actualizare: o actualizare întreruptă la jumătate sau cu un fișier în uz nu mai lasă WinZapp cu fișiere din două versiuni, ceea ce îl făcea să se închidă la pornire cu eroarea "The _imaging extension was built for another version of Pillow or PIL". Versiunea anterioară revine dacă cea nouă nu poate fi pusă la loc, iar dacă fișierele ajung totuși amestecate, WinZapp anunță acest lucru la pornire și explică cum se repară.
+- Ferestrele mici care cer un text (numele unei liste de conversații, eticheta unui mesaj, linkul sau invitația unui canal, nota unei comenzi): butoanele OK și Anulează sunt acum în limba WinZapp, nu mereu în engleză.
+- Modificări în WhatsApp Web (WPPConnect): o versiune recentă de WhatsApp Web împiedica WinZapp să adauge participanți la un apel, să arate care vot dintr-un sondaj și care răspuns la un eveniment vă aparțin, să răspundă la mesajele cu listă și să confirme informațiile unei comenzi. Toate funcționează din nou.
+- Aspect în stil WhatsApp: când treceți cu mouse-ul peste mesajele unei conversații, NVDA citește acum mesajul indicat. Înainte, trecerea de la un balon la altul nu era anunțată.
+- Mod întunecat (PR 1410, de la tareh7z): casetele de selectare și butoanele de opțiune îi comunică din nou cititorului de ecran ce sunt și dacă sunt bifate. Înainte, cu modul întunecat activat, această informație se pierdea. Pentru aceasta, WinZapp folosește acum wxPython 4.4.0.
+- Scurtăturile grupurilor de opțiuni: Alt plus litera din numele unui grup de butoane de opțiune, precum cele din categoria Notificări din Setări, mută acum focusul pe opțiunea aleasă a grupului, iar NVDA citește această scurtătură împreună cu numele grupului. Înainte, litera nu făcea nimic și nu era citită. Acum este citită și scurtătura filtrului listei de conversații, inclusiv în lista celor arhivate.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- General fixes: option group shortcuts, chat export, member tags, safe imports and merges, Neonize group calls (#1416)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2723,6 +2877,10 @@ CORECTĂRI
 - الخروج: عند الخروج من WinZapp وما زالت هناك رسائل بانتظار الإرسال، يسأل الآن أولاً، ويُبقي الزر الافتراضي WinZapp مفتوحاً. الإخفاء في منطقة الإشعارات ونهاية جلسة ويندوز لا يسألان أبداً.
 - نسخ الرسائل: بعد نسخ عدة رسائل نصية محددة، يعلن WinZapp الآن عدد الرسائل التي نُسخت.
 - اختصارات لوحة المفاتيح: عندما يكون المفتاح الذي تختاره لمهمة مستخدماً في مهمة أخرى، يسألك WinZapp الآن إن كان يجب أخذه من المهمة الأخرى واستخدامه هنا، بدلاً من أن يطلب منك إزالته هناك أولاً. أي إجابة غير نعم تبقي كل شيء كما كان، ولا يسري التغيير إلا بعد الضغط على موافق أو تطبيق.
+- معلومات الدردشة (issue 258): يذكر تبويب «نظرة عامة» في الدردشة مع شخص الآن أيضًا اسم المستخدم والشارة الزرقاء للحساب الموثّق، وللشركات الفئة والوصف وساعات العمل والعنوان والبريد الإلكتروني والمواقع ومنذ متى هي على واتساب. ويذكر متى تكون خصوصية الدردشة المتقدمة مفعّلة، في المجموعات أيضًا، ومتى تستخدم الشركة Meta أو شركات أخرى لإدارة الدردشة.
+- معلومات الدردشة (issue 258): زران جديدان في الدردشة مع شخص. يعرض «رمز الأمان...» الأرقام الستين لمقارنتها بهاتف ذلك الشخص ويتيح نسخها. ويرسل «الإبلاغ عن جهة الاتصال...» إلى واتساب آخر 5 رسائل مستلمة في الدردشة بعد أن يسألك، ويمكنه أيضًا حظر جهة الاتصال.
+- وسوم الأعضاء في المجموعات: تذكر نافذة «معلومات المجموعة» الآن بعد الاسم وسم كل مشارك، وهو نص قصير يكتبه الشخص عن نفسه في المجموعة. يضيف الزر «وسمي في هذه المجموعة…» في تبويب «المشاركون» وسمك أو يغيّره أو يزيله، وهو موجود أيضًا في قائمة السياق لصفك أنت. يعمل مع المحركين. مع Neonize، لا يعرف الحساب المتصل قبل هذا الإصدار إلا الوسوم التي تتغير من الآن فصاعدًا.
+- تصدير الدردشة: يحفظ العنصر الجديد «تصدير الدردشة…» في قائمة السياق لدردشة أو مجموعة رسائلها في ملف نصي، الدردشة كلها أو فترة محددة فقط. يمكن استيراد الملف مجددًا إلى WinZapp. كما في واتساب، تُذكر الصور ومقاطع الفيديو والرسائل الصوتية فقط، ولا تُضاف رسائل العرض مرة واحدة ولا رسائل الاختفاء، ولا يمكن تصدير دردشة مفعّلة فيها خصوصية الدردشة المتقدمة.
 
 الإصلاحات
 
@@ -2898,8 +3056,26 @@ CORECTĂRI
 - صفوف الرسائل: صار الفصل الإضافي بين أجزاء الصف اختياريا ومعطلا، فيُقرأ الصف بالفواصل من جديد كما كان. في الإعدادات &gt; إمكانية الوصول، ضمن المحتوى المنطوق، تحتوي القائمة "وقفات إضافية في صفوف الرسائل" على مربع لكل وقفة: بين نص الرسالة والوقت؛ قبل الرسالة المقتبسة (في سطر منفصل)؛ قبل ردود الفعل (في سطر منفصل)؛ بين عبارة ردود الفعل وأول رد فعل. ولم تعد هناك مسافة زائدة قبل الفواصل. نص الرسالة وما تنسخه وما يُرسل لا يتغير.
 - مدير التخزين: يعرض الملخص الآن المساحة الحرة في الأقراص التي توجد عليها بياناتك والبرنامج والملفات المؤقتة، وتقيس علامة تبويب جديدة باسم المخلفات حزم التحديث القديمة والنسخ المؤقتة التي تركها WinZapp في المجلد المؤقت وتزيلها.
 - المحادثات المؤرشفة: تعمل اختصارات تصفية المحادثات (الكل، وغير المقروءة، والمجموعات، والفردية، والانتقال إلى عوامل التصفية) الآن من قائمة المؤرشفة، وتعيدك إلى القائمة الرئيسية مع تطبيق التصفية.
-- تخطيط بنمط WhatsApp: عند تمرير الفأرة فوق رسائل الدردشة، أصبح NVDA يقرأ الرسالة المشار إليها. وفي السابق لم يكن الانتقال من فقاعة إلى أخرى يُعلن عنه.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Update polish translation (#1415)
+- الحالات: الحالة التي يحذفها من نشرها تختفي الآن من القائمة. في السابق كانت تبقى فيها حتى تنتهي ساعاتها الأربع والعشرون.
+- عند فتح WinZapp: لم تعد تضيع الرسائل المحذوفة والمعدّلة والتفاعلات وتغييرات المجموعات التي تصل قبل أن تكون النافذة جاهزة. ومع Neonize يشمل ذلك ما يصل أثناء عودة المحرك إلى العمل من تلقاء نفسه بعد تعطّل.
+- Neonize (issue 1185 و1176): حذف دردشة في WinZapp يزيلها الآن من الهاتف أيضًا عندما لا تكون آخر رسالة فيها قد وصلت إلى WinZapp قط.
+- إرسال الرسائل (issue 1091): عندما يرفض واتساب رسالة، يقول WinZapp ذلك الآن مع رمز الخطأ بدل أن يقول إنها لم تُؤكَّد. وعندما لا تُؤكَّد عدة رسائل متتالية، يخبرك بما يجب فعله. كما لم يعد WinZapp يمر عبر وكيل ويندوز للوصول إلى محركه، وهو ما كان قد يمنع الإرسال.
+- لم تعد الرسائل الصوتية والملفات وجهات الاتصال تصل مرتين عندما يفقد محرك WinZapp رد واتساب. تبقى الرسالة غير مؤكدة، ولك أن تقرر محاولة إرسالها مرة أخرى. كما لم تعد الرسالة التي تم تسليمها تُعلن على أنها غير مؤكدة. الرسالة التي فشلت أو لم تتأكد تبقى الآن في محادثتها حتى يُغلق WinZapp، ويمكن أيضًا إعادة إرسال الرسائل الصوتية وجهات الاتصال والاستطلاعات.
+- المكالمات الجماعية (Neonize، issue 1378 و1052): عندما ينضم شخص آخر أو ينقل واتساب المكالمة إلى خادم آخر، يبحث WinZapp الآن عن الصوت في الخوادم الأخرى ويتبع تنسيق الصوت الجديد للمكالمة بدل أن يتركها صامتة.
+- المكالمات الجماعية (Neonize): عندما ينقطع اتصال المكالمة ويعيد WinZapp الاتصال تلقائيًا، يستمر إرسال صوت الميكروفون. في السابق كنت تستمر في سماع الجميع، لكن لم يكن أحد يسمعك.
+- تبويب الحالة: عندما تصل حالة أو تُحذف أو تنتهي مدتها، لم تعد القائمة تُفرَّغ وتعود إلى «حالتي». تبقى على جهة الاتصال نفسها، ولم تعد الحالة التي تشاهدها تُغلق.
+- حذف دردشة أو مسحها: عندما لا يصل التغيير إلى هاتفك، يخبرك WinZapp بذلك الآن. في السابق كانت الدردشة تبقى على الهاتف دون أي تنبيه.
+- النسخ: يبقى مفتاح Pix ورابط دعوة المجموعة والترجمة وإجابة الذكاء الاصطناعي والتفريغ النصي الحي متاحة الآن للصق بعد إغلاق WinZapp. وعندما يتعذّر نسخ رابط قناة أو دعوة مجموعة أو ترجمة أو إجابة الذكاء الاصطناعي، يخبرك WinZapp بذلك الآن.
+- الرسائل المحذوفة: الرسالة التي تُحذف بينما كان WinZapp لا يزال يحفظها أو يجلب رسائل الدردشة لم تعد تظهر من جديد.
+- إعادة التوجيه: الملف المُعاد توجيهه مع وصفه لم يعد يُعلَن أنه أُعيد توجيهه عندما يتعذّر إرساله.
+- الدردشات المقروءة (Neonize): قراءة دردشة في WinZapp تصل الآن إلى الهاتف أيضًا عندما يكون آخر ما فيها إشعارًا من المجموعة، والدردشة المقروءة على الهاتف لم تعد تبقى غير مقروءة عندما يذكرها واتساب بعنوان آخر.
+- التحديث: لم يعد التحديث الذي ينقطع في منتصفه، أو يجد ملفًا قيد الاستخدام، يترك WinZapp بملفات من إصدارين، وهو ما كان يغلقه عند الفتح مع الخطأ "The _imaging extension was built for another version of Pillow or PIL". يعود الإصدار السابق إذا تعذر وضع الجديد مكانه، وإذا اختلطت الملفات رغم ذلك، يخبرك WinZapp بذلك عند الفتح ويشرح طريقة إصلاحها.
+- النوافذ الصغيرة التي تطلب نصًا (اسم قائمة دردشات، أو تسمية رسالة، أو رابط قناة أو دعوة إليها، أو ملاحظة على طلب): أصبح زرا «موافق» و«إلغاء» بلغة WinZapp بدلًا من الإنجليزية دائمًا.
+- تغييرات في واتساب ويب (WPPConnect): كان إصدار حديث من واتساب ويب يمنع WinZapp من إضافة مشاركين إلى المكالمة، ومن إظهار صوتك في الاستطلاع وردك على الحدث، ومن الرد على رسائل القائمة، ومن تأكيد معلومات الطلب. عاد كل ذلك إلى العمل.
+- تخطيط بنمط WhatsApp: عند تمرير الفأرة فوق رسائل الدردشة، أصبح NVDA يقرأ الرسالة المشار إليها. وفي السابق لم يكن الانتقال من فقاعة إلى أخرى يُعلن عنه.
+- الوضع الداكن (PR 1410، من tareh7z): عادت خانات الاختيار وأزرار الاختيار تُخبر قارئ الشاشة بنوعها وبما إذا كانت محددة. وفي السابق كانت هذه المعلومة تضيع عند تفعيل الوضع الداكن. ولهذا أصبح WinZapp يستخدم wxPython 4.4.0.
+- اختصارات مجموعات الخيارات: الضغط على Alt مع الحرف الموجود في اسم مجموعة من أزرار الاختيار، مثل مجموعات فئة الإشعارات في الإعدادات، ينقل التركيز الآن إلى الخيار المحدد في المجموعة، ويقرأ NVDA هذا الاختصار مع اسم المجموعة. وفي السابق لم يكن الحرف يفعل شيئًا ولم يكن يُقرأ. كما أصبح اختصار عامل تصفية قائمة الدردشات يُقرأ أيضًا، بما في ذلك في قائمة الدردشات المؤرشفة.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- General fixes: option group shortcuts, chat export, member tags, safe imports and merges, Neonize group calls (#1416)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
@@ -3084,6 +3260,10 @@ NOVITÀ
 - Uscita: quando esci da WinZapp con messaggi ancora in attesa di invio, ora chiede prima conferma, e il pulsante predefinito mantiene WinZapp aperto. Nascondere nell'area di notifica e la fine della sessione di Windows non chiedono mai nulla.
 - Copia dei messaggi: dopo aver copiato più messaggi di testo selezionati, WinZapp ora annuncia quanti ne sono stati copiati.
 - Scorciatoie da tastiera: quando il tasto scelto per una funzione è già usato da un'altra, ora WinZapp chiede se toglierlo all'altra funzione e usarlo qui, invece di richiedere di rimuoverlo prima là. Qualsiasi risposta diversa da Sì lascia tutto com'era, e lo scambio vale solo con OK o Applica.
+- Informazioni chat (issue 258): la scheda "Panoramica" della chat con una persona ora indica anche il nome utente, il badge blu di account verificato e, per un'azienda, categoria, descrizione, orari di apertura, indirizzo, email, siti web e da quando è su WhatsApp. Indica quando è attiva la privacy avanzata della chat, anche nei gruppi, e quando l'azienda usa Meta o altre aziende per gestire la chat.
+- Informazioni chat (issue 258): due nuovi pulsanti nella chat con una persona. "Codice di sicurezza..." mostra le 60 cifre da confrontare con il telefono di quella persona e permette di copiarle. "Segnala contatto..." invia a WhatsApp gli ultimi 5 messaggi ricevuti nella chat, dopo averti chiesto conferma, e può anche bloccare il contatto.
+- Etichette membro nei gruppi: la finestra "Info sul gruppo" ora dice, dopo il nome, l'etichetta di ogni partecipante, cioè il breve testo che la persona scrive su di sé nel gruppo. Il pulsante "La mia etichetta in questo gruppo…", nella scheda Partecipanti, imposta, cambia o rimuove la tua; è anche nel menu contestuale della tua riga. Funziona con entrambi i motori. Con Neonize, un account collegato prima di questa versione conosce solo le etichette modificate da ora in poi.
+- Esportare una chat: la nuova voce "Esporta chat…" nel menu contestuale di una chat o di un gruppo salva i messaggi in un file di testo, tutta la chat o solo un periodo. Il file può essere importato di nuovo in WinZapp. Come su WhatsApp, foto, video e messaggi vocali sono solo indicati, i messaggi visualizzabili una volta e quelli effimeri restano fuori e una chat con la privacy avanzata attiva non può essere esportata.
 
 CORREZIONI
 
@@ -3259,8 +3439,26 @@ CORREZIONI
 - Righe dei messaggi: la separazione extra tra le parti di una riga è ora facoltativa e disattivata, quindi la riga torna a essere letta con le virgole, come prima. In Impostazioni &gt; Accessibilità, nei contenuti letti a voce, l'elenco "Pause extra nelle righe dei messaggi" ha una casella per ogni pausa: Tra il testo del messaggio e l'ora; Prima del messaggio citato (su una riga separata); Prima delle reazioni (su una riga separata); Tra la parola Reazioni e la prima reazione. La riga non ha più uno spazio di troppo prima delle virgole. Il testo del messaggio, ciò che copi e ciò che viene inviato non cambiano.
 - Gestione archiviazione: il riepilogo mostra ora lo spazio libero dei dischi con i tuoi dati, il programma e i file temporanei, e una nuova scheda Residui misura e rimuove i vecchi pacchetti di aggiornamento e le copie temporanee che WinZapp ha lasciato nella cartella temporanea.
 - Chat archiviate: le scorciatoie dei filtri (tutte, non lette, gruppi, individuali e vai ai filtri) ora funzionano nell'elenco delle archiviate e riportano all'elenco principale con il filtro applicato.
-- Layout in stile WhatsApp: passando il mouse sui messaggi di una chat, NVDA ora legge il messaggio indicato. Prima, il passaggio da un fumetto all'altro non veniva annunciato.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Update polish translation (#1415)
+- Stati: uno stato eliminato da chi l'ha pubblicato ora esce dall'elenco. Prima vi restava fino allo scadere delle 24 ore.
+- All'apertura di WinZapp: i messaggi eliminati e modificati, le reazioni e le modifiche dei gruppi che arrivano prima che la finestra sia pronta non vanno più persi. Con Neonize questo comprende ciò che arriva mentre il motore si riavvia da solo dopo un arresto anomalo.
+- Neonize (issue 1185 e 1176): eliminare una chat in WinZapp ora la rimuove anche dal telefono quando il suo ultimo messaggio non è mai arrivato a WinZapp.
+- Invio dei messaggi (issue 1091): quando WhatsApp rifiuta un messaggio, WinZapp ora lo dice, con il codice di errore, invece di dire che non è stato confermato. Quando più messaggi di seguito non vengono confermati, dice che cosa fare. Inoltre WinZapp non passa più dal proxy di Windows per comunicare con il proprio motore, cosa che poteva impedire l'invio.
+- I messaggi vocali, i file e i contatti non arrivano più due volte quando il motore di WinZapp perde la risposta di WhatsApp. Il messaggio resta non confermato e sei tu a decidere se provare a inviarlo di nuovo. Inoltre un messaggio già consegnato non viene più annunciato come non confermato. Un messaggio non riuscito o non confermato ora resta nella sua conversazione fino alla chiusura di WinZapp, e anche i messaggi vocali, i contatti e i sondaggi si possono inviare di nuovo.
+- Chiamate di gruppo (Neonize, issue 1378 e 1052): quando entra un'altra persona o WhatsApp sposta la chiamata su un altro server, WinZapp ora cerca l'audio sugli altri server e segue il nuovo formato audio della chiamata, invece di lasciarla in silenzio.
+- Chiamate di gruppo (Neonize): quando la connessione della chiamata cade e WinZapp si riconnette da solo, il tuo microfono continua a essere trasmesso. Prima continuavi a sentire tutti, ma nessuno sentiva te.
+- Scheda Stato: quando uno stato arriva, viene eliminato o scade, l'elenco non si svuota più e non torna a "Il Mio Stato". Resti sullo stesso contatto, e lo stato che stai guardando non viene più chiuso.
+- Eliminare o svuotare una chat: quando la modifica non arriva al telefono, ora WinZapp lo dice. Prima la chat restava sul telefono senza alcun avviso.
+- Copiare: la chiave Pix, il link d'invito di un gruppo, la traduzione, la risposta dell'IA e i sottotitoli dal vivo ora restano disponibili per incollarli dopo la chiusura di WinZapp. Quando il link di un canale o di un invito a un gruppo, una traduzione o una risposta dell'IA non può essere copiato, ora WinZapp lo dice.
+- Messaggi eliminati: un messaggio eliminato mentre WinZapp lo stava ancora salvando, o stava recuperando i messaggi della chat, non ricompare più.
+- Inoltro: un file inoltrato con la sua didascalia non viene più annunciato come inoltrato quando non è stato possibile inviarlo.
+- Chat lette (Neonize): la lettura di una chat in WinZapp ora arriva al telefono anche quando l'ultima cosa nella chat è un avviso del gruppo, e una chat letta sul telefono non resta più non letta quando WhatsApp la identifica con un altro indirizzo.
+- Aggiornamento: un aggiornamento interrotto a metà, o con un file in uso, non lascia più WinZapp con file di due versioni, cosa che lo faceva chiudere all'avvio con l'errore "The _imaging extension was built for another version of Pillow or PIL". Se la nuova versione non può essere messa al suo posto torna la precedente, e, se i file finiscono comunque mescolati, WinZapp lo dice all'avvio e spiega come ripararli.
+- Piccole finestre che chiedono un testo (il nome di un elenco di chat, l'etichetta di un messaggio, il link o l'invito di un canale, la nota di un ordine): i pulsanti OK e Annulla ora sono nella lingua di WinZapp, non più sempre in inglese.
+- Modifiche in WhatsApp Web (WPPConnect): una versione recente di WhatsApp Web impediva a WinZapp di aggiungere partecipanti a una chiamata, di mostrare quale voto di un sondaggio e quale risposta a un evento fossero tuoi, di rispondere ai messaggi con un elenco e di confermare le informazioni di un ordine. Ora tutto funziona di nuovo.
+- Layout in stile WhatsApp: passando il mouse sui messaggi di una chat, NVDA ora legge il messaggio indicato. Prima, il passaggio da un fumetto all'altro non veniva annunciato.
+- Modalità scura (PR 1410, di tareh7z): le caselle di controllo e i pulsanti di opzione comunicano di nuovo allo screen reader che cosa sono e se sono selezionati. Prima, con la modalità scura attiva, questa informazione andava persa. Per questo WinZapp ora usa wxPython 4.4.0.
+- Scorciatoie dei gruppi di opzioni: Alt più la lettera del nome di un gruppo di pulsanti di opzione, come quelli della categoria Notifiche delle Impostazioni, ora porta il focus sull'opzione scelta del gruppo, e NVDA legge questa scorciatoia insieme al nome del gruppo. Prima la lettera non faceva nulla e non veniva letta. Ora viene letta anche la scorciatoia del filtro dell'elenco delle chat, anche in quello delle archiviate.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- General fixes: option group shortcuts, chat export, member tags, safe imports and merges, Neonize group calls (#1416)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -3445,6 +3643,10 @@ NOVINKY
 - Ukončení: když ukončíte WinZapp a nějaké zprávy ještě čekají na odeslání, nyní se nejdřív zeptá a výchozí tlačítko nechá WinZapp otevřený. Skrytí do oznamovací oblasti a konec relace Windows se nikdy neptají.
 - Kopírování zpráv: po zkopírování několika vybraných textových zpráv WinZapp nyní oznámí, kolik jich bylo zkopírováno.
 - Klávesové zkratky: když je klávesa zvolená pro funkci už použitá jinou funkcí, WinZapp se nyní zeptá, zda ji druhé funkci odebrat a použít ji zde, místo aby vyžadoval její předchozí odebrání. Jakákoli jiná odpověď než Ano ponechá vše beze změny a výměna se projeví až po stisku OK nebo Použít.
+- Informace o chatu (issue 258): karta "Přehled" chatu s osobou nyní uvádí také uživatelské jméno, modrý odznak ověřeného účtu a u firmy její kategorii, popis, otevírací dobu, adresu, e-mail, webové stránky a odkdy je na WhatsAppu. Oznámí, když je zapnuté pokročilé soukromí chatu, i ve skupinách, a když firma ke správě chatu používá společnost Meta nebo jiné společnosti.
+- Informace o chatu (issue 258): dvě nová tlačítka v chatu s osobou. "Bezpečnostní kód..." ukáže 60 číslic k porovnání s telefonem dané osoby a umožní je zkopírovat. "Nahlásit kontakt..." po potvrzení odešle WhatsAppu posledních 5 zpráv přijatých v chatu a může kontakt také zablokovat.
+- Štítky členů ve skupinách: okno "Informace o skupině" nyní za jménem říká štítek každého účastníka, tedy krátký text, který o sobě ve skupině napsal. Tlačítko "Můj štítek v této skupině…" na kartě Účastníci nastaví, změní nebo odstraní ten váš; je také v kontextové nabídce vašeho vlastního řádku. Funguje s oběma enginy. S enginem Neonize zná účet připojený před touto verzí jen štítky změněné od této chvíle.
+- Export chatu: nová položka "Exportovat chat…" v kontextové nabídce chatu nebo skupiny uloží zprávy do textového souboru, celý chat nebo jen zvolené období. Soubor lze do WinZappu importovat zpět. Stejně jako ve WhatsAppu jsou fotky, videa a hlasové zprávy jen zmíněny, zprávy k jednorázovému zobrazení a mizející zprávy se vynechají a chat se zapnutým pokročilým soukromím exportovat nelze.
 
 OPRAVY
 
@@ -3620,7 +3822,34 @@ OPRAVY
 - Řádky zpráv: další oddělování částí řádku je nyní volitelné a vypnuté, takže se řádek opět čte s čárkami jako dříve. V Nastavení &gt; Přístupnost, u mluveného obsahu, má seznam "Pauzy navíc v řádcích zpráv" políčko pro každou pauzu: Mezi textem zprávy a časem; Před citovanou zprávou (na samostatném řádku); Před reakcemi (na samostatném řádku); Mezi slovem Reakce a první reakcí. V řádku už není přebytečná mezera před čárkami. Text zprávy, to, co kopírujete, a to, co se odesílá, se nemění.
 - Správce úložiště: přehled nyní ukazuje volné místo na discích, kde jsou vaše data, program a dočasné soubory, a nová karta Zbytky změří a odstraní staré balíčky aktualizací a dočasné kopie, které WinZapp nechal v dočasné složce.
 - Archivované chaty: zkratky filtrů chatů (všechny, nepřečtené, skupiny, jednotlivci a přechod na filtry) nyní fungují i v seznamu archivovaných a vrátí vás do hlavního seznamu s použitým filtrem.
-- Rozvržení ve stylu WhatsApp: když přejedete myší přes zprávy v chatu, NVDA nyní přečte zprávu pod ukazatelem. Dříve se přechod z jedné bubliny na druhou neohlašoval.</description>
+- Stavy: stav, který smazal ten, kdo ho zveřejnil, nyní zmizí ze seznamu. Dříve v něm zůstával, dokud neuplynulo jeho 24 hodin.
+- Spouštění WinZapp: smazané a upravené zprávy, reakce a změny skupin, které dorazí dříve, než je okno připravené, se už neztratí. U Neonize to zahrnuje i to, co dorazí, když se modul po pádu sám znovu spouští.
+- Neonize (issue 1185 a 1176): smazání chatu ve WinZapp ho nyní odstraní i z telefonu, když jeho poslední zpráva do WinZapp nikdy nedorazila.
+- Odesílání zpráv (issue 1091): když WhatsApp zprávu odmítne, WinZapp to nyní řekne i s kódem chyby, místo aby oznámil, že nebyla potvrzena. Když není potvrzeno několik zpráv za sebou, řekne, co dělat. WinZapp se také ke svému modulu už nepřipojuje přes proxy systému Windows, což mohlo odesílání znemožnit.
+- Hlasové zprávy, soubory a kontakty už nedorazí dvakrát, když modul WinZappu ztratí odpověď WhatsAppu. Zpráva zůstane nepotvrzená a je na vás, zda ji zkusíte odeslat znovu. Už doručená zpráva se také neoznamuje jako nepotvrzená. Zpráva, která selhala nebo nebyla potvrzena, teď zůstává v chatu až do zavření WinZappu a znovu lze odeslat i hlasové zprávy, kontakty a ankety.
+- Skupinové hovory (Neonize, issue 1378 a 1052): když se připojí další osoba nebo WhatsApp přesune hovor na jiný server, WinZapp nyní hledá zvuk na ostatních serverech a přizpůsobí se novému formátu zvuku hovoru, místo aby ho nechal v tichu.
+- Skupinové hovory (Neonize): když spojení hovoru vypadne a WinZapp se sám znovu připojí, váš mikrofon se dál odesílá. Dříve jste všechny slyšeli, ale vás už nikdo neslyšel.
+- Karta Stav: když stav dorazí, je smazán nebo vyprší, seznam se už nevyprázdní a nevrátí se na položku "Můj status". Zůstanete na stejném kontaktu a stav, který si prohlížíte, se už nezavře.
+- Smazání nebo vymazání chatu: když se změna nedostane do telefonu, WinZapp to nyní oznámí. Dříve chat zůstal v telefonu bez jakéhokoli upozornění.
+- Kopírování: klíč Pix, odkaz pozvánky do skupiny, překlad, odpověď AI a živé titulky lze nyní vložit i po zavření WinZapp. Když odkaz kanálu nebo pozvánky do skupiny, překlad nebo odpověď AI nelze zkopírovat, WinZapp to nyní oznámí.
+- Smazané zprávy: zpráva smazaná ve chvíli, kdy ji WinZapp ještě ukládal nebo načítal zprávy chatu, se už znovu neobjeví.
+- Přeposílání: soubor přeposlaný s popiskem se už neoznámí jako přeposlaný, když se ho nepodařilo odeslat.
+- Přečtené chaty (Neonize): přečtení chatu ve WinZapp se nyní dostane do telefonu i tehdy, když je v něm poslední oznámení skupiny, a chat přečtený na telefonu už nezůstává nepřečtený, když ho WhatsApp uvádí pod jinou adresou.
+- Aktualizace: aktualizace přerušená v polovině nebo s používaným souborem už nenechá WinZapp se soubory dvou verzí, kvůli kterým se při spuštění zavřel s chybou "The _imaging extension was built for another version of Pillow or PIL". Když novou verzi nelze umístit, vrátí se předchozí, a pokud se soubory přesto smíchají, WinZapp to při spuštění oznámí a vysvětlí, jak je opravit.
+- Malá okna, která žádají text (název seznamu chatů, štítek zprávy, odkaz nebo pozvánka do kanálu, poznámka k objednávce): tlačítka OK a Zrušit jsou nyní v jazyce WinZappu, ne vždy v angličtině.
+- Změny ve WhatsApp Webu (WPPConnect): nedávná verze WhatsApp Webu bránila WinZappu přidávat účastníky do hovoru, ukázat, který hlas v anketě a která odpověď na událost jsou vaše, odpovídat na zprávy se seznamem a potvrdit údaje objednávky. Vše opět funguje.
+- Rozvržení ve stylu WhatsApp: když přejedete myší přes zprávy v chatu, NVDA nyní přečte zprávu pod ukazatelem. Dříve se přechod z jedné bubliny na druhou neohlašoval.
+- Tmavý režim (PR 1410, od tareh7z): zaškrtávací políčka a přepínače opět sdělují odečítači obrazovky, co jsou zač a zda jsou zaškrtnuté. Dříve se tato informace při zapnutém tmavém režimu ztrácela. WinZapp proto nyní používá wxPython 4.4.0.
+- Zkratky skupin voleb: Alt a písmeno z názvu skupiny přepínačů, například těch v kategorii Oznámení v Nastavení, nyní přesune fokus na vybranou volbu skupiny a NVDA tuto zkratku čte spolu s názvem skupiny. Dříve písmeno nedělalo nic a nečetlo se. Nově se čte i zkratka filtru seznamu chatů, a to i v seznamu archivovaných.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6553alpha/WinZapp-macOS-x86_64.zip" length="337407912" type="application/octet-stream" sparkle:edSignature="0sYJtRHYRLGXSNsmDxFhAeCdwKHYeDjf1ipZHx2thz5XKy8e2Lnqm0ppfMDLd2M44XiPHR08cy7wYrCXYO7ADw=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6479alpha</title>
+      <pubDate>Mon, 28 Dec 2026 20:54:17 +0000</pubDate>
+      <sparkle:version>3.1.0.64791</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6479alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6479alpha/WinZapp-macOS-x86_64.zip" length="337116867" type="application/octet-stream" sparkle:edSignature="0A9ejitokU0pZU8M4qZAu9OlYFT9GWNWXN7+F21ZZyF8EnhOVaU209e0Jl8MxZujXR40a5uvcNxXS24n2ogUDw=="></enclosure>
     </item>
     <item>
@@ -3649,15 +3878,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6474alpha/WinZapp-macOS-x86_64.zip" length="334890896" type="application/octet-stream" sparkle:edSignature="T0s/Dxq20C4ALp/b6INu61fyxph0NE3MpM8KtC3XRA8BXo/97Z3OTBT1KzkHh5SuP5BVmPT+b3ECcu1KWtaFDg=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6468alpha</title>
-      <pubDate>Sun, 27 Dec 2026 15:59:58 +0000</pubDate>
-      <sparkle:version>3.1.0.64681</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6468alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6468alpha/WinZapp-macOS-x86_64.zip" length="334894390" type="application/octet-stream" sparkle:edSignature="AjvtLQl1PnDjyUQsHuNfrj7ybtH20nZb3ANE5+Bk6KL1fweht3P7mGGr5G3hR7KZHeH5scWs/F9sLdcDEA71CA=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -4775,6 +4995,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: xckpJqBR1Y0lJN1CROBZalt2jvkbyHUGmd4BaxZC61VNYn1m4e6sTMBl6VJRC9mjlyK+UwBDwSg+8Zc5hy+ACQ==
-length: 1450917
+edSignature: DiHBqghxxQFUIcSpKSnOcrDs68qse7V90S2VjxcS4r1m15uc9GqIih4Wxml2rGqi6gco3Gw7dXJJ7WxGUZ8QCw==
+length: 1517474
 -->
