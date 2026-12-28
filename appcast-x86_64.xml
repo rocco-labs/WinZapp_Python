@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6475alpha</title>
-      <pubDate>Sun, 27 Dec 2026 19:53:34 +0000</pubDate>
-      <sparkle:version>3.1.0.64751</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6475alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6478alpha</title>
+      <pubDate>Mon, 28 Dec 2026 15:21:26 +0000</pubDate>
+      <sparkle:version>3.1.0.64781</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6478alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
+      <description xml:lang="en" sparkle:format="plain-text">- Make the extra pauses in message rows optional, off by default (#1414)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -368,11 +368,11 @@ FIXES
 - Calls (issue 1378): the WinZapp log now records what asked to hang up a call (button, shortcut, global key or closing the window), to investigate calls that seem to drop on their own.
 - Unread separator: when someone deletes for everyone a message you hadn't read yet, it no longer counts as unread. Before, the chat kept 1 unread message and the separator appeared above a message you had already read.
 - Pinned messages: the pinned messages button now appears only in a chat that has pinned messages, and it no longer shows or reads out a count of 0.
-- Message rows: a row now separates the message from its time, status, quoted message and reactions with natural punctuation, with no space before commas or full stops, and the quoted message is its own sentence, "Quoted message: ...". The message text, what you copy and what is sent do not change. The quoted message and the reactions each sit on their own line, inside the same list item.
+- Message rows: the extra separation between the parts of a row is now optional and off, so a row is read with commas again, as before. In Settings &gt; Accessibility &gt; Spoken content, the list "Extra pauses in message rows" has one box for each pause: Between the message text and the time; Before the quoted message (on a separate line); Before the reactions (on a separate line); Between the word Reactions and the first reaction. A row no longer has a stray space before commas. The message text, what you copy and what is sent do not change.
 - Storage manager: the summary now shows the free space of the disks where your data, the program and the temporary files are, and a new Leftovers tab measures and removes the old update packages and temporary copies WinZapp left in the temporary folder.
 - Archived chats: the chat filter shortcuts (all, unread, groups, individual and going to the filters) now work from the archived list, taking you back to the main list with the filter applied.
 - WhatsApp-style layout: when you move the mouse over the messages of a chat, NVDA now reads the message under it. Before, moving from one bubble to another was not announced.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Make the extra pauses in message rows optional, off by default (#1414)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -729,11 +729,11 @@ CORREÇÕES
 - Ligações (issue 1378): o log do WinZapp agora registra o que pediu para desligar uma ligação (botão, atalho, tecla global ou fechar a janela), para investigar ligações que parecem cair sozinhas.
 - Separador de não lidas: quando alguém apaga para todos uma mensagem que você ainda não tinha lido, ela deixa de contar como não lida. Antes, a conversa continuava com 1 mensagem não lida e o separador aparecia antes de uma mensagem que você já tinha lido.
 - Mensagens fixadas: o botão de mensagens fixadas agora aparece só em uma conversa que tem mensagens fixadas e não mostra nem lê mais a quantidade 0.
-- Linhas das mensagens: a linha de cada mensagem agora separa o texto do horário, do status, da mensagem citada e das reações com pontuação natural, sem espaço antes de vírgulas e pontos, e a mensagem citada passa a ser uma frase própria, "Mensagem citada: ...". O texto da mensagem, o que você copia e o que é enviado não mudam. A mensagem citada e as reações ficam cada uma em sua própria linha, dentro do mesmo item da lista.
+- Linhas das mensagens: a separação extra entre as partes de uma linha agora é opcional e vem desligada, então a linha volta a ser lida com vírgulas, como antes. Em Configurações &gt; Acessibilidade &gt; Conteúdo falado, a lista "Pausas extras nas linhas das mensagens" tem uma caixa para cada pausa: Entre o texto da mensagem e o horário; Antes da mensagem citada (em linha separada); Antes das reações (em linha separada); Entre a palavra Reações e a primeira reação. A linha deixou de ter espaço sobrando antes das vírgulas. O texto da mensagem, o que você copia e o que é enviado não mudam.
 - Gerenciador de armazenamento: o resumo agora mostra o espaço livre dos discos com seus dados, o programa e os arquivos temporários, e uma nova aba Resíduos mede e remove os pacotes de atualização antigos e as cópias temporárias que o WinZapp deixou na pasta temporária.
 - Conversas arquivadas: os atalhos de filtro (todas, não lidas, grupos, individuais e ir para os filtros) agora funcionam na lista de arquivadas, voltando para a lista principal com o filtro aplicado.
 - Layout no estilo do WhatsApp: ao passar o mouse sobre as mensagens de uma conversa, o NVDA agora lê a mensagem apontada. Antes, passar de um balão para outro não era anunciado.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Make the extra pauses in message rows optional, off by default (#1414)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -1090,11 +1090,11 @@ CORREÇÕES
 - Chamadas (issue 1378): o registo do WinZapp passa a indicar o que pediu para desligar uma chamada (botão, atalho, tecla global ou fechar a janela), para investigar chamadas que parecem cair sozinhas.
 - Separador de mensagens por ler: quando alguém elimina para todos uma mensagem que ainda não tinha lido, ela deixa de contar como por ler. Antes, a conversa continuava com 1 mensagem por ler e o separador aparecia antes de uma mensagem que já tinha lido.
 - Mensagens afixadas: o botão de mensagens afixadas passa a aparecer apenas numa conversa que tem mensagens afixadas e já não mostra nem lê a quantidade 0.
-- Linhas das mensagens: a linha de cada mensagem passa a separar o texto da hora, do estado, da mensagem citada e das reações com pontuação natural, sem espaço antes de vírgulas e pontos, e a mensagem citada passa a ser uma frase própria, "Mensagem citada: ...". O texto da mensagem, o que copia e o que é enviado não mudam. A mensagem citada e as reações ficam cada uma na sua própria linha, dentro do mesmo item da lista.
+- Linhas das mensagens: a separação extra entre as partes de uma linha passa a ser opcional e vem desligada, por isso a linha volta a ser lida com vírgulas, como antes. Em Configurações &gt; Acessibilidade, na parte do conteúdo falado, a lista "Pausas extra nas linhas das mensagens" tem uma caixa para cada pausa: Entre o texto da mensagem e a hora; Antes da mensagem citada (numa linha separada); Antes das reações (numa linha separada); Entre a palavra Reações e a primeira reação. A linha deixou de ter um espaço a mais antes das vírgulas. O texto da mensagem, o que copia e o que é enviado não mudam.
 - Gestor de armazenamento: o resumo passa a mostrar o espaço livre dos discos com os seus dados, o programa e os ficheiros temporários, e um novo separador Resíduos mede e remove os pacotes de atualização antigos e as cópias temporárias que o WinZapp deixou na pasta temporária.
 - Conversas arquivadas: os atalhos de filtro (todas, não lidas, grupos, individuais e ir para os filtros) agora funcionam na lista de arquivadas, voltando à lista principal com o filtro aplicado.
 - Disposição ao estilo do WhatsApp: ao passar o rato sobre as mensagens de uma conversa, o NVDA agora lê a mensagem apontada. Antes, passar de um balão para outro não era anunciado.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
+      <description xml:lang="es" sparkle:format="plain-text">- Make the extra pauses in message rows optional, off by default (#1414)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1451,11 +1451,11 @@ CORRECCIONES
 - Llamadas (issue 1378): el registro de WinZapp ahora anota qué pidió colgar una llamada (botón, atajo, tecla global o cerrar la ventana), para investigar llamadas que parecen cortarse solas.
 - Separador de no leídos: cuando alguien elimina para todos un mensaje que aún no habías leído, deja de contar como no leído. Antes, el chat seguía con 1 mensaje no leído y el separador aparecía antes de un mensaje que ya habías leído.
 - Mensajes fijados: el botón de mensajes fijados ahora aparece solo en un chat que tiene mensajes fijados, y ya no muestra ni lee un número 0.
-- Filas de mensajes: ahora la fila separa el mensaje de su hora, estado, mensaje citado y reacciones con puntuación natural, sin espacio antes de las comas y los puntos, y el mensaje citado es una frase propia, "Mensaje citado: ...". El texto del mensaje, lo que copias y lo que se envía no cambian. El mensaje citado y las reacciones van cada uno en su propia línea, dentro del mismo elemento de la lista.
+- Filas de mensajes: la separación extra entre las partes de una fila ahora es opcional y viene desactivada, así que la fila vuelve a leerse con comas, como antes. En Configuración &gt; Accesibilidad, en el contenido hablado, la lista "Pausas adicionales en las filas de mensajes" tiene una casilla para cada pausa: Entre el texto del mensaje y la hora; Antes del mensaje citado (en una línea aparte); Antes de las reacciones (en una línea aparte); Entre la palabra Reacciones y la primera reacción. La fila ya no tiene un espacio sobrante antes de las comas. El texto del mensaje, lo que copias y lo que se envía no cambian.
 - Administrador de almacenamiento: el resumen muestra ahora el espacio libre de los discos donde están sus datos, el programa y los archivos temporales, y una nueva pestaña Restos mide y elimina los paquetes de actualización antiguos y las copias temporales que WinZapp dejó en la carpeta temporal.
 - Chats archivados: los atajos de filtro (todos, no leídos, grupos, individuales e ir a los filtros) funcionan ahora en la lista de archivados y vuelven a la lista principal con el filtro aplicado.
 - Diseño al estilo de WhatsApp: al pasar el ratón por los mensajes de un chat, NVDA ahora lee el mensaje señalado. Antes, pasar de una burbuja a otra no se anunciaba.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
+      <description xml:lang="pl" sparkle:format="plain-text">- Make the extra pauses in message rows optional, off by default (#1414)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1812,11 +1812,11 @@ POPRAWKI
 - Połączenia (issue 1378): dziennik WinZapp zapisuje teraz, co zażądało rozłączenia (przycisk, skrót, klawisz globalny lub zamknięcie okna), aby można było zbadać połączenia, które wyglądają na samoczynnie zerwane.
 - Separator nieprzeczytanych: gdy ktoś usuwa u wszystkich wiadomość, której jeszcze nie przeczytano, przestaje ona liczyć się jako nieprzeczytana. Wcześniej czat nadal miał 1 nieprzeczytaną wiadomość, a separator pojawiał się przed wiadomością już przeczytaną.
 - Przypięte wiadomości: przycisk przypiętych wiadomości pojawia się teraz tylko w czacie, który ma przypięte wiadomości, i nie pokazuje ani nie odczytuje już liczby 0.
-- Wiersze wiadomości: wiersz oddziela teraz wiadomość od godziny, stanu, cytowanej wiadomości i reakcji naturalną interpunkcją, bez spacji przed przecinkami i kropkami, a cytowana wiadomość jest osobnym zdaniem: "Cytowana wiadomość: ...". Treść wiadomości, to, co kopiujesz, i to, co jest wysyłane, się nie zmieniają. Cytowana wiadomość i reakcje są każde w osobnym wierszu, wewnątrz tej samej pozycji listy.
+- Wiersze wiadomości: dodatkowe oddzielanie części wiersza jest teraz opcjonalne i domyślnie wyłączone, więc wiersz znów jest odczytywany z przecinkami, jak wcześniej. W Ustawieniach &gt; Dostępność, przy treściach mówionych, lista "Dodatkowe pauzy w wierszach wiadomości" ma pole wyboru dla każdej pauzy: Między tekstem wiadomości a godziną; Przed cytowaną wiadomością (w osobnym wierszu); Przed reakcjami (w osobnym wierszu); Między słowem Reakcje a pierwszą reakcją. W wierszu nie ma już zbędnej spacji przed przecinkami. Treść wiadomości, to, co kopiujesz, i to, co jest wysyłane, się nie zmieniają.
 - Menedżer pamięci: podsumowanie podaje teraz wolne miejsce na dyskach z Twoimi danymi, programem i plikami tymczasowymi, a nowa karta Pozostałości mierzy i usuwa stare pakiety aktualizacji oraz tymczasowe kopie, które WinZapp zostawił w folderze tymczasowym.
 - Zarchiwizowane czaty: skróty filtrów (wszystkie, nieprzeczytane, grupy, indywidualne i przejście do filtrów) działają teraz na liście zarchiwizowanych i przenoszą na listę główną z włączonym filtrem.
 - Układ w stylu WhatsApp: po najechaniu myszą na wiadomości w czacie NVDA odczytuje teraz wskazaną wiadomość. Wcześniej przejście z jednego dymka na drugi nie było ogłaszane.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
+      <description xml:lang="tr" sparkle:format="plain-text">- Make the extra pauses in message rows optional, off by default (#1414)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -2173,11 +2173,11 @@ DÜZELTMELER
 - Aramalar (issue 1378): WinZapp günlüğü artık aramayı neyin kapatmak istediğini kaydediyor (düğme, kısayol, genel tuş veya pencereyi kapatma); böylece kendiliğinden kesiliyor gibi görünen aramalar incelenebilir.
 - Okunmamış ayırıcısı: biri henüz okumadığınız bir mesajı herkesten sildiğinde, mesaj artık okunmamış sayılmıyor. Önceden sohbette 1 okunmamış mesaj kalıyor ve ayırıcı, zaten okuduğunuz bir mesajın önünde görünüyordu.
 - Sabitlenmiş mesajlar: sabitlenmiş mesajlar düğmesi artık yalnızca sabitlenmiş mesajı olan bir sohbette görünür ve 0 sayısını artık göstermez ve okumaz.
-- Mesaj satırları: satır artık mesajı saatten, durumdan, alıntılanan mesajdan ve tepkilerden doğal noktalama ile ayırıyor; virgül ve noktadan önce boşluk kalmıyor ve alıntılanan mesaj ayrı bir cümle oluyor: "Alıntılanan mesaj: ...". Mesajın metni, kopyaladığınız şey ve gönderilen şey değişmez. Alıntılanan mesaj ve tepkiler, aynı liste öğesinin içinde ayrı satırlarda yer alır.
+- Mesaj satırları: satırın bölümleri arasındaki ek ayırma artık isteğe bağlı ve kapalı, böylece satır eskisi gibi yine virgüllerle okunur. Ayarlar &gt; Erişilebilirlik altındaki sesli içerik bölümünde "Mesaj satırlarında ek duraklamalar" listesinde her duraklama için bir onay kutusu vardır: Mesaj metni ile saat arasında; Alıntılanan mesajdan önce (ayrı satırda); Tepkilerden önce (ayrı satırda); Tepkiler sözcüğü ile ilk tepki arasında. Satırda virgüllerden önce artık fazladan boşluk yok. Mesaj metni, kopyaladığınız ve gönderilen şey değişmez.
 - Depolama yöneticisi: özet artık verilerinizin, programın ve geçici dosyaların bulunduğu disklerin boş alanını gösterir ve yeni Artıklar sekmesi, WinZapp'ın geçici klasörde bıraktığı eski güncelleme paketlerini ve geçici kopyaları ölçüp kaldırır.
 - Arşivlenmiş sohbetler: sohbet filtresi kısayolları (tümü, okunmamış, gruplar, bireysel ve filtrelere gitme) artık arşiv listesinde de çalışıyor ve filtre uygulanmış olarak ana listeye dönüyor.
 - WhatsApp tarzı düzen: fareyi bir sohbetteki iletilerin üzerinde gezdirdiğinizde NVDA artık gösterilen iletiyi okuyor. Önceden bir baloncuktan diğerine geçmek duyurulmuyordu.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
+      <description xml:lang="ro" sparkle:format="plain-text">- Make the extra pauses in message rows optional, off by default (#1414)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2534,11 +2534,11 @@ CORECTĂRI
 - Apeluri (issue 1378): jurnalul WinZapp înregistrează acum ce a cerut închiderea unui apel (buton, scurtătură, tastă globală sau închiderea ferestrei), pentru a investiga apelurile care par să se întrerupă singure.
 - Separatorul de mesaje necitite: când cineva șterge pentru toată lumea un mesaj pe care nu l-ați citit încă, acesta nu mai este numărat ca necitit. Înainte, conversația rămânea cu 1 mesaj necitit, iar separatorul apărea înaintea unui mesaj deja citit.
 - Mesaje fixate: butonul de mesaje fixate apare acum doar într-o conversație care are mesaje fixate și nu mai afișează și nu mai citește numărul 0.
-- Rândurile mesajelor: rândul separă acum mesajul de oră, stare, mesajul citat și reacții prin punctuație naturală, fără spațiu înaintea virgulelor și a punctelor, iar mesajul citat este o propoziție separată: "Mesaj citat: ...". Textul mesajului, ce copiezi și ce se trimite nu se schimbă. Mesajul citat și reacțiile sunt fiecare pe propriul rând, în același element al listei.
+- Rândurile mesajelor: separarea suplimentară dintre părțile unui rând este acum opțională și dezactivată, așa că rândul se citește din nou cu virgule, ca înainte. În Setări &gt; Accesibilitate, la conținutul rostit, lista "Pauze suplimentare în rândurile mesajelor" are o casetă pentru fiecare pauză: Între textul mesajului și oră; Înaintea mesajului citat (pe un rând separat); Înaintea reacțiilor (pe un rând separat); Între cuvântul Reacții și prima reacție. Rândul nu mai are un spațiu în plus înaintea virgulelor. Textul mesajului, ce copiezi și ce se trimite nu se schimbă.
 - Manager de stocare: rezumatul arată acum spațiul liber al discurilor cu datele dvs., programul și fișierele temporare, iar o filă nouă Resturi măsoară și elimină pachetele de actualizare vechi și copiile temporare lăsate de WinZapp în folderul temporar.
 - Conversații arhivate: comenzile rapide pentru filtre (toate, necitite, grupuri, individuale și mersul la filtre) funcționează acum și în lista arhivată, revenind la lista principală cu filtrul aplicat.
 - Aspect în stil WhatsApp: când treceți cu mouse-ul peste mesajele unei conversații, NVDA citește acum mesajul indicat. Înainte, trecerea de la un balon la altul nu era anunțată.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
+      <description xml:lang="ar" sparkle:format="plain-text">- Make the extra pauses in message rows optional, off by default (#1414)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2895,11 +2895,11 @@ CORECTĂRI
 - المكالمات (issue 1378): يسجّل سجل WinZapp الآن ما طلب إنهاء المكالمة (زر أو اختصار أو مفتاح عام أو إغلاق النافذة)، للتحقيق في المكالمات التي تبدو أنها تنقطع من تلقاء نفسها.
 - فاصل الرسائل غير المقروءة: عندما يحذف شخص للجميع رسالة لم تقرأها بعد، لم تعد تُحتسب غير مقروءة. في السابق كانت المحادثة تبقى برسالة غير مقروءة واحدة ويظهر الفاصل قبل رسالة قرأتها بالفعل.
 - الرسائل المثبتة: يظهر زر الرسائل المثبتة الآن فقط في دردشة تحتوي على رسائل مثبتة، ولم يعد يعرض العدد 0 ولا ينطق به.
-- صفوف الرسائل: يفصل الصف الآن الرسالة عن وقتها وحالتها والرسالة المقتبسة والتفاعلات بعلامات ترقيم طبيعية، دون مسافة قبل الفواصل والنقاط، وتصبح الرسالة المقتبسة جملة مستقلة: "رسالة مقتبسة: ...". لا يتغير نص الرسالة ولا ما تنسخه ولا ما يُرسل. يظهر الاقتباس وردود الفعل كلٌّ في سطر خاص به داخل العنصر نفسه في القائمة.
+- صفوف الرسائل: صار الفصل الإضافي بين أجزاء الصف اختياريا ومعطلا، فيُقرأ الصف بالفواصل من جديد كما كان. في الإعدادات &gt; إمكانية الوصول، ضمن المحتوى المنطوق، تحتوي القائمة "وقفات إضافية في صفوف الرسائل" على مربع لكل وقفة: بين نص الرسالة والوقت؛ قبل الرسالة المقتبسة (في سطر منفصل)؛ قبل ردود الفعل (في سطر منفصل)؛ بين عبارة ردود الفعل وأول رد فعل. ولم تعد هناك مسافة زائدة قبل الفواصل. نص الرسالة وما تنسخه وما يُرسل لا يتغير.
 - مدير التخزين: يعرض الملخص الآن المساحة الحرة في الأقراص التي توجد عليها بياناتك والبرنامج والملفات المؤقتة، وتقيس علامة تبويب جديدة باسم المخلفات حزم التحديث القديمة والنسخ المؤقتة التي تركها WinZapp في المجلد المؤقت وتزيلها.
 - المحادثات المؤرشفة: تعمل اختصارات تصفية المحادثات (الكل، وغير المقروءة، والمجموعات، والفردية، والانتقال إلى عوامل التصفية) الآن من قائمة المؤرشفة، وتعيدك إلى القائمة الرئيسية مع تطبيق التصفية.
 - تخطيط بنمط WhatsApp: عند تمرير الفأرة فوق رسائل الدردشة، أصبح NVDA يقرأ الرسالة المشار إليها. وفي السابق لم يكن الانتقال من فقاعة إلى أخرى يُعلن عنه.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
+      <description xml:lang="it" sparkle:format="plain-text">- Make the extra pauses in message rows optional, off by default (#1414)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
@@ -3256,11 +3256,11 @@ CORREZIONI
 - Chiamate (issue 1378): il registro di WinZapp ora annota che cosa ha chiesto di chiudere una chiamata (pulsante, scorciatoia, tasto globale o chiusura della finestra), per indagare sulle chiamate che sembrano cadere da sole.
 - Separatore dei non letti: quando qualcuno elimina per tutti un messaggio che non avevi ancora letto, il messaggio non conta più come non letto. Prima, la chat restava con 1 messaggio non letto e il separatore compariva prima di un messaggio già letto.
 - Messaggi fissati: il pulsante dei messaggi fissati compare ora solo in una chat che ha messaggi fissati e non mostra né legge più il numero 0.
-- Righe dei messaggi: ora la riga separa il messaggio da ora, stato, messaggio citato e reazioni con una punteggiatura naturale, senza spazio prima di virgole e punti, e il messaggio citato è una frase a sé, "Messaggio citato: ...". Il testo del messaggio, ciò che copi e ciò che viene inviato non cambiano. Il messaggio citato e le reazioni stanno ciascuno su una riga propria, dentro lo stesso elemento dell'elenco.
+- Righe dei messaggi: la separazione extra tra le parti di una riga è ora facoltativa e disattivata, quindi la riga torna a essere letta con le virgole, come prima. In Impostazioni &gt; Accessibilità, nei contenuti letti a voce, l'elenco "Pause extra nelle righe dei messaggi" ha una casella per ogni pausa: Tra il testo del messaggio e l'ora; Prima del messaggio citato (su una riga separata); Prima delle reazioni (su una riga separata); Tra la parola Reazioni e la prima reazione. La riga non ha più uno spazio di troppo prima delle virgole. Il testo del messaggio, ciò che copi e ciò che viene inviato non cambiano.
 - Gestione archiviazione: il riepilogo mostra ora lo spazio libero dei dischi con i tuoi dati, il programma e i file temporanei, e una nuova scheda Residui misura e rimuove i vecchi pacchetti di aggiornamento e le copie temporanee che WinZapp ha lasciato nella cartella temporanea.
 - Chat archiviate: le scorciatoie dei filtri (tutte, non lette, gruppi, individuali e vai ai filtri) ora funzionano nell'elenco delle archiviate e riportano all'elenco principale con il filtro applicato.
 - Layout in stile WhatsApp: passando il mouse sui messaggi di una chat, NVDA ora legge il messaggio indicato. Prima, il passaggio da un fumetto all'altro non veniva annunciato.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Upgrade wxPython to 4.4.0 to restore checkbox accessibility in dark mode (#1410)
+      <description xml:lang="cs" sparkle:format="plain-text">- Make the extra pauses in message rows optional, off by default (#1414)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -3617,10 +3617,19 @@ OPRAVY
 - Hovory (issue 1378): protokol WinZapp nyní zaznamenává, co si vyžádalo zavěšení hovoru (tlačítko, klávesová zkratka, globální klávesa nebo zavření okna), aby bylo možné prozkoumat hovory, které zdánlivě končí samy.
 - Oddělovač nepřečtených: když někdo smaže pro všechny zprávu, kterou jste ještě nečetli, už se nepočítá jako nepřečtená. Dříve v konverzaci zůstávala 1 nepřečtená zpráva a oddělovač se objevil před zprávou, kterou jste už četli.
 - Připnuté zprávy: tlačítko připnutých zpráv se nyní zobrazí jen v chatu, který má připnuté zprávy, a už neukazuje ani nečte počet 0.
-- Řádky zpráv: řádek nyní odděluje zprávu od času, stavu, citované zprávy a reakcí přirozenou interpunkcí, bez mezery před čárkami a tečkami, a citovaná zpráva je samostatná věta "Citovaná zpráva: ...". Text zprávy, to, co kopírujete, a to, co se odesílá, se nemění. Citovaná zpráva a reakce jsou každá na vlastním řádku uvnitř téže položky seznamu.
+- Řádky zpráv: další oddělování částí řádku je nyní volitelné a vypnuté, takže se řádek opět čte s čárkami jako dříve. V Nastavení &gt; Přístupnost, u mluveného obsahu, má seznam "Pauzy navíc v řádcích zpráv" políčko pro každou pauzu: Mezi textem zprávy a časem; Před citovanou zprávou (na samostatném řádku); Před reakcemi (na samostatném řádku); Mezi slovem Reakce a první reakcí. V řádku už není přebytečná mezera před čárkami. Text zprávy, to, co kopírujete, a to, co se odesílá, se nemění.
 - Správce úložiště: přehled nyní ukazuje volné místo na discích, kde jsou vaše data, program a dočasné soubory, a nová karta Zbytky změří a odstraní staré balíčky aktualizací a dočasné kopie, které WinZapp nechal v dočasné složce.
 - Archivované chaty: zkratky filtrů chatů (všechny, nepřečtené, skupiny, jednotlivci a přechod na filtry) nyní fungují i v seznamu archivovaných a vrátí vás do hlavního seznamu s použitým filtrem.
 - Rozvržení ve stylu WhatsApp: když přejedete myší přes zprávy v chatu, NVDA nyní přečte zprávu pod ukazatelem. Dříve se přechod z jedné bubliny na druhou neohlašoval.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6478alpha/WinZapp-macOS-x86_64.zip" length="337072715" type="application/octet-stream" sparkle:edSignature="Au+Hdi9x+bTFTfJir5UP8wrgzVBBWlzVStToBpXljDWp4vFHVfAilD6i2L+asAOMd6cc7fqbRsmC/dP4AACyDw=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6475alpha</title>
+      <pubDate>Sun, 27 Dec 2026 19:53:34 +0000</pubDate>
+      <sparkle:version>3.1.0.64751</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6475alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6475alpha/WinZapp-macOS-x86_64.zip" length="337342207" type="application/octet-stream" sparkle:edSignature="MRyCalReURIDi3M/iSkpdSiAOxezQuajl/zEgdU2cCoMV3C3w9XveTICTzbT4yACpItuSIaxchGyyuysIfBXCQ=="></enclosure>
     </item>
     <item>
@@ -3649,15 +3658,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6455alpha/WinZapp-macOS-x86_64.zip" length="334881774" type="application/octet-stream" sparkle:edSignature="UnXWfhluuFyUDTIZG8L7EVEO1eENqU33SWe7ndk2tmfc7gAOCiWHB0SGjFil1CWrGMdPvc6r3pE1YP9wR7A4DQ=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6437alpha</title>
-      <pubDate>Sun, 27 Dec 2026 03:05:32 +0000</pubDate>
-      <sparkle:version>3.1.0.64371</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6437alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6437alpha/WinZapp-macOS-x86_64.zip" length="334838294" type="application/octet-stream" sparkle:edSignature="Avj4/4jP1LAXdPHkxWOjp7MbpEarPnCSCpAJr8bTkegdTM0uPRe2H6yhhEGtf/XikM+5eMycr/wDSTpyIQZIAg=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -4775,6 +4775,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: TAULQUixkoV/rI5wDeJ5S5iSafVlDL+PDwaekYrv7CgIUjUWm6jTUpSHUiMSEBI4LFh08zbAOfBLfXkiEM2pBw==
-length: 1450591
+edSignature: 7VYLec5EKpU6vDMBJXQj0+/KdR8JUKs/SYiWeEQPTX4kIhRksxdQuMJJzmlE4Ib3QC4Z1NHzxuLOoH6nj23HDg==
+length: 1452410
 -->
