@@ -485,10 +485,12 @@ jobs:
   appcast:
     needs: appcast-plan
     if: ${{ !cancelled() && ((needs.appcast-plan.outputs.tags != '' && needs.appcast-plan.outputs.tags != '[]') || needs.appcast-plan.outputs.redeploy == 'true') }}
-    # Intel, not macos-15: arm64 runners are often unavailable (a job gets none
-    # for 15 minutes and is cancelled), which would leave a published release
-    # out of the feed. sign_update is universal.
-    runs-on: macos-15-intel
+    # The Mac Studio's runner, like the builds: GitHub had no macos-15-intel
+    # machine for this job three times on 2026-12-28/29, which left published
+    # releases out of the feed. The watchdog sends intel_runner=macos-15-intel
+    # when the Mac is away or this job failed on it; then it runs there.
+    runs-on: ${{ inputs.intel_runner == 'macos-15-intel' && 'macos-15-intel' || 'rocco-mac' }}
+    timeout-minutes: 30
     # A failure here never fails the run (no email): GitHub often has no Mac
     # machine for a job, and the watchdog retries on its own. The held-back
     # job at the end fails the run only when a release is really stuck.
@@ -507,6 +509,18 @@ jobs:
       SPARKLE_URL: https://github.com/sparkle-project/Sparkle/releases/download/2.10.0/Sparkle-2.10.0.tar.xz
       SPARKLE_SHA256: c2bf58aa8387266ac179357b1415d6f2635f044da8be41042af32425dae6da0c
     steps:
+      - name: Clean start
+        # The Mac Studio keeps its workspace between jobs, and its runner's PATH
+        # lacks /usr/local/bin, where gh is. Neither matters on a hosted Mac.
+        run: |
+          set -euo pipefail
+          rm -rf self site work _site refused.txt
+          if ! command -v gh >/dev/null; then
+            mkdir -p "$RUNNER_TEMP/gh-bin"
+            ln -sf /usr/local/bin/gh "$RUNNER_TEMP/gh-bin/gh"
+            echo "$RUNNER_TEMP/gh-bin" >> "$GITHUB_PATH"
+          fi
+
       - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
         with:
           python-version: "3.13"
@@ -622,9 +636,14 @@ jobs:
           rm -rf _site && mkdir _site
           # None yet when the only release so far was refused.
           find site -maxdepth 1 -name 'appcast-*.xml' -exec cp {} _site/ \;
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+          # What actions/upload-pages-artifact does, without the GNU tar it
+          # needs, which the Mac Studio does not have.
+          COPYFILE_DISABLE=1 tar --format ustar -cf "$RUNNER_TEMP/artifact.tar" -C _site .
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          path: _site
+          path: ${{ runner.temp }}/artifact.tar
+          retention-days: 1
+          if-no-files-found: error
           # One name per attempt: a re-run of this job otherwise finds the
           # first attempt's artifact too and deploy-pages refuses both
           # ("Multiple artifacts named github-pages", 2026-11-25).
