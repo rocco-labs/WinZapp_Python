@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6617alpha</title>
-      <pubDate>Tue, 29 Dec 2026 04:24:09 +0000</pubDate>
-      <sparkle:version>3.1.0.66171</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6617alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6633alpha</title>
+      <pubDate>Tue, 29 Dec 2026 04:42:56 +0000</pubDate>
+      <sparkle:version>3.1.0.66331</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6633alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Keep the status bar accurate and in place for screen readers (#1422)
+      <description xml:lang="en" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -23,6 +23,7 @@ WHAT'S NEW
 - Status bar: each piece of information is now its own sentence, with a full stop and a natural pause when read with NVDA+End, and the bar only says how many messages are selected when you really select them, not when you merely move the focus.
 - Status bar: when a voice message ends, the bar stops saying it is playing, says "Paused" while you pause it, and no longer shows a download or upload that has already finished or failed.
 - Status bar: WinZapp puts the bar back along the bottom edge of the window when it returns from the tray, is maximized or resized, so NVDA+End always reads the status bar and not another row.
+- Exit: once you confirm leaving (Ctrl+Q, the menu or the tray), the voice message that was playing stops at once instead of going on for a few seconds, and no new sound starts while WinZapp closes.
 - Archived chats: new option "Archived chat notifications" in Settings &gt; General &gt; Notifications. By default WinZapp never notifies archived chats, like WhatsApp; you can change it to notify unless the chat is muted, or only while the archived list is selected or the last opened chat is archived.
 - Chats with bots (Meta AI and others): in Chat info, the "Rename chat" button (Alt+R) gives the chat any name you like. The name stays on this computer only; nothing changes on your phone. Leave the field blank to go back to the original name.
 - Settings (issue 1203): on the Transcription tab, the automatic transcription of voice messages is now a single list with three choices: None, Local with Whisper, or Online with the AI providers. Picking one turns the other off, and transcribing messages of any age stays local-only.
@@ -403,7 +404,7 @@ FIXES
 - Shortcuts of option groups: Alt plus the letter in the name of a group of radio buttons, such as those in the Notifications category of Settings, now moves the focus to the chosen option of the group, and NVDA reads that shortcut together with the name of the group. Before, the letter did nothing and was not read. The shortcut of the chat list filter, in the archived list too, is now read as well.
 - Video calls (Neonize): the other person's picture could stay frozen for almost the whole call when packets were lost or arrived out of order. WinZapp now puts the packets back in order and keeps asking for a full picture until it arrives. The picture also keeps its proportion instead of being stretched, shows upright when the phone is turned, and no longer flickers.
 - Status: in the "My status" window, your videos now start by themselves and the picture fills the window, which opens maximized. Before, a video only appeared after pressing "Play/Pause status" and was shown in a small box.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Keep the status bar accurate and in place for screen readers (#1422)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -415,6 +416,7 @@ NOVIDADES
 - Barra de status: cada informação agora é uma frase própria, com ponto final e pausa natural na leitura com NVDA+End, e a barra só diz quantas mensagens estão selecionadas quando você realmente as seleciona, não quando apenas move o foco.
 - Barra de status: ao terminar uma mensagem de voz, a barra deixa de dizer que ela está tocando, passa a dizer "Pausado" quando você pausa e some o download ou envio que já acabou ou falhou.
 - Barra de status: o WinZapp recoloca a barra na borda inferior da janela quando ela volta da bandeja, é maximizada ou redimensionada, para que NVDA+End leia sempre a barra de status e não outra linha.
+- Sair: ao confirmar a saída (Ctrl+Q, menu ou bandeja), a mensagem de voz que estava tocando para na hora, em vez de seguir por alguns segundos, e nenhum som novo começa enquanto o WinZapp fecha.
 - Conversas arquivadas: nova opção "Notificações de conversas arquivadas" em Configurações &gt; Geral &gt; Notificações. Por padrão o WinZapp nunca notifica as arquivadas, como o WhatsApp; você pode mudar para notificar, a menos que a conversa esteja silenciada, ou somente com o painel de arquivadas selecionado ou quando a última conversa aberta for arquivada.
 - Conversas com robôs (Meta AI e outros): nos Dados da conversa, o botão "Renomear conversa" (Alt+M) dá à conversa o nome que você quiser. O nome vale só neste computador; no celular nada muda. Deixe o campo em branco para voltar ao nome original.
 - Configurações (issue 1203): na aba Transcrição, a transcrição automática de mensagens de voz agora é uma única lista com três opções: Nenhuma, Local com o Whisper ou Online com os provedores de IA. Escolher uma desliga a outra e a opção de transcrever mensagens de qualquer idade continua só para a local.
@@ -795,7 +797,7 @@ CORREÇÕES
 - Atalhos dos grupos de opções: Alt mais a letra do nome de um grupo de botões de opção, como os da categoria Notificações das Configurações, agora leva o foco à opção escolhida do grupo, e o NVDA lê esse atalho junto com o nome do grupo. Antes, a letra não fazia nada e não era lida. O filtro da lista de conversas, inclusive na lista das arquivadas, também passa a ter o seu atalho lido.
 - Chamadas de vídeo (Neonize): a imagem da outra pessoa podia ficar parada quase a ligação inteira quando pacotes se perdiam ou chegavam fora de ordem. O WinZapp agora reordena os pacotes e pede uma imagem completa até ela chegar. A imagem também mantém a proporção, sem ficar esticada, aparece em pé quando o celular está virado e não pisca mais.
 - Status: na janela "Meu status", os seus vídeos agora tocam sozinhos e a imagem ocupa a janela, que abre maximizada. Antes o vídeo só aparecia depois de apertar "Reproduzir/Pausar status" e ficava numa caixa pequena.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Keep the status bar accurate and in place for screen readers (#1422)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -807,6 +809,7 @@ NOVIDADES
 - Barra de estado: cada informação passa a ser uma frase própria, com ponto final e pausa natural na leitura com NVDA+End, e a barra só indica quantas mensagens estão selecionadas quando as seleciona de facto, não quando apenas move o foco.
 - Barra de estado: ao terminar uma mensagem de voz, a barra deixa de dizer que está a tocar, passa a dizer "Em pausa" quando a pausa e deixa de mostrar a transferência ou o envio que já terminou ou falhou.
 - Barra de estado: o WinZapp volta a colocar a barra na margem inferior da janela quando esta regressa da área de notificação, é maximizada ou redimensionada, para que NVDA+End leia sempre a barra de estado e não outra linha.
+- Sair: ao confirmar a saída (Ctrl+Q, menu ou área de notificação), a mensagem de voz que estava a tocar para logo, em vez de continuar durante alguns segundos, e nenhum som novo começa enquanto o WinZapp fecha.
 - Conversas arquivadas: nova opção "Notificações de conversas arquivadas" em Definições &gt; Geral &gt; Notificações. Por predefinição o WinZapp nunca notifica as arquivadas, como o WhatsApp; pode mudar para notificar, a menos que a conversa esteja silenciada, ou apenas com o painel de arquivadas selecionado ou quando a última conversa aberta for arquivada.
 - Conversas com robots (Meta AI e outros): nos Detalhes da conversa, o botão "Mudar o nome da conversa" (Alt+M) dá à conversa o nome que quiser. O nome fica apenas neste computador; no telemóvel nada muda. Deixe o campo em branco para voltar ao nome original.
 - Definições (issue 1203): no separador Transcrição, a transcrição automática de mensagens de voz passa a ser uma única lista com três opções: Nenhuma, Local com o Whisper ou Online com os fornecedores de IA. Escolher uma desliga a outra e a opção de transcrever mensagens de qualquer idade continua só para a local.
@@ -1187,7 +1190,7 @@ CORREÇÕES
 - Atalhos dos grupos de opções: Alt mais a letra do nome de um grupo de botões de opção, como os da categoria Notificações das Definições, leva agora o foco à opção escolhida do grupo, e o NVDA lê esse atalho juntamente com o nome do grupo. Antes, a letra não fazia nada e não era lida. O filtro da lista de conversas, incluindo na lista das arquivadas, passa também a ter o seu atalho lido.
 - Chamadas de vídeo (Neonize): a imagem da outra pessoa podia ficar parada durante quase toda a chamada quando se perdiam pacotes ou chegavam fora de ordem. O WinZapp agora reordena os pacotes e pede uma imagem completa até ela chegar. A imagem também mantém a proporção, sem ficar esticada, aparece direita quando o telemóvel está rodado e já não pisca.
 - Estado: na janela "O meu estado", os seus vídeos passam a reproduzir-se sozinhos e a imagem ocupa a janela, que abre maximizada. Antes o vídeo só aparecia depois de premir "Reproduzir/Pausar estado" e ficava numa caixa pequena.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Keep the status bar accurate and in place for screen readers (#1422)
+      <description xml:lang="es" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1199,6 +1202,7 @@ NOVEDADES
 - Barra de estado: cada dato es ahora una frase propia, con punto final y una pausa natural al leerla con NVDA+End, y la barra solo indica cuántos mensajes están seleccionados cuando realmente los seleccionas, no cuando solo mueves el foco.
 - Barra de estado: al terminar un mensaje de voz, la barra deja de decir que se reproduce, dice "En pausa" cuando lo pausas y ya no muestra una descarga o un envío que terminó o falló.
 - Barra de estado: WinZapp vuelve a colocar la barra en el borde inferior de la ventana cuando vuelve de la bandeja, se maximiza o se cambia de tamaño, para que NVDA+End lea siempre la barra de estado y no otra fila.
+- Salir: al confirmar la salida (Ctrl+Q, el menú o la bandeja), el mensaje de voz que sonaba se detiene al instante en lugar de seguir unos segundos, y ningún sonido nuevo empieza mientras WinZapp se cierra.
 - Chats archivados: nueva opción "Notificaciones de chats archivados" en Ajustes &gt; General &gt; Notificaciones. De forma predeterminada WinZapp no notifica nunca los archivados, como WhatsApp; puede cambiarlo para notificar salvo si el chat está silenciado, o solo con el panel de archivados seleccionado o si el último chat abierto es un chat archivado.
 - Chats con bots (Meta AI y otros): en Datos del chat, el botón "Cambiar nombre del chat" (Alt+N) pone al chat el nombre que quieras. El nombre solo se guarda en este ordenador; en el teléfono no cambia nada. Deja el campo en blanco para volver al nombre original.
 - Ajustes (issue 1203): en la pestaña Transcripción, la transcripción automática de mensajes de voz es ahora una única lista con tres opciones: Ninguna, Local con Whisper u Online con los proveedores de IA. Elegir una desactiva la otra y transcribir mensajes de cualquier antigüedad sigue siendo solo local.
@@ -1579,7 +1583,7 @@ CORRECCIONES
 - Atajos de los grupos de opciones: Alt más la letra del nombre de un grupo de botones de opción, como los de la categoría Notificaciones de Configuración, ahora lleva el foco a la opción elegida del grupo, y NVDA lee ese atajo junto con el nombre del grupo. Antes, la letra no hacía nada y no se leía. También se lee ahora el atajo del filtro de la lista de chats, incluida la de archivados.
 - Videollamadas (Neonize): la imagen de la otra persona podía quedarse congelada durante casi toda la llamada cuando se perdían paquetes o llegaban desordenados. WinZapp ahora reordena los paquetes y pide una imagen completa hasta que llega. La imagen además mantiene su proporción, sin estirarse, se ve derecha cuando el móvil está girado y ya no parpadea.
 - Estados: en la ventana "Mi estado", tus vídeos ahora se reproducen solos y la imagen ocupa la ventana, que se abre maximizada. Antes el vídeo solo aparecía al pulsar "Reproducir/Pausar estado" y se veía en un cuadro pequeño.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Keep the status bar accurate and in place for screen readers (#1422)
+      <description xml:lang="pl" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1591,6 +1595,7 @@ NOWOŚCI
 - Pasek stanu: każda informacja jest teraz osobnym zdaniem, z kropką na końcu i naturalną pauzą przy czytaniu przez NVDA+End, a pasek podaje liczbę zaznaczonych wiadomości tylko wtedy, gdy rzeczywiście je zaznaczysz, a nie gdy tylko przesuniesz fokus.
 - Pasek stanu: gdy kończy się wiadomość głosowa, pasek przestaje mówić, że jest odtwarzana, mówi "Wstrzymano", gdy ją wstrzymasz, i nie pokazuje już pobierania ani wysyłania, które się skończyło lub nie powiodło.
 - Pasek stanu: WinZapp ustawia pasek z powrotem przy dolnej krawędzi okna, gdy wraca ono z zasobnika, jest maksymalizowane lub zmienia rozmiar, dzięki czemu NVDA+End zawsze czyta pasek stanu, a nie inny wiersz.
+- Wyjście: po potwierdzeniu wyjścia (Ctrl+Q, menu lub zasobnik) odtwarzana wiadomość głosowa zatrzymuje się natychmiast, zamiast grać jeszcze kilka sekund, a podczas zamykania WinZapp nie zaczyna się żaden nowy dźwięk.
 - Zarchiwizowane czaty: w Ustawienia → Powiadomienia grupa „Powiadomienia z zarchiwizowanych czatów” pozwala wybrać, kiedy program ma powiadamiać o wiadomościach. Domyślnie obowiązuje „Nigdy nie powiadamiaj”, tak jak w WhatsAppie. Możesz powiadamiać o nowych wiadomościach z niewyciszonych czatów albo tylko wtedy, gdy jest widoczna lista zarchiwizowanych czatów lub ostatnio otwarty czat jest zarchiwizowany. Ustawienie nie wycisza odczytu wiadomości w czacie otwartym na pierwszym planie.
 - Czaty z botami (Meta AI i inne): w oknie informacji o czacie przycisk „Zmień nazwę czatu” (Alt+M) pozwala nadać czatowi własną nazwę na tym komputerze. Pozostaw puste pole, aby przywrócić pierwotną nazwę. Nazwa na telefonie pozostanie taka sama.
 - Ustawienia (zgłoszenie #1203): w kategorii „Transkrypcja lokalna” są trzy tryby automatycznej transkrypcji odebranych wiadomości głosowych i filmów: „Brak”, „Lokalnie, za pomocą Whispera” i „Online, za pomocą usług AI”. Transkrypcja starszych wiadomości odebranych z opóźnieniem jest dostępna w trybie lokalnym.
@@ -1971,7 +1976,7 @@ POPRAWKI
 - Skróty grup opcji: Alt i litera z nazwy grupy przycisków opcji, takiej jak te w kategorii Powiadomienia w Ustawieniach, przenosi teraz fokus na wybraną opcję grupy, a NVDA odczytuje ten skrót razem z nazwą grupy. Wcześniej litera nic nie robiła i nie była odczytywana. Odczytywany jest teraz także skrót filtra listy czatów, również na liście zarchiwizowanych.
 - Rozmowy wideo (Neonize): obraz drugiej osoby potrafił stać w miejscu przez prawie całą rozmowę, gdy pakiety ginęły lub docierały w złej kolejności. WinZapp porządkuje teraz pakiety i prosi o pełny obraz, aż on dotrze. Obraz zachowuje też proporcje zamiast się rozciągać, jest wyświetlany pionowo, gdy telefon jest obrócony, i już nie migocze.
 - Statusy: w oknie "Mój status" Twoje filmy odtwarzają się teraz same, a obraz wypełnia okno, które otwiera się zmaksymalizowane. Wcześniej film pojawiał się dopiero po naciśnięciu "Odtwórz/wstrzymaj status" i był wyświetlany w małym polu.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Keep the status bar accurate and in place for screen readers (#1422)
+      <description xml:lang="tr" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1983,6 +1988,7 @@ YENİLİKLER
 - Durum çubuğu: her bilgi artık kendi cümlesidir; sonunda nokta vardır ve NVDA+End ile okunurken doğal bir duraklama olur. Çubuk, seçili mesaj sayısını yalnızca mesajları gerçekten seçtiğinizde söyler, odağı sadece taşıdığınızda söylemez.
 - Durum çubuğu: sesli mesaj bittiğinde, çubuk artık çalıyor demez, duraklattığınızda "Duraklatıldı" der ve bitmiş ya da başarısız olmuş bir indirme veya gönderimi artık göstermez.
 - Durum çubuğu: pencere tepsiden döndüğünde, büyütüldüğünde veya yeniden boyutlandırıldığında WinZapp çubuğu pencerenin alt kenarına geri koyar; böylece NVDA+End her zaman durum çubuğunu okur, başka bir satırı değil.
+- Çıkış: çıkışı onayladığınızda (Ctrl+Q, menü veya tepsi) çalan sesli mesaj birkaç saniye daha sürmek yerine hemen durur ve WinZapp kapanırken yeni bir ses başlamaz.
 - Arşivlenmiş sohbetler: Ayarlar &gt; Genel &gt; Bildirimler altında yeni "Arşivlenmiş sohbet bildirimleri" seçeneği. WinZapp varsayılan olarak, WhatsApp gibi, arşivlenmiş sohbetler için hiç bildirim vermez; bunu, sohbet sessize alınmadıkça bildirecek ya da yalnızca arşivlenmiş paneli seçiliyken veya son açılan sohbet arşivlenmişse bildirecek şekilde değiştirebilirsiniz.
 - Botlarla sohbetler (Meta AI ve diğerleri): Sohbet bilgisi içindeki "Sohbeti yeniden adlandır" (Alt+A) düğmesi sohbete istediğiniz adı verir. Ad yalnızca bu bilgisayarda kalır; telefonda hiçbir şey değişmez. Özgün ada dönmek için alanı boş bırakın.
 - Ayarlar (issue 1203): Döküm sekmesinde sesli mesajların otomatik dökümü artık üç seçenekli tek bir liste: Yok, Whisper ile yerel veya yapay zekâ sağlayıcılarıyla çevrimiçi. Birini seçmek diğerini kapatır ve her yaştaki mesajı dökme seçeneği yalnızca yerel için kalır.
@@ -2363,7 +2369,7 @@ DÜZELTMELER
 - Seçenek gruplarının kısayolları: Ayarlar'ın Bildirimler kategorisindekiler gibi bir seçenek düğmesi grubunun adındaki harf, Alt ile birlikte basıldığında artık odağı grubun seçili seçeneğine taşıyor ve NVDA bu kısayolu grubun adıyla birlikte okuyor. Önceden harf hiçbir şey yapmıyor ve okunmuyordu. Arşivlenenler listesindeki de dahil olmak üzere sohbet listesi filtresinin kısayolu da artık okunuyor.
 - Görüntülü aramalar (Neonize): paketler kaybolduğunda veya sırasız geldiğinde karşı tarafın görüntüsü neredeyse tüm arama boyunca donuk kalabiliyordu. WinZapp artık paketleri yeniden sıraya koyuyor ve tam bir görüntü gelene kadar istemeyi sürdürüyor. Görüntü ayrıca esnetilmeden oranını koruyor, telefon çevrildiğinde dik gösteriliyor ve artık titremiyor.
 - Durum: "Durumum" penceresinde videolarınız artık kendiliğinden oynatılıyor ve görüntü, ekranı kaplayacak şekilde açılan pencereyi dolduruyor. Önceden video yalnızca "Durumu Oynat/Duraklat" düğmesine basınca görünüyor ve küçük bir kutuda gösteriliyordu.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Keep the status bar accurate and in place for screen readers (#1422)
+      <description xml:lang="ro" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2375,6 +2381,7 @@ NOUTĂȚI
 - Bara de stare: fiecare informație este acum o propoziție separată, cu punct la final și o pauză naturală la citirea cu NVDA+End, iar bara spune câte mesaje sunt selectate doar când le selectați cu adevărat, nu când mutați doar focalizarea.
 - Bara de stare: când se termină un mesaj vocal, bara nu mai spune că se redă, spune "Întrerupt" când îl puneți în pauză și nu mai arată o descărcare sau o trimitere deja terminată sau eșuată.
 - Bara de stare: WinZapp pune bara înapoi pe marginea de jos a ferestrei când aceasta revine din bara de sistem, este maximizată sau redimensionată, astfel încât NVDA+End citește mereu bara de stare, nu alt rând.
+- Ieșire: după ce confirmați ieșirea (Ctrl+Q, meniul sau zona de notificare), mesajul vocal care se reda se oprește imediat, în loc să continue câteva secunde, iar niciun sunet nou nu începe cât timp WinZapp se închide.
 - Conversații arhivate: opțiune nouă, "Notificările conversațiilor arhivate", în Setări &gt; General &gt; Notificări. Implicit, WinZapp nu notifică niciodată conversațiile arhivate, ca WhatsApp; puteți alege să notifice dacă nu este dezactivată conversația sau doar când panoul conversațiilor arhivate este selectat ori ultima conversație deschisă este arhivată.
 - Conversații cu boți (Meta AI și alții): în Informații despre conversație, butonul "Redenumiți conversația" (Alt+M) dă conversației numele dorit. Numele rămâne doar pe acest computer; pe telefon nu se schimbă nimic. Lăsați câmpul gol pentru a reveni la numele inițial.
 - Setări (issue 1203): în fila Transcriere, transcrierea automată a mesajelor vocale este acum o singură listă cu trei opțiuni: Niciuna, Local cu Whisper sau Online cu furnizorii de IA. Alegerea uneia o dezactivează pe cealaltă, iar transcrierea mesajelor de orice vechime rămâne doar locală.
@@ -2755,7 +2762,7 @@ CORECTĂRI
 - Scurtăturile grupurilor de opțiuni: Alt plus litera din numele unui grup de butoane de opțiune, precum cele din categoria Notificări din Setări, mută acum focusul pe opțiunea aleasă a grupului, iar NVDA citește această scurtătură împreună cu numele grupului. Înainte, litera nu făcea nimic și nu era citită. Acum este citită și scurtătura filtrului listei de conversații, inclusiv în lista celor arhivate.
 - Apeluri video (Neonize): imaginea celeilalte persoane putea rămâne blocată aproape tot apelul când se pierdeau pachete sau ajungeau în altă ordine. WinZapp pune acum pachetele la loc în ordine și cere o imagine completă până când aceasta ajunge. Imaginea își păstrează și proporția în loc să fie întinsă, apare dreaptă când telefonul este rotit și nu mai pâlpâie.
 - Stare: în fereastra "Starea mea", videoclipurile dvs. pornesc acum singure, iar imaginea umple fereastra, care se deschide maximizată. Înainte, videoclipul apărea doar după apăsarea butonului "Redă/întrerupe starea" și era afișat într-o casetă mică.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Keep the status bar accurate and in place for screen readers (#1422)
+      <description xml:lang="ar" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2767,6 +2774,7 @@ CORECTĂRI
 - شريط الحالة: أصبحت كل معلومة جملة مستقلة تنتهي بنقطة وتُقرأ بوقفة طبيعية عبر NVDA+End، ولا يذكر الشريط عدد الرسائل المحددة إلا عندما تحددها فعلًا، لا عندما تنقل التركيز فقط.
 - شريط الحالة: عند انتهاء رسالة صوتية، لا يقول الشريط إنها قيد التشغيل، ويقول "متوقف مؤقتًا" عند إيقافها مؤقتًا، ولا يعرض تنزيلًا أو إرسالًا انتهى أو فشل.
 - شريط الحالة: يعيد WinZapp الشريط إلى الحافة السفلية للنافذة عند عودتها من منطقة الإشعارات أو تكبيرها أو تغيير حجمها، فيقرأ NVDA+End شريط الحالة دائمًا لا صفًا آخر.
+- الخروج: بعد تأكيد الخروج (Ctrl+Q أو القائمة أو منطقة الإشعارات) تتوقف الرسالة الصوتية التي كانت تُشغَّل فورًا بدل أن تستمر بضع ثوانٍ، ولا يبدأ أي صوت جديد أثناء إغلاق WinZapp.
 - الدردشات المؤرشفة: خيار جديد «إشعارات الدردشات المؤرشفة» في الإعدادات &gt; عام &gt; الإشعارات. افتراضيًا لا يُشعر WinZapp أبدًا بالدردشات المؤرشفة، مثل واتساب؛ ويمكنك تغييره إلى الإشعار ما لم تكن الدردشة مكتومة، أو فقط عند تحديد لوحة المؤرشفة أو إذا كانت آخر دردشة مفتوحة مؤرشفة.
 - الدردشات مع الروبوتات (Meta AI وغيرها): في «معلومات الدردشة»، يمنح زر «إعادة تسمية الدردشة» (Alt+ش) الدردشة أي اسم تريده. يبقى الاسم على هذا الكمبيوتر فقط، ولا يتغير شيء في الهاتف. اترك الحقل فارغًا للعودة إلى الاسم الأصلي.
 - الإعدادات (issue 1203): في تبويب التفريغ، أصبح التفريغ التلقائي للرسائل الصوتية قائمة واحدة بثلاثة خيارات: بدون، أو محلي بواسطة Whisper، أو عبر الإنترنت بمزودي الذكاء الاصطناعي. اختيار أحدها يوقف الآخر ويبقى تفريغ الرسائل مهما كان عمرها محليًا فقط.
@@ -3147,7 +3155,7 @@ CORECTĂRI
 - اختصارات مجموعات الخيارات: الضغط على Alt مع الحرف الموجود في اسم مجموعة من أزرار الاختيار، مثل مجموعات فئة الإشعارات في الإعدادات، ينقل التركيز الآن إلى الخيار المحدد في المجموعة، ويقرأ NVDA هذا الاختصار مع اسم المجموعة. وفي السابق لم يكن الحرف يفعل شيئًا ولم يكن يُقرأ. كما أصبح اختصار عامل تصفية قائمة الدردشات يُقرأ أيضًا، بما في ذلك في قائمة الدردشات المؤرشفة.
 - مكالمات الفيديو (Neonize): كانت صورة الطرف الآخر قد تبقى متجمدة طوال المكالمة تقريبًا عند ضياع الحزم أو وصولها بغير ترتيب. أصبح WinZapp الآن يعيد ترتيب الحزم ويطلب صورة كاملة إلى أن تصل. كما تحافظ الصورة على أبعادها دون تمدد، وتظهر معتدلة عندما يكون الهاتف مُدارًا، ولم تعد ترمش.
 - الحالة: في نافذة "حالتي" أصبحت مقاطع الفيديو الخاصة بك تعمل تلقائيًا وتملأ الصورة النافذة التي تُفتح بحجمها الأقصى. كان الفيديو سابقًا لا يظهر إلا بعد الضغط على "تشغيل/إيقاف الحالة مؤقتًا" ويُعرض في مربع صغير.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Keep the status bar accurate and in place for screen readers (#1422)
+      <description xml:lang="it" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
@@ -3159,6 +3167,7 @@ NOVITÀ
 - Barra di stato: ogni informazione è ora una frase a sé, con il punto finale e una pausa naturale nella lettura con NVDA+Fine, e la barra indica quanti messaggi sono selezionati solo quando li selezioni davvero, non quando sposti soltanto il focus.
 - Barra di stato: quando un messaggio vocale finisce, la barra non dice più che è in riproduzione, dice "In pausa" quando lo metti in pausa e non mostra più un download o un invio già terminato o fallito.
 - Barra di stato: WinZapp rimette la barra lungo il bordo inferiore della finestra quando torna dall'area di notifica, viene ingrandita o ridimensionata, così NVDA+Fine legge sempre la barra di stato e non un'altra riga.
+- Uscita: dopo aver confermato l'uscita (Ctrl+Q, menu o area di notifica), il messaggio vocale in riproduzione si ferma subito invece di continuare per qualche secondo, e nessun nuovo suono parte mentre WinZapp si chiude.
 - Chat archiviate: nuova opzione "Notifiche delle chat archiviate" in Impostazioni &gt; Generale &gt; Notifiche. Per impostazione predefinita WinZapp non notifica mai le chat archiviate, come WhatsApp; puoi scegliere di notificare a meno che la chat non sia silenziata, oppure solo quando è selezionato il pannello delle chat archiviate o l'ultima chat aperta è archiviata.
 - Chat con bot (Meta AI e altri): in Informazioni chat, il pulsante "Rinomina chat" (Alt+M) dà alla chat il nome che preferisci. Il nome resta solo su questo computer; sul telefono non cambia nulla. Lascia il campo vuoto per tornare al nome originale.
 - Impostazioni (issue 1203): nella scheda Trascrizione, la trascrizione automatica dei messaggi vocali è ora un unico elenco con tre scelte: Nessuna, Locale con Whisper oppure Online con i provider IA. Sceglierne una disattiva l'altra e la trascrizione di messaggi di qualsiasi età resta solo locale.
@@ -3539,7 +3548,7 @@ CORREZIONI
 - Scorciatoie dei gruppi di opzioni: Alt più la lettera del nome di un gruppo di pulsanti di opzione, come quelli della categoria Notifiche delle Impostazioni, ora porta il focus sull'opzione scelta del gruppo, e NVDA legge questa scorciatoia insieme al nome del gruppo. Prima la lettera non faceva nulla e non veniva letta. Ora viene letta anche la scorciatoia del filtro dell'elenco delle chat, anche in quello delle archiviate.
 - Videochiamate (Neonize): l'immagine dell'altra persona poteva restare bloccata per quasi tutta la chiamata quando dei pacchetti andavano persi o arrivavano in disordine. Ora WinZapp rimette in ordine i pacchetti e continua a chiedere un'immagine completa finché non arriva. L'immagine inoltre mantiene le proporzioni senza essere allungata, appare dritta quando il telefono è ruotato e non sfarfalla più.
 - Stato: nella finestra "Il Mio Stato" i tuoi video ora partono da soli e l'immagine riempie la finestra, che si apre ingrandita. Prima il video compariva solo dopo aver premuto "Stato Riproduzione/Pausa" ed era mostrato in un riquadro piccolo.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Keep the status bar accurate and in place for screen readers (#1422)
+      <description xml:lang="cs" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -3551,6 +3560,7 @@ NOVINKY
 - Stavový řádek: každá informace je nyní samostatná věta s tečkou na konci a přirozenou pauzou při čtení pomocí NVDA+End a řádek uvádí počet vybraných zpráv, jen když je skutečně vyberete, ne když pouze přesunete fokus.
 - Stavový řádek: když hlasová zpráva skončí, řádek už neříká, že se přehrává, při pozastavení říká "Pozastaveno" a už nezobrazuje stahování nebo odesílání, které skončilo nebo selhalo.
 - Stavový řádek: WinZapp vrátí řádek k dolnímu okraji okna, když se okno vrátí z oznamovací oblasti, je maximalizováno nebo mu je změněna velikost, takže NVDA+End vždy přečte stavový řádek, a ne jiný řádek.
+- Ukončení: po potvrzení ukončení (Ctrl+Q, nabídka nebo oznamovací oblast) se přehrávaná hlasová zpráva zastaví okamžitě, místo aby hrála ještě několik sekund, a během zavírání WinZapp nezačne žádný nový zvuk.
 - Archivované chaty: nová volba "Oznámení archivovaných chatů" v Nastavení &gt; Obecné &gt; Oznámení. Ve výchozím nastavení WinZapp na archivované chaty nikdy neupozorňuje, stejně jako WhatsApp; můžete zvolit upozorňování, pokud chat není ztlumený, nebo jen při vybraném panelu archivovaných či když je naposledy otevřený chat archivovaný.
 - Chaty s boty (Meta AI a dalšími): v Informacích o chatu tlačítko "Přejmenovat chat" (Alt+E) dá chatu libovolný název. Název zůstává jen v tomto počítači; v telefonu se nic nemění. Ponecháte-li pole prázdné, vrátí se původní název.
 - Nastavení (issue 1203): na kartě Přepis je automatický přepis hlasových zpráv nyní jeden seznam se třemi volbami: Žádný, Místně s Whisperem nebo Online s poskytovateli AI. Výběr jedné vypne druhou a přepis zpráv libovolného stáří zůstává jen místní.
@@ -3931,6 +3941,15 @@ OPRAVY
 - Zkratky skupin voleb: Alt a písmeno z názvu skupiny přepínačů, například těch v kategorii Oznámení v Nastavení, nyní přesune fokus na vybranou volbu skupiny a NVDA tuto zkratku čte spolu s názvem skupiny. Dříve písmeno nedělalo nic a nečetlo se. Nově se čte i zkratka filtru seznamu chatů, a to i v seznamu archivovaných.
 - Videohovory (Neonize): obraz druhé osoby mohl zůstat téměř po celý hovor zamrzlý, když se ztratily pakety nebo dorazily mimo pořadí. WinZapp nyní pakety seřadí a žádá o úplný obraz, dokud nedorazí. Obraz si také zachovává poměr stran a neroztahuje se, zobrazuje se nastojato, když je telefon otočený, a už nebliká.
 - Statusy: v okně "Můj status" se vaše videa nyní přehrávají sama a obraz vyplní okno, které se otevře maximalizované. Dříve se video zobrazilo až po stisknutí "Přehrát/pozastavit status" a bylo v malém rámečku.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6633alpha/WinZapp-macOS-arm64.zip" length="305205041" type="application/octet-stream" sparkle:edSignature="HUMgRnuNhNi8wfDWhY/4pLC0UMRxTcyY4vP88Usvyxsw3fQkpgzxjJWuUJCTasL/FA6n+WI+KFOEysVey6T6CQ=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6617alpha</title>
+      <pubDate>Tue, 29 Dec 2026 04:24:09 +0000</pubDate>
+      <sparkle:version>3.1.0.66171</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6617alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6617alpha/WinZapp-macOS-arm64.zip" length="305192771" type="application/octet-stream" sparkle:edSignature="fw3rDka6GxQBTc1gX1KatatPI0ADrmh/DdbpdKkUu+kVOZY+Z4J6N8n3punp/zu3objWaY7WrP3aLlBQSSosAA=="></enclosure>
     </item>
     <item>
@@ -3959,15 +3978,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6577alpha/WinZapp-macOS-arm64.zip" length="305144051" type="application/octet-stream" sparkle:edSignature="7PLfhkxBLr/8N4RIfViWRAbBj5a1Sr5qcmefTDryMFJHcI0TsXlCaNc0V7q55b3GsNy0wmA86uhCdFVZTvPvBA=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6571alpha</title>
-      <pubDate>Mon, 28 Dec 2026 22:34:38 +0000</pubDate>
-      <sparkle:version>3.1.0.65711</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6571alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6571alpha/WinZapp-macOS-arm64.zip" length="305134551" type="application/octet-stream" sparkle:edSignature="CEgZrLG6zSBR5ZG1LcGFlJyhWQ3dDW7J1Ml1kjthlKffaXV76lpZBcQFr2SaeFON/4UFCMVctJ5z435sxXLwBQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -5085,6 +5095,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: r3TXiDBAYgZimrdNJca0KajBdkeCzhmduQUGYK6+KfmvNsRUrn/7EEPy9fGBPuTn/MQIx/uUvjjSD3XVNIR5BA==
-length: 1543928
+edSignature: lONnLm9qNNApAtZhsgMuiYzVZXq2udDKyGKHFBUsEfsmmSv/sjf9kFE4Drs52Hxvu4SSCJi95XZ8LI3WfdVKDA==
+length: 1546086
 -->
