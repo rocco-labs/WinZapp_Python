@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6692alpha</title>
-      <pubDate>Tue, 29 Dec 2026 16:14:19 +0000</pubDate>
-      <sparkle:version>3.1.0.66921</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6692alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6697alpha</title>
+      <pubDate>Tue, 29 Dec 2026 16:36:17 +0000</pubDate>
+      <sparkle:version>3.1.0.66971</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6697alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
+      <description xml:lang="en" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -405,8 +405,8 @@ FIXES
 - Video calls (Neonize): the other person's picture could stay frozen for almost the whole call when packets were lost or arrived out of order. WinZapp now puts the packets back in order and keeps asking for a full picture until it arrives. The picture also keeps its proportion instead of being stretched, shows upright when the phone is turned, and no longer flickers.
 - Status: in the "My status" window, your videos now start by themselves and the picture fills the window, which opens maximized. Before, a video only appeared after pressing "Play/Pause status" and was shown in a small box.
 - Meta AI (WPPConnect): accepting the terms of service in WinZapp's window is now really recorded with WhatsApp, as on Neonize. Before, it could look accepted and the message still be refused, with the notice asking you to accept the terms on your phone (issue 1428).
-- Notifications: the "✉️ N unread messages" line now comes after a line break, so the screen reader does not read it together with the text of the message received.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
+- Notifications: the message text now ends with a full stop before the "✉️ N unread messages" line, so the screen reader does not read the two together.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -800,8 +800,8 @@ CORREÇÕES
 - Chamadas de vídeo (Neonize): a imagem da outra pessoa podia ficar parada quase a ligação inteira quando pacotes se perdiam ou chegavam fora de ordem. O WinZapp agora reordena os pacotes e pede uma imagem completa até ela chegar. A imagem também mantém a proporção, sem ficar esticada, aparece em pé quando o celular está virado e não pisca mais.
 - Status: na janela "Meu status", os seus vídeos agora tocam sozinhos e a imagem ocupa a janela, que abre maximizada. Antes o vídeo só aparecia depois de apertar "Reproduzir/Pausar status" e ficava numa caixa pequena.
 - Meta AI (WPPConnect): o aceite dos termos de serviço feito na janela do WinZapp agora é registrado de fato no WhatsApp, como no Neonize. Antes podia parecer aceito e a mensagem ainda ser recusada, com o aviso para aceitar os termos no celular (issue 1428).
-- Notificações: a linha "✉️ N mensagens não lidas" agora vem depois de uma quebra de linha, para o leitor de telas não a ler junto com o texto da mensagem recebida.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
+- Notificações: o texto da mensagem agora termina com ponto final antes da linha "✉️ N mensagens não lidas", para o leitor de telas não ler as duas coisas juntas.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -1195,8 +1195,8 @@ CORREÇÕES
 - Chamadas de vídeo (Neonize): a imagem da outra pessoa podia ficar parada durante quase toda a chamada quando se perdiam pacotes ou chegavam fora de ordem. O WinZapp agora reordena os pacotes e pede uma imagem completa até ela chegar. A imagem também mantém a proporção, sem ficar esticada, aparece direita quando o telemóvel está rodado e já não pisca.
 - Estado: na janela "O meu estado", os seus vídeos passam a reproduzir-se sozinhos e a imagem ocupa a janela, que abre maximizada. Antes o vídeo só aparecia depois de premir "Reproduzir/Pausar estado" e ficava numa caixa pequena.
 - Meta AI (WPPConnect): a aceitação dos termos de serviço feita na janela do WinZapp passa a ficar de facto registada no WhatsApp, como no Neonize. Antes podia parecer aceite e a mensagem ainda ser recusada, com o aviso para aceitar os termos no telemóvel (issue 1428).
-- Notificações: a linha "✉️ N mensagens não lidas" passa a vir depois de uma quebra de linha, para o leitor de ecrã não a ler junto com o texto da mensagem recebida.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
+- Notificações: o texto da mensagem passa a terminar com ponto final antes da linha "✉️ N mensagens não lidas", para o leitor de ecrã não ler as duas coisas juntas.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1590,8 +1590,8 @@ CORRECCIONES
 - Videollamadas (Neonize): la imagen de la otra persona podía quedarse congelada durante casi toda la llamada cuando se perdían paquetes o llegaban desordenados. WinZapp ahora reordena los paquetes y pide una imagen completa hasta que llega. La imagen además mantiene su proporción, sin estirarse, se ve derecha cuando el móvil está girado y ya no parpadea.
 - Estados: en la ventana "Mi estado", tus vídeos ahora se reproducen solos y la imagen ocupa la ventana, que se abre maximizada. Antes el vídeo solo aparecía al pulsar "Reproducir/Pausar estado" y se veía en un cuadro pequeño.
 - Meta AI (WPPConnect): la aceptación de los términos de servicio en la ventana de WinZapp ahora queda registrada de verdad en WhatsApp, como en Neonize. Antes podía parecer aceptada y el mensaje seguir siendo rechazado, con el aviso de aceptar los términos en el teléfono (issue 1428).
-- Notificaciones: la línea "✉️ N mensajes no leídos" ahora va después de un salto de línea, para que el lector de pantalla no la lea junto con el texto del mensaje recibido.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
+- Notificaciones: el texto del mensaje ahora termina con un punto antes de la línea "✉️ N mensajes no leídos", para que el lector de pantalla no lea las dos cosas juntas.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1985,8 +1985,8 @@ POPRAWKI
 - Rozmowy wideo (Neonize): obraz drugiej osoby potrafił stać w miejscu przez prawie całą rozmowę, gdy pakiety ginęły lub docierały w złej kolejności. WinZapp porządkuje teraz pakiety i prosi o pełny obraz, aż on dotrze. Obraz zachowuje też proporcje zamiast się rozciągać, jest wyświetlany pionowo, gdy telefon jest obrócony, i już nie migocze.
 - Statusy: w oknie "Mój status" Twoje filmy odtwarzają się teraz same, a obraz wypełnia okno, które otwiera się zmaksymalizowane. Wcześniej film pojawiał się dopiero po naciśnięciu "Odtwórz/wstrzymaj status" i był wyświetlany w małym polu.
 - Meta AI (WPPConnect): akceptacja warunków korzystania z usługi w oknie WinZapp jest teraz naprawdę zapisywana w WhatsApp, tak jak w Neonize. Wcześniej mogła wyglądać na przyjętą, a wiadomość i tak była odrzucana z komunikatem, by zaakceptować warunki na telefonie (issue 1428).
-- Powiadomienia: wiersz "✉️ N nieprzeczytanych wiadomości" pojawia się teraz po podziale wiersza, dzięki czemu czytnik ekranu nie odczytuje go razem z treścią otrzymanej wiadomości.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
+- Powiadomienia: treść wiadomości kończy się teraz kropką przed wierszem "✉️ N nieprzeczytanych wiadomości", dzięki czemu czytnik ekranu nie odczytuje ich razem.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -2380,8 +2380,8 @@ DÜZELTMELER
 - Görüntülü aramalar (Neonize): paketler kaybolduğunda veya sırasız geldiğinde karşı tarafın görüntüsü neredeyse tüm arama boyunca donuk kalabiliyordu. WinZapp artık paketleri yeniden sıraya koyuyor ve tam bir görüntü gelene kadar istemeyi sürdürüyor. Görüntü ayrıca esnetilmeden oranını koruyor, telefon çevrildiğinde dik gösteriliyor ve artık titremiyor.
 - Durum: "Durumum" penceresinde videolarınız artık kendiliğinden oynatılıyor ve görüntü, ekranı kaplayacak şekilde açılan pencereyi dolduruyor. Önceden video yalnızca "Durumu Oynat/Duraklat" düğmesine basınca görünüyor ve küçük bir kutuda gösteriliyordu.
 - Meta AI (WPPConnect): WinZapp penceresinde hizmet koşullarını kabul etmeniz artık Neonize'da olduğu gibi WhatsApp'a gerçekten kaydediliyor. Daha önce kabul edilmiş gibi görünüp mesaj yine de reddedilebiliyor ve koşulları telefonunuzda kabul etmenizi isteyen uyarı çıkabiliyordu (issue 1428).
-- Bildirimler: "✉️ N okunmamış mesaj" satırı artık bir satır sonundan sonra geliyor; böylece ekran okuyucu onu gelen mesajın metniyle birlikte okumuyor.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
+- Bildirimler: mesaj metni artık "✉️ N okunmamış mesaj" satırından önce noktayla bitiyor; böylece ekran okuyucu ikisini birlikte okumuyor.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2775,8 +2775,8 @@ CORECTĂRI
 - Apeluri video (Neonize): imaginea celeilalte persoane putea rămâne blocată aproape tot apelul când se pierdeau pachete sau ajungeau în altă ordine. WinZapp pune acum pachetele la loc în ordine și cere o imagine completă până când aceasta ajunge. Imaginea își păstrează și proporția în loc să fie întinsă, apare dreaptă când telefonul este rotit și nu mai pâlpâie.
 - Stare: în fereastra "Starea mea", videoclipurile dvs. pornesc acum singure, iar imaginea umple fereastra, care se deschide maximizată. Înainte, videoclipul apărea doar după apăsarea butonului "Redă/întrerupe starea" și era afișat într-o casetă mică.
 - Meta AI (WPPConnect): acceptarea termenilor de utilizare în fereastra WinZapp este acum înregistrată cu adevărat în WhatsApp, ca în Neonize. Înainte putea părea acceptată, iar mesajul era totuși refuzat, cu avertismentul de a accepta termenii pe telefon (issue 1428).
-- Notificări: linia "✉️ N mesaje necitite" vine acum după o întrerupere de rând, pentru ca cititorul de ecran să nu o citească împreună cu textul mesajului primit.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
+- Notificări: textul mesajului se termină acum cu punct înaintea liniei "✉️ N mesaje necitite", pentru ca cititorul de ecran să nu le citească împreună.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -3170,8 +3170,8 @@ CORECTĂRI
 - مكالمات الفيديو (Neonize): كانت صورة الطرف الآخر قد تبقى متجمدة طوال المكالمة تقريبًا عند ضياع الحزم أو وصولها بغير ترتيب. أصبح WinZapp الآن يعيد ترتيب الحزم ويطلب صورة كاملة إلى أن تصل. كما تحافظ الصورة على أبعادها دون تمدد، وتظهر معتدلة عندما يكون الهاتف مُدارًا، ولم تعد ترمش.
 - الحالة: في نافذة "حالتي" أصبحت مقاطع الفيديو الخاصة بك تعمل تلقائيًا وتملأ الصورة النافذة التي تُفتح بحجمها الأقصى. كان الفيديو سابقًا لا يظهر إلا بعد الضغط على "تشغيل/إيقاف الحالة مؤقتًا" ويُعرض في مربع صغير.
 - ‏Meta AI (‏WPPConnect): صار قبول شروط الخدمة في نافذة WinZapp يُسجَّل فعلًا لدى واتساب، كما في Neonize. من قبل كان يبدو مقبولًا ثم تُرفض الرسالة مع تنبيه يطلب قبول الشروط على الهاتف (issue 1428).
-- الإشعارات: أصبح سطر "✉️ N رسائل غير مقروءة" يأتي بعد فاصل أسطر، حتى لا يقرأه قارئ الشاشة مع نص الرسالة المستلمة.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
+- الإشعارات: أصبح نص الرسالة ينتهي بنقطة قبل سطر "✉️ N رسائل غير مقروءة"، حتى لا يقرأهما قارئ الشاشة معًا.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
@@ -3565,8 +3565,8 @@ CORREZIONI
 - Videochiamate (Neonize): l'immagine dell'altra persona poteva restare bloccata per quasi tutta la chiamata quando dei pacchetti andavano persi o arrivavano in disordine. Ora WinZapp rimette in ordine i pacchetti e continua a chiedere un'immagine completa finché non arriva. L'immagine inoltre mantiene le proporzioni senza essere allungata, appare dritta quando il telefono è ruotato e non sfarfalla più.
 - Stato: nella finestra "Il Mio Stato" i tuoi video ora partono da soli e l'immagine riempie la finestra, che si apre ingrandita. Prima il video compariva solo dopo aver premuto "Stato Riproduzione/Pausa" ed era mostrato in un riquadro piccolo.
 - Meta AI (WPPConnect): l'accettazione dei termini di servizio nella finestra di WinZapp ora viene registrata davvero in WhatsApp, come con Neonize. Prima poteva sembrare accettata e il messaggio veniva comunque rifiutato, con l'avviso di accettare i termini sul telefono (issue 1428).
-- Notifiche: la riga "✉️ N messaggi non letti" ora viene dopo un'interruzione di riga, così lo screen reader non la legge insieme al testo del messaggio ricevuto.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
+- Notifiche: il testo del messaggio ora termina con un punto prima della riga "✉️ N messaggi non letti", così lo screen reader non legge le due cose insieme.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -3960,7 +3960,16 @@ OPRAVY
 - Videohovory (Neonize): obraz druhé osoby mohl zůstat téměř po celý hovor zamrzlý, když se ztratily pakety nebo dorazily mimo pořadí. WinZapp nyní pakety seřadí a žádá o úplný obraz, dokud nedorazí. Obraz si také zachovává poměr stran a neroztahuje se, zobrazuje se nastojato, když je telefon otočený, a už nebliká.
 - Statusy: v okně "Můj status" se vaše videa nyní přehrávají sama a obraz vyplní okno, které se otevře maximalizované. Dříve se video zobrazilo až po stisknutí "Přehrát/pozastavit status" a bylo v malém rámečku.
 - Meta AI (WPPConnect): přijetí podmínek služby v okně WinZappu se nyní ve WhatsAppu skutečně zaznamená, stejně jako v Neonize. Dříve mohlo vypadat jako přijaté, a zpráva byla přesto odmítnuta s upozorněním, abyste podmínky přijali v telefonu (issue 1428).
-- Oznámení: řádek "✉️ N nepřečtených zpráv" nyní následuje po zalomení řádku, takže ho čtečka obrazovky nečte dohromady s textem přijaté zprávy.</description>
+- Oznámení: text zprávy nyní před řádkem "✉️ N nepřečtených zpráv" končí tečkou, takže je čtečka obrazovky nečte dohromady.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6697alpha/WinZapp-macOS-arm64.zip" length="305248240" type="application/octet-stream" sparkle:edSignature="4SxOlxKIAz+Jod7Dh6mziILuw48KGayVpAriARqPyxXC4QKWZAh6EqtAVOBBZeFuZSi6lFgqvOeHRpIO8IAgAQ=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6692alpha</title>
+      <pubDate>Tue, 29 Dec 2026 16:14:19 +0000</pubDate>
+      <sparkle:version>3.1.0.66921</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6692alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6692alpha/WinZapp-macOS-arm64.zip" length="305248769" type="application/octet-stream" sparkle:edSignature="PkEwH0N8EukZE5JXwfWei+oGVAhp8DpR6Xl83LhymyhBkgHrsdTWhiF6Quwajjhb9nMz7RIQeB+dBMnwa90xCQ=="></enclosure>
     </item>
     <item>
@@ -3989,15 +3998,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6672alpha/WinZapp-macOS-arm64.zip" length="305226310" type="application/octet-stream" sparkle:edSignature="MeoK/TI/pwGriI7Bz/czR9ydDWE+rehhRutPhTa03SZi3RSusoppKZJ7qXdQNX17jEaIH1ao+C0XRkLM48gaDA=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6633alpha</title>
-      <pubDate>Tue, 29 Dec 2026 04:42:56 +0000</pubDate>
-      <sparkle:version>3.1.0.66331</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6633alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6633alpha/WinZapp-macOS-arm64.zip" length="305205041" type="application/octet-stream" sparkle:edSignature="HUMgRnuNhNi8wfDWhY/4pLC0UMRxTcyY4vP88Usvyxsw3fQkpgzxjJWuUJCTasL/FA6n+WI+KFOEysVey6T6CQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -5115,6 +5115,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: pNVp4n6Hw8nGER7pb2L02AdnTFeiKUHGXQG2YzKZV6gVty3CtN5peuRh+M9dgt3DnVEaQ9f9zjVr1dzc8rKLDA==
-length: 1555854
+edSignature: v3b+FOR1LEJWPlD0gbSm3l1ivHPyrq7yAuvjZidSNilgiW5ZcW81RjAueDn42qL2oZj1sydHeBkgYMuNmGexAA==
+length: 1555967
 -->
