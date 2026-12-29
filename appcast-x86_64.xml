@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6697alpha</title>
-      <pubDate>Tue, 29 Dec 2026 16:36:17 +0000</pubDate>
-      <sparkle:version>3.1.0.66971</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6697alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6700alpha</title>
+      <pubDate>Tue, 29 Dec 2026 21:53:32 +0000</pubDate>
+      <sparkle:version>3.1.0.67001</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6700alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
+      <description xml:lang="en" sparkle:format="plain-text">- Calls: share desktop audio in video calls and on Windows 10 2004+ (#1444)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -207,6 +207,7 @@ WHAT'S NEW
 - Chat info (issue 258): two new buttons in a person's chat. "Security code..." shows the 60 digits to compare with that person's phone, and can copy them. "Report contact..." sends the last 5 messages received in the chat to WhatsApp, after asking you, and can also block the contact.
 - Member tags in groups: the "Group info" window now says each participant's tag, the short text a person writes about themselves in the group, after their name. The button "My tag in this group…", in the Participants tab, sets, changes or removes yours; it is also in the context menu of your own row. It works with both engines. With Neonize, an account connected before this version only knows the tags changed from now on.
 - Export a chat: the new item "Export chat…" in the context menu of a conversation or group saves its messages as a text file, the whole chat or only a period. The file can be imported back into WinZapp. As on WhatsApp, photos, videos and voice messages are only mentioned, view once and disappearing messages stay out, and a chat with advanced chat privacy on cannot be exported.
+- Calls: "Share desktop audio" is now also available in video calls and on Windows 10 (version 2004 or later), not only in voice calls on Windows 11. Turning a voice call into a video call no longer stops the share.
 
 FIXES
 
@@ -406,7 +407,7 @@ FIXES
 - Status: in the "My status" window, your videos now start by themselves and the picture fills the window, which opens maximized. Before, a video only appeared after pressing "Play/Pause status" and was shown in a small box.
 - Meta AI (WPPConnect): accepting the terms of service in WinZapp's window is now really recorded with WhatsApp, as on Neonize. Before, it could look accepted and the message still be refused, with the notice asking you to accept the terms on your phone (issue 1428).
 - Notifications: the message text now ends with a full stop before the "✉️ N unread messages" line, so the screen reader does not read the two together.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Calls: share desktop audio in video calls and on Windows 10 2004+ (#1444)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -602,6 +603,7 @@ NOVIDADES
 - Dados da conversa (issue 258): dois botões novos na conversa com uma pessoa. "Código de segurança..." mostra os 60 números para comparar com o celular dela e permite copiá-los. "Denunciar contato..." envia ao WhatsApp as últimas 5 mensagens recebidas na conversa, depois de perguntar, e também pode bloquear o contato.
 - Etiquetas de membro nos grupos: a janela "Dados do grupo" agora diz a etiqueta de cada participante, o texto curto que a pessoa escreve sobre si no grupo, depois do nome. O botão "Minha etiqueta neste grupo…", na aba Participantes, define, muda ou remove a sua; ele também está no menu de contexto da sua própria linha. Funciona nos dois motores. No Neonize, uma conta conectada antes desta versão só conhece as etiquetas alteradas daqui em diante.
 - Exportar conversa: o novo item "Exportar conversa…" do menu de contexto de uma conversa ou grupo salva as mensagens em um arquivo de texto, a conversa toda ou só um período. O arquivo pode ser importado de volta no WinZapp. Como no WhatsApp, fotos, vídeos e mensagens de voz são apenas mencionados, as mensagens de visualização única e temporárias ficam de fora e uma conversa com a privacidade avançada ativada não pode ser exportada.
+- Chamadas: "Compartilhar áudio da área de trabalho" agora também está disponível nas videochamadas e no Windows 10 (versão 2004 ou posterior), e não só nas chamadas de voz no Windows 11. Passar uma chamada de voz para vídeo não interrompe mais o compartilhamento.
 
 CORREÇÕES
 
@@ -801,7 +803,7 @@ CORREÇÕES
 - Status: na janela "Meu status", os seus vídeos agora tocam sozinhos e a imagem ocupa a janela, que abre maximizada. Antes o vídeo só aparecia depois de apertar "Reproduzir/Pausar status" e ficava numa caixa pequena.
 - Meta AI (WPPConnect): o aceite dos termos de serviço feito na janela do WinZapp agora é registrado de fato no WhatsApp, como no Neonize. Antes podia parecer aceito e a mensagem ainda ser recusada, com o aviso para aceitar os termos no celular (issue 1428).
 - Notificações: o texto da mensagem agora termina com ponto final antes da linha "✉️ N mensagens não lidas", para o leitor de telas não ler as duas coisas juntas.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Calls: share desktop audio in video calls and on Windows 10 2004+ (#1444)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -997,6 +999,7 @@ NOVIDADES
 - Detalhes da conversa (issue 258): dois botões novos na conversa com uma pessoa. "Código de segurança..." mostra os 60 números para comparar com o telemóvel dela e permite copiá-los. "Denunciar contacto..." envia ao WhatsApp as últimas 5 mensagens recebidas na conversa, depois de perguntar, e também pode bloquear o contacto.
 - Etiquetas de membro nos grupos: a janela "Detalhes do grupo" diz agora a etiqueta de cada membro, o texto curto que a pessoa escreve sobre si no grupo, depois do nome. O botão "A minha etiqueta neste grupo…", no separador Membros, define, altera ou remove a sua; também está no menu de contexto da sua própria linha. Funciona com os dois motores. No Neonize, uma conta ligada antes desta versão só conhece as etiquetas alteradas a partir de agora.
 - Exportar conversa: o novo item "Exportar conversa…" do menu de contexto de uma conversa ou grupo guarda as mensagens num ficheiro de texto, a conversa toda ou apenas um período. O ficheiro pode ser importado de volta no WinZapp. Como no WhatsApp, fotografias, vídeos e mensagens de voz são apenas mencionados, as mensagens de visualização única e temporárias ficam de fora e uma conversa com a privacidade avançada ativada não pode ser exportada.
+- Chamadas: "Partilhar áudio do ambiente de trabalho" passa a estar disponível também nas videochamadas e no Windows 10 (versão 2004 ou posterior), e não só nas chamadas de voz no Windows 11. Passar uma chamada de voz para vídeo já não interrompe a partilha.
 
 CORREÇÕES
 
@@ -1196,7 +1199,7 @@ CORREÇÕES
 - Estado: na janela "O meu estado", os seus vídeos passam a reproduzir-se sozinhos e a imagem ocupa a janela, que abre maximizada. Antes o vídeo só aparecia depois de premir "Reproduzir/Pausar estado" e ficava numa caixa pequena.
 - Meta AI (WPPConnect): a aceitação dos termos de serviço feita na janela do WinZapp passa a ficar de facto registada no WhatsApp, como no Neonize. Antes podia parecer aceite e a mensagem ainda ser recusada, com o aviso para aceitar os termos no telemóvel (issue 1428).
 - Notificações: o texto da mensagem passa a terminar com ponto final antes da linha "✉️ N mensagens não lidas", para o leitor de ecrã não ler as duas coisas juntas.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
+      <description xml:lang="es" sparkle:format="plain-text">- Calls: share desktop audio in video calls and on Windows 10 2004+ (#1444)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1392,6 +1395,7 @@ NOVEDADES
 - Datos del chat (issue 258): dos botones nuevos en el chat con una persona. "Código de seguridad..." muestra los 60 números para compararlos con el teléfono de esa persona y permite copiarlos. "Reportar contacto..." envía a WhatsApp los últimos 5 mensajes recibidos en el chat, después de preguntarte, y también puede bloquear el contacto.
 - Etiquetas de miembro en los grupos: la ventana "Datos del grupo" ahora dice la etiqueta de cada participante, el texto corto que la persona escribe sobre sí misma en el grupo, después del nombre. El botón "Mi etiqueta en este grupo…", en la pestaña Participantes, pone, cambia o quita la tuya; también está en el menú contextual de tu propia fila. Funciona con los dos motores. Con Neonize, una cuenta conectada antes de esta versión solo conoce las etiquetas que cambien a partir de ahora.
 - Exportar un chat: el nuevo elemento "Exportar chat…" del menú contextual de un chat o grupo guarda sus mensajes en un archivo de texto, el chat entero o solo un período. El archivo se puede volver a importar en WinZapp. Como en WhatsApp, las fotos, los vídeos y los mensajes de voz solo se mencionan, los mensajes de visualización única y temporales quedan fuera y un chat con la privacidad avanzada activada no se puede exportar.
+- Llamadas: "Compartir audio del escritorio" ahora también está disponible en las videollamadas y en Windows 10 (versión 2004 o posterior), no solo en las llamadas de voz en Windows 11. Pasar una llamada de voz a vídeo ya no detiene el envío.
 
 CORRECCIONES
 
@@ -1591,7 +1595,7 @@ CORRECCIONES
 - Estados: en la ventana "Mi estado", tus vídeos ahora se reproducen solos y la imagen ocupa la ventana, que se abre maximizada. Antes el vídeo solo aparecía al pulsar "Reproducir/Pausar estado" y se veía en un cuadro pequeño.
 - Meta AI (WPPConnect): la aceptación de los términos de servicio en la ventana de WinZapp ahora queda registrada de verdad en WhatsApp, como en Neonize. Antes podía parecer aceptada y el mensaje seguir siendo rechazado, con el aviso de aceptar los términos en el teléfono (issue 1428).
 - Notificaciones: el texto del mensaje ahora termina con un punto antes de la línea "✉️ N mensajes no leídos", para que el lector de pantalla no lea las dos cosas juntas.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
+      <description xml:lang="pl" sparkle:format="plain-text">- Calls: share desktop audio in video calls and on Windows 10 2004+ (#1444)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1787,6 +1791,7 @@ NOWOŚCI
 - Informacje o czacie (issue 258): dwa nowe przyciski w czacie z osobą. "Kod bezpieczeństwa..." pokazuje 60 cyfr do porównania z telefonem tej osoby i pozwala je skopiować. "Zgłoś kontakt..." po potwierdzeniu wysyła do WhatsApp 5 ostatnich wiadomości otrzymanych w czacie i może też zablokować kontakt.
 - Tagi członków w grupach: okno "Informacje o grupie" podaje teraz po nazwie tag każdego członka, czyli krótki tekst, który dana osoba pisze o sobie w grupie. Przycisk "Mój tag w tej grupie…" na karcie Członkowie ustawia, zmienia lub usuwa Twój tag; jest też w menu kontekstowym Twojego własnego wiersza. Działa z oboma silnikami. W Neonize konto połączone przed tą wersją zna tylko tagi zmienione od teraz.
 - Eksport czatu: nowa pozycja "Eksportuj czat…" w menu kontekstowym czatu lub grupy zapisuje wiadomości w pliku tekstowym, cały czat albo tylko wybrany okres. Plik można z powrotem zaimportować do WinZappa. Tak jak w WhatsApp zdjęcia, filmy i wiadomości głosowe są tylko wspomniane, wiadomości do jednorazowego wyświetlenia i znikające są pomijane, a czatu z włączoną zaawansowaną prywatnością nie można wyeksportować.
+- Połączenia: "Udostępnij dźwięk pulpitu" działa teraz także w połączeniach wideo i w systemie Windows 10 (wersja 2004 lub nowsza), a nie tylko w połączeniach głosowych w systemie Windows 11. Przejście z połączenia głosowego na wideo nie przerywa już udostępniania.
 
 POPRAWKI
 
@@ -1986,7 +1991,7 @@ POPRAWKI
 - Statusy: w oknie "Mój status" Twoje filmy odtwarzają się teraz same, a obraz wypełnia okno, które otwiera się zmaksymalizowane. Wcześniej film pojawiał się dopiero po naciśnięciu "Odtwórz/wstrzymaj status" i był wyświetlany w małym polu.
 - Meta AI (WPPConnect): akceptacja warunków korzystania z usługi w oknie WinZapp jest teraz naprawdę zapisywana w WhatsApp, tak jak w Neonize. Wcześniej mogła wyglądać na przyjętą, a wiadomość i tak była odrzucana z komunikatem, by zaakceptować warunki na telefonie (issue 1428).
 - Powiadomienia: treść wiadomości kończy się teraz kropką przed wierszem "✉️ N nieprzeczytanych wiadomości", dzięki czemu czytnik ekranu nie odczytuje ich razem.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
+      <description xml:lang="tr" sparkle:format="plain-text">- Calls: share desktop audio in video calls and on Windows 10 2004+ (#1444)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -2182,6 +2187,7 @@ YENİLİKLER
 - Sohbet bilgisi (issue 258): bir kişiyle olan sohbette iki yeni düğme var. "Güvenlik kodu..." o kişinin telefonuyla karşılaştırılacak 60 rakamı gösterir ve kopyalayabilir. "Kişiyi şikayet et..." size sorduktan sonra sohbette alınan son 5 mesajı WhatsApp'a gönderir ve isterseniz kişiyi engeller.
 - Gruplarda üye etiketleri: "Grup bilgisi" penceresi artık her katılımcının etiketini, yani kişinin grupta kendisi hakkında yazdığı kısa metni, adından sonra söylüyor. Katılımcılar sekmesindeki "Bu gruptaki etiketim…" düğmesi sizinkini belirler, değiştirir veya kaldırır; kendi satırınızın bağlam menüsünde de vardır. İki motorla da çalışır. Neonize'da bu sürümden önce bağlanan bir hesap yalnızca bundan sonra değişen etiketleri bilir.
 - Sohbeti dışa aktarma: bir sohbetin veya grubun bağlam menüsündeki yeni "Sohbeti dışa aktar…" öğesi mesajları bir metin dosyasına kaydeder; sohbetin tamamını veya yalnızca bir dönemi. Dosya WinZapp'a geri aktarılabilir. WhatsApp'ta olduğu gibi fotoğraflar, videolar ve sesli mesajlar yalnızca belirtilir, bir kez görüntülenebilen ve kaybolan mesajlar alınmaz ve gelişmiş sohbet gizliliği açık olan bir sohbet dışa aktarılamaz.
+- Aramalar: "Masaüstü sesini paylaş" artık yalnızca Windows 11'deki sesli aramalarda değil, görüntülü aramalarda ve Windows 10'da (sürüm 2004 veya sonrası) da kullanılabiliyor. Sesli aramayı görüntülüye çevirmek artık paylaşımı durdurmuyor.
 
 DÜZELTMELER
 
@@ -2381,7 +2387,7 @@ DÜZELTMELER
 - Durum: "Durumum" penceresinde videolarınız artık kendiliğinden oynatılıyor ve görüntü, ekranı kaplayacak şekilde açılan pencereyi dolduruyor. Önceden video yalnızca "Durumu Oynat/Duraklat" düğmesine basınca görünüyor ve küçük bir kutuda gösteriliyordu.
 - Meta AI (WPPConnect): WinZapp penceresinde hizmet koşullarını kabul etmeniz artık Neonize'da olduğu gibi WhatsApp'a gerçekten kaydediliyor. Daha önce kabul edilmiş gibi görünüp mesaj yine de reddedilebiliyor ve koşulları telefonunuzda kabul etmenizi isteyen uyarı çıkabiliyordu (issue 1428).
 - Bildirimler: mesaj metni artık "✉️ N okunmamış mesaj" satırından önce noktayla bitiyor; böylece ekran okuyucu ikisini birlikte okumuyor.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
+      <description xml:lang="ro" sparkle:format="plain-text">- Calls: share desktop audio in video calls and on Windows 10 2004+ (#1444)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2577,6 +2583,7 @@ NOUTĂȚI
 - Informații despre conversație (issue 258): două butoane noi în conversația cu o persoană. "Cod de securitate..." arată cele 60 de cifre de comparat cu telefonul acelei persoane și le poate copia. "Raportați contactul..." trimite la WhatsApp, după ce vă întreabă, ultimele 5 mesaje primite în conversație și poate bloca și contactul.
 - Etichete de membru în grupuri: fereastra "Informații despre grup" spune acum, după nume, eticheta fiecărui participant, adică textul scurt pe care persoana îl scrie despre sine în grup. Butonul "Eticheta mea în acest grup…", din fila Participanți, o setează, o schimbă sau o elimină pe a ta; este și în meniul contextual al propriului rând. Funcționează cu ambele motoare. Cu Neonize, un cont conectat înainte de această versiune cunoaște doar etichetele schimbate de acum înainte.
 - Exportarea unei conversații: noul element "Exportă conversația…" din meniul contextual al unei conversații sau al unui grup salvează mesajele într-un fișier text, toată conversația sau doar o perioadă. Fișierul poate fi importat înapoi în WinZapp. Ca în WhatsApp, fotografiile, videoclipurile și mesajele vocale sunt doar menționate, mesajele cu vizualizare unică și cele care dispar nu sunt incluse, iar o conversație cu confidențialitatea avansată activată nu poate fi exportată.
+- Apeluri: "Partajați sunetul desktopului" este disponibil acum și în apelurile video și în Windows 10 (versiunea 2004 sau mai nouă), nu doar în apelurile vocale din Windows 11. Trecerea unui apel vocal la video nu mai oprește partajarea.
 
 CORECTĂRI
 
@@ -2776,7 +2783,7 @@ CORECTĂRI
 - Stare: în fereastra "Starea mea", videoclipurile dvs. pornesc acum singure, iar imaginea umple fereastra, care se deschide maximizată. Înainte, videoclipul apărea doar după apăsarea butonului "Redă/întrerupe starea" și era afișat într-o casetă mică.
 - Meta AI (WPPConnect): acceptarea termenilor de utilizare în fereastra WinZapp este acum înregistrată cu adevărat în WhatsApp, ca în Neonize. Înainte putea părea acceptată, iar mesajul era totuși refuzat, cu avertismentul de a accepta termenii pe telefon (issue 1428).
 - Notificări: textul mesajului se termină acum cu punct înaintea liniei "✉️ N mesaje necitite", pentru ca cititorul de ecran să nu le citească împreună.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
+      <description xml:lang="ar" sparkle:format="plain-text">- Calls: share desktop audio in video calls and on Windows 10 2004+ (#1444)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2972,6 +2979,7 @@ CORECTĂRI
 - معلومات الدردشة (issue 258): زران جديدان في الدردشة مع شخص. يعرض «رمز الأمان...» الأرقام الستين لمقارنتها بهاتف ذلك الشخص ويتيح نسخها. ويرسل «الإبلاغ عن جهة الاتصال...» إلى واتساب آخر 5 رسائل مستلمة في الدردشة بعد أن يسألك، ويمكنه أيضًا حظر جهة الاتصال.
 - وسوم الأعضاء في المجموعات: تذكر نافذة «معلومات المجموعة» الآن بعد الاسم وسم كل مشارك، وهو نص قصير يكتبه الشخص عن نفسه في المجموعة. يضيف الزر «وسمي في هذه المجموعة…» في تبويب «المشاركون» وسمك أو يغيّره أو يزيله، وهو موجود أيضًا في قائمة السياق لصفك أنت. يعمل مع المحركين. مع Neonize، لا يعرف الحساب المتصل قبل هذا الإصدار إلا الوسوم التي تتغير من الآن فصاعدًا.
 - تصدير الدردشة: يحفظ العنصر الجديد «تصدير الدردشة…» في قائمة السياق لدردشة أو مجموعة رسائلها في ملف نصي، الدردشة كلها أو فترة محددة فقط. يمكن استيراد الملف مجددًا إلى WinZapp. كما في واتساب، تُذكر الصور ومقاطع الفيديو والرسائل الصوتية فقط، ولا تُضاف رسائل العرض مرة واحدة ولا رسائل الاختفاء، ولا يمكن تصدير دردشة مفعّلة فيها خصوصية الدردشة المتقدمة.
+- المكالمات: أصبحت "مشاركة صوت سطح المكتب" متاحة أيضًا في مكالمات الفيديو وعلى Windows 10 (الإصدار 2004 أو أحدث)، وليس فقط في المكالمات الصوتية على Windows 11. ولم يعد تحويل المكالمة الصوتية إلى فيديو يوقف المشاركة.
 
 الإصلاحات
 
@@ -3171,7 +3179,7 @@ CORECTĂRI
 - الحالة: في نافذة "حالتي" أصبحت مقاطع الفيديو الخاصة بك تعمل تلقائيًا وتملأ الصورة النافذة التي تُفتح بحجمها الأقصى. كان الفيديو سابقًا لا يظهر إلا بعد الضغط على "تشغيل/إيقاف الحالة مؤقتًا" ويُعرض في مربع صغير.
 - ‏Meta AI (‏WPPConnect): صار قبول شروط الخدمة في نافذة WinZapp يُسجَّل فعلًا لدى واتساب، كما في Neonize. من قبل كان يبدو مقبولًا ثم تُرفض الرسالة مع تنبيه يطلب قبول الشروط على الهاتف (issue 1428).
 - الإشعارات: أصبح نص الرسالة ينتهي بنقطة قبل سطر "✉️ N رسائل غير مقروءة"، حتى لا يقرأهما قارئ الشاشة معًا.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
+      <description xml:lang="it" sparkle:format="plain-text">- Calls: share desktop audio in video calls and on Windows 10 2004+ (#1444)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
@@ -3367,6 +3375,7 @@ NOVITÀ
 - Informazioni chat (issue 258): due nuovi pulsanti nella chat con una persona. "Codice di sicurezza..." mostra le 60 cifre da confrontare con il telefono di quella persona e permette di copiarle. "Segnala contatto..." invia a WhatsApp gli ultimi 5 messaggi ricevuti nella chat, dopo averti chiesto conferma, e può anche bloccare il contatto.
 - Etichette membro nei gruppi: la finestra "Info sul gruppo" ora dice, dopo il nome, l'etichetta di ogni partecipante, cioè il breve testo che la persona scrive su di sé nel gruppo. Il pulsante "La mia etichetta in questo gruppo…", nella scheda Partecipanti, imposta, cambia o rimuove la tua; è anche nel menu contestuale della tua riga. Funziona con entrambi i motori. Con Neonize, un account collegato prima di questa versione conosce solo le etichette modificate da ora in poi.
 - Esportare una chat: la nuova voce "Esporta chat…" nel menu contestuale di una chat o di un gruppo salva i messaggi in un file di testo, tutta la chat o solo un periodo. Il file può essere importato di nuovo in WinZapp. Come su WhatsApp, foto, video e messaggi vocali sono solo indicati, i messaggi visualizzabili una volta e quelli effimeri restano fuori e una chat con la privacy avanzata attiva non può essere esportata.
+- Chiamate: "Condividi audio del desktop" ora è disponibile anche nelle videochiamate e su Windows 10 (versione 2004 o successiva), non solo nelle chiamate vocali su Windows 11. Passare da una chiamata vocale a una videochiamata non interrompe più la condivisione.
 
 CORREZIONI
 
@@ -3566,7 +3575,7 @@ CORREZIONI
 - Stato: nella finestra "Il Mio Stato" i tuoi video ora partono da soli e l'immagine riempie la finestra, che si apre ingrandita. Prima il video compariva solo dopo aver premuto "Stato Riproduzione/Pausa" ed era mostrato in un riquadro piccolo.
 - Meta AI (WPPConnect): l'accettazione dei termini di servizio nella finestra di WinZapp ora viene registrata davvero in WhatsApp, come con Neonize. Prima poteva sembrare accettata e il messaggio veniva comunque rifiutato, con l'avviso di accettare i termini sul telefono (issue 1428).
 - Notifiche: il testo del messaggio ora termina con un punto prima della riga "✉️ N messaggi non letti", così lo screen reader non legge le due cose insieme.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- End the message with a full stop before the unread count (#1436)
+      <description xml:lang="cs" sparkle:format="plain-text">- Calls: share desktop audio in video calls and on Windows 10 2004+ (#1444)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -3762,6 +3771,7 @@ NOVINKY
 - Informace o chatu (issue 258): dvě nová tlačítka v chatu s osobou. "Bezpečnostní kód..." ukáže 60 číslic k porovnání s telefonem dané osoby a umožní je zkopírovat. "Nahlásit kontakt..." po potvrzení odešle WhatsAppu posledních 5 zpráv přijatých v chatu a může kontakt také zablokovat.
 - Štítky členů ve skupinách: okno "Informace o skupině" nyní za jménem říká štítek každého účastníka, tedy krátký text, který o sobě ve skupině napsal. Tlačítko "Můj štítek v této skupině…" na kartě Účastníci nastaví, změní nebo odstraní ten váš; je také v kontextové nabídce vašeho vlastního řádku. Funguje s oběma enginy. S enginem Neonize zná účet připojený před touto verzí jen štítky změněné od této chvíle.
 - Export chatu: nová položka "Exportovat chat…" v kontextové nabídce chatu nebo skupiny uloží zprávy do textového souboru, celý chat nebo jen zvolené období. Soubor lze do WinZappu importovat zpět. Stejně jako ve WhatsAppu jsou fotky, videa a hlasové zprávy jen zmíněny, zprávy k jednorázovému zobrazení a mizející zprávy se vynechají a chat se zapnutým pokročilým soukromím exportovat nelze.
+- Hovory: "Sdílet zvuk počítače" je nyní dostupné i ve videohovorech a ve Windows 10 (verze 2004 nebo novější), nejen v hlasových hovorech ve Windows 11. Přepnutí hlasového hovoru na video už sdílení nezastaví.
 
 OPRAVY
 
@@ -3961,6 +3971,15 @@ OPRAVY
 - Statusy: v okně "Můj status" se vaše videa nyní přehrávají sama a obraz vyplní okno, které se otevře maximalizované. Dříve se video zobrazilo až po stisknutí "Přehrát/pozastavit status" a bylo v malém rámečku.
 - Meta AI (WPPConnect): přijetí podmínek služby v okně WinZappu se nyní ve WhatsAppu skutečně zaznamená, stejně jako v Neonize. Dříve mohlo vypadat jako přijaté, a zpráva byla přesto odmítnuta s upozorněním, abyste podmínky přijali v telefonu (issue 1428).
 - Oznámení: text zprávy nyní před řádkem "✉️ N nepřečtených zpráv" končí tečkou, takže je čtečka obrazovky nečte dohromady.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6700alpha/WinZapp-macOS-x86_64.zip" length="337618876" type="application/octet-stream" sparkle:edSignature="ZIbcfehuCwOYYUHDB6YzpK7/ibAEo3omPLHyTvCLu3igN03i5YW3kZJQtYtXz6rVqlHxQcFORHsJ7saQoZJHCw=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6697alpha</title>
+      <pubDate>Tue, 29 Dec 2026 16:36:17 +0000</pubDate>
+      <sparkle:version>3.1.0.66971</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6697alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6697alpha/WinZapp-macOS-x86_64.zip" length="337531009" type="application/octet-stream" sparkle:edSignature="aH6WmEUJz6SgHL9EBI1kK/myUbGDThzjLfkOAw9Olf9Kn+qq5ywoHP820eh6sqNGIbfMUZNIISjT+dS0017dAQ=="></enclosure>
     </item>
     <item>
@@ -3989,15 +4008,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6676alpha/WinZapp-macOS-x86_64.zip" length="337526345" type="application/octet-stream" sparkle:edSignature="hDm3gG0CT5BkytBM3dKx+ayQlo5LW0WULGvUcKR4weUJigqudUcw+YvqJJ6qmIJYrPlVct9J4u5vtQrxRVMpBA=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6672alpha</title>
-      <pubDate>Tue, 29 Dec 2026 14:53:56 +0000</pubDate>
-      <sparkle:version>3.1.0.66721</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6672alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6672alpha/WinZapp-macOS-x86_64.zip" length="337510028" type="application/octet-stream" sparkle:edSignature="pUV7JbHQD/ZFm8s6z8ysfftgGmqiiVYm33ohwQJF9XNx4lvODyK7AyvEHewN3w2+xozqz+WETa89QNcGBDVzAg=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -5115,6 +5125,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 0Nduw+XH1WGCpJarlbbAuQX+ptDirO7N7A/VStJXS8mBDESu8g1zPgh07KHqexGLc2rQHhFN6R/1MuytH+UUAg==
-length: 1555976
+edSignature: jh0lTRBhYIrgVVZ9XRsXLx1BeJhWzl9QCp7eLBFwyHJ/SdJ2lsojmYX5YFTVOnY3z75wY34+CVt0wqw7sGsoBQ==
+length: 1558730
 -->
