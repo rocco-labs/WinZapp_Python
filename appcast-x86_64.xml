@@ -5,19 +5,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6577alpha</title>
-      <pubDate>Mon, 28 Dec 2026 23:56:24 +0000</pubDate>
-      <sparkle:version>3.1.0.65771</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6577alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6595alpha</title>
+      <pubDate>Tue, 29 Dec 2026 00:34:50 +0000</pubDate>
+      <sparkle:version>3.1.0.65951</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6595alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Focus the message that triggered a notification (#1423)
+      <description xml:lang="en" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
+- Ask before exiting while a voice message is being recorded (#1424)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
 - Notifications: activating a notification opens the chat and puts focus on exactly the message the notification is about, not on the unread separator or another message; a message older than the loaded page is read from the database in the background.
+- Chats: if saving a chat's details (unread count, name, archive state, last message) fails, for example because the database is locked for a moment, WinZapp now keeps the chat pending and tries again a few times, and once more when it exits, instead of forgetting it.
+- Exit: if a voice message is being recorded (also paused), WinZapp now asks before exiting: "A voice message is being recorded. Discard the recording and exit?". Cancel is the default and keeps the recording going; "Discard and exit" stops it and deletes it, and never sends it. The question does not appear when Windows ends the session.
 - Archived chats: new option "Archived chat notifications" in Settings &gt; General &gt; Notifications. By default WinZapp never notifies archived chats, like WhatsApp; you can change it to notify unless the chat is muted, or only while the archived list is selected or the last opened chat is archived.
 - Chats with bots (Meta AI and others): in Chat info, the "Rename chat" button (Alt+R) gives the chat any name you like. The name stays on this computer only; nothing changes on your phone. Leave the field blank to go back to the original name.
 - Settings (issue 1203): on the Transcription tab, the automatic transcription of voice messages is now a single list with three choices: None, Local with Whisper, or Online with the AI providers. Picking one turns the other off, and transcribing messages of any age stays local-only.
@@ -397,13 +400,16 @@ FIXES
 - Shortcuts of option groups: Alt plus the letter in the name of a group of radio buttons, such as those in the Notifications category of Settings, now moves the focus to the chosen option of the group, and NVDA reads that shortcut together with the name of the group. Before, the letter did nothing and was not read. The shortcut of the chat list filter, in the archived list too, is now read as well.
 - Video calls (Neonize): the other person's picture could stay frozen for almost the whole call when packets were lost or arrived out of order. WinZapp now puts the packets back in order and keeps asking for a full picture until it arrives. The picture also keeps its proportion instead of being stretched, shows upright when the phone is turned, and no longer flickers.
 - Status: in the "My status" window, your videos now start by themselves and the picture fills the window, which opens maximized. Before, a video only appeared after pressing "Play/Pause status" and was shown in a small box.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Focus the message that triggered a notification (#1423)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
+- Ask before exiting while a voice message is being recorded (#1424)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
 - Notificações: ao ativar uma notificação, o WinZapp abre a conversa e coloca o foco exatamente na mensagem da notificação, e não no separador de não lidas nem em outra mensagem; uma mensagem mais antiga que a página carregada é lida do banco em segundo plano.
+- Conversas: se o salvamento dos dados de uma conversa (contagem de não lidas, nome, estado de arquivada, última mensagem) falhar, por exemplo porque o banco de dados ficou bloqueado por um instante, o WinZapp agora mantém a conversa pendente e tenta de novo algumas vezes, e mais uma vez ao sair, em vez de esquecê-la.
+- Sair: se uma mensagem de voz estiver sendo gravada (mesmo em pausa), o WinZapp agora pergunta antes de sair: "Uma mensagem de voz está sendo gravada. Descartar a gravação e sair?". Cancelar é o padrão e mantém a gravação; "Descartar e sair" para a gravação e a apaga, sem nunca enviá-la. A pergunta não aparece quando o Windows encerra a sessão.
 - Conversas arquivadas: nova opção "Notificações de conversas arquivadas" em Configurações &gt; Geral &gt; Notificações. Por padrão o WinZapp nunca notifica as arquivadas, como o WhatsApp; você pode mudar para notificar, a menos que a conversa esteja silenciada, ou somente com o painel de arquivadas selecionado ou quando a última conversa aberta for arquivada.
 - Conversas com robôs (Meta AI e outros): nos Dados da conversa, o botão "Renomear conversa" (Alt+M) dá à conversa o nome que você quiser. O nome vale só neste computador; no celular nada muda. Deixe o campo em branco para voltar ao nome original.
 - Configurações (issue 1203): na aba Transcrição, a transcrição automática de mensagens de voz agora é uma única lista com três opções: Nenhuma, Local com o Whisper ou Online com os provedores de IA. Escolher uma desliga a outra e a opção de transcrever mensagens de qualquer idade continua só para a local.
@@ -783,13 +789,16 @@ CORREÇÕES
 - Atalhos dos grupos de opções: Alt mais a letra do nome de um grupo de botões de opção, como os da categoria Notificações das Configurações, agora leva o foco à opção escolhida do grupo, e o NVDA lê esse atalho junto com o nome do grupo. Antes, a letra não fazia nada e não era lida. O filtro da lista de conversas, inclusive na lista das arquivadas, também passa a ter o seu atalho lido.
 - Chamadas de vídeo (Neonize): a imagem da outra pessoa podia ficar parada quase a ligação inteira quando pacotes se perdiam ou chegavam fora de ordem. O WinZapp agora reordena os pacotes e pede uma imagem completa até ela chegar. A imagem também mantém a proporção, sem ficar esticada, aparece em pé quando o celular está virado e não pisca mais.
 - Status: na janela "Meu status", os seus vídeos agora tocam sozinhos e a imagem ocupa a janela, que abre maximizada. Antes o vídeo só aparecia depois de apertar "Reproduzir/Pausar status" e ficava numa caixa pequena.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Focus the message that triggered a notification (#1423)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
+- Ask before exiting while a voice message is being recorded (#1424)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
 - Notificações: ao ativar uma notificação, o WinZapp abre a conversa e coloca o foco exatamente na mensagem da notificação, e não no separador de não lidas nem noutra mensagem; uma mensagem mais antiga do que a página carregada é lida da base de dados em segundo plano.
+- Conversas: se a gravação dos dados de uma conversa (contagem de não lidas, nome, estado de arquivada, última mensagem) falhar, por exemplo porque a base de dados ficou bloqueada por um instante, o WinZapp passa a manter a conversa pendente e tenta de novo algumas vezes, e mais uma vez ao sair, em vez de a esquecer.
+- Sair: se uma mensagem de voz estiver a ser gravada (mesmo em pausa), o WinZapp passa a perguntar antes de sair: "Está a ser gravada uma mensagem de voz. Descartar a gravação e sair?". Cancelar é a opção predefinida e mantém a gravação; "Descartar e sair" pára a gravação e apaga-a, sem nunca a enviar. A pergunta não aparece quando o Windows termina a sessão.
 - Conversas arquivadas: nova opção "Notificações de conversas arquivadas" em Definições &gt; Geral &gt; Notificações. Por predefinição o WinZapp nunca notifica as arquivadas, como o WhatsApp; pode mudar para notificar, a menos que a conversa esteja silenciada, ou apenas com o painel de arquivadas selecionado ou quando a última conversa aberta for arquivada.
 - Conversas com robots (Meta AI e outros): nos Detalhes da conversa, o botão "Mudar o nome da conversa" (Alt+M) dá à conversa o nome que quiser. O nome fica apenas neste computador; no telemóvel nada muda. Deixe o campo em branco para voltar ao nome original.
 - Definições (issue 1203): no separador Transcrição, a transcrição automática de mensagens de voz passa a ser uma única lista com três opções: Nenhuma, Local com o Whisper ou Online com os fornecedores de IA. Escolher uma desliga a outra e a opção de transcrever mensagens de qualquer idade continua só para a local.
@@ -1169,13 +1178,16 @@ CORREÇÕES
 - Atalhos dos grupos de opções: Alt mais a letra do nome de um grupo de botões de opção, como os da categoria Notificações das Definições, leva agora o foco à opção escolhida do grupo, e o NVDA lê esse atalho juntamente com o nome do grupo. Antes, a letra não fazia nada e não era lida. O filtro da lista de conversas, incluindo na lista das arquivadas, passa também a ter o seu atalho lido.
 - Chamadas de vídeo (Neonize): a imagem da outra pessoa podia ficar parada durante quase toda a chamada quando se perdiam pacotes ou chegavam fora de ordem. O WinZapp agora reordena os pacotes e pede uma imagem completa até ela chegar. A imagem também mantém a proporção, sem ficar esticada, aparece direita quando o telemóvel está rodado e já não pisca.
 - Estado: na janela "O meu estado", os seus vídeos passam a reproduzir-se sozinhos e a imagem ocupa a janela, que abre maximizada. Antes o vídeo só aparecia depois de premir "Reproduzir/Pausar estado" e ficava numa caixa pequena.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Focus the message that triggered a notification (#1423)
+      <description xml:lang="es" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
+- Ask before exiting while a voice message is being recorded (#1424)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
 NOVEDADES
 
 - Notificaciones: al activar una notificación, WinZapp abre el chat y pone el foco exactamente en el mensaje de la notificación, y no en el separador de no leídos ni en otro mensaje; un mensaje más antiguo que la página cargada se lee de la base de datos en segundo plano.
+- Chats: si falla el guardado de los datos de un chat (contador de no leídos, nombre, estado de archivado, último mensaje), por ejemplo porque la base de datos quedó bloqueada un instante, WinZapp ahora mantiene el chat pendiente y lo intenta de nuevo varias veces, y una vez más al salir, en lugar de olvidarlo.
+- Salir: si se está grabando un mensaje de voz (incluso en pausa), WinZapp ahora pregunta antes de salir: "Se está grabando un mensaje de voz. ¿Descartar la grabación y salir?". Cancelar es la opción predeterminada y mantiene la grabación; "Descartar y salir" la detiene y la borra, sin enviarla nunca. La pregunta no aparece cuando Windows cierra la sesión.
 - Chats archivados: nueva opción "Notificaciones de chats archivados" en Ajustes &gt; General &gt; Notificaciones. De forma predeterminada WinZapp no notifica nunca los archivados, como WhatsApp; puede cambiarlo para notificar salvo si el chat está silenciado, o solo con el panel de archivados seleccionado o si el último chat abierto es un chat archivado.
 - Chats con bots (Meta AI y otros): en Datos del chat, el botón "Cambiar nombre del chat" (Alt+N) pone al chat el nombre que quieras. El nombre solo se guarda en este ordenador; en el teléfono no cambia nada. Deja el campo en blanco para volver al nombre original.
 - Ajustes (issue 1203): en la pestaña Transcripción, la transcripción automática de mensajes de voz es ahora una única lista con tres opciones: Ninguna, Local con Whisper u Online con los proveedores de IA. Elegir una desactiva la otra y transcribir mensajes de cualquier antigüedad sigue siendo solo local.
@@ -1555,13 +1567,16 @@ CORRECCIONES
 - Atajos de los grupos de opciones: Alt más la letra del nombre de un grupo de botones de opción, como los de la categoría Notificaciones de Configuración, ahora lleva el foco a la opción elegida del grupo, y NVDA lee ese atajo junto con el nombre del grupo. Antes, la letra no hacía nada y no se leía. También se lee ahora el atajo del filtro de la lista de chats, incluida la de archivados.
 - Videollamadas (Neonize): la imagen de la otra persona podía quedarse congelada durante casi toda la llamada cuando se perdían paquetes o llegaban desordenados. WinZapp ahora reordena los paquetes y pide una imagen completa hasta que llega. La imagen además mantiene su proporción, sin estirarse, se ve derecha cuando el móvil está girado y ya no parpadea.
 - Estados: en la ventana "Mi estado", tus vídeos ahora se reproducen solos y la imagen ocupa la ventana, que se abre maximizada. Antes el vídeo solo aparecía al pulsar "Reproducir/Pausar estado" y se veía en un cuadro pequeño.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Focus the message that triggered a notification (#1423)
+      <description xml:lang="pl" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
+- Ask before exiting while a voice message is being recorded (#1424)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
 NOWOŚCI
 
 - Powiadomienia: po aktywowaniu powiadomienia WinZapp otwiera czat i ustawia fokus dokładnie na wiadomości, której dotyczy powiadomienie, a nie na separatorze nieprzeczytanych ani na innej wiadomości; wiadomość starsza niż wczytana strona jest czytana z bazy danych w tle.
+- Czaty: jeśli zapis danych czatu (liczby nieprzeczytanych, nazwy, stanu archiwizacji, ostatniej wiadomości) się nie powiedzie, na przykład z powodu chwilowej blokady bazy danych, WinZapp zachowuje czat jako oczekujący i próbuje ponownie kilka razy oraz jeszcze raz przy zamykaniu, zamiast o nim zapomnieć.
+- Zamykanie: jeśli nagrywana jest wiadomość głosowa (także wstrzymana), WinZapp pyta przed zamknięciem: "Trwa nagrywanie wiadomości głosowej. Odrzucić nagranie i zakończyć?". Domyślnie wybrane jest Anuluj i nagrywanie trwa dalej; "Odrzuć i zakończ" zatrzymuje je i usuwa, nigdy go nie wysyłając. Pytanie nie pojawia się, gdy Windows kończy sesję.
 - Zarchiwizowane czaty: w Ustawienia → Powiadomienia grupa „Powiadomienia z zarchiwizowanych czatów” pozwala wybrać, kiedy program ma powiadamiać o wiadomościach. Domyślnie obowiązuje „Nigdy nie powiadamiaj”, tak jak w WhatsAppie. Możesz powiadamiać o nowych wiadomościach z niewyciszonych czatów albo tylko wtedy, gdy jest widoczna lista zarchiwizowanych czatów lub ostatnio otwarty czat jest zarchiwizowany. Ustawienie nie wycisza odczytu wiadomości w czacie otwartym na pierwszym planie.
 - Czaty z botami (Meta AI i inne): w oknie informacji o czacie przycisk „Zmień nazwę czatu” (Alt+M) pozwala nadać czatowi własną nazwę na tym komputerze. Pozostaw puste pole, aby przywrócić pierwotną nazwę. Nazwa na telefonie pozostanie taka sama.
 - Ustawienia (zgłoszenie #1203): w kategorii „Transkrypcja lokalna” są trzy tryby automatycznej transkrypcji odebranych wiadomości głosowych i filmów: „Brak”, „Lokalnie, za pomocą Whispera” i „Online, za pomocą usług AI”. Transkrypcja starszych wiadomości odebranych z opóźnieniem jest dostępna w trybie lokalnym.
@@ -1941,13 +1956,16 @@ POPRAWKI
 - Skróty grup opcji: Alt i litera z nazwy grupy przycisków opcji, takiej jak te w kategorii Powiadomienia w Ustawieniach, przenosi teraz fokus na wybraną opcję grupy, a NVDA odczytuje ten skrót razem z nazwą grupy. Wcześniej litera nic nie robiła i nie była odczytywana. Odczytywany jest teraz także skrót filtra listy czatów, również na liście zarchiwizowanych.
 - Rozmowy wideo (Neonize): obraz drugiej osoby potrafił stać w miejscu przez prawie całą rozmowę, gdy pakiety ginęły lub docierały w złej kolejności. WinZapp porządkuje teraz pakiety i prosi o pełny obraz, aż on dotrze. Obraz zachowuje też proporcje zamiast się rozciągać, jest wyświetlany pionowo, gdy telefon jest obrócony, i już nie migocze.
 - Statusy: w oknie "Mój status" Twoje filmy odtwarzają się teraz same, a obraz wypełnia okno, które otwiera się zmaksymalizowane. Wcześniej film pojawiał się dopiero po naciśnięciu "Odtwórz/wstrzymaj status" i był wyświetlany w małym polu.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Focus the message that triggered a notification (#1423)
+      <description xml:lang="tr" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
+- Ask before exiting while a voice message is being recorded (#1424)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
 YENİLİKLER
 
 - Bildirimler: bir bildirimi etkinleştirdiğinizde WinZapp sohbeti açar ve odağı tam olarak bildirimin ait olduğu mesaja verir; okunmamış ayırıcısına ya da başka bir mesaja değil. Yüklenen sayfadan daha eski bir mesaj arka planda veritabanından okunur.
+- Sohbetler: bir sohbetin bilgilerinin (okunmamış sayısı, ad, arşiv durumu, son mesaj) kaydedilmesi başarısız olursa, örneğin veritabanı bir an kilitli kaldığı için, WinZapp artık sohbeti beklemede tutar ve birkaç kez, bir de çıkarken yeniden dener; onu unutmaz.
+- Çıkış: sesli bir mesaj kaydediliyorsa (duraklatılmış olsa bile) WinZapp artık çıkmadan önce sorar: "Sesli mesaj kaydediliyor. Kayıt silinsin ve çıkılsın mı?". Varsayılan düğme İptal'dir ve kayıt sürer; "Sil ve çık" kaydı durdurur ve siler, hiçbir zaman göndermez. Windows oturumu kapatırken bu soru sorulmaz.
 - Arşivlenmiş sohbetler: Ayarlar &gt; Genel &gt; Bildirimler altında yeni "Arşivlenmiş sohbet bildirimleri" seçeneği. WinZapp varsayılan olarak, WhatsApp gibi, arşivlenmiş sohbetler için hiç bildirim vermez; bunu, sohbet sessize alınmadıkça bildirecek ya da yalnızca arşivlenmiş paneli seçiliyken veya son açılan sohbet arşivlenmişse bildirecek şekilde değiştirebilirsiniz.
 - Botlarla sohbetler (Meta AI ve diğerleri): Sohbet bilgisi içindeki "Sohbeti yeniden adlandır" (Alt+A) düğmesi sohbete istediğiniz adı verir. Ad yalnızca bu bilgisayarda kalır; telefonda hiçbir şey değişmez. Özgün ada dönmek için alanı boş bırakın.
 - Ayarlar (issue 1203): Döküm sekmesinde sesli mesajların otomatik dökümü artık üç seçenekli tek bir liste: Yok, Whisper ile yerel veya yapay zekâ sağlayıcılarıyla çevrimiçi. Birini seçmek diğerini kapatır ve her yaştaki mesajı dökme seçeneği yalnızca yerel için kalır.
@@ -2327,13 +2345,16 @@ DÜZELTMELER
 - Seçenek gruplarının kısayolları: Ayarlar'ın Bildirimler kategorisindekiler gibi bir seçenek düğmesi grubunun adındaki harf, Alt ile birlikte basıldığında artık odağı grubun seçili seçeneğine taşıyor ve NVDA bu kısayolu grubun adıyla birlikte okuyor. Önceden harf hiçbir şey yapmıyor ve okunmuyordu. Arşivlenenler listesindeki de dahil olmak üzere sohbet listesi filtresinin kısayolu da artık okunuyor.
 - Görüntülü aramalar (Neonize): paketler kaybolduğunda veya sırasız geldiğinde karşı tarafın görüntüsü neredeyse tüm arama boyunca donuk kalabiliyordu. WinZapp artık paketleri yeniden sıraya koyuyor ve tam bir görüntü gelene kadar istemeyi sürdürüyor. Görüntü ayrıca esnetilmeden oranını koruyor, telefon çevrildiğinde dik gösteriliyor ve artık titremiyor.
 - Durum: "Durumum" penceresinde videolarınız artık kendiliğinden oynatılıyor ve görüntü, ekranı kaplayacak şekilde açılan pencereyi dolduruyor. Önceden video yalnızca "Durumu Oynat/Duraklat" düğmesine basınca görünüyor ve küçük bir kutuda gösteriliyordu.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Focus the message that triggered a notification (#1423)
+      <description xml:lang="ro" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
+- Ask before exiting while a voice message is being recorded (#1424)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
 NOUTĂȚI
 
 - Notificări: la activarea unei notificări, WinZapp deschide conversația și pune focalizarea exact pe mesajul notificării, nu pe separatorul de necitite și nici pe alt mesaj; un mesaj mai vechi decât pagina încărcată este citit din baza de date în fundal.
+- Conversații: dacă salvarea datelor unei conversații (numărul de necitite, numele, starea de arhivare, ultimul mesaj) eșuează, de exemplu pentru că baza de date a fost blocată o clipă, WinZapp păstrează acum conversația în așteptare și încearcă din nou de câteva ori, și încă o dată la ieșire, în loc să o uite.
+- Ieșire: dacă se înregistrează un mesaj vocal (chiar și în pauză), WinZapp întreabă acum înainte de ieșire: "Se înregistrează un mesaj vocal. Eliminați înregistrarea și ieșiți?". Anulează este opțiunea implicită și păstrează înregistrarea; "Eliminați și ieșiți" o oprește și o șterge, fără a o trimite vreodată. Întrebarea nu apare când Windows încheie sesiunea.
 - Conversații arhivate: opțiune nouă, "Notificările conversațiilor arhivate", în Setări &gt; General &gt; Notificări. Implicit, WinZapp nu notifică niciodată conversațiile arhivate, ca WhatsApp; puteți alege să notifice dacă nu este dezactivată conversația sau doar când panoul conversațiilor arhivate este selectat ori ultima conversație deschisă este arhivată.
 - Conversații cu boți (Meta AI și alții): în Informații despre conversație, butonul "Redenumiți conversația" (Alt+M) dă conversației numele dorit. Numele rămâne doar pe acest computer; pe telefon nu se schimbă nimic. Lăsați câmpul gol pentru a reveni la numele inițial.
 - Setări (issue 1203): în fila Transcriere, transcrierea automată a mesajelor vocale este acum o singură listă cu trei opțiuni: Niciuna, Local cu Whisper sau Online cu furnizorii de IA. Alegerea uneia o dezactivează pe cealaltă, iar transcrierea mesajelor de orice vechime rămâne doar locală.
@@ -2713,13 +2734,16 @@ CORECTĂRI
 - Scurtăturile grupurilor de opțiuni: Alt plus litera din numele unui grup de butoane de opțiune, precum cele din categoria Notificări din Setări, mută acum focusul pe opțiunea aleasă a grupului, iar NVDA citește această scurtătură împreună cu numele grupului. Înainte, litera nu făcea nimic și nu era citită. Acum este citită și scurtătura filtrului listei de conversații, inclusiv în lista celor arhivate.
 - Apeluri video (Neonize): imaginea celeilalte persoane putea rămâne blocată aproape tot apelul când se pierdeau pachete sau ajungeau în altă ordine. WinZapp pune acum pachetele la loc în ordine și cere o imagine completă până când aceasta ajunge. Imaginea își păstrează și proporția în loc să fie întinsă, apare dreaptă când telefonul este rotit și nu mai pâlpâie.
 - Stare: în fereastra "Starea mea", videoclipurile dvs. pornesc acum singure, iar imaginea umple fereastra, care se deschide maximizată. Înainte, videoclipul apărea doar după apăsarea butonului "Redă/întrerupe starea" și era afișat într-o casetă mică.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Focus the message that triggered a notification (#1423)
+      <description xml:lang="ar" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
+- Ask before exiting while a voice message is being recorded (#1424)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
 ما الجديد
 
 - الإشعارات: عند تفعيل إشعار يفتح WinZapp الدردشة ويضع التركيز على الرسالة التي يخصها الإشعار تحديدًا، لا على فاصل الرسائل غير المقروءة ولا على رسالة أخرى؛ وتُقرأ الرسالة الأقدم من الصفحة المحمّلة من قاعدة البيانات في الخلفية.
+- الدردشات: إذا فشل حفظ بيانات دردشة (عدد غير المقروء، الاسم، حالة الأرشفة، آخر رسالة)، مثلًا لأن قاعدة البيانات كانت مقفلة للحظة، يُبقي WinZapp الدردشة معلّقة ويعيد المحاولة عدة مرات ثم مرة أخيرة عند الخروج، بدل أن ينساها.
+- الخروج: إذا كانت رسالة صوتية قيد التسجيل (حتى لو كانت متوقفة مؤقتًا)، يسأل WinZapp الآن قبل الخروج: "يجري تسجيل رسالة صوتية. هل تريد تجاهل التسجيل والخروج؟". الخيار الافتراضي هو إلغاء ويستمر التسجيل؛ أما "تجاهل التسجيل والخروج" فيوقفه ويحذفه ولا يرسله أبدًا. لا يظهر السؤال عندما ينهي Windows الجلسة.
 - الدردشات المؤرشفة: خيار جديد «إشعارات الدردشات المؤرشفة» في الإعدادات &gt; عام &gt; الإشعارات. افتراضيًا لا يُشعر WinZapp أبدًا بالدردشات المؤرشفة، مثل واتساب؛ ويمكنك تغييره إلى الإشعار ما لم تكن الدردشة مكتومة، أو فقط عند تحديد لوحة المؤرشفة أو إذا كانت آخر دردشة مفتوحة مؤرشفة.
 - الدردشات مع الروبوتات (Meta AI وغيرها): في «معلومات الدردشة»، يمنح زر «إعادة تسمية الدردشة» (Alt+ش) الدردشة أي اسم تريده. يبقى الاسم على هذا الكمبيوتر فقط، ولا يتغير شيء في الهاتف. اترك الحقل فارغًا للعودة إلى الاسم الأصلي.
 - الإعدادات (issue 1203): في تبويب التفريغ، أصبح التفريغ التلقائي للرسائل الصوتية قائمة واحدة بثلاثة خيارات: بدون، أو محلي بواسطة Whisper، أو عبر الإنترنت بمزودي الذكاء الاصطناعي. اختيار أحدها يوقف الآخر ويبقى تفريغ الرسائل مهما كان عمرها محليًا فقط.
@@ -3099,13 +3123,16 @@ CORECTĂRI
 - اختصارات مجموعات الخيارات: الضغط على Alt مع الحرف الموجود في اسم مجموعة من أزرار الاختيار، مثل مجموعات فئة الإشعارات في الإعدادات، ينقل التركيز الآن إلى الخيار المحدد في المجموعة، ويقرأ NVDA هذا الاختصار مع اسم المجموعة. وفي السابق لم يكن الحرف يفعل شيئًا ولم يكن يُقرأ. كما أصبح اختصار عامل تصفية قائمة الدردشات يُقرأ أيضًا، بما في ذلك في قائمة الدردشات المؤرشفة.
 - مكالمات الفيديو (Neonize): كانت صورة الطرف الآخر قد تبقى متجمدة طوال المكالمة تقريبًا عند ضياع الحزم أو وصولها بغير ترتيب. أصبح WinZapp الآن يعيد ترتيب الحزم ويطلب صورة كاملة إلى أن تصل. كما تحافظ الصورة على أبعادها دون تمدد، وتظهر معتدلة عندما يكون الهاتف مُدارًا، ولم تعد ترمش.
 - الحالة: في نافذة "حالتي" أصبحت مقاطع الفيديو الخاصة بك تعمل تلقائيًا وتملأ الصورة النافذة التي تُفتح بحجمها الأقصى. كان الفيديو سابقًا لا يظهر إلا بعد الضغط على "تشغيل/إيقاف الحالة مؤقتًا" ويُعرض في مربع صغير.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Focus the message that triggered a notification (#1423)
+      <description xml:lang="it" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
+- Ask before exiting while a voice message is being recorded (#1424)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
 NOVITÀ
 
 - Notifiche: attivando una notifica, WinZapp apre la chat e porta il focus esattamente sul messaggio della notifica, non sul separatore dei non letti né su un altro messaggio; un messaggio più vecchio della pagina caricata viene letto dal database in background.
+- Chat: se il salvataggio dei dati di una chat (conteggio dei non letti, nome, stato di archiviazione, ultimo messaggio) non riesce, ad esempio perché il database è bloccato per un attimo, WinZapp ora tiene la chat in sospeso e riprova alcune volte, e ancora una volta all'uscita, invece di dimenticarla.
+- Uscita: se un messaggio vocale è in registrazione (anche in pausa), WinZapp ora chiede conferma prima di uscire: "È in corso la registrazione di un messaggio vocale. Eliminare la registrazione e uscire?". Annulla è il predefinito e lascia proseguire la registrazione; "Elimina ed esci" la ferma e la cancella, senza mai inviarla. La domanda non compare quando Windows termina la sessione.
 - Chat archiviate: nuova opzione "Notifiche delle chat archiviate" in Impostazioni &gt; Generale &gt; Notifiche. Per impostazione predefinita WinZapp non notifica mai le chat archiviate, come WhatsApp; puoi scegliere di notificare a meno che la chat non sia silenziata, oppure solo quando è selezionato il pannello delle chat archiviate o l'ultima chat aperta è archiviata.
 - Chat con bot (Meta AI e altri): in Informazioni chat, il pulsante "Rinomina chat" (Alt+M) dà alla chat il nome che preferisci. Il nome resta solo su questo computer; sul telefono non cambia nulla. Lascia il campo vuoto per tornare al nome originale.
 - Impostazioni (issue 1203): nella scheda Trascrizione, la trascrizione automatica dei messaggi vocali è ora un unico elenco con tre scelte: Nessuna, Locale con Whisper oppure Online con i provider IA. Sceglierne una disattiva l'altra e la trascrizione di messaggi di qualsiasi età resta solo locale.
@@ -3485,13 +3512,16 @@ CORREZIONI
 - Scorciatoie dei gruppi di opzioni: Alt più la lettera del nome di un gruppo di pulsanti di opzione, come quelli della categoria Notifiche delle Impostazioni, ora porta il focus sull'opzione scelta del gruppo, e NVDA legge questa scorciatoia insieme al nome del gruppo. Prima la lettera non faceva nulla e non veniva letta. Ora viene letta anche la scorciatoia del filtro dell'elenco delle chat, anche in quello delle archiviate.
 - Videochiamate (Neonize): l'immagine dell'altra persona poteva restare bloccata per quasi tutta la chiamata quando dei pacchetti andavano persi o arrivavano in disordine. Ora WinZapp rimette in ordine i pacchetti e continua a chiedere un'immagine completa finché non arriva. L'immagine inoltre mantiene le proporzioni senza essere allungata, appare dritta quando il telefono è ruotato e non sfarfalla più.
 - Stato: nella finestra "Il Mio Stato" i tuoi video ora partono da soli e l'immagine riempie la finestra, che si apre ingrandita. Prima il video compariva solo dopo aver premuto "Stato Riproduzione/Pausa" ed era mostrato in un riquadro piccolo.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Focus the message that triggered a notification (#1423)
+      <description xml:lang="cs" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
+- Ask before exiting while a voice message is being recorded (#1424)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
 NOVINKY
 
 - Oznámení: po aktivaci oznámení WinZapp otevře chat a přesune fokus přesně na zprávu, ke které oznámení patří, ne na oddělovač nepřečtených ani na jinou zprávu; zpráva starší než načtená stránka se na pozadí přečte z databáze.
+- Chaty: pokud se nepodaří uložit údaje chatu (počet nepřečtených, název, stav archivace, poslední zpráva), například protože je databáze na okamžik zamčená, WinZapp jej nyní ponechá čekající a zkusí to znovu několikrát a ještě jednou při ukončení, místo aby na něj zapomněl.
+- Ukončení: pokud se nahrává hlasová zpráva (i pozastavená), WinZapp se nyní před ukončením zeptá: "Nahrává se hlasová zpráva. Zahodit nahrávku a ukončit aplikaci?". Výchozí je Zrušit a nahrávání pokračuje; "Zahodit a ukončit" nahrávání zastaví a smaže, nikdy ho neodešle. Při ukončení relace systémem Windows se otázka nezobrazí.
 - Archivované chaty: nová volba "Oznámení archivovaných chatů" v Nastavení &gt; Obecné &gt; Oznámení. Ve výchozím nastavení WinZapp na archivované chaty nikdy neupozorňuje, stejně jako WhatsApp; můžete zvolit upozorňování, pokud chat není ztlumený, nebo jen při vybraném panelu archivovaných či když je naposledy otevřený chat archivovaný.
 - Chaty s boty (Meta AI a dalšími): v Informacích o chatu tlačítko "Přejmenovat chat" (Alt+E) dá chatu libovolný název. Název zůstává jen v tomto počítači; v telefonu se nic nemění. Ponecháte-li pole prázdné, vrátí se původní název.
 - Nastavení (issue 1203): na kartě Přepis je automatický přepis hlasových zpráv nyní jeden seznam se třemi volbami: Žádný, Místně s Whisperem nebo Online s poskytovateli AI. Výběr jedné vypne druhou a přepis zpráv libovolného stáří zůstává jen místní.
@@ -3871,6 +3901,15 @@ OPRAVY
 - Zkratky skupin voleb: Alt a písmeno z názvu skupiny přepínačů, například těch v kategorii Oznámení v Nastavení, nyní přesune fokus na vybranou volbu skupiny a NVDA tuto zkratku čte spolu s názvem skupiny. Dříve písmeno nedělalo nic a nečetlo se. Nově se čte i zkratka filtru seznamu chatů, a to i v seznamu archivovaných.
 - Videohovory (Neonize): obraz druhé osoby mohl zůstat téměř po celý hovor zamrzlý, když se ztratily pakety nebo dorazily mimo pořadí. WinZapp nyní pakety seřadí a žádá o úplný obraz, dokud nedorazí. Obraz si také zachovává poměr stran a neroztahuje se, zobrazuje se nastojato, když je telefon otočený, a už nebliká.
 - Statusy: v okně "Můj status" se vaše videa nyní přehrávají sama a obraz vyplní okno, které se otevře maximalizované. Dříve se video zobrazilo až po stisknutí "Přehrát/pozastavit status" a bylo v malém rámečku.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6595alpha/WinZapp-macOS-x86_64.zip" length="337436483" type="application/octet-stream" sparkle:edSignature="oKOvS7Lr7lcg/MZ3DtPB3nPjuN35dIsQrMOQMy/vDbW22c9wJK/Xep/FuYnLpsl1TB5bCw+HZNDIDOx0ob94Ag=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6577alpha</title>
+      <pubDate>Mon, 28 Dec 2026 23:56:24 +0000</pubDate>
+      <sparkle:version>3.1.0.65771</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6577alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6577alpha/WinZapp-macOS-x86_64.zip" length="337422574" type="application/octet-stream" sparkle:edSignature="RR4j67qW5j9hgqHSojJg23apktp406EFr7GPYOTbsRQ0i6SU/b4NfpUWahWL2txlUFESNf9/ooLDLFL/CPTtAQ=="></enclosure>
     </item>
     <item>
@@ -3899,15 +3938,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6553alpha/WinZapp-macOS-x86_64.zip" length="337407912" type="application/octet-stream" sparkle:edSignature="0sYJtRHYRLGXSNsmDxFhAeCdwKHYeDjf1ipZHx2thz5XKy8e2Lnqm0ppfMDLd2M44XiPHR08cy7wYrCXYO7ADw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6479alpha</title>
-      <pubDate>Mon, 28 Dec 2026 20:54:17 +0000</pubDate>
-      <sparkle:version>3.1.0.64791</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6479alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6479alpha/WinZapp-macOS-x86_64.zip" length="337116867" type="application/octet-stream" sparkle:edSignature="0A9ejitokU0pZU8M4qZAu9OlYFT9GWNWXN7+F21ZZyF8EnhOVaU209e0Jl8MxZujXR40a5uvcNxXS24n2ogUDw=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -5025,6 +5055,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: dy/ye77kfWPDK0az5HlAm8xMQSsscbJSFPe6Vw4nrL303VupE1uEwv9I75UoX78N8DrnDWlW0KTYfZmT4OJgBw==
-length: 1526107
+edSignature: nBiQ9EuGxV6ZCGCo6wzocjzgzWE7flb7erjbDJftbg30Jcfqc0TtptAq2BsdbU9XjlWI5Uk4d+ZwSdnGzzvXBw==
+length: 1533743
 -->
