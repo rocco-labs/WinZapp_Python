@@ -5,13 +5,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6633alpha</title>
-      <pubDate>Tue, 29 Dec 2026 04:42:56 +0000</pubDate>
-      <sparkle:version>3.1.0.66331</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6633alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6672alpha</title>
+      <pubDate>Tue, 29 Dec 2026 14:53:55 +0000</pubDate>
+      <sparkle:version>3.1.0.66721</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6672alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
+      <description xml:lang="en" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
+- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -19,7 +20,7 @@ WHAT'S NEW
 
 - Notifications: activating a notification opens the chat and puts focus on exactly the message the notification is about, not on the unread separator or another message; a message older than the loaded page is read from the database in the background.
 - Chats: if saving a chat's details (unread count, name, archive state, last message) fails, for example because the database is locked for a moment, WinZapp now keeps the chat pending and tries again a few times, and once more when it exits, instead of forgetting it.
-- Exit: if a voice message is being recorded (also paused), WinZapp now asks before exiting: "A voice message is being recorded. Discard the recording and exit?". Cancel is the default and keeps the recording going; "Discard and exit" stops it and deletes it, and never sends it. The question does not appear when Windows ends the session.
+- Exit: if a voice message is being recorded (also paused), WinZapp now asks before exiting: "A voice message is being recorded. Discard the recording and exit?". Cancel is the default and keeps the recording going; "Discard and exit" stops it and deletes it, and never sends it. The question does not appear when Windows ends the session. The question also appears when it is another open account that is recording, and names that account. Both questions have a "Don't show again" box, and each can be turned back on in Settings &gt; Interface, in the Confirmations list. If you check the box and choose "Discard and exit", recordings are discarded without asking from then on. The same questions appear before an update is installed, since that closes every account too; if you cancel, the update can be installed later.
 - Status bar: each piece of information is now its own sentence, with a full stop and a natural pause when read with NVDA+End, and the bar only says how many messages are selected when you really select them, not when you merely move the focus.
 - Status bar: when a voice message ends, the bar stops saying it is playing, says "Paused" while you pause it, and no longer shows a download or upload that has already finished or failed.
 - Status bar: WinZapp puts the bar back along the bottom edge of the window when it returns from the tray, is maximized or resized, so NVDA+End always reads the status bar and not another row.
@@ -404,7 +405,8 @@ FIXES
 - Shortcuts of option groups: Alt plus the letter in the name of a group of radio buttons, such as those in the Notifications category of Settings, now moves the focus to the chosen option of the group, and NVDA reads that shortcut together with the name of the group. Before, the letter did nothing and was not read. The shortcut of the chat list filter, in the archived list too, is now read as well.
 - Video calls (Neonize): the other person's picture could stay frozen for almost the whole call when packets were lost or arrived out of order. WinZapp now puts the packets back in order and keeps asking for a full picture until it arrives. The picture also keeps its proportion instead of being stretched, shows upright when the phone is turned, and no longer flickers.
 - Status: in the "My status" window, your videos now start by themselves and the picture fills the window, which opens maximized. Before, a video only appeared after pressing "Play/Pause status" and was shown in a small box.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
+- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -412,7 +414,7 @@ NOVIDADES
 
 - Notificações: ao ativar uma notificação, o WinZapp abre a conversa e coloca o foco exatamente na mensagem da notificação, e não no separador de não lidas nem em outra mensagem; uma mensagem mais antiga que a página carregada é lida do banco em segundo plano.
 - Conversas: se o salvamento dos dados de uma conversa (contagem de não lidas, nome, estado de arquivada, última mensagem) falhar, por exemplo porque o banco de dados ficou bloqueado por um instante, o WinZapp agora mantém a conversa pendente e tenta de novo algumas vezes, e mais uma vez ao sair, em vez de esquecê-la.
-- Sair: se uma mensagem de voz estiver sendo gravada (mesmo em pausa), o WinZapp agora pergunta antes de sair: "Uma mensagem de voz está sendo gravada. Descartar a gravação e sair?". Cancelar é o padrão e mantém a gravação; "Descartar e sair" para a gravação e a apaga, sem nunca enviá-la. A pergunta não aparece quando o Windows encerra a sessão.
+- Sair: se uma mensagem de voz estiver sendo gravada (mesmo em pausa), o WinZapp agora pergunta antes de sair: "Uma mensagem de voz está sendo gravada. Descartar a gravação e sair?". Cancelar é o padrão e mantém a gravação; "Descartar e sair" para a gravação e a apaga, sem nunca enviá-la. A pergunta não aparece quando o Windows encerra a sessão. A pergunta também aparece quando é outra conta aberta que está gravando, com o nome dela. As duas perguntas têm a caixa "Não mostrar novamente", e cada uma pode ser ligada de novo em Configurações &gt; Interface, na lista Confirmações. Se você marcar a caixa e escolher "Descartar e sair", a gravação passa a ser descartada sem perguntar. As mesmas perguntas aparecem antes de instalar uma atualização, que também fecha todas as contas; se você cancelar, a atualização pode ser instalada depois.
 - Barra de status: cada informação agora é uma frase própria, com ponto final e pausa natural na leitura com NVDA+End, e a barra só diz quantas mensagens estão selecionadas quando você realmente as seleciona, não quando apenas move o foco.
 - Barra de status: ao terminar uma mensagem de voz, a barra deixa de dizer que ela está tocando, passa a dizer "Pausado" quando você pausa e some o download ou envio que já acabou ou falhou.
 - Barra de status: o WinZapp recoloca a barra na borda inferior da janela quando ela volta da bandeja, é maximizada ou redimensionada, para que NVDA+End leia sempre a barra de status e não outra linha.
@@ -797,7 +799,8 @@ CORREÇÕES
 - Atalhos dos grupos de opções: Alt mais a letra do nome de um grupo de botões de opção, como os da categoria Notificações das Configurações, agora leva o foco à opção escolhida do grupo, e o NVDA lê esse atalho junto com o nome do grupo. Antes, a letra não fazia nada e não era lida. O filtro da lista de conversas, inclusive na lista das arquivadas, também passa a ter o seu atalho lido.
 - Chamadas de vídeo (Neonize): a imagem da outra pessoa podia ficar parada quase a ligação inteira quando pacotes se perdiam ou chegavam fora de ordem. O WinZapp agora reordena os pacotes e pede uma imagem completa até ela chegar. A imagem também mantém a proporção, sem ficar esticada, aparece em pé quando o celular está virado e não pisca mais.
 - Status: na janela "Meu status", os seus vídeos agora tocam sozinhos e a imagem ocupa a janela, que abre maximizada. Antes o vídeo só aparecia depois de apertar "Reproduzir/Pausar status" e ficava numa caixa pequena.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
+- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -805,7 +808,7 @@ NOVIDADES
 
 - Notificações: ao ativar uma notificação, o WinZapp abre a conversa e coloca o foco exatamente na mensagem da notificação, e não no separador de não lidas nem noutra mensagem; uma mensagem mais antiga do que a página carregada é lida da base de dados em segundo plano.
 - Conversas: se a gravação dos dados de uma conversa (contagem de não lidas, nome, estado de arquivada, última mensagem) falhar, por exemplo porque a base de dados ficou bloqueada por um instante, o WinZapp passa a manter a conversa pendente e tenta de novo algumas vezes, e mais uma vez ao sair, em vez de a esquecer.
-- Sair: se uma mensagem de voz estiver a ser gravada (mesmo em pausa), o WinZapp passa a perguntar antes de sair: "Está a ser gravada uma mensagem de voz. Descartar a gravação e sair?". Cancelar é a opção predefinida e mantém a gravação; "Descartar e sair" pára a gravação e apaga-a, sem nunca a enviar. A pergunta não aparece quando o Windows termina a sessão.
+- Sair: se uma mensagem de voz estiver a ser gravada (mesmo em pausa), o WinZapp passa a perguntar antes de sair: "Está a ser gravada uma mensagem de voz. Descartar a gravação e sair?". Cancelar é a opção predefinida e mantém a gravação; "Descartar e sair" pára a gravação e apaga-a, sem nunca a enviar. A pergunta não aparece quando o Windows termina a sessão. A pergunta também aparece quando é outra conta aberta que está a gravar, com o nome dela. As duas perguntas têm a caixa "Não mostrar novamente", e cada uma pode ser ativada de novo em Definições &gt; Interface, na lista Confirmações. Se marcar a caixa e escolher "Descartar e sair", a gravação passa a ser descartada sem perguntar. As mesmas perguntas aparecem antes de instalar uma atualização, que também fecha todas as contas; se cancelar, a atualização pode ser instalada mais tarde.
 - Barra de estado: cada informação passa a ser uma frase própria, com ponto final e pausa natural na leitura com NVDA+End, e a barra só indica quantas mensagens estão selecionadas quando as seleciona de facto, não quando apenas move o foco.
 - Barra de estado: ao terminar uma mensagem de voz, a barra deixa de dizer que está a tocar, passa a dizer "Em pausa" quando a pausa e deixa de mostrar a transferência ou o envio que já terminou ou falhou.
 - Barra de estado: o WinZapp volta a colocar a barra na margem inferior da janela quando esta regressa da área de notificação, é maximizada ou redimensionada, para que NVDA+End leia sempre a barra de estado e não outra linha.
@@ -1190,7 +1193,8 @@ CORREÇÕES
 - Atalhos dos grupos de opções: Alt mais a letra do nome de um grupo de botões de opção, como os da categoria Notificações das Definições, leva agora o foco à opção escolhida do grupo, e o NVDA lê esse atalho juntamente com o nome do grupo. Antes, a letra não fazia nada e não era lida. O filtro da lista de conversas, incluindo na lista das arquivadas, passa também a ter o seu atalho lido.
 - Chamadas de vídeo (Neonize): a imagem da outra pessoa podia ficar parada durante quase toda a chamada quando se perdiam pacotes ou chegavam fora de ordem. O WinZapp agora reordena os pacotes e pede uma imagem completa até ela chegar. A imagem também mantém a proporção, sem ficar esticada, aparece direita quando o telemóvel está rodado e já não pisca.
 - Estado: na janela "O meu estado", os seus vídeos passam a reproduzir-se sozinhos e a imagem ocupa a janela, que abre maximizada. Antes o vídeo só aparecia depois de premir "Reproduzir/Pausar estado" e ficava numa caixa pequena.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
+      <description xml:lang="es" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
+- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1198,7 +1202,7 @@ NOVEDADES
 
 - Notificaciones: al activar una notificación, WinZapp abre el chat y pone el foco exactamente en el mensaje de la notificación, y no en el separador de no leídos ni en otro mensaje; un mensaje más antiguo que la página cargada se lee de la base de datos en segundo plano.
 - Chats: si falla el guardado de los datos de un chat (contador de no leídos, nombre, estado de archivado, último mensaje), por ejemplo porque la base de datos quedó bloqueada un instante, WinZapp ahora mantiene el chat pendiente y lo intenta de nuevo varias veces, y una vez más al salir, en lugar de olvidarlo.
-- Salir: si se está grabando un mensaje de voz (incluso en pausa), WinZapp ahora pregunta antes de salir: "Se está grabando un mensaje de voz. ¿Descartar la grabación y salir?". Cancelar es la opción predeterminada y mantiene la grabación; "Descartar y salir" la detiene y la borra, sin enviarla nunca. La pregunta no aparece cuando Windows cierra la sesión.
+- Salir: si se está grabando un mensaje de voz (incluso en pausa), WinZapp ahora pregunta antes de salir: "Se está grabando un mensaje de voz. ¿Descartar la grabación y salir?". Cancelar es la opción predeterminada y mantiene la grabación; "Descartar y salir" la detiene y la borra, sin enviarla nunca. La pregunta no aparece cuando Windows cierra la sesión. La pregunta también aparece cuando la que está grabando es otra cuenta abierta, con el nombre de esa cuenta. Las dos preguntas tienen la casilla "No volver a mostrar", y cada una se puede volver a activar en Configuración &gt; Interfaz, en la lista Confirmaciones. Si marca la casilla y elige "Descartar y salir", a partir de entonces la grabación se descarta sin preguntar. Las mismas preguntas aparecen antes de instalar una actualización, que también cierra todas las cuentas; si cancela, la actualización se puede instalar más tarde.
 - Barra de estado: cada dato es ahora una frase propia, con punto final y una pausa natural al leerla con NVDA+End, y la barra solo indica cuántos mensajes están seleccionados cuando realmente los seleccionas, no cuando solo mueves el foco.
 - Barra de estado: al terminar un mensaje de voz, la barra deja de decir que se reproduce, dice "En pausa" cuando lo pausas y ya no muestra una descarga o un envío que terminó o falló.
 - Barra de estado: WinZapp vuelve a colocar la barra en el borde inferior de la ventana cuando vuelve de la bandeja, se maximiza o se cambia de tamaño, para que NVDA+End lea siempre la barra de estado y no otra fila.
@@ -1583,7 +1587,8 @@ CORRECCIONES
 - Atajos de los grupos de opciones: Alt más la letra del nombre de un grupo de botones de opción, como los de la categoría Notificaciones de Configuración, ahora lleva el foco a la opción elegida del grupo, y NVDA lee ese atajo junto con el nombre del grupo. Antes, la letra no hacía nada y no se leía. También se lee ahora el atajo del filtro de la lista de chats, incluida la de archivados.
 - Videollamadas (Neonize): la imagen de la otra persona podía quedarse congelada durante casi toda la llamada cuando se perdían paquetes o llegaban desordenados. WinZapp ahora reordena los paquetes y pide una imagen completa hasta que llega. La imagen además mantiene su proporción, sin estirarse, se ve derecha cuando el móvil está girado y ya no parpadea.
 - Estados: en la ventana "Mi estado", tus vídeos ahora se reproducen solos y la imagen ocupa la ventana, que se abre maximizada. Antes el vídeo solo aparecía al pulsar "Reproducir/Pausar estado" y se veía en un cuadro pequeño.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
+      <description xml:lang="pl" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
+- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1591,7 +1596,7 @@ NOWOŚCI
 
 - Powiadomienia: po aktywowaniu powiadomienia WinZapp otwiera czat i ustawia fokus dokładnie na wiadomości, której dotyczy powiadomienie, a nie na separatorze nieprzeczytanych ani na innej wiadomości; wiadomość starsza niż wczytana strona jest czytana z bazy danych w tle.
 - Czaty: jeśli zapis danych czatu (liczby nieprzeczytanych, nazwy, stanu archiwizacji, ostatniej wiadomości) się nie powiedzie, na przykład z powodu chwilowej blokady bazy danych, WinZapp zachowuje czat jako oczekujący i próbuje ponownie kilka razy oraz jeszcze raz przy zamykaniu, zamiast o nim zapomnieć.
-- Zamykanie: jeśli nagrywana jest wiadomość głosowa (także wstrzymana), WinZapp pyta przed zamknięciem: "Trwa nagrywanie wiadomości głosowej. Odrzucić nagranie i zakończyć?". Domyślnie wybrane jest Anuluj i nagrywanie trwa dalej; "Odrzuć i zakończ" zatrzymuje je i usuwa, nigdy go nie wysyłając. Pytanie nie pojawia się, gdy Windows kończy sesję.
+- Zamykanie: jeśli nagrywana jest wiadomość głosowa (także wstrzymana), WinZapp pyta przed zamknięciem: "Trwa nagrywanie wiadomości głosowej. Odrzucić nagranie i zakończyć?". Domyślnie wybrane jest Anuluj i nagrywanie trwa dalej; "Odrzuć i zakończ" zatrzymuje je i usuwa, nigdy go nie wysyłając. Pytanie nie pojawia się, gdy Windows kończy sesję. Pytanie pojawia się także wtedy, gdy nagrywanie trwa na innym otwartym koncie, i podaje nazwę tego konta. Oba pytania mają pole "Nie pokazuj ponownie", a każde z nich można ponownie włączyć w Ustawienia &gt; Interfejs, na liście Potwierdzenia. Po zaznaczeniu pola i wybraniu "Odrzuć i zakończ" nagranie jest odtąd odrzucane bez pytania. Te same pytania pojawiają się przed zainstalowaniem aktualizacji, która też zamyka wszystkie konta; po anulowaniu aktualizację można zainstalować później.
 - Pasek stanu: każda informacja jest teraz osobnym zdaniem, z kropką na końcu i naturalną pauzą przy czytaniu przez NVDA+End, a pasek podaje liczbę zaznaczonych wiadomości tylko wtedy, gdy rzeczywiście je zaznaczysz, a nie gdy tylko przesuniesz fokus.
 - Pasek stanu: gdy kończy się wiadomość głosowa, pasek przestaje mówić, że jest odtwarzana, mówi "Wstrzymano", gdy ją wstrzymasz, i nie pokazuje już pobierania ani wysyłania, które się skończyło lub nie powiodło.
 - Pasek stanu: WinZapp ustawia pasek z powrotem przy dolnej krawędzi okna, gdy wraca ono z zasobnika, jest maksymalizowane lub zmienia rozmiar, dzięki czemu NVDA+End zawsze czyta pasek stanu, a nie inny wiersz.
@@ -1976,7 +1981,8 @@ POPRAWKI
 - Skróty grup opcji: Alt i litera z nazwy grupy przycisków opcji, takiej jak te w kategorii Powiadomienia w Ustawieniach, przenosi teraz fokus na wybraną opcję grupy, a NVDA odczytuje ten skrót razem z nazwą grupy. Wcześniej litera nic nie robiła i nie była odczytywana. Odczytywany jest teraz także skrót filtra listy czatów, również na liście zarchiwizowanych.
 - Rozmowy wideo (Neonize): obraz drugiej osoby potrafił stać w miejscu przez prawie całą rozmowę, gdy pakiety ginęły lub docierały w złej kolejności. WinZapp porządkuje teraz pakiety i prosi o pełny obraz, aż on dotrze. Obraz zachowuje też proporcje zamiast się rozciągać, jest wyświetlany pionowo, gdy telefon jest obrócony, i już nie migocze.
 - Statusy: w oknie "Mój status" Twoje filmy odtwarzają się teraz same, a obraz wypełnia okno, które otwiera się zmaksymalizowane. Wcześniej film pojawiał się dopiero po naciśnięciu "Odtwórz/wstrzymaj status" i był wyświetlany w małym polu.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
+      <description xml:lang="tr" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
+- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -1984,7 +1990,7 @@ YENİLİKLER
 
 - Bildirimler: bir bildirimi etkinleştirdiğinizde WinZapp sohbeti açar ve odağı tam olarak bildirimin ait olduğu mesaja verir; okunmamış ayırıcısına ya da başka bir mesaja değil. Yüklenen sayfadan daha eski bir mesaj arka planda veritabanından okunur.
 - Sohbetler: bir sohbetin bilgilerinin (okunmamış sayısı, ad, arşiv durumu, son mesaj) kaydedilmesi başarısız olursa, örneğin veritabanı bir an kilitli kaldığı için, WinZapp artık sohbeti beklemede tutar ve birkaç kez, bir de çıkarken yeniden dener; onu unutmaz.
-- Çıkış: sesli bir mesaj kaydediliyorsa (duraklatılmış olsa bile) WinZapp artık çıkmadan önce sorar: "Sesli mesaj kaydediliyor. Kayıt silinsin ve çıkılsın mı?". Varsayılan düğme İptal'dir ve kayıt sürer; "Sil ve çık" kaydı durdurur ve siler, hiçbir zaman göndermez. Windows oturumu kapatırken bu soru sorulmaz.
+- Çıkış: sesli bir mesaj kaydediliyorsa (duraklatılmış olsa bile) WinZapp artık çıkmadan önce sorar: "Sesli mesaj kaydediliyor. Kayıt silinsin ve çıkılsın mı?". Varsayılan düğme İptal'dir ve kayıt sürer; "Sil ve çık" kaydı durdurur ve siler, hiçbir zaman göndermez. Windows oturumu kapatırken bu soru sorulmaz. Kaydı yapan açık olan başka bir hesapsa da bu soru sorulur ve o hesabın adı söylenir. İki soruda da "Tekrar gösterme" kutusu vardır; her biri Ayarlar &gt; Arayüz içindeki Onaylar listesinden yeniden açılabilir. Kutuyu işaretleyip "Sil ve çık" seçeneğini seçerseniz kayıt bundan sonra sorulmadan silinir. Bir güncelleme yüklenmeden önce de aynı sorular sorulur, çünkü bu da tüm hesapları kapatır; iptal ederseniz güncelleme daha sonra yüklenebilir.
 - Durum çubuğu: her bilgi artık kendi cümlesidir; sonunda nokta vardır ve NVDA+End ile okunurken doğal bir duraklama olur. Çubuk, seçili mesaj sayısını yalnızca mesajları gerçekten seçtiğinizde söyler, odağı sadece taşıdığınızda söylemez.
 - Durum çubuğu: sesli mesaj bittiğinde, çubuk artık çalıyor demez, duraklattığınızda "Duraklatıldı" der ve bitmiş ya da başarısız olmuş bir indirme veya gönderimi artık göstermez.
 - Durum çubuğu: pencere tepsiden döndüğünde, büyütüldüğünde veya yeniden boyutlandırıldığında WinZapp çubuğu pencerenin alt kenarına geri koyar; böylece NVDA+End her zaman durum çubuğunu okur, başka bir satırı değil.
@@ -2369,7 +2375,8 @@ DÜZELTMELER
 - Seçenek gruplarının kısayolları: Ayarlar'ın Bildirimler kategorisindekiler gibi bir seçenek düğmesi grubunun adındaki harf, Alt ile birlikte basıldığında artık odağı grubun seçili seçeneğine taşıyor ve NVDA bu kısayolu grubun adıyla birlikte okuyor. Önceden harf hiçbir şey yapmıyor ve okunmuyordu. Arşivlenenler listesindeki de dahil olmak üzere sohbet listesi filtresinin kısayolu da artık okunuyor.
 - Görüntülü aramalar (Neonize): paketler kaybolduğunda veya sırasız geldiğinde karşı tarafın görüntüsü neredeyse tüm arama boyunca donuk kalabiliyordu. WinZapp artık paketleri yeniden sıraya koyuyor ve tam bir görüntü gelene kadar istemeyi sürdürüyor. Görüntü ayrıca esnetilmeden oranını koruyor, telefon çevrildiğinde dik gösteriliyor ve artık titremiyor.
 - Durum: "Durumum" penceresinde videolarınız artık kendiliğinden oynatılıyor ve görüntü, ekranı kaplayacak şekilde açılan pencereyi dolduruyor. Önceden video yalnızca "Durumu Oynat/Duraklat" düğmesine basınca görünüyor ve küçük bir kutuda gösteriliyordu.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
+      <description xml:lang="ro" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
+- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2377,7 +2384,7 @@ NOUTĂȚI
 
 - Notificări: la activarea unei notificări, WinZapp deschide conversația și pune focalizarea exact pe mesajul notificării, nu pe separatorul de necitite și nici pe alt mesaj; un mesaj mai vechi decât pagina încărcată este citit din baza de date în fundal.
 - Conversații: dacă salvarea datelor unei conversații (numărul de necitite, numele, starea de arhivare, ultimul mesaj) eșuează, de exemplu pentru că baza de date a fost blocată o clipă, WinZapp păstrează acum conversația în așteptare și încearcă din nou de câteva ori, și încă o dată la ieșire, în loc să o uite.
-- Ieșire: dacă se înregistrează un mesaj vocal (chiar și în pauză), WinZapp întreabă acum înainte de ieșire: "Se înregistrează un mesaj vocal. Eliminați înregistrarea și ieșiți?". Anulează este opțiunea implicită și păstrează înregistrarea; "Eliminați și ieșiți" o oprește și o șterge, fără a o trimite vreodată. Întrebarea nu apare când Windows încheie sesiunea.
+- Ieșire: dacă se înregistrează un mesaj vocal (chiar și în pauză), WinZapp întreabă acum înainte de ieșire: "Se înregistrează un mesaj vocal. Eliminați înregistrarea și ieșiți?". Anulează este opțiunea implicită și păstrează înregistrarea; "Eliminați și ieșiți" o oprește și o șterge, fără a o trimite vreodată. Întrebarea nu apare când Windows încheie sesiunea. Întrebarea apare și când înregistrează un alt cont deschis, cu numele acelui cont. Ambele întrebări au caseta "Nu mai afișați", iar fiecare poate fi activată din nou în Setări &gt; Interfață, în lista Confirmări. Dacă bifați caseta și alegeți "Eliminați și ieșiți", de atunci înregistrarea este eliminată fără întrebare. Aceleași întrebări apar înainte de instalarea unei actualizări, care închide și ea toate conturile; dacă anulați, actualizarea poate fi instalată mai târziu.
 - Bara de stare: fiecare informație este acum o propoziție separată, cu punct la final și o pauză naturală la citirea cu NVDA+End, iar bara spune câte mesaje sunt selectate doar când le selectați cu adevărat, nu când mutați doar focalizarea.
 - Bara de stare: când se termină un mesaj vocal, bara nu mai spune că se redă, spune "Întrerupt" când îl puneți în pauză și nu mai arată o descărcare sau o trimitere deja terminată sau eșuată.
 - Bara de stare: WinZapp pune bara înapoi pe marginea de jos a ferestrei când aceasta revine din bara de sistem, este maximizată sau redimensionată, astfel încât NVDA+End citește mereu bara de stare, nu alt rând.
@@ -2762,7 +2769,8 @@ CORECTĂRI
 - Scurtăturile grupurilor de opțiuni: Alt plus litera din numele unui grup de butoane de opțiune, precum cele din categoria Notificări din Setări, mută acum focusul pe opțiunea aleasă a grupului, iar NVDA citește această scurtătură împreună cu numele grupului. Înainte, litera nu făcea nimic și nu era citită. Acum este citită și scurtătura filtrului listei de conversații, inclusiv în lista celor arhivate.
 - Apeluri video (Neonize): imaginea celeilalte persoane putea rămâne blocată aproape tot apelul când se pierdeau pachete sau ajungeau în altă ordine. WinZapp pune acum pachetele la loc în ordine și cere o imagine completă până când aceasta ajunge. Imaginea își păstrează și proporția în loc să fie întinsă, apare dreaptă când telefonul este rotit și nu mai pâlpâie.
 - Stare: în fereastra "Starea mea", videoclipurile dvs. pornesc acum singure, iar imaginea umple fereastra, care se deschide maximizată. Înainte, videoclipul apărea doar după apăsarea butonului "Redă/întrerupe starea" și era afișat într-o casetă mică.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
+      <description xml:lang="ar" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
+- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2770,7 +2778,7 @@ CORECTĂRI
 
 - الإشعارات: عند تفعيل إشعار يفتح WinZapp الدردشة ويضع التركيز على الرسالة التي يخصها الإشعار تحديدًا، لا على فاصل الرسائل غير المقروءة ولا على رسالة أخرى؛ وتُقرأ الرسالة الأقدم من الصفحة المحمّلة من قاعدة البيانات في الخلفية.
 - الدردشات: إذا فشل حفظ بيانات دردشة (عدد غير المقروء، الاسم، حالة الأرشفة، آخر رسالة)، مثلًا لأن قاعدة البيانات كانت مقفلة للحظة، يُبقي WinZapp الدردشة معلّقة ويعيد المحاولة عدة مرات ثم مرة أخيرة عند الخروج، بدل أن ينساها.
-- الخروج: إذا كانت رسالة صوتية قيد التسجيل (حتى لو كانت متوقفة مؤقتًا)، يسأل WinZapp الآن قبل الخروج: "يجري تسجيل رسالة صوتية. هل تريد تجاهل التسجيل والخروج؟". الخيار الافتراضي هو إلغاء ويستمر التسجيل؛ أما "تجاهل التسجيل والخروج" فيوقفه ويحذفه ولا يرسله أبدًا. لا يظهر السؤال عندما ينهي Windows الجلسة.
+- الخروج: إذا كانت رسالة صوتية قيد التسجيل (حتى لو كانت متوقفة مؤقتًا)، يسأل WinZapp الآن قبل الخروج: "يجري تسجيل رسالة صوتية. هل تريد تجاهل التسجيل والخروج؟". الخيار الافتراضي هو إلغاء ويستمر التسجيل؛ أما "تجاهل التسجيل والخروج" فيوقفه ويحذفه ولا يرسله أبدًا. لا يظهر السؤال عندما ينهي Windows الجلسة. يظهر السؤال أيضًا عندما يكون التسجيل جاريًا في حساب آخر مفتوح، مع ذكر اسم ذلك الحساب. في كلا السؤالين مربع "لا تظهر مرة أخرى"، ويمكن إعادة تفعيل كل منهما من الإعدادات &gt; واجهة المستخدم، في قائمة التأكيدات. إذا حددت المربع واخترت "تجاهل التسجيل والخروج"، فسيتم تجاهل التسجيل من ذلك الحين دون سؤال. يظهر السؤالان نفساهما قبل تثبيت أي تحديث، لأنه يغلق جميع الحسابات أيضًا؛ وإذا ألغيت، فيمكن تثبيت التحديث لاحقًا.
 - شريط الحالة: أصبحت كل معلومة جملة مستقلة تنتهي بنقطة وتُقرأ بوقفة طبيعية عبر NVDA+End، ولا يذكر الشريط عدد الرسائل المحددة إلا عندما تحددها فعلًا، لا عندما تنقل التركيز فقط.
 - شريط الحالة: عند انتهاء رسالة صوتية، لا يقول الشريط إنها قيد التشغيل، ويقول "متوقف مؤقتًا" عند إيقافها مؤقتًا، ولا يعرض تنزيلًا أو إرسالًا انتهى أو فشل.
 - شريط الحالة: يعيد WinZapp الشريط إلى الحافة السفلية للنافذة عند عودتها من منطقة الإشعارات أو تكبيرها أو تغيير حجمها، فيقرأ NVDA+End شريط الحالة دائمًا لا صفًا آخر.
@@ -3155,7 +3163,8 @@ CORECTĂRI
 - اختصارات مجموعات الخيارات: الضغط على Alt مع الحرف الموجود في اسم مجموعة من أزرار الاختيار، مثل مجموعات فئة الإشعارات في الإعدادات، ينقل التركيز الآن إلى الخيار المحدد في المجموعة، ويقرأ NVDA هذا الاختصار مع اسم المجموعة. وفي السابق لم يكن الحرف يفعل شيئًا ولم يكن يُقرأ. كما أصبح اختصار عامل تصفية قائمة الدردشات يُقرأ أيضًا، بما في ذلك في قائمة الدردشات المؤرشفة.
 - مكالمات الفيديو (Neonize): كانت صورة الطرف الآخر قد تبقى متجمدة طوال المكالمة تقريبًا عند ضياع الحزم أو وصولها بغير ترتيب. أصبح WinZapp الآن يعيد ترتيب الحزم ويطلب صورة كاملة إلى أن تصل. كما تحافظ الصورة على أبعادها دون تمدد، وتظهر معتدلة عندما يكون الهاتف مُدارًا، ولم تعد ترمش.
 - الحالة: في نافذة "حالتي" أصبحت مقاطع الفيديو الخاصة بك تعمل تلقائيًا وتملأ الصورة النافذة التي تُفتح بحجمها الأقصى. كان الفيديو سابقًا لا يظهر إلا بعد الضغط على "تشغيل/إيقاف الحالة مؤقتًا" ويُعرض في مربع صغير.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
+      <description xml:lang="it" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
+- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
@@ -3163,7 +3172,7 @@ NOVITÀ
 
 - Notifiche: attivando una notifica, WinZapp apre la chat e porta il focus esattamente sul messaggio della notifica, non sul separatore dei non letti né su un altro messaggio; un messaggio più vecchio della pagina caricata viene letto dal database in background.
 - Chat: se il salvataggio dei dati di una chat (conteggio dei non letti, nome, stato di archiviazione, ultimo messaggio) non riesce, ad esempio perché il database è bloccato per un attimo, WinZapp ora tiene la chat in sospeso e riprova alcune volte, e ancora una volta all'uscita, invece di dimenticarla.
-- Uscita: se un messaggio vocale è in registrazione (anche in pausa), WinZapp ora chiede conferma prima di uscire: "È in corso la registrazione di un messaggio vocale. Eliminare la registrazione e uscire?". Annulla è il predefinito e lascia proseguire la registrazione; "Elimina ed esci" la ferma e la cancella, senza mai inviarla. La domanda non compare quando Windows termina la sessione.
+- Uscita: se un messaggio vocale è in registrazione (anche in pausa), WinZapp ora chiede conferma prima di uscire: "È in corso la registrazione di un messaggio vocale. Eliminare la registrazione e uscire?". Annulla è il predefinito e lascia proseguire la registrazione; "Elimina ed esci" la ferma e la cancella, senza mai inviarla. La domanda non compare quando Windows termina la sessione. La domanda compare anche quando a registrare è un altro account aperto, con il nome di quell'account. Entrambe le domande hanno la casella "Non mostrare più", e ciascuna si può riattivare in Impostazioni &gt; Interfaccia, nell'elenco Conferme. Se selezioni la casella e scegli "Elimina ed esci", da quel momento la registrazione viene eliminata senza chiedere. Le stesse domande compaiono prima di installare un aggiornamento, che chiude anch'esso tutti gli account; se annulli, l'aggiornamento si può installare in seguito.
 - Barra di stato: ogni informazione è ora una frase a sé, con il punto finale e una pausa naturale nella lettura con NVDA+Fine, e la barra indica quanti messaggi sono selezionati solo quando li selezioni davvero, non quando sposti soltanto il focus.
 - Barra di stato: quando un messaggio vocale finisce, la barra non dice più che è in riproduzione, dice "In pausa" quando lo metti in pausa e non mostra più un download o un invio già terminato o fallito.
 - Barra di stato: WinZapp rimette la barra lungo il bordo inferiore della finestra quando torna dall'area di notifica, viene ingrandita o ridimensionata, così NVDA+Fine legge sempre la barra di stato e non un'altra riga.
@@ -3548,7 +3557,8 @@ CORREZIONI
 - Scorciatoie dei gruppi di opzioni: Alt più la lettera del nome di un gruppo di pulsanti di opzione, come quelli della categoria Notifiche delle Impostazioni, ora porta il focus sull'opzione scelta del gruppo, e NVDA legge questa scorciatoia insieme al nome del gruppo. Prima la lettera non faceva nulla e non veniva letta. Ora viene letta anche la scorciatoia del filtro dell'elenco delle chat, anche in quello delle archiviate.
 - Videochiamate (Neonize): l'immagine dell'altra persona poteva restare bloccata per quasi tutta la chiamata quando dei pacchetti andavano persi o arrivavano in disordine. Ora WinZapp rimette in ordine i pacchetti e continua a chiedere un'immagine completa finché non arriva. L'immagine inoltre mantiene le proporzioni senza essere allungata, appare dritta quando il telefono è ruotato e non sfarfalla più.
 - Stato: nella finestra "Il Mio Stato" i tuoi video ora partono da soli e l'immagine riempie la finestra, che si apre ingrandita. Prima il video compariva solo dopo aver premuto "Stato Riproduzione/Pausa" ed era mostrato in un riquadro piccolo.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Stop playback immediately when the exit is confirmed (#1427)
+      <description xml:lang="cs" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
+- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -3556,7 +3566,7 @@ NOVINKY
 
 - Oznámení: po aktivaci oznámení WinZapp otevře chat a přesune fokus přesně na zprávu, ke které oznámení patří, ne na oddělovač nepřečtených ani na jinou zprávu; zpráva starší než načtená stránka se na pozadí přečte z databáze.
 - Chaty: pokud se nepodaří uložit údaje chatu (počet nepřečtených, název, stav archivace, poslední zpráva), například protože je databáze na okamžik zamčená, WinZapp jej nyní ponechá čekající a zkusí to znovu několikrát a ještě jednou při ukončení, místo aby na něj zapomněl.
-- Ukončení: pokud se nahrává hlasová zpráva (i pozastavená), WinZapp se nyní před ukončením zeptá: "Nahrává se hlasová zpráva. Zahodit nahrávku a ukončit aplikaci?". Výchozí je Zrušit a nahrávání pokračuje; "Zahodit a ukončit" nahrávání zastaví a smaže, nikdy ho neodešle. Při ukončení relace systémem Windows se otázka nezobrazí.
+- Ukončení: pokud se nahrává hlasová zpráva (i pozastavená), WinZapp se nyní před ukončením zeptá: "Nahrává se hlasová zpráva. Zahodit nahrávku a ukončit aplikaci?". Výchozí je Zrušit a nahrávání pokračuje; "Zahodit a ukončit" nahrávání zastaví a smaže, nikdy ho neodešle. Při ukončení relace systémem Windows se otázka nezobrazí. Otázka se zobrazí i tehdy, když nahrává jiný otevřený účet, a uvede jeho název. Obě otázky mají políčko "Už nezobrazovat" a každou lze znovu zapnout v Nastavení &gt; Rozhraní, v seznamu Potvrzení. Když políčko zaškrtnete a zvolíte "Zahodit a ukončit", nahrávka se od té chvíle zahodí bez dotazu. Stejné otázky se zobrazí i před instalací aktualizace, která také zavře všechny účty; když akci zrušíte, aktualizaci lze nainstalovat později.
 - Stavový řádek: každá informace je nyní samostatná věta s tečkou na konci a přirozenou pauzou při čtení pomocí NVDA+End a řádek uvádí počet vybraných zpráv, jen když je skutečně vyberete, ne když pouze přesunete fokus.
 - Stavový řádek: když hlasová zpráva skončí, řádek už neříká, že se přehrává, při pozastavení říká "Pozastaveno" a už nezobrazuje stahování nebo odesílání, které skončilo nebo selhalo.
 - Stavový řádek: WinZapp vrátí řádek k dolnímu okraji okna, když se okno vrátí z oznamovací oblasti, je maximalizováno nebo mu je změněna velikost, takže NVDA+End vždy přečte stavový řádek, a ne jiný řádek.
@@ -3941,6 +3951,15 @@ OPRAVY
 - Zkratky skupin voleb: Alt a písmeno z názvu skupiny přepínačů, například těch v kategorii Oznámení v Nastavení, nyní přesune fokus na vybranou volbu skupiny a NVDA tuto zkratku čte spolu s názvem skupiny. Dříve písmeno nedělalo nic a nečetlo se. Nově se čte i zkratka filtru seznamu chatů, a to i v seznamu archivovaných.
 - Videohovory (Neonize): obraz druhé osoby mohl zůstat téměř po celý hovor zamrzlý, když se ztratily pakety nebo dorazily mimo pořadí. WinZapp nyní pakety seřadí a žádá o úplný obraz, dokud nedorazí. Obraz si také zachovává poměr stran a neroztahuje se, zobrazuje se nastojato, když je telefon otočený, a už nebliká.
 - Statusy: v okně "Můj status" se vaše videa nyní přehrávají sama a obraz vyplní okno, které se otevře maximalizované. Dříve se video zobrazilo až po stisknutí "Přehrát/pozastavit status" a bylo v malém rámečku.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6672alpha/WinZapp-macOS-arm64.zip" length="305226310" type="application/octet-stream" sparkle:edSignature="MeoK/TI/pwGriI7Bz/czR9ydDWE+rehhRutPhTa03SZi3RSusoppKZJ7qXdQNX17jEaIH1ao+C0XRkLM48gaDA=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6633alpha</title>
+      <pubDate>Tue, 29 Dec 2026 04:42:56 +0000</pubDate>
+      <sparkle:version>3.1.0.66331</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6633alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6633alpha/WinZapp-macOS-arm64.zip" length="305205041" type="application/octet-stream" sparkle:edSignature="HUMgRnuNhNi8wfDWhY/4pLC0UMRxTcyY4vP88Usvyxsw3fQkpgzxjJWuUJCTasL/FA6n+WI+KFOEysVey6T6CQ=="></enclosure>
     </item>
     <item>
@@ -3969,15 +3988,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6595alpha/WinZapp-macOS-arm64.zip" length="305159354" type="application/octet-stream" sparkle:edSignature="5BGWYfL+PkJTE/IA1VP7DKij2/JcEB8gqBr4HUpAj5Toam9KOTKq2h9yNooAhQd2gPc6fgBzszE0qxGpVzH4DQ=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6577alpha</title>
-      <pubDate>Mon, 28 Dec 2026 23:56:24 +0000</pubDate>
-      <sparkle:version>3.1.0.65771</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6577alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6577alpha/WinZapp-macOS-arm64.zip" length="305144051" type="application/octet-stream" sparkle:edSignature="7PLfhkxBLr/8N4RIfViWRAbBj5a1Sr5qcmefTDryMFJHcI0TsXlCaNc0V7q55b3GsNy0wmA86uhCdFVZTvPvBA=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -5095,6 +5105,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: lONnLm9qNNApAtZhsgMuiYzVZXq2udDKyGKHFBUsEfsmmSv/sjf9kFE4Drs52Hxvu4SSCJi95XZ8LI3WfdVKDA==
-length: 1546086
+edSignature: sbpmlJekq35eKwV1yiCBhhaUbGbt9D2E0/f++DXHmgbONPfP+lwSm9ItUhfNeNS0ed1ExQlioPvKjydUB4xGBQ==
+length: 1552243
 -->
