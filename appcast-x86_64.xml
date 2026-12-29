@@ -5,14 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6672alpha</title>
-      <pubDate>Tue, 29 Dec 2026 14:53:56 +0000</pubDate>
-      <sparkle:version>3.1.0.66721</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6672alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6692alpha</title>
+      <pubDate>Tue, 29 Dec 2026 16:14:19 +0000</pubDate>
+      <sparkle:version>3.1.0.66921</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6692alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
-- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
+      <description xml:lang="en" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -404,9 +403,10 @@ FIXES
 - Dark mode (PR 1410, by tareh7z): check boxes and radio buttons again tell the screen reader what they are and whether they are checked. Before, that information was lost with dark mode on. For this, WinZapp now uses wxPython 4.4.0.
 - Shortcuts of option groups: Alt plus the letter in the name of a group of radio buttons, such as those in the Notifications category of Settings, now moves the focus to the chosen option of the group, and NVDA reads that shortcut together with the name of the group. Before, the letter did nothing and was not read. The shortcut of the chat list filter, in the archived list too, is now read as well.
 - Video calls (Neonize): the other person's picture could stay frozen for almost the whole call when packets were lost or arrived out of order. WinZapp now puts the packets back in order and keeps asking for a full picture until it arrives. The picture also keeps its proportion instead of being stretched, shows upright when the phone is turned, and no longer flickers.
-- Status: in the "My status" window, your videos now start by themselves and the picture fills the window, which opens maximized. Before, a video only appeared after pressing "Play/Pause status" and was shown in a small box.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
-- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
+- Status: in the "My status" window, your videos now start by themselves and the picture fills the window, which opens maximized. Before, a video only appeared after pressing "Play/Pause status" and was shown in a small box.
+- Meta AI (WPPConnect): accepting the terms of service in WinZapp's window is now really recorded with WhatsApp, as on Neonize. Before, it could look accepted and the message still be refused, with the notice asking you to accept the terms on your phone (issue 1428).
+- Notifications: the "✉️ N unread messages" line now comes after a line break, so the screen reader does not read it together with the text of the message received.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -798,9 +798,10 @@ CORREÇÕES
 - Modo escuro (PR 1410, de tareh7z): as caixas de seleção e os botões de opção voltam a informar ao leitor de tela o que são e se estão marcados. Antes, com o modo escuro ligado, essa informação se perdia. Para isso, o WinZapp passou a usar o wxPython 4.4.0.
 - Atalhos dos grupos de opções: Alt mais a letra do nome de um grupo de botões de opção, como os da categoria Notificações das Configurações, agora leva o foco à opção escolhida do grupo, e o NVDA lê esse atalho junto com o nome do grupo. Antes, a letra não fazia nada e não era lida. O filtro da lista de conversas, inclusive na lista das arquivadas, também passa a ter o seu atalho lido.
 - Chamadas de vídeo (Neonize): a imagem da outra pessoa podia ficar parada quase a ligação inteira quando pacotes se perdiam ou chegavam fora de ordem. O WinZapp agora reordena os pacotes e pede uma imagem completa até ela chegar. A imagem também mantém a proporção, sem ficar esticada, aparece em pé quando o celular está virado e não pisca mais.
-- Status: na janela "Meu status", os seus vídeos agora tocam sozinhos e a imagem ocupa a janela, que abre maximizada. Antes o vídeo só aparecia depois de apertar "Reproduzir/Pausar status" e ficava numa caixa pequena.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
-- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
+- Status: na janela "Meu status", os seus vídeos agora tocam sozinhos e a imagem ocupa a janela, que abre maximizada. Antes o vídeo só aparecia depois de apertar "Reproduzir/Pausar status" e ficava numa caixa pequena.
+- Meta AI (WPPConnect): o aceite dos termos de serviço feito na janela do WinZapp agora é registrado de fato no WhatsApp, como no Neonize. Antes podia parecer aceito e a mensagem ainda ser recusada, com o aviso para aceitar os termos no celular (issue 1428).
+- Notificações: a linha "✉️ N mensagens não lidas" agora vem depois de uma quebra de linha, para o leitor de telas não a ler junto com o texto da mensagem recebida.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -1192,9 +1193,10 @@ CORREÇÕES
 - Modo escuro (PR 1410, de tareh7z): as caixas de verificação e os botões de opção voltam a indicar ao leitor de ecrã o que são e se estão marcados. Antes, com o modo escuro ligado, essa informação perdia-se. Para isso, o WinZapp passou a usar o wxPython 4.4.0.
 - Atalhos dos grupos de opções: Alt mais a letra do nome de um grupo de botões de opção, como os da categoria Notificações das Definições, leva agora o foco à opção escolhida do grupo, e o NVDA lê esse atalho juntamente com o nome do grupo. Antes, a letra não fazia nada e não era lida. O filtro da lista de conversas, incluindo na lista das arquivadas, passa também a ter o seu atalho lido.
 - Chamadas de vídeo (Neonize): a imagem da outra pessoa podia ficar parada durante quase toda a chamada quando se perdiam pacotes ou chegavam fora de ordem. O WinZapp agora reordena os pacotes e pede uma imagem completa até ela chegar. A imagem também mantém a proporção, sem ficar esticada, aparece direita quando o telemóvel está rodado e já não pisca.
-- Estado: na janela "O meu estado", os seus vídeos passam a reproduzir-se sozinhos e a imagem ocupa a janela, que abre maximizada. Antes o vídeo só aparecia depois de premir "Reproduzir/Pausar estado" e ficava numa caixa pequena.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
-- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
+- Estado: na janela "O meu estado", os seus vídeos passam a reproduzir-se sozinhos e a imagem ocupa a janela, que abre maximizada. Antes o vídeo só aparecia depois de premir "Reproduzir/Pausar estado" e ficava numa caixa pequena.
+- Meta AI (WPPConnect): a aceitação dos termos de serviço feita na janela do WinZapp passa a ficar de facto registada no WhatsApp, como no Neonize. Antes podia parecer aceite e a mensagem ainda ser recusada, com o aviso para aceitar os termos no telemóvel (issue 1428).
+- Notificações: a linha "✉️ N mensagens não lidas" passa a vir depois de uma quebra de linha, para o leitor de ecrã não a ler junto com o texto da mensagem recebida.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1586,9 +1588,10 @@ CORRECCIONES
 - Modo oscuro (PR 1410, de tareh7z): las casillas y los botones de opción vuelven a indicar al lector de pantalla qué son y si están marcados. Antes, con el modo oscuro activado, esa información se perdía. Para ello, WinZapp usa ahora wxPython 4.4.0.
 - Atajos de los grupos de opciones: Alt más la letra del nombre de un grupo de botones de opción, como los de la categoría Notificaciones de Configuración, ahora lleva el foco a la opción elegida del grupo, y NVDA lee ese atajo junto con el nombre del grupo. Antes, la letra no hacía nada y no se leía. También se lee ahora el atajo del filtro de la lista de chats, incluida la de archivados.
 - Videollamadas (Neonize): la imagen de la otra persona podía quedarse congelada durante casi toda la llamada cuando se perdían paquetes o llegaban desordenados. WinZapp ahora reordena los paquetes y pide una imagen completa hasta que llega. La imagen además mantiene su proporción, sin estirarse, se ve derecha cuando el móvil está girado y ya no parpadea.
-- Estados: en la ventana "Mi estado", tus vídeos ahora se reproducen solos y la imagen ocupa la ventana, que se abre maximizada. Antes el vídeo solo aparecía al pulsar "Reproducir/Pausar estado" y se veía en un cuadro pequeño.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
-- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
+- Estados: en la ventana "Mi estado", tus vídeos ahora se reproducen solos y la imagen ocupa la ventana, que se abre maximizada. Antes el vídeo solo aparecía al pulsar "Reproducir/Pausar estado" y se veía en un cuadro pequeño.
+- Meta AI (WPPConnect): la aceptación de los términos de servicio en la ventana de WinZapp ahora queda registrada de verdad en WhatsApp, como en Neonize. Antes podía parecer aceptada y el mensaje seguir siendo rechazado, con el aviso de aceptar los términos en el teléfono (issue 1428).
+- Notificaciones: la línea "✉️ N mensajes no leídos" ahora va después de un salto de línea, para que el lector de pantalla no la lea junto con el texto del mensaje recibido.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1980,9 +1983,10 @@ POPRAWKI
 - Tryb ciemny (PR 1410, autor: tareh7z): pola wyboru i przyciski opcji znów przekazują czytnikowi ekranu, czym są i czy są zaznaczone. Wcześniej przy włączonym trybie ciemnym ta informacja ginęła. W tym celu WinZapp korzysta teraz z wxPython 4.4.0.
 - Skróty grup opcji: Alt i litera z nazwy grupy przycisków opcji, takiej jak te w kategorii Powiadomienia w Ustawieniach, przenosi teraz fokus na wybraną opcję grupy, a NVDA odczytuje ten skrót razem z nazwą grupy. Wcześniej litera nic nie robiła i nie była odczytywana. Odczytywany jest teraz także skrót filtra listy czatów, również na liście zarchiwizowanych.
 - Rozmowy wideo (Neonize): obraz drugiej osoby potrafił stać w miejscu przez prawie całą rozmowę, gdy pakiety ginęły lub docierały w złej kolejności. WinZapp porządkuje teraz pakiety i prosi o pełny obraz, aż on dotrze. Obraz zachowuje też proporcje zamiast się rozciągać, jest wyświetlany pionowo, gdy telefon jest obrócony, i już nie migocze.
-- Statusy: w oknie "Mój status" Twoje filmy odtwarzają się teraz same, a obraz wypełnia okno, które otwiera się zmaksymalizowane. Wcześniej film pojawiał się dopiero po naciśnięciu "Odtwórz/wstrzymaj status" i był wyświetlany w małym polu.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
-- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
+- Statusy: w oknie "Mój status" Twoje filmy odtwarzają się teraz same, a obraz wypełnia okno, które otwiera się zmaksymalizowane. Wcześniej film pojawiał się dopiero po naciśnięciu "Odtwórz/wstrzymaj status" i był wyświetlany w małym polu.
+- Meta AI (WPPConnect): akceptacja warunków korzystania z usługi w oknie WinZapp jest teraz naprawdę zapisywana w WhatsApp, tak jak w Neonize. Wcześniej mogła wyglądać na przyjętą, a wiadomość i tak była odrzucana z komunikatem, by zaakceptować warunki na telefonie (issue 1428).
+- Powiadomienia: wiersz "✉️ N nieprzeczytanych wiadomości" pojawia się teraz po podziale wiersza, dzięki czemu czytnik ekranu nie odczytuje go razem z treścią otrzymanej wiadomości.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -2374,9 +2378,10 @@ DÜZELTMELER
 - Koyu mod (PR 1410, tareh7z'den): onay kutuları ve seçenek düğmeleri, ekran okuyucuya ne olduklarını ve işaretli olup olmadıklarını yeniden bildiriyor. Önceden koyu mod açıkken bu bilgi kayboluyordu. Bunun için WinZapp artık wxPython 4.4.0 kullanıyor.
 - Seçenek gruplarının kısayolları: Ayarlar'ın Bildirimler kategorisindekiler gibi bir seçenek düğmesi grubunun adındaki harf, Alt ile birlikte basıldığında artık odağı grubun seçili seçeneğine taşıyor ve NVDA bu kısayolu grubun adıyla birlikte okuyor. Önceden harf hiçbir şey yapmıyor ve okunmuyordu. Arşivlenenler listesindeki de dahil olmak üzere sohbet listesi filtresinin kısayolu da artık okunuyor.
 - Görüntülü aramalar (Neonize): paketler kaybolduğunda veya sırasız geldiğinde karşı tarafın görüntüsü neredeyse tüm arama boyunca donuk kalabiliyordu. WinZapp artık paketleri yeniden sıraya koyuyor ve tam bir görüntü gelene kadar istemeyi sürdürüyor. Görüntü ayrıca esnetilmeden oranını koruyor, telefon çevrildiğinde dik gösteriliyor ve artık titremiyor.
-- Durum: "Durumum" penceresinde videolarınız artık kendiliğinden oynatılıyor ve görüntü, ekranı kaplayacak şekilde açılan pencereyi dolduruyor. Önceden video yalnızca "Durumu Oynat/Duraklat" düğmesine basınca görünüyor ve küçük bir kutuda gösteriliyordu.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
-- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
+- Durum: "Durumum" penceresinde videolarınız artık kendiliğinden oynatılıyor ve görüntü, ekranı kaplayacak şekilde açılan pencereyi dolduruyor. Önceden video yalnızca "Durumu Oynat/Duraklat" düğmesine basınca görünüyor ve küçük bir kutuda gösteriliyordu.
+- Meta AI (WPPConnect): WinZapp penceresinde hizmet koşullarını kabul etmeniz artık Neonize'da olduğu gibi WhatsApp'a gerçekten kaydediliyor. Daha önce kabul edilmiş gibi görünüp mesaj yine de reddedilebiliyor ve koşulları telefonunuzda kabul etmenizi isteyen uyarı çıkabiliyordu (issue 1428).
+- Bildirimler: "✉️ N okunmamış mesaj" satırı artık bir satır sonundan sonra geliyor; böylece ekran okuyucu onu gelen mesajın metniyle birlikte okumuyor.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2768,9 +2773,10 @@ CORECTĂRI
 - Mod întunecat (PR 1410, de la tareh7z): casetele de selectare și butoanele de opțiune îi comunică din nou cititorului de ecran ce sunt și dacă sunt bifate. Înainte, cu modul întunecat activat, această informație se pierdea. Pentru aceasta, WinZapp folosește acum wxPython 4.4.0.
 - Scurtăturile grupurilor de opțiuni: Alt plus litera din numele unui grup de butoane de opțiune, precum cele din categoria Notificări din Setări, mută acum focusul pe opțiunea aleasă a grupului, iar NVDA citește această scurtătură împreună cu numele grupului. Înainte, litera nu făcea nimic și nu era citită. Acum este citită și scurtătura filtrului listei de conversații, inclusiv în lista celor arhivate.
 - Apeluri video (Neonize): imaginea celeilalte persoane putea rămâne blocată aproape tot apelul când se pierdeau pachete sau ajungeau în altă ordine. WinZapp pune acum pachetele la loc în ordine și cere o imagine completă până când aceasta ajunge. Imaginea își păstrează și proporția în loc să fie întinsă, apare dreaptă când telefonul este rotit și nu mai pâlpâie.
-- Stare: în fereastra "Starea mea", videoclipurile dvs. pornesc acum singure, iar imaginea umple fereastra, care se deschide maximizată. Înainte, videoclipul apărea doar după apăsarea butonului "Redă/întrerupe starea" și era afișat într-o casetă mică.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
-- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
+- Stare: în fereastra "Starea mea", videoclipurile dvs. pornesc acum singure, iar imaginea umple fereastra, care se deschide maximizată. Înainte, videoclipul apărea doar după apăsarea butonului "Redă/întrerupe starea" și era afișat într-o casetă mică.
+- Meta AI (WPPConnect): acceptarea termenilor de utilizare în fereastra WinZapp este acum înregistrată cu adevărat în WhatsApp, ca în Neonize. Înainte putea părea acceptată, iar mesajul era totuși refuzat, cu avertismentul de a accepta termenii pe telefon (issue 1428).
+- Notificări: linia "✉️ N mesaje necitite" vine acum după o întrerupere de rând, pentru ca cititorul de ecran să nu o citească împreună cu textul mesajului primit.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -3162,9 +3168,10 @@ CORECTĂRI
 - الوضع الداكن (PR 1410، من tareh7z): عادت خانات الاختيار وأزرار الاختيار تُخبر قارئ الشاشة بنوعها وبما إذا كانت محددة. وفي السابق كانت هذه المعلومة تضيع عند تفعيل الوضع الداكن. ولهذا أصبح WinZapp يستخدم wxPython 4.4.0.
 - اختصارات مجموعات الخيارات: الضغط على Alt مع الحرف الموجود في اسم مجموعة من أزرار الاختيار، مثل مجموعات فئة الإشعارات في الإعدادات، ينقل التركيز الآن إلى الخيار المحدد في المجموعة، ويقرأ NVDA هذا الاختصار مع اسم المجموعة. وفي السابق لم يكن الحرف يفعل شيئًا ولم يكن يُقرأ. كما أصبح اختصار عامل تصفية قائمة الدردشات يُقرأ أيضًا، بما في ذلك في قائمة الدردشات المؤرشفة.
 - مكالمات الفيديو (Neonize): كانت صورة الطرف الآخر قد تبقى متجمدة طوال المكالمة تقريبًا عند ضياع الحزم أو وصولها بغير ترتيب. أصبح WinZapp الآن يعيد ترتيب الحزم ويطلب صورة كاملة إلى أن تصل. كما تحافظ الصورة على أبعادها دون تمدد، وتظهر معتدلة عندما يكون الهاتف مُدارًا، ولم تعد ترمش.
-- الحالة: في نافذة "حالتي" أصبحت مقاطع الفيديو الخاصة بك تعمل تلقائيًا وتملأ الصورة النافذة التي تُفتح بحجمها الأقصى. كان الفيديو سابقًا لا يظهر إلا بعد الضغط على "تشغيل/إيقاف الحالة مؤقتًا" ويُعرض في مربع صغير.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
-- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
+- الحالة: في نافذة "حالتي" أصبحت مقاطع الفيديو الخاصة بك تعمل تلقائيًا وتملأ الصورة النافذة التي تُفتح بحجمها الأقصى. كان الفيديو سابقًا لا يظهر إلا بعد الضغط على "تشغيل/إيقاف الحالة مؤقتًا" ويُعرض في مربع صغير.
+- ‏Meta AI (‏WPPConnect): صار قبول شروط الخدمة في نافذة WinZapp يُسجَّل فعلًا لدى واتساب، كما في Neonize. من قبل كان يبدو مقبولًا ثم تُرفض الرسالة مع تنبيه يطلب قبول الشروط على الهاتف (issue 1428).
+- الإشعارات: أصبح سطر "✉️ N رسائل غير مقروءة" يأتي بعد فاصل أسطر، حتى لا يقرأه قارئ الشاشة مع نص الرسالة المستلمة.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
@@ -3556,9 +3563,10 @@ CORREZIONI
 - Modalità scura (PR 1410, di tareh7z): le caselle di controllo e i pulsanti di opzione comunicano di nuovo allo screen reader che cosa sono e se sono selezionati. Prima, con la modalità scura attiva, questa informazione andava persa. Per questo WinZapp ora usa wxPython 4.4.0.
 - Scorciatoie dei gruppi di opzioni: Alt più la lettera del nome di un gruppo di pulsanti di opzione, come quelli della categoria Notifiche delle Impostazioni, ora porta il focus sull'opzione scelta del gruppo, e NVDA legge questa scorciatoia insieme al nome del gruppo. Prima la lettera non faceva nulla e non veniva letta. Ora viene letta anche la scorciatoia del filtro dell'elenco delle chat, anche in quello delle archiviate.
 - Videochiamate (Neonize): l'immagine dell'altra persona poteva restare bloccata per quasi tutta la chiamata quando dei pacchetti andavano persi o arrivavano in disordine. Ora WinZapp rimette in ordine i pacchetti e continua a chiedere un'immagine completa finché non arriva. L'immagine inoltre mantiene le proporzioni senza essere allungata, appare dritta quando il telefono è ruotato e non sfarfalla più.
-- Stato: nella finestra "Il Mio Stato" i tuoi video ora partono da soli e l'immagine riempie la finestra, che si apre ingrandita. Prima il video compariva solo dopo aver premuto "Stato Riproduzione/Pausa" ed era mostrato in un riquadro piccolo.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Approve wppconnect-server 2.10.120 (#1430)
-- Exit questions that can be turned off, faster CI, and Settings names corrected in the guide (#1419)
+- Stato: nella finestra "Il Mio Stato" i tuoi video ora partono da soli e l'immagine riempie la finestra, che si apre ingrandita. Prima il video compariva solo dopo aver premuto "Stato Riproduzione/Pausa" ed era mostrato in un riquadro piccolo.
+- Meta AI (WPPConnect): l'accettazione dei termini di servizio nella finestra di WinZapp ora viene registrata davvero in WhatsApp, come con Neonize. Prima poteva sembrare accettata e il messaggio veniva comunque rifiutato, con l'avviso di accettare i termini sul telefono (issue 1428).
+- Notifiche: la riga "✉️ N messaggi non letti" ora viene dopo un'interruzione di riga, così lo screen reader non la legge insieme al testo del messaggio ricevuto.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Build the Neonize engine for Linux (#1434)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -3950,7 +3958,36 @@ OPRAVY
 - Tmavý režim (PR 1410, od tareh7z): zaškrtávací políčka a přepínače opět sdělují odečítači obrazovky, co jsou zač a zda jsou zaškrtnuté. Dříve se tato informace při zapnutém tmavém režimu ztrácela. WinZapp proto nyní používá wxPython 4.4.0.
 - Zkratky skupin voleb: Alt a písmeno z názvu skupiny přepínačů, například těch v kategorii Oznámení v Nastavení, nyní přesune fokus na vybranou volbu skupiny a NVDA tuto zkratku čte spolu s názvem skupiny. Dříve písmeno nedělalo nic a nečetlo se. Nově se čte i zkratka filtru seznamu chatů, a to i v seznamu archivovaných.
 - Videohovory (Neonize): obraz druhé osoby mohl zůstat téměř po celý hovor zamrzlý, když se ztratily pakety nebo dorazily mimo pořadí. WinZapp nyní pakety seřadí a žádá o úplný obraz, dokud nedorazí. Obraz si také zachovává poměr stran a neroztahuje se, zobrazuje se nastojato, když je telefon otočený, a už nebliká.
-- Statusy: v okně "Můj status" se vaše videa nyní přehrávají sama a obraz vyplní okno, které se otevře maximalizované. Dříve se video zobrazilo až po stisknutí "Přehrát/pozastavit status" a bylo v malém rámečku.</description>
+- Statusy: v okně "Můj status" se vaše videa nyní přehrávají sama a obraz vyplní okno, které se otevře maximalizované. Dříve se video zobrazilo až po stisknutí "Přehrát/pozastavit status" a bylo v malém rámečku.
+- Meta AI (WPPConnect): přijetí podmínek služby v okně WinZappu se nyní ve WhatsAppu skutečně zaznamená, stejně jako v Neonize. Dříve mohlo vypadat jako přijaté, a zpráva byla přesto odmítnuta s upozorněním, abyste podmínky přijali v telefonu (issue 1428).
+- Oznámení: řádek "✉️ N nepřečtených zpráv" nyní následuje po zalomení řádku, takže ho čtečka obrazovky nečte dohromady s textem přijaté zprávy.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6692alpha/WinZapp-macOS-x86_64.zip" length="337529281" type="application/octet-stream" sparkle:edSignature="sq8haVFz7b91NZ9lvyculO9z8EHW/AF2yNN6WEWzg7eqM44E49ePfT7P/Q+HYvwmiW+RlIUyoMJGNWoVQOJKAw=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6687alpha</title>
+      <pubDate>Tue, 29 Dec 2026 16:14:17 +0000</pubDate>
+      <sparkle:version>3.1.0.66871</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6687alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6687alpha/WinZapp-macOS-x86_64.zip" length="337529587" type="application/octet-stream" sparkle:edSignature="sPahnx/s7+sCquWocfQrv5w+ohIcV3qwQuDVjmhEbbdv9KFeNeUcUxo40+wsdDTOi0DGJhp6FpGF63n5OPA6Ag=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6676alpha</title>
+      <pubDate>Tue, 29 Dec 2026 16:14:14 +0000</pubDate>
+      <sparkle:version>3.1.0.66761</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6676alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6676alpha/WinZapp-macOS-x86_64.zip" length="337526345" type="application/octet-stream" sparkle:edSignature="hDm3gG0CT5BkytBM3dKx+ayQlo5LW0WULGvUcKR4weUJigqudUcw+YvqJJ6qmIJYrPlVct9J4u5vtQrxRVMpBA=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6672alpha</title>
+      <pubDate>Tue, 29 Dec 2026 14:53:56 +0000</pubDate>
+      <sparkle:version>3.1.0.66721</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6672alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6672alpha/WinZapp-macOS-x86_64.zip" length="337510028" type="application/octet-stream" sparkle:edSignature="pUV7JbHQD/ZFm8s6z8ysfftgGmqiiVYm33ohwQJF9XNx4lvODyK7AyvEHewN3w2+xozqz+WETa89QNcGBDVzAg=="></enclosure>
     </item>
     <item>
@@ -3961,33 +3998,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6633alpha/WinZapp-macOS-x86_64.zip" length="337486994" type="application/octet-stream" sparkle:edSignature="29aTUfYKiZGtkT3/gbOiaeYboFukaZhCW/ySWLGKKqEG9vkuLnC67HryGHaKcIjNdRuVaql779a//W/tZsCsBQ=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6617alpha</title>
-      <pubDate>Tue, 29 Dec 2026 04:24:11 +0000</pubDate>
-      <sparkle:version>3.1.0.66171</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6617alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6617alpha/WinZapp-macOS-x86_64.zip" length="337473972" type="application/octet-stream" sparkle:edSignature="I7SwxmK8x1MjpdVKgtUZa1GqtMGDbt8iyjru6Etg1D+RfFv9dcVGYA4elPcGfc70Of9UT3C4li/aWhWR5u3TCQ=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6604alpha</title>
-      <pubDate>Tue, 29 Dec 2026 01:22:50 +0000</pubDate>
-      <sparkle:version>3.1.0.66041</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6604alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6604alpha/WinZapp-macOS-x86_64.zip" length="337452225" type="application/octet-stream" sparkle:edSignature="l0UK5WLgcjh14Ktj6QiKlD0+fj8TmWdpyhXuwzbO/1JlCY6/Qr2bqQAHABbK/GfvLSqpJSwydknHZW2rN8wBAg=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6595alpha</title>
-      <pubDate>Tue, 29 Dec 2026 00:34:50 +0000</pubDate>
-      <sparkle:version>3.1.0.65951</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6595alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6595alpha/WinZapp-macOS-x86_64.zip" length="337436483" type="application/octet-stream" sparkle:edSignature="oKOvS7Lr7lcg/MZ3DtPB3nPjuN35dIsQrMOQMy/vDbW22c9wJK/Xep/FuYnLpsl1TB5bCw+HZNDIDOx0ob94Ag=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -5105,6 +5115,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: rCj9j0969IwhF5fqyWd0MjwVw5Vz6No0jj+BYMDZZzdgbS50PEqnQJkr7vwiC2HvR/BO2ZNBM8jp9lH+0Go7DA==
-length: 1552252
+edSignature: 5oLNuoWXLA3x7VBnM9gaWM3xLAhMnlfOH6Hq9ut0dsysQG0weUcf6ax+bRGXDC+A6noOYCWL9GvGTdhUkXTvAw==
+length: 1555863
 -->
