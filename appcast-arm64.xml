@@ -5,14 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6595alpha</title>
-      <pubDate>Tue, 29 Dec 2026 00:34:50 +0000</pubDate>
-      <sparkle:version>3.1.0.65951</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6595alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6604alpha</title>
+      <pubDate>Tue, 29 Dec 2026 01:22:49 +0000</pubDate>
+      <sparkle:version>3.1.0.66041</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6604alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
-- Ask before exiting while a voice message is being recorded (#1424)
+      <description xml:lang="en" sparkle:format="plain-text">- Start WinZapp after a closing instance instead of ending silently (#1426)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -207,6 +206,7 @@ WHAT'S NEW
 
 FIXES
 
+- Starting WinZapp while the previous window is still closing (for example right after Exit) now waits for it to finish, for up to 45 seconds, and then opens normally, instead of ending without opening anything and needing a second start. After a second of waiting it says once that WinZapp is still closing and will start by itself.
 - Silent voice messages: when a recording captures no sound at all, WinZapp now says that the recorded audio has no sound, in chats and in status, so you can check your microphone. If noise reduction erases all the sound of a recording that had audio, it counts as a failed reduction (the message is sent without it or kept pending, as you chose). The log now also records which microphone was used and how loud the recording was.
 - Security: with WPPConnect, photos, videos, audio and other received files are now only ever downloaded from WhatsApp's own servers. Before, a specially crafted message could make WinZapp connect to an address chosen by the sender.
 - Calls (Neonize): closing WinZapp or disconnecting the account during a call now hangs up first. Before, the other person could stay in a silent call until WhatsApp ended it. Disconnecting the account, on either engine, also closes the call window and the microphone, and a call still ringing here stops ringing.
@@ -400,8 +400,7 @@ FIXES
 - Shortcuts of option groups: Alt plus the letter in the name of a group of radio buttons, such as those in the Notifications category of Settings, now moves the focus to the chosen option of the group, and NVDA reads that shortcut together with the name of the group. Before, the letter did nothing and was not read. The shortcut of the chat list filter, in the archived list too, is now read as well.
 - Video calls (Neonize): the other person's picture could stay frozen for almost the whole call when packets were lost or arrived out of order. WinZapp now puts the packets back in order and keeps asking for a full picture until it arrives. The picture also keeps its proportion instead of being stretched, shows upright when the phone is turned, and no longer flickers.
 - Status: in the "My status" window, your videos now start by themselves and the picture fills the window, which opens maximized. Before, a video only appeared after pressing "Play/Pause status" and was shown in a small box.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
-- Ask before exiting while a voice message is being recorded (#1424)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Start WinZapp after a closing instance instead of ending silently (#1426)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -596,6 +595,7 @@ NOVIDADES
 
 CORREÇÕES
 
+- Iniciar o WinZapp enquanto a janela anterior ainda está fechando (por exemplo logo depois de Sair) agora espera o fim do fechamento, por até 45 segundos, e depois abre normalmente, em vez de terminar sem abrir nada e exigir uma segunda tentativa. Após um segundo de espera, ele avisa uma vez que o WinZapp ainda está fechando e será iniciado sozinho.
 - Mensagens de voz sem som: quando a gravação não capta nenhum áudio, o WinZapp agora avisa que o áudio está sem som, no chat e no status, para você conferir o microfone. Se a redução de ruído apagar todo o som de uma gravação que tinha áudio, isso conta como falha da redução (a mensagem é enviada sem ela ou fica pendente, conforme a sua escolha). O log também passa a registrar o microfone usado e o volume gravado.
 - Segurança: com o WPPConnect, fotos, vídeos, áudios e outros arquivos recebidos agora só são baixados dos servidores do próprio WhatsApp. Antes, uma mensagem preparada de propósito podia fazer o WinZapp se conectar a um endereço escolhido por quem a enviou.
 - Ligações (Neonize): fechar o WinZapp ou desconectar a conta durante uma ligação agora desliga a ligação primeiro. Antes, a outra pessoa podia ficar numa ligação muda até o WhatsApp encerrá-la. Desconectar a conta, em qualquer um dos motores, também fecha a janela da ligação e o microfone, e uma ligação que ainda esteja tocando aqui para de tocar.
@@ -789,8 +789,7 @@ CORREÇÕES
 - Atalhos dos grupos de opções: Alt mais a letra do nome de um grupo de botões de opção, como os da categoria Notificações das Configurações, agora leva o foco à opção escolhida do grupo, e o NVDA lê esse atalho junto com o nome do grupo. Antes, a letra não fazia nada e não era lida. O filtro da lista de conversas, inclusive na lista das arquivadas, também passa a ter o seu atalho lido.
 - Chamadas de vídeo (Neonize): a imagem da outra pessoa podia ficar parada quase a ligação inteira quando pacotes se perdiam ou chegavam fora de ordem. O WinZapp agora reordena os pacotes e pede uma imagem completa até ela chegar. A imagem também mantém a proporção, sem ficar esticada, aparece em pé quando o celular está virado e não pisca mais.
 - Status: na janela "Meu status", os seus vídeos agora tocam sozinhos e a imagem ocupa a janela, que abre maximizada. Antes o vídeo só aparecia depois de apertar "Reproduzir/Pausar status" e ficava numa caixa pequena.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
-- Ask before exiting while a voice message is being recorded (#1424)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Start WinZapp after a closing instance instead of ending silently (#1426)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -985,6 +984,7 @@ NOVIDADES
 
 CORREÇÕES
 
+- Iniciar o WinZapp enquanto a janela anterior ainda está a fechar (por exemplo logo depois de Sair) passa a esperar pelo fim do fecho, até 45 segundos, e depois abre normalmente, em vez de terminar sem abrir nada e exigir um segundo arranque. Após um segundo de espera, avisa uma vez que o WinZapp ainda está a fechar e será iniciado sozinho.
 - Mensagens de voz sem som: quando a gravação não capta nenhum áudio, o WinZapp passa a avisar que o áudio não tem som, nas conversas e no estado, para verificar o microfone. Se a redução de ruído apagar todo o som de uma gravação que tinha áudio, isso conta como falha da redução (a mensagem é enviada sem ela ou fica pendente, conforme a sua escolha). O registo passa também a indicar o microfone usado e o volume gravado.
 - Segurança: com o WPPConnect, fotografias, vídeos, áudios e outros ficheiros recebidos passam a ser descarregados apenas dos servidores do próprio WhatsApp. Antes, uma mensagem preparada de propósito podia fazer o WinZapp ligar-se a um endereço escolhido por quem a enviou.
 - Chamadas (Neonize): fechar o WinZapp ou desconectar a conta durante uma chamada agora desliga primeiro a chamada. Antes, a outra pessoa podia ficar numa chamada em silêncio até o WhatsApp a terminar. Desconectar a conta, em qualquer um dos motores, também fecha a janela da chamada e o microfone, e uma chamada que ainda esteja a tocar aqui deixa de tocar.
@@ -1178,8 +1178,7 @@ CORREÇÕES
 - Atalhos dos grupos de opções: Alt mais a letra do nome de um grupo de botões de opção, como os da categoria Notificações das Definições, leva agora o foco à opção escolhida do grupo, e o NVDA lê esse atalho juntamente com o nome do grupo. Antes, a letra não fazia nada e não era lida. O filtro da lista de conversas, incluindo na lista das arquivadas, passa também a ter o seu atalho lido.
 - Chamadas de vídeo (Neonize): a imagem da outra pessoa podia ficar parada durante quase toda a chamada quando se perdiam pacotes ou chegavam fora de ordem. O WinZapp agora reordena os pacotes e pede uma imagem completa até ela chegar. A imagem também mantém a proporção, sem ficar esticada, aparece direita quando o telemóvel está rodado e já não pisca.
 - Estado: na janela "O meu estado", os seus vídeos passam a reproduzir-se sozinhos e a imagem ocupa a janela, que abre maximizada. Antes o vídeo só aparecia depois de premir "Reproduzir/Pausar estado" e ficava numa caixa pequena.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
-- Ask before exiting while a voice message is being recorded (#1424)
+      <description xml:lang="es" sparkle:format="plain-text">- Start WinZapp after a closing instance instead of ending silently (#1426)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1374,6 +1373,7 @@ NOVEDADES
 
 CORRECCIONES
 
+- Iniciar WinZapp mientras la ventana anterior aún se está cerrando (por ejemplo justo después de Salir) ahora espera a que termine, hasta 45 segundos, y luego se abre con normalidad, en lugar de terminar sin abrir nada y exigir un segundo inicio. Tras un segundo de espera avisa una vez de que WinZapp aún se está cerrando y se iniciará solo.
 - Mensajes de voz sin sonido: cuando una grabación no capta ningún audio, WinZapp ahora avisa de que el audio grabado no tiene sonido, en los chats y en los estados, para que compruebes el micrófono. Si la reducción de ruido borra todo el sonido de una grabación que tenía audio, cuenta como un fallo de la reducción (el mensaje se envía sin ella o queda pendiente, según lo que hayas elegido). El registro también indica el micrófono usado y el volumen grabado.
 - Seguridad: con WPPConnect, las fotos, los vídeos, los audios y los demás archivos recibidos se descargan ahora solo de los servidores del propio WhatsApp. Antes, un mensaje preparado a propósito podía hacer que WinZapp se conectara a una dirección elegida por quien lo enviaba.
 - Llamadas (Neonize): cerrar WinZapp o desconectar la cuenta durante una llamada ahora cuelga primero. Antes, la otra persona podía quedarse en una llamada en silencio hasta que WhatsApp la terminaba. Desconectar la cuenta, en cualquiera de los dos motores, también cierra la ventana de la llamada y el micrófono, y una llamada que todavía esté sonando aquí deja de sonar.
@@ -1567,8 +1567,7 @@ CORRECCIONES
 - Atajos de los grupos de opciones: Alt más la letra del nombre de un grupo de botones de opción, como los de la categoría Notificaciones de Configuración, ahora lleva el foco a la opción elegida del grupo, y NVDA lee ese atajo junto con el nombre del grupo. Antes, la letra no hacía nada y no se leía. También se lee ahora el atajo del filtro de la lista de chats, incluida la de archivados.
 - Videollamadas (Neonize): la imagen de la otra persona podía quedarse congelada durante casi toda la llamada cuando se perdían paquetes o llegaban desordenados. WinZapp ahora reordena los paquetes y pide una imagen completa hasta que llega. La imagen además mantiene su proporción, sin estirarse, se ve derecha cuando el móvil está girado y ya no parpadea.
 - Estados: en la ventana "Mi estado", tus vídeos ahora se reproducen solos y la imagen ocupa la ventana, que se abre maximizada. Antes el vídeo solo aparecía al pulsar "Reproducir/Pausar estado" y se veía en un cuadro pequeño.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
-- Ask before exiting while a voice message is being recorded (#1424)
+      <description xml:lang="pl" sparkle:format="plain-text">- Start WinZapp after a closing instance instead of ending silently (#1426)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1763,6 +1762,7 @@ NOWOŚCI
 
 POPRAWKI
 
+- Uruchomienie WinZapp, gdy poprzednie okno jeszcze się zamyka (na przykład zaraz po Zakończ), czeka teraz na koniec zamykania, do 45 sekund, a potem otwiera się normalnie, zamiast kończyć bez otwarcia czegokolwiek i wymagać drugiego uruchomienia. Po sekundzie oczekiwania raz informuje, że WinZapp jeszcze się zamyka i uruchomi się sam.
 - Wiadomości głosowe bez dźwięku: w czacie i podczas nagrywania statusu WinZapp informuje, że w nagraniu nie słychać dźwięku, i prosi o sprawdzenie mikrofonu. Jeśli redukcja szumów usunie cały dźwięk z nagrania, WinZapp traktuje to jak nieudaną redukcję. Zależnie od ustawienia wiadomość zostaje wysłana bez redukcji lub oczekuje na wysłanie. Dziennik zapisuje też użyty mikrofon i poziom nagrania.
 - Bezpieczeństwo: w WPPConnect odebrane zdjęcia, filmy, pliki audio i inne pliki są teraz pobierane wyłącznie z serwerów WhatsApp. Wcześniej specjalnie przygotowana wiadomość mogła sprawić, że WinZapp łączył się z adresem wybranym przez nadawcę.
 - Połączenia (Neonize): zamknięcie WinZappa lub rozłączenie konta w trakcie rozmowy najpierw kończy połączenie. Wcześniej u drugiej osoby połączenie mogło trwać w ciszy, dopóki WhatsApp go nie zakończył. W obu silnikach rozłączenie konta zamyka okno połączenia, wyłącza mikrofon i zatrzymuje dzwonek przy połączeniu, które nie zostało jeszcze odebrane.
@@ -1956,8 +1956,7 @@ POPRAWKI
 - Skróty grup opcji: Alt i litera z nazwy grupy przycisków opcji, takiej jak te w kategorii Powiadomienia w Ustawieniach, przenosi teraz fokus na wybraną opcję grupy, a NVDA odczytuje ten skrót razem z nazwą grupy. Wcześniej litera nic nie robiła i nie była odczytywana. Odczytywany jest teraz także skrót filtra listy czatów, również na liście zarchiwizowanych.
 - Rozmowy wideo (Neonize): obraz drugiej osoby potrafił stać w miejscu przez prawie całą rozmowę, gdy pakiety ginęły lub docierały w złej kolejności. WinZapp porządkuje teraz pakiety i prosi o pełny obraz, aż on dotrze. Obraz zachowuje też proporcje zamiast się rozciągać, jest wyświetlany pionowo, gdy telefon jest obrócony, i już nie migocze.
 - Statusy: w oknie "Mój status" Twoje filmy odtwarzają się teraz same, a obraz wypełnia okno, które otwiera się zmaksymalizowane. Wcześniej film pojawiał się dopiero po naciśnięciu "Odtwórz/wstrzymaj status" i był wyświetlany w małym polu.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
-- Ask before exiting while a voice message is being recorded (#1424)
+      <description xml:lang="tr" sparkle:format="plain-text">- Start WinZapp after a closing instance instead of ending silently (#1426)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -2152,6 +2151,7 @@ YENİLİKLER
 
 DÜZELTMELER
 
+- Önceki pencere hâlâ kapanırken (örneğin Çıkış'tan hemen sonra) WinZapp'ı başlatmak artık kapanmanın bitmesini en fazla 45 saniye bekler ve ardından normal şekilde açılır; hiçbir şey açmadan sona ermez ve ikinci bir başlatma gerektirmez. Bir saniyelik beklemeden sonra WinZapp'ın hâlâ kapandığını ve kendiliğinden başlayacağını bir kez bildirir.
 - Sessiz sesli mesajlar: bir kayıt hiç ses yakalamadığında WinZapp artık sohbetlerde ve durumda kaydedilen seste hiç ses olmadığını söyler, böylece mikrofonunuzu kontrol edebilirsiniz. Gürültü azaltma, sesi olan bir kaydın tüm sesini silerse bu başarısız azaltma sayılır (seçiminize göre mesaj azaltma uygulanmadan gönderilir veya beklemede kalır). Günlük artık kullanılan mikrofonu ve kayıt düzeyini de yazar.
 - Güvenlik: WPPConnect ile alınan fotoğraflar, videolar, sesler ve diğer dosyalar artık yalnızca WhatsApp'ın kendi sunucularından indiriliyor. Önceden özel olarak hazırlanmış bir mesaj, WinZapp'in gönderenin seçtiği bir adrese bağlanmasına yol açabiliyordu.
 - Aramalar (Neonize): arama sırasında WinZapp'i kapatmak veya hesabın bağlantısını kesmek artık önce aramayı sonlandırıyor. Önceden karşıdaki kişi, WhatsApp aramayı bitirene kadar sessiz bir aramada kalabiliyordu. Hesabın bağlantısını kesmek, her iki motorda da, arama penceresini ve mikrofonu da kapatır, hâlâ çalan bir aramayı da susturur.
@@ -2345,8 +2345,7 @@ DÜZELTMELER
 - Seçenek gruplarının kısayolları: Ayarlar'ın Bildirimler kategorisindekiler gibi bir seçenek düğmesi grubunun adındaki harf, Alt ile birlikte basıldığında artık odağı grubun seçili seçeneğine taşıyor ve NVDA bu kısayolu grubun adıyla birlikte okuyor. Önceden harf hiçbir şey yapmıyor ve okunmuyordu. Arşivlenenler listesindeki de dahil olmak üzere sohbet listesi filtresinin kısayolu da artık okunuyor.
 - Görüntülü aramalar (Neonize): paketler kaybolduğunda veya sırasız geldiğinde karşı tarafın görüntüsü neredeyse tüm arama boyunca donuk kalabiliyordu. WinZapp artık paketleri yeniden sıraya koyuyor ve tam bir görüntü gelene kadar istemeyi sürdürüyor. Görüntü ayrıca esnetilmeden oranını koruyor, telefon çevrildiğinde dik gösteriliyor ve artık titremiyor.
 - Durum: "Durumum" penceresinde videolarınız artık kendiliğinden oynatılıyor ve görüntü, ekranı kaplayacak şekilde açılan pencereyi dolduruyor. Önceden video yalnızca "Durumu Oynat/Duraklat" düğmesine basınca görünüyor ve küçük bir kutuda gösteriliyordu.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
-- Ask before exiting while a voice message is being recorded (#1424)
+      <description xml:lang="ro" sparkle:format="plain-text">- Start WinZapp after a closing instance instead of ending silently (#1426)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2541,6 +2540,7 @@ NOUTĂȚI
 
 CORECTĂRI
 
+- Pornirea WinZapp în timp ce fereastra anterioară încă se închide (de exemplu imediat după Ieșire) așteaptă acum încheierea, până la 45 de secunde, apoi se deschide normal, în loc să se încheie fără să deschidă nimic și să ceară o a doua pornire. După o secundă de așteptare anunță o dată că WinZapp se mai închide și va porni singur.
 - Mesaje vocale fără sunet: când o înregistrare nu captează niciun sunet, WinZapp anunță acum că sunetul înregistrat este mut, în conversații și în stare, ca să verificați microfonul. Dacă reducerea zgomotului șterge tot sunetul unei înregistrări care avea audio, se consideră o reducere eșuată (mesajul se trimite fără ea sau rămâne în așteptare, după alegerea dvs.). Jurnalul notează acum și microfonul folosit și volumul înregistrat.
 - Securitate: cu WPPConnect, fotografiile, videoclipurile, fișierele audio și celelalte fișiere primite sunt descărcate acum numai de pe serverele WhatsApp. Înainte, un mesaj pregătit special putea face WinZapp să se conecteze la o adresă aleasă de expeditor.
 - Apeluri (Neonize): închiderea WinZapp sau deconectarea contului în timpul unui apel încheie acum mai întâi apelul. Înainte, cealaltă persoană putea rămâne într-un apel mut până când WhatsApp îl încheia. Deconectarea contului, cu oricare dintre motoare, închide și fereastra apelului și microfonul, iar un apel care încă sună aici încetează să mai sune.
@@ -2734,8 +2734,7 @@ CORECTĂRI
 - Scurtăturile grupurilor de opțiuni: Alt plus litera din numele unui grup de butoane de opțiune, precum cele din categoria Notificări din Setări, mută acum focusul pe opțiunea aleasă a grupului, iar NVDA citește această scurtătură împreună cu numele grupului. Înainte, litera nu făcea nimic și nu era citită. Acum este citită și scurtătura filtrului listei de conversații, inclusiv în lista celor arhivate.
 - Apeluri video (Neonize): imaginea celeilalte persoane putea rămâne blocată aproape tot apelul când se pierdeau pachete sau ajungeau în altă ordine. WinZapp pune acum pachetele la loc în ordine și cere o imagine completă până când aceasta ajunge. Imaginea își păstrează și proporția în loc să fie întinsă, apare dreaptă când telefonul este rotit și nu mai pâlpâie.
 - Stare: în fereastra "Starea mea", videoclipurile dvs. pornesc acum singure, iar imaginea umple fereastra, care se deschide maximizată. Înainte, videoclipul apărea doar după apăsarea butonului "Redă/întrerupe starea" și era afișat într-o casetă mică.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
-- Ask before exiting while a voice message is being recorded (#1424)
+      <description xml:lang="ar" sparkle:format="plain-text">- Start WinZapp after a closing instance instead of ending silently (#1426)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2930,6 +2929,7 @@ CORECTĂRI
 
 الإصلاحات
 
+- عند تشغيل WinZapp بينما لا تزال النافذة السابقة تُغلق (مثلًا مباشرة بعد الخروج)، ينتظر الآن انتهاء الإغلاق لمدة تصل إلى 45 ثانية ثم يفتح بشكل طبيعي، بدل أن ينتهي دون أن يفتح شيئًا ويتطلب تشغيلًا ثانيًا. بعد ثانية من الانتظار يعلن مرة واحدة أن WinZapp لا يزال قيد الإغلاق وسيبدأ تلقائيًا.
 - رسائل صوتية بلا صوت: عندما لا يلتقط التسجيل أي صوت، صار WinZapp ينبّهك إلى أن الصوت المسجَّل لا يحتوي على أي صوت، في الدردشات وفي الحالة، لتتحقق من الميكروفون. وإذا محا تقليل الضوضاء كل صوت تسجيل كان فيه صوت، يُعدّ ذلك فشلًا لتقليل الضوضاء (تُرسل الرسالة من دونه أو تبقى معلقة حسب اختيارك). ويذكر السجل أيضًا الميكروفون المستخدم ومستوى صوت التسجيل.
 - الأمان: مع WPPConnect، لا تُنزَّل الآن الصور ومقاطع الفيديو والمقاطع الصوتية وسائر الملفات المستلمة إلا من خوادم واتساب نفسها. من قبل كان بإمكان رسالة مُعدّة خصيصًا أن تجعل WinZapp يتصل بعنوان يختاره المرسل.
 - المكالمات (Neonize): إغلاق WinZapp أو قطع اتصال الحساب أثناء مكالمة يُنهي الآن المكالمة أولًا. من قبل كان الطرف الآخر قد يبقى في مكالمة صامتة إلى أن ينهيها واتساب. قطع اتصال الحساب، على أي من المحركين، يغلق أيضًا نافذة المكالمة والميكروفون، وتتوقف عن الرنين هنا أي مكالمة لا تزال ترن.
@@ -3123,8 +3123,7 @@ CORECTĂRI
 - اختصارات مجموعات الخيارات: الضغط على Alt مع الحرف الموجود في اسم مجموعة من أزرار الاختيار، مثل مجموعات فئة الإشعارات في الإعدادات، ينقل التركيز الآن إلى الخيار المحدد في المجموعة، ويقرأ NVDA هذا الاختصار مع اسم المجموعة. وفي السابق لم يكن الحرف يفعل شيئًا ولم يكن يُقرأ. كما أصبح اختصار عامل تصفية قائمة الدردشات يُقرأ أيضًا، بما في ذلك في قائمة الدردشات المؤرشفة.
 - مكالمات الفيديو (Neonize): كانت صورة الطرف الآخر قد تبقى متجمدة طوال المكالمة تقريبًا عند ضياع الحزم أو وصولها بغير ترتيب. أصبح WinZapp الآن يعيد ترتيب الحزم ويطلب صورة كاملة إلى أن تصل. كما تحافظ الصورة على أبعادها دون تمدد، وتظهر معتدلة عندما يكون الهاتف مُدارًا، ولم تعد ترمش.
 - الحالة: في نافذة "حالتي" أصبحت مقاطع الفيديو الخاصة بك تعمل تلقائيًا وتملأ الصورة النافذة التي تُفتح بحجمها الأقصى. كان الفيديو سابقًا لا يظهر إلا بعد الضغط على "تشغيل/إيقاف الحالة مؤقتًا" ويُعرض في مربع صغير.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
-- Ask before exiting while a voice message is being recorded (#1424)
+      <description xml:lang="it" sparkle:format="plain-text">- Start WinZapp after a closing instance instead of ending silently (#1426)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
@@ -3319,6 +3318,7 @@ NOVITÀ
 
 CORREZIONI
 
+- Avviare WinZapp mentre la finestra precedente si sta ancora chiudendo (ad esempio subito dopo Esci) ora attende la fine della chiusura, fino a 45 secondi, e poi si apre normalmente, invece di terminare senza aprire nulla e richiedere un secondo avvio. Dopo un secondo di attesa avvisa una volta che WinZapp si sta ancora chiudendo e si avvierà da solo.
 - Messaggi vocali senza suono: quando una registrazione non cattura alcun audio, WinZapp ora avvisa che l'audio registrato non ha suono, nelle chat e nello stato, così puoi controllare il microfono. Se la riduzione del rumore cancella tutto il suono di una registrazione che aveva audio, conta come una riduzione non riuscita (il messaggio viene inviato senza o resta in sospeso, secondo la tua scelta). Il registro ora indica anche il microfono usato e il volume registrato.
 - Sicurezza: con WPPConnect, foto, video, audio e altri file ricevuti vengono ora scaricati solo dai server di WhatsApp. Prima, un messaggio preparato appositamente poteva far connettere WinZapp a un indirizzo scelto da chi lo inviava.
 - Chiamate (Neonize): chiudere WinZapp o disconnettere l'account durante una chiamata ora riaggancia prima la chiamata. Prima, l'altra persona poteva restare in una chiamata muta finché WhatsApp non la terminava. Disconnettere l'account, con entrambi i motori, chiude anche la finestra della chiamata e il microfono, e una chiamata che sta ancora squillando qui smette di squillare.
@@ -3512,8 +3512,7 @@ CORREZIONI
 - Scorciatoie dei gruppi di opzioni: Alt più la lettera del nome di un gruppo di pulsanti di opzione, come quelli della categoria Notifiche delle Impostazioni, ora porta il focus sull'opzione scelta del gruppo, e NVDA legge questa scorciatoia insieme al nome del gruppo. Prima la lettera non faceva nulla e non veniva letta. Ora viene letta anche la scorciatoia del filtro dell'elenco delle chat, anche in quello delle archiviate.
 - Videochiamate (Neonize): l'immagine dell'altra persona poteva restare bloccata per quasi tutta la chiamata quando dei pacchetti andavano persi o arrivavano in disordine. Ora WinZapp rimette in ordine i pacchetti e continua a chiedere un'immagine completa finché non arriva. L'immagine inoltre mantiene le proporzioni senza essere allungata, appare dritta quando il telefono è ruotato e non sfarfalla più.
 - Stato: nella finestra "Il Mio Stato" i tuoi video ora partono da soli e l'immagine riempie la finestra, che si apre ingrandita. Prima il video compariva solo dopo aver premuto "Stato Riproduzione/Pausa" ed era mostrato in un riquadro piccolo.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Keep a chat pending when its save fails (#1425)
-- Ask before exiting while a voice message is being recorded (#1424)
+      <description xml:lang="cs" sparkle:format="plain-text">- Start WinZapp after a closing instance instead of ending silently (#1426)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -3708,6 +3707,7 @@ NOVINKY
 
 OPRAVY
 
+- Spuštění WinZapp, zatímco se předchozí okno ještě zavírá (například hned po Ukončit), nyní počká na dokončení zavření, nejvýše 45 sekund, a poté se otevře normálně, místo aby skončilo bez otevření čehokoli a vyžadovalo druhé spuštění. Po vteřině čekání jednou oznámí, že se WinZapp ještě zavírá a spustí se sám.
 - Hlasové zprávy bez zvuku: když nahrávka nezachytí žádný zvuk, WinZapp nyní oznámí, že nahraný zvuk je tichý, v chatech i ve stavu, abyste mohli zkontrolovat mikrofon. Pokud redukce šumu vymaže veškerý zvuk z nahrávky, která ho měla, počítá se to jako selhání redukce (zpráva se odešle bez ní, nebo zůstane čekat, podle vaší volby). Do protokolu se nově zapisuje i použitý mikrofon a hlasitost nahrávky.
 - Zabezpečení: s WPPConnectem se přijaté fotky, videa, zvuky a další soubory teď stahují jen ze serverů samotného WhatsAppu. Dříve mohla záměrně připravená zpráva přimět WinZapp připojit se na adresu, kterou zvolil odesílatel.
 - Hovory (Neonize): zavření WinZappu nebo odpojení účtu během hovoru teď hovor nejdřív zavěsí. Dříve mohl druhý člověk zůstat v němém hovoru, dokud ho WhatsApp neukončil. Odpojení účtu, s oběma enginy, zavře také okno hovoru a mikrofon a ztiší hovor, který ještě vyzvání.
@@ -3901,6 +3901,15 @@ OPRAVY
 - Zkratky skupin voleb: Alt a písmeno z názvu skupiny přepínačů, například těch v kategorii Oznámení v Nastavení, nyní přesune fokus na vybranou volbu skupiny a NVDA tuto zkratku čte spolu s názvem skupiny. Dříve písmeno nedělalo nic a nečetlo se. Nově se čte i zkratka filtru seznamu chatů, a to i v seznamu archivovaných.
 - Videohovory (Neonize): obraz druhé osoby mohl zůstat téměř po celý hovor zamrzlý, když se ztratily pakety nebo dorazily mimo pořadí. WinZapp nyní pakety seřadí a žádá o úplný obraz, dokud nedorazí. Obraz si také zachovává poměr stran a neroztahuje se, zobrazuje se nastojato, když je telefon otočený, a už nebliká.
 - Statusy: v okně "Můj status" se vaše videa nyní přehrávají sama a obraz vyplní okno, které se otevře maximalizované. Dříve se video zobrazilo až po stisknutí "Přehrát/pozastavit status" a bylo v malém rámečku.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6604alpha/WinZapp-macOS-arm64.zip" length="305170018" type="application/octet-stream" sparkle:edSignature="O5FjcMQ8w+819ga0G7CWOP0WWAxgdNRmxBL61KazuXy8Puz0aJ7DX/YHw/21EBDAP5wmwlMjKTRLNISFiSCcCA=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6595alpha</title>
+      <pubDate>Tue, 29 Dec 2026 00:34:50 +0000</pubDate>
+      <sparkle:version>3.1.0.65951</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6595alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6595alpha/WinZapp-macOS-arm64.zip" length="305159354" type="application/octet-stream" sparkle:edSignature="5BGWYfL+PkJTE/IA1VP7DKij2/JcEB8gqBr4HUpAj5Toam9KOTKq2h9yNooAhQd2gPc6fgBzszE0qxGpVzH4DQ=="></enclosure>
     </item>
     <item>
@@ -3929,15 +3938,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6564alpha/WinZapp-macOS-arm64.zip" length="305130414" type="application/octet-stream" sparkle:edSignature="TO/IH0R0B/Lw93Lo6BcYVAkjnU2v2VgTSwKzbxed1UgJ3D94S4yb+IME0BlB0CM5W2tPrR6Uy8/yFKsd+xScDg=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6553alpha</title>
-      <pubDate>Mon, 28 Dec 2026 21:38:49 +0000</pubDate>
-      <sparkle:version>3.1.0.65531</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6553alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6553alpha/WinZapp-macOS-arm64.zip" length="305126066" type="application/octet-stream" sparkle:edSignature="hNCWgLbbV1jgDPbl0y80oq13BOzq8nOtenmUIbFfblhHsL2g3ESgfO1xdvrSHNJ4ZoAWA7TSEyTzP5rzT9eeDw=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -5055,6 +5055,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YjVBMpssJFABgAopoWpIYVFg1rN1+c1zycz1BCxZXUmYfZ7HZA5zfAf1z5oU/0siVWhZhswks7YOlYll/SzpDg==
-length: 1533734
+edSignature: IPbWgXOmi1CxYjO7kIHGSW722R/xPLfi5nTDcGOykkmSDoZwBc0joI7U3hZfg5ir2giB+KTXKuo5Yl18G0kiBg==
+length: 1537019
 -->
