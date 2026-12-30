@@ -5,14 +5,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6730alpha</title>
-      <pubDate>Wed, 30 Dec 2026 00:19:16 +0000</pubDate>
-      <sparkle:version>3.1.0.67301</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6730alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6751alpha</title>
+      <pubDate>Wed, 30 Dec 2026 00:41:58 +0000</pubDate>
+      <sparkle:version>3.1.0.67511</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6751alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Format dates and times through the system regional format everywhere (#1439)
-- Say why Alt+C and copy do nothing when a row has no text (#1437)
+      <description xml:lang="en" sparkle:format="plain-text">- Show storage sizes in MB, or in GB when the new setting is on (#1440)
+- Mark large selections in small steps so the window stays responsive (#1441)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -86,6 +86,8 @@ WHAT'S NEW
 - Settings: saving a setting no longer waits for the message database, another account or a slow disk, so the window and the screen reader do not stall while settings are saved.
 - Chats: the "Chat info" button now shows the contact's name together with their presence (for example, "Ana, online" or "Ana, last seen today at 3:48 PM"), and Alt+T reads the name before the presence, also when no presence information is available.
 - Conversations: typing the first letter in the conversation list (and the archived list) reaches unsaved contacts again. The "~" shown before their name stays, but the letter search skips it.
+- Messages: selecting many messages at once (Ctrl+Shift+Space, Shift+Home, Shift+End) no longer freezes WinZapp and the screen reader. The selection and its count are set at once, and the " selected" marks on the rows are written in short steps that leave room for your next key.
+- Storage manager: sizes are now written in decimal units, MB by default and GB with the new option "Display storage sizes in GB" in Settings &gt; Storage. 1 MB is 1000000 bytes, as in macOS Finder. A size under a hundredth of a MB reads "&lt;0.01 MB" instead of zero, and sums are made in bytes and rounded once. The option changes only how sizes are written: nothing is measured again. The warning, target and minimum-size fields use the same unit, and the sizes already saved are kept exactly. With the option on, a size under 0.1 GB is still written in MB; with it off, a size from 100 GB on is written in GB. The "Media cleanup" window uses the same unit. File Explorer in Windows shows smaller numbers for the same file, because it divides by 1024.
 - Messages: Alt+C, Ctrl+C and Ctrl+Shift+C no longer stay silent when there is nothing to show or copy. WinZapp now says "This is not a message." on a separator or an empty list, and "This message has no text to show." or "This message has no text to copy." for a message without text; the clipboard is left untouched. Ctrl+Shift+C says "This message has no caption to copy." on a message without a caption. Alt+C and Ctrl+C now also show and copy what the row reads for a poll, an event, an invitation, an order, a message with buttons from a business and a group notice. Alt+C also shows a transcription or a description that the row reads after the message.
 - Dates and times: the last synchronization in the status bar, the channel details, the Storage manager lists, scheduled messages, events, the dates you type to schedule a message, create an event or export a chat, the bulk transcription and the month a business joined WhatsApp now follow your Windows Regional format (24-hour or 12-hour, order of day and month), whatever the language of WinZapp. If you change the Regional format, WinZapp notices it when you return to its window, without restarting, and also updates the messages and lists already on screen.
 
@@ -411,8 +413,8 @@ FIXES
 - Exit: closing WinZapp no longer waits 15 seconds for a Neonize engine account that the phone unlinked or that WhatsApp banned. The whisper.cpp transcription server, which keeps a model in memory, now ends while WinZapp closes. Asking to exit again while WinZapp is already closing no longer starts a second shutdown.
 - Meta AI (WPPConnect): accepting the terms of service in WinZapp's window is now really recorded with WhatsApp, as on Neonize. Before, it could look accepted and the message still be refused, with the notice asking you to accept the terms on your phone (issue 1428).
 - Notifications: the message text now ends with a full stop before the "✉️ N unread messages" line, so the screen reader does not read the two together.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Format dates and times through the system regional format everywhere (#1439)
-- Say why Alt+C and copy do nothing when a row has no text (#1437)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Show storage sizes in MB, or in GB when the new setting is on (#1440)
+- Mark large selections in small steps so the window stays responsive (#1441)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -486,6 +488,8 @@ NOVIDADES
 - Configurações: salvar uma configuração não espera mais pelo banco de dados de mensagens, por outra conta ou por um disco lento, então a janela e o leitor de tela não travam enquanto as configurações são salvas.
 - Conversas: o botão "Dados da conversa" agora mostra o nome do contato junto da presença (por exemplo, "Ana, online" ou "Ana, visto por último hoje às 15:48"), e Alt+T lê o nome antes da presença, também quando não há informação de presença disponível.
 - Conversas: digitar a letra inicial na lista de conversas (e na de arquivadas) volta a levar aos contatos não salvos. O "~" que aparece antes do nome deles continua lá, mas a busca por letra o ignora.
+- Mensagens: selecionar muitas mensagens de uma vez (Ctrl+Shift+Espaço, Shift+Home, Shift+End) não congela mais o WinZapp nem o leitor de telas. A seleção e a contagem valem de imediato, e as marcas " selecionado" nas linhas são escritas em passos curtos que deixam espaço para a próxima tecla.
+- Gerenciador de armazenamento: os tamanhos agora são escritos em unidades decimais, MB por padrão e GB com a nova opção "Mostrar tamanhos de armazenamento em GB" em Configurações &gt; Armazenamento. 1 MB são 1000000 bytes, como no Finder do macOS. Um tamanho abaixo de um centésimo de MB aparece como "&lt;0,01 MB" em vez de zero, e as somas são feitas em bytes e arredondadas uma só vez. A opção muda só a escrita dos tamanhos: nada é medido de novo. Os campos de aviso, meta e tamanho mínimo usam a mesma unidade, e os valores já salvos são mantidos exatamente. Com a opção marcada, um tamanho abaixo de 0,1 GB continua em MB; com ela desmarcada, um tamanho a partir de 100 GB aparece em GB. A janela "Limpeza de mídia" usa a mesma unidade. O Explorador de Arquivos do Windows mostra números menores para o mesmo arquivo, porque divide por 1024.
 - Mensagens: Alt+C, Ctrl+C e Ctrl+Shift+C não ficam mais em silêncio quando não há nada para mostrar ou copiar. O WinZapp agora diz "Isto não é uma mensagem." num separador ou numa lista vazia, e "Esta mensagem não tem texto para mostrar." ou "Esta mensagem não tem texto para copiar." numa mensagem sem texto; a área de transferência fica intacta. Ctrl+Shift+C diz "Esta mensagem não tem legenda para copiar." numa mensagem sem legenda. Alt+C e Ctrl+C agora também mostram e copiam o que a linha lê numa enquete, num evento, num convite, num pedido, numa mensagem com botões de uma empresa e num aviso do grupo. Alt+C também mostra uma transcrição ou descrição que a linha lê depois da mensagem.
 - Datas e horas: a última sincronização na barra de status, os detalhes do canal, as listas do Gerenciador de armazenamento, as mensagens agendadas, os eventos, as datas digitadas para agendar uma mensagem, criar um evento ou exportar uma conversa, a transcrição em massa e o mês em que uma empresa entrou no WhatsApp agora seguem o formato regional do Windows (24 ou 12 horas, ordem de dia e mês), seja qual for o idioma do WinZapp. Se você mudar o formato regional, o WinZapp o percebe quando você volta à janela dele, sem reiniciar, e atualiza também as mensagens e listas que já estavam na tela.
 
@@ -811,8 +815,8 @@ CORREÇÕES
 - Sair: fechar o WinZapp não espera mais 15 segundos por uma conta do motor Neonize que foi desvinculada pelo telefone ou banida pelo WhatsApp. O servidor de transcrição whisper.cpp, que mantém um modelo na memória, agora termina durante o fechamento. Pedir para sair de novo com o WinZapp já fechando não inicia um segundo encerramento.
 - Meta AI (WPPConnect): o aceite dos termos de serviço feito na janela do WinZapp agora é registrado de fato no WhatsApp, como no Neonize. Antes podia parecer aceito e a mensagem ainda ser recusada, com o aviso para aceitar os termos no celular (issue 1428).
 - Notificações: o texto da mensagem agora termina com ponto final antes da linha "✉️ N mensagens não lidas", para o leitor de telas não ler as duas coisas juntas.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Format dates and times through the system regional format everywhere (#1439)
-- Say why Alt+C and copy do nothing when a row has no text (#1437)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Show storage sizes in MB, or in GB when the new setting is on (#1440)
+- Mark large selections in small steps so the window stays responsive (#1441)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -886,6 +890,8 @@ NOVIDADES
 - Definições: guardar uma definição deixa de esperar pela base de dados de mensagens, por outra conta ou por um disco lento, pelo que a janela e o leitor de ecrã não bloqueiam enquanto as definições são guardadas.
 - Conversas: o botão "Dados da conversa" passa a mostrar o nome do contacto junto da presença (por exemplo, "Ana, online" ou "Ana, visto pela última vez hoje às 15:48"), e Alt+T lê o nome antes da presença, também quando não há informação de presença disponível.
 - Conversas: escrever a letra inicial na lista de conversas (e na de arquivadas) volta a levar aos contactos não guardados. O "~" que aparece antes do nome deles continua lá, mas a pesquisa por letra ignora-o.
+- Mensagens: selecionar muitas mensagens de uma vez (Ctrl+Shift+Espaço, Shift+Home, Shift+End) já não bloqueia o WinZapp nem o leitor de ecrã. A seleção e a contagem valem de imediato, e as marcas " selecionado" nas linhas são escritas em passos curtos que deixam espaço para a tecla seguinte.
+- Gestor de armazenamento: os tamanhos passam a ser escritos em unidades decimais, MB por predefinição e GB com a nova opção "Mostrar tamanhos de armazenamento em GB" em Definições &gt; Armazenamento. 1 MB são 1000000 bytes, como no Finder do macOS. Um tamanho abaixo de um centésimo de MB aparece como "&lt;0,01 MB" em vez de zero, e as somas são feitas em bytes e arredondadas uma só vez. A opção muda apenas a escrita dos tamanhos: nada é medido de novo. Os campos de aviso, meta e tamanho mínimo usam a mesma unidade, e os valores já guardados são mantidos exatamente. Com a opção marcada, um tamanho abaixo de 0,1 GB continua em MB; com ela desmarcada, um tamanho a partir de 100 GB aparece em GB. A janela "Limpeza de multimédia" usa a mesma unidade. O Explorador de Ficheiros do Windows mostra números mais pequenos para o mesmo ficheiro, porque divide por 1024. Em português europeu, os números decimais do WinZapp passam a escrever-se com vírgula.
 - Mensagens: Alt+C, Ctrl+C e Ctrl+Shift+C já não ficam em silêncio quando não há nada para mostrar ou copiar. O WinZapp passa a dizer "Isto não é uma mensagem." num separador ou numa lista vazia, e "Esta mensagem não tem texto para mostrar." ou "Esta mensagem não tem texto para copiar." numa mensagem sem texto; a área de transferência fica intacta. Ctrl+Shift+C diz "Esta mensagem não tem legenda para copiar." numa mensagem sem legenda. Alt+C e Ctrl+C passam também a mostrar e a copiar o que a linha lê numa sondagem, num evento, num convite, numa encomenda, numa mensagem com botões de uma empresa e num aviso do grupo. Alt+C mostra também uma transcrição ou descrição que a linha lê depois da mensagem.
 - Datas e horas: a última sincronização na barra de estado, os detalhes do canal, as listas do Gestor de armazenamento, as mensagens agendadas, os eventos, as datas escritas para agendar uma mensagem, criar um evento ou exportar uma conversa, a transcrição em massa e o mês em que uma empresa aderiu ao WhatsApp seguem agora o formato regional do Windows (24 ou 12 horas, ordem de dia e mês), seja qual for o idioma do WinZapp. Se alterar o formato regional, o WinZapp deteta-o quando volta à janela dele, sem reiniciar, e atualiza também as mensagens e listas que já estavam no ecrã.
 
@@ -1211,8 +1217,8 @@ CORREÇÕES
 - Sair: fechar o WinZapp já não espera 15 segundos por uma conta do motor Neonize que foi desvinculada pelo telefone ou banida pelo WhatsApp. O servidor de transcrição whisper.cpp, que mantém um modelo na memória, termina agora durante o fecho. Pedir para sair de novo com o WinZapp já a fechar não inicia um segundo encerramento.
 - Meta AI (WPPConnect): a aceitação dos termos de serviço feita na janela do WinZapp passa a ficar de facto registada no WhatsApp, como no Neonize. Antes podia parecer aceite e a mensagem ainda ser recusada, com o aviso para aceitar os termos no telemóvel (issue 1428).
 - Notificações: o texto da mensagem passa a terminar com ponto final antes da linha "✉️ N mensagens não lidas", para o leitor de ecrã não ler as duas coisas juntas.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Format dates and times through the system regional format everywhere (#1439)
-- Say why Alt+C and copy do nothing when a row has no text (#1437)
+      <description xml:lang="es" sparkle:format="plain-text">- Show storage sizes in MB, or in GB when the new setting is on (#1440)
+- Mark large selections in small steps so the window stays responsive (#1441)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1286,6 +1292,8 @@ NOVEDADES
 - Configuración: guardar un ajuste ya no espera a la base de datos de mensajes, a otra cuenta ni a un disco lento, así que la ventana y el lector de pantalla no se quedan parados mientras se guarda la configuración.
 - Chats: el botón "Datos de la conversación" ahora muestra el nombre del contacto junto a su presencia (por ejemplo, "Ana, en línea" o "Ana, última vez hoy a las 15:48"), y Alt+T lee el nombre antes de la presencia, también cuando no hay información de presencia disponible.
 - Conversaciones: escribir la letra inicial en la lista de conversaciones (y en la de archivadas) vuelve a llegar a los contactos no guardados. La "~" delante de su nombre se mantiene, pero la búsqueda por letra la ignora.
+- Mensajes: seleccionar muchos mensajes a la vez (Ctrl+Mayús+Espacio, Mayús+Inicio, Mayús+Fin) ya no bloquea WinZapp ni el lector de pantalla. La selección y su recuento valen al instante, y las marcas " seleccionado" de las filas se escriben en pasos cortos que dejan sitio a la tecla siguiente.
+- Gestor de almacenamiento: los tamaños ahora se escriben en unidades decimales, MB por defecto y GB con la nueva opción "Mostrar tamaños de almacenamiento en GB" en Configuración &gt; Almacenamiento. 1 MB son 1000000 de bytes, como en el Finder de macOS. Un tamaño inferior a una centésima de MB aparece como "&lt;0,01 MB" en lugar de cero, y las sumas se hacen en bytes y se redondean una sola vez. La opción solo cambia cómo se escriben los tamaños: no se mide nada de nuevo. Los campos de aviso, objetivo y tamaño mínimo usan la misma unidad, y los valores ya guardados se conservan exactamente. Con la opción marcada, un tamaño inferior a 0,1 GB sigue en MB; sin marcar, un tamaño a partir de 100 GB aparece en GB. La ventana "Limpieza de multimedia" usa la misma unidad. El Explorador de archivos de Windows muestra números menores para el mismo archivo, porque divide por 1024.
 - Mensajes: Alt+C, Ctrl+C y Ctrl+Shift+C ya no se quedan en silencio cuando no hay nada que mostrar o copiar. WinZapp ahora dice "Esto no es un mensaje." en un separador o en una lista vacía, y "Este mensaje no tiene texto que mostrar." o "Este mensaje no tiene texto que copiar." en un mensaje sin texto; el portapapeles queda intacto. Ctrl+Shift+C dice "Este mensaje no tiene leyenda que copiar." en un mensaje sin leyenda. Alt+C y Ctrl+C ahora también muestran y copian lo que lee la fila en una encuesta, un evento, una invitación, un pedido, un mensaje con botones de una empresa y un aviso del grupo. Alt+C también muestra una transcripción o descripción que la fila lee después del mensaje.
 - Fechas y horas: la última sincronización de la barra de estado, los detalles del canal, las listas del Gestor de almacenamiento, los mensajes programados, los eventos, las fechas que escribes para programar un mensaje, crear un evento o exportar un chat, la transcripción en masa y el mes en que una empresa se unió a WhatsApp ahora siguen el formato regional de Windows (24 o 12 horas, orden de día y mes), sea cual sea el idioma de WinZapp. Si cambias el formato regional, WinZapp lo detecta al volver a su ventana, sin reiniciar, y actualiza también los mensajes y las listas que ya estaban en pantalla.
 
@@ -1611,8 +1619,8 @@ CORRECCIONES
 - Salir: cerrar WinZapp ya no espera 15 segundos por una cuenta del motor Neonize que el teléfono desvinculó o que WhatsApp suspendió. El servidor de transcripción whisper.cpp, que mantiene un modelo en memoria, ahora termina durante el cierre. Pedir salir otra vez cuando WinZapp ya se está cerrando no inicia un segundo cierre.
 - Meta AI (WPPConnect): la aceptación de los términos de servicio en la ventana de WinZapp ahora queda registrada de verdad en WhatsApp, como en Neonize. Antes podía parecer aceptada y el mensaje seguir siendo rechazado, con el aviso de aceptar los términos en el teléfono (issue 1428).
 - Notificaciones: el texto del mensaje ahora termina con un punto antes de la línea "✉️ N mensajes no leídos", para que el lector de pantalla no lea las dos cosas juntas.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Format dates and times through the system regional format everywhere (#1439)
-- Say why Alt+C and copy do nothing when a row has no text (#1437)
+      <description xml:lang="pl" sparkle:format="plain-text">- Show storage sizes in MB, or in GB when the new setting is on (#1440)
+- Mark large selections in small steps so the window stays responsive (#1441)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -1686,6 +1694,8 @@ NOWOŚCI
 - Ustawienia: zapisywanie ustawienia nie czeka już na bazę danych wiadomości, inne konto ani wolny dysk, więc okno i czytnik ekranu nie zacinają się podczas zapisywania ustawień.
 - Czaty: przycisk danych rozmowy pokazuje teraz nazwę kontaktu razem z jego obecnością (na przykład „Ana, online” lub „Ana, ostatnio widziano dziś o 15:48”), a Alt+T czyta nazwę przed obecnością, także gdy informacja o obecności jest niedostępna.
 - Rozmowy: wpisanie pierwszej litery na liście rozmów (i na liście zarchiwizowanych) znów prowadzi do niezapisanych kontaktów. Znak „~” przed ich nazwą zostaje, ale wyszukiwanie po literze go pomija.
+- Wiadomości: zaznaczanie wielu wiadomości naraz (Ctrl+Shift+Spacja, Shift+Home, Shift+End) nie zawiesza już WinZapp ani czytnika ekranu. Zaznaczenie i jego liczba obowiązują od razu, a znaczniki " zaznaczony" przy wierszach są zapisywane małymi krokami, które zostawiają miejsce na następny klawisz.
+- Menedżer miejsca na dysku: rozmiary są teraz zapisywane w jednostkach dziesiętnych, domyślnie MB, a w GB po włączeniu nowej opcji "Pokazuj rozmiary plików i miejsca na dysku w GB" w Ustawienia &gt; Pamięć. 1 MB to 1000000 bajtów, jak w Finderze macOS. Rozmiar poniżej setnej części MB jest podawany jako "&lt;0,01 MB" zamiast zera, a sumy liczone są w bajtach i zaokrąglane raz. Opcja zmienia tylko zapis rozmiarów: nic nie jest mierzone ponownie. Pola ostrzeżenia, progu docelowego i minimalnego rozmiaru używają tej samej jednostki, a już zapisane wartości pozostają dokładnie takie same. Przy włączonej opcji rozmiar poniżej 0,1 GB nadal jest podawany w MB; przy wyłączonej rozmiar od 100 GB jest podawany w GB. Okno "Czyszczenie multimediów" używa tej samej jednostki. Eksplorator plików systemu Windows pokazuje mniejsze liczby dla tego samego pliku, bo dzieli przez 1024.
 - Wiadomości: Alt+C, Ctrl+C i Ctrl+Shift+C nie milczą już, gdy nie ma nic do wyświetlenia ani skopiowania. WinZapp mówi teraz "To nie jest wiadomość." na separatorze lub pustej liście oraz "Ta wiadomość nie ma tekstu do wyświetlenia." lub "Ta wiadomość nie ma tekstu do skopiowania." przy wiadomości bez tekstu; schowek pozostaje nietknięty. Ctrl+Shift+C mówi "Ta wiadomość nie ma podpisu do skopiowania." przy wiadomości bez podpisu. Alt+C i Ctrl+C pokazują i kopiują teraz także to, co odczytuje wiersz ankiety, wydarzenia, zaproszenia, zamówienia, wiadomości firmy z przyciskami i powiadomienia grupy. Alt+C pokazuje też transkrypcję lub opis, które wiersz odczytuje po wiadomości.
 - Daty i godziny: ostatnia synchronizacja na pasku stanu, szczegóły kanału, listy Menedżera miejsca na dysku, zaplanowane wiadomości, wydarzenia, daty wpisywane przy planowaniu wiadomości, tworzeniu wydarzenia lub eksportowaniu czatu, transkrypcja masowa oraz miesiąc dołączenia firmy do WhatsAppa są teraz w formacie regionalnym Windows (24 lub 12 godzin, kolejność dnia i miesiąca), niezależnie od języka WinZapp. Jeśli zmienisz format regionalny, WinZapp wykryje to po powrocie do jego okna, bez ponownego uruchamiania, i zaktualizuje także wiadomości i listy, które były już na ekranie.
 
@@ -2011,8 +2021,8 @@ POPRAWKI
 - Wyjście: zamykanie WinZapp nie czeka już 15 sekund na konto silnika Neonize, które odłączono w telefonie lub które zbanował WhatsApp. Serwer transkrypcji whisper.cpp, który trzyma model w pamięci, kończy teraz działanie podczas zamykania. Ponowne polecenie wyjścia, gdy WinZapp już się zamyka, nie rozpoczyna drugiego zamykania.
 - Meta AI (WPPConnect): akceptacja warunków korzystania z usługi w oknie WinZapp jest teraz naprawdę zapisywana w WhatsApp, tak jak w Neonize. Wcześniej mogła wyglądać na przyjętą, a wiadomość i tak była odrzucana z komunikatem, by zaakceptować warunki na telefonie (issue 1428).
 - Powiadomienia: treść wiadomości kończy się teraz kropką przed wierszem "✉️ N nieprzeczytanych wiadomości", dzięki czemu czytnik ekranu nie odczytuje ich razem.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Format dates and times through the system regional format everywhere (#1439)
-- Say why Alt+C and copy do nothing when a row has no text (#1437)
+      <description xml:lang="tr" sparkle:format="plain-text">- Show storage sizes in MB, or in GB when the new setting is on (#1440)
+- Mark large selections in small steps so the window stays responsive (#1441)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -2086,6 +2096,8 @@ YENİLİKLER
 - Ayarlar: bir ayarı kaydetmek artık mesaj veritabanını, başka bir hesabı veya yavaş bir diski beklemiyor; böylece ayarlar kaydedilirken pencere ve ekran okuyucu takılmıyor.
 - Sohbetler: sohbet bilgileri düğmesi artık kişinin adını durumuyla birlikte gösteriyor (örneğin "Ana, çevrimiçi" veya "Ana, son görülme bugün 15:48"); Alt+T de durumdan önce adı okuyor, durum bilgisi olmadığında da.
 - Konuşmalar: konuşma listesinde (ve arşivlenenler listesinde) ilk harfi yazmak yeniden kayıtlı olmayan kişilere ulaşır. Adlarının önündeki "~" kalır, ancak harf araması onu atlar.
+- İletiler: çok sayıda iletiyi aynı anda seçmek (Ctrl+Shift+Boşluk, Shift+Home, Shift+End) artık WinZapp'ı ve ekran okuyucuyu dondurmuyor. Seçim ve sayısı hemen geçerli olur, satırlardaki " seçildi" işaretleri ise bir sonraki tuşa yer bırakan kısa adımlarla yazılır.
+- Depolama yöneticisi: boyutlar artık ondalık birimlerle yazılıyor; varsayılan MB, Ayarlar &gt; Depolama içindeki yeni "Depolama boyutlarını GB olarak göster" seçeneğiyle GB. 1 MB, macOS Finder'daki gibi 1000000 bayttır. Bir MB'nin yüzde birinden küçük bir boyut sıfır yerine "&lt;0,01 MB" olarak görünür; toplamlar bayt cinsinden yapılır ve bir kez yuvarlanır. Seçenek yalnızca boyutların yazılışını değiştirir: hiçbir şey yeniden ölçülmez. Uyarı, hedef ve en az boyut alanları aynı birimi kullanır; daha önce kaydedilen değerler aynen korunur. Seçenek işaretliyken 0,1 GB'den küçük bir boyut yine MB olarak yazılır; işaretli değilken 100 GB ve üzeri bir boyut GB olarak yazılır. "Ortam dosyalarını temizle" penceresi aynı birimi kullanır. Windows Dosya Gezgini 1024'e böldüğü için aynı dosyada daha küçük sayılar gösterir.
 - Mesajlar: Alt+C, Ctrl+C ve Ctrl+Shift+C artık gösterilecek ya da kopyalanacak bir şey olmadığında sessiz kalmıyor. WinZapp bir ayırıcıda veya boş listede "Bu bir mesaj değil.", metni olmayan bir mesajda ise "Bu mesajın gösterilecek metni yok." veya "Bu mesajın kopyalanacak metni yok." der; pano olduğu gibi kalır. Ctrl+Shift+C, açıklaması olmayan bir mesajda "Bu mesajın kopyalanacak açıklaması yok." der. Alt+C ve Ctrl+C artık bir anketin, etkinliğin, davetin, siparişin, bir işletmenin düğmeli mesajının ve bir grup bildiriminin satırında okunanı da gösterip kopyalar. Alt+C, satırın mesajdan sonra okuduğu dökümü veya açıklamayı da gösterir.
 - Tarih ve saat: durum çubuğundaki son eşitleme, kanal ayrıntıları, Depolama yöneticisi listeleri, zamanlanmış iletiler, etkinlikler, bir iletiyi zamanlarken, etkinlik oluştururken veya sohbeti dışa aktarırken yazdığınız tarihler, toplu yazıya döküm ve bir işletmenin WhatsApp'a katıldığı ay artık WinZapp'ın dilinden bağımsız olarak Windows bölgesel biçiminize (24 veya 12 saat, gün ve ay sırası) uyuyor. Bölgesel biçimi değiştirirseniz WinZapp, penceresine döndüğünüzde bunu yeniden başlatmadan algılar ve ekranda zaten bulunan mesajları ve listeleri de günceller.
 
@@ -2411,8 +2423,8 @@ DÜZELTMELER
 - Çıkış: WinZapp kapanırken artık telefonun bağlantısını kaldırdığı veya WhatsApp'ın yasakladığı bir Neonize motoru hesabı için 15 saniye beklemiyor. Modeli bellekte tutan whisper.cpp yazıya dökme sunucusu artık kapanış sırasında sonlandırılıyor. WinZapp zaten kapanırken yeniden çıkış istemek ikinci bir kapanış başlatmıyor.
 - Meta AI (WPPConnect): WinZapp penceresinde hizmet koşullarını kabul etmeniz artık Neonize'da olduğu gibi WhatsApp'a gerçekten kaydediliyor. Daha önce kabul edilmiş gibi görünüp mesaj yine de reddedilebiliyor ve koşulları telefonunuzda kabul etmenizi isteyen uyarı çıkabiliyordu (issue 1428).
 - Bildirimler: mesaj metni artık "✉️ N okunmamış mesaj" satırından önce noktayla bitiyor; böylece ekran okuyucu ikisini birlikte okumuyor.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Format dates and times through the system regional format everywhere (#1439)
-- Say why Alt+C and copy do nothing when a row has no text (#1437)
+      <description xml:lang="ro" sparkle:format="plain-text">- Show storage sizes in MB, or in GB when the new setting is on (#1440)
+- Mark large selections in small steps so the window stays responsive (#1441)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2486,6 +2498,8 @@ NOUTĂȚI
 - Setări: salvarea unei setări nu mai așteaptă baza de date a mesajelor, un alt cont sau un disc lent, astfel că fereastra și cititorul de ecran nu se mai blochează în timpul salvării setărilor.
 - Conversații: butonul de date ale conversației arată acum numele contactului împreună cu prezența (de exemplu, „Ana, online” sau „Ana, văzut ultima dată azi la 15:48”), iar Alt+T citește numele înaintea prezenței, și atunci când nu există informații despre prezență.
 - Conversații: tastarea primei litere în lista de conversații (și în cea de arhivate) ajunge din nou la contactele nesalvate. „~” dinaintea numelui rămâne, dar căutarea după literă îl ignoră.
+- Mesaje: selectarea multor mesaje deodată (Ctrl+Shift+Spațiu, Shift+Home, Shift+End) nu mai blochează WinZapp și cititorul de ecran. Selecția și numărul ei se aplică imediat, iar marcajele " selectat" de pe rânduri sunt scrise în pași scurți, care lasă loc pentru următoarea tastă.
+- Managerul de stocare: dimensiunile se scriu acum în unități zecimale, implicit MB și GB cu noua opțiune "Afișează dimensiunile stocării în GB" din Setări &gt; Stocare. 1 MB înseamnă 1000000 de octeți, ca în Finder pe macOS. O dimensiune sub o sutime de MB apare ca "&lt;0,01 MB" în loc de zero, iar sumele se fac în octeți și se rotunjesc o singură dată. Opțiunea schimbă doar scrierea dimensiunilor: nu se măsoară nimic din nou. Câmpurile de avertizare, țintă și dimensiune minimă folosesc aceeași unitate, iar valorile deja salvate rămân exact aceleași. Cu opțiunea bifată, o dimensiune sub 0,1 GB rămâne în MB; cu ea debifată, o dimensiune de la 100 GB în sus apare în GB. Fereastra "Curățarea fișierelor media" folosește aceeași unitate. Exploratorul de fișiere din Windows arată numere mai mici pentru același fișier, deoarece împarte la 1024.
 - Mesaje: Alt+C, Ctrl+C și Ctrl+Shift+C nu mai tac atunci când nu există nimic de afișat sau de copiat. WinZapp spune acum "Acesta nu este un mesaj." pe un separator sau într-o listă goală și "Acest mesaj nu are text de afișat." sau "Acest mesaj nu are text de copiat." la un mesaj fără text; clipboardul rămâne neatins. Ctrl+Shift+C spune "Acest mesaj nu are legendă de copiat." la un mesaj fără legendă. Alt+C și Ctrl+C afișează și copiază acum și ceea ce citește rândul unui sondaj, al unui eveniment, al unei invitații, al unei comenzi, al unui mesaj cu butoane de la o firmă și al unei notificări de grup. Alt+C afișează și o transcriere sau o descriere pe care rândul o citește după mesaj.
 - Date și ore: ultima sincronizare din bara de stare, detaliile canalului, listele din Manager de stocare, mesajele programate, evenimentele, datele pe care le scrieți pentru a programa un mesaj, a crea un eveniment sau a exporta o conversație, transcrierea în bloc și luna în care o firmă s-a alăturat WhatsApp urmează acum formatul regional Windows (24 sau 12 ore, ordinea zilei și a lunii), indiferent de limba WinZapp. Dacă schimbați formatul regional, WinZapp observă schimbarea când reveniți la fereastra sa, fără repornire, și actualizează și mesajele și listele aflate deja pe ecran.
 
@@ -2811,8 +2825,8 @@ CORECTĂRI
 - Ieșire: închiderea WinZapp nu mai așteaptă 15 secunde un cont al motorului Neonize deconectat de telefon sau interzis de WhatsApp. Serverul de transcriere whisper.cpp, care ține un model în memorie, se oprește acum în timpul închiderii. O nouă cerere de ieșire, când WinZapp se închide deja, nu pornește o a doua închidere.
 - Meta AI (WPPConnect): acceptarea termenilor de utilizare în fereastra WinZapp este acum înregistrată cu adevărat în WhatsApp, ca în Neonize. Înainte putea părea acceptată, iar mesajul era totuși refuzat, cu avertismentul de a accepta termenii pe telefon (issue 1428).
 - Notificări: textul mesajului se termină acum cu punct înaintea liniei "✉️ N mesaje necitite", pentru ca cititorul de ecran să nu le citească împreună.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Format dates and times through the system regional format everywhere (#1439)
-- Say why Alt+C and copy do nothing when a row has no text (#1437)
+      <description xml:lang="ar" sparkle:format="plain-text">- Show storage sizes in MB, or in GB when the new setting is on (#1440)
+- Mark large selections in small steps so the window stays responsive (#1441)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -2886,6 +2900,8 @@ CORECTĂRI
 - الإعدادات: لم يعد حفظ إعداد ينتظر قاعدة بيانات الرسائل أو حسابًا آخر أو قرصًا بطيئًا، فلا تتوقف النافذة وقارئ الشاشة أثناء حفظ الإعدادات.
 - المحادثات: يعرض زر بيانات المحادثة الآن اسم جهة الاتصال مع حالة حضورها (مثل "Ana، متصل" أو "Ana، آخر ظهور اليوم 15:48")، ويقرأ Alt+T الاسم قبل الحضور، وكذلك عند عدم توفر معلومات الحضور.
 - المحادثات: كتابة الحرف الأول في قائمة المحادثات (وقائمة المؤرشفة) تصل من جديد إلى جهات الاتصال غير المحفوظة. تبقى العلامة "~" قبل الاسم، لكن البحث بالحرف يتجاهلها.
+- الرسائل: لم يعد تحديد عدد كبير من الرسائل دفعة واحدة (Ctrl+Shift+Space وShift+Home وShift+End) يجمّد WinZapp وقارئ الشاشة. يسري التحديد وعدده فورًا، وتُكتب علامات " محدد" على الصفوف على خطوات قصيرة تترك مجالًا للمفتاح التالي.
+- إدارة التخزين: تُكتب الأحجام الآن بوحدات عشرية، ميغابايت افتراضيًا وجيجابايت عبر الخيار الجديد "عرض أحجام التخزين بوحدة GB" في الإعدادات &gt; التخزين. 1 ميغابايت يساوي 1000000 بايت كما في Finder على macOS. يظهر الحجم الأقل من جزء من مئة من الميغابايت بصيغة "&lt;0.01 MB" بدل الصفر، وتُجرى الجمعات بالبايت وتُقرَّب مرة واحدة. الخيار يغيّر كتابة الأحجام فقط: لا يُقاس شيء من جديد. تستخدم حقول التحذير والهدف والحد الأدنى للحجم الوحدة نفسها، وتبقى الأحجام المحفوظة سابقًا كما هي تمامًا. عند تحديد الخيار يبقى الحجم الأقل من 0.1 GB مكتوبًا بوحدة MB، وعند إلغاء تحديده يُكتب الحجم بدءًا من 100 GB بوحدة GB. وتستخدم نافذة "تنظيف الوسائط" الوحدة نفسها. ويعرض مستكشف الملفات في Windows أرقامًا أصغر للملف نفسه لأنه يقسم على 1024.
 - الرسائل: لم تعد Alt+C وCtrl+C وCtrl+Shift+C تلتزم الصمت حين لا يوجد ما يُعرض أو يُنسخ. يقول WinZapp الآن "هذه ليست رسالة." عند الفاصل أو القائمة الفارغة، و"ليس في هذه الرسالة نص لعرضه." أو "ليس في هذه الرسالة نص لنسخه." عند رسالة بلا نص؛ وتبقى الحافظة دون تغيير. ويقول Ctrl+Shift+C "ليس في هذه الرسالة توضيح لنسخه." عند رسالة بلا توضيح. كما يعرض Alt+C وينسخ Ctrl+C الآن ما يقرؤه سطر الاستطلاع والحدث والدعوة والطلب ورسالة النشاط التجاري ذات الأزرار وإشعار المجموعة. كما يعرض Alt+C التفريغ النصي أو الوصف الذي يقرؤه السطر بعد الرسالة.
 - التواريخ والأوقات: آخر مزامنة في شريط الحالة وتفاصيل القناة وقوائم إدارة التخزين والرسائل المجدولة والأحداث والتواريخ التي تكتبها لجدولة رسالة أو إنشاء حدث أو تصدير دردشة والتفريغ النصي الجماعي والشهر الذي انضم فيه نشاط تجاري إلى واتساب تتبع الآن التنسيق الإقليمي في Windows (24 أو 12 ساعة وترتيب اليوم والشهر) أيًا كانت لغة WinZapp. إذا غيّرت التنسيق الإقليمي فسيلاحظ WinZapp ذلك عند عودتك إلى نافذته دون إعادة تشغيله، ويحدّث أيضًا الرسائل والقوائم الموجودة على الشاشة.
 
@@ -3211,8 +3227,8 @@ CORECTĂRI
 - الخروج: لم يعد إغلاق WinZapp ينتظر 15 ثانية حسابًا على محرك Neonize ألغى الهاتف ربطه أو حظره واتساب. ويُنهى الآن خادم النسخ النصي whisper.cpp، الذي يحتفظ بنموذج في الذاكرة، أثناء الإغلاق. وطلب الخروج مرة أخرى أثناء إغلاق WinZapp لا يبدأ إغلاقًا ثانيًا.
 - ‏Meta AI (‏WPPConnect): صار قبول شروط الخدمة في نافذة WinZapp يُسجَّل فعلًا لدى واتساب، كما في Neonize. من قبل كان يبدو مقبولًا ثم تُرفض الرسالة مع تنبيه يطلب قبول الشروط على الهاتف (issue 1428).
 - الإشعارات: أصبح نص الرسالة ينتهي بنقطة قبل سطر "✉️ N رسائل غير مقروءة"، حتى لا يقرأهما قارئ الشاشة معًا.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Format dates and times through the system regional format everywhere (#1439)
-- Say why Alt+C and copy do nothing when a row has no text (#1437)
+      <description xml:lang="it" sparkle:format="plain-text">- Show storage sizes in MB, or in GB when the new setting is on (#1440)
+- Mark large selections in small steps so the window stays responsive (#1441)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
@@ -3286,6 +3302,8 @@ NOVITÀ
 - Impostazioni: il salvataggio di un'impostazione non aspetta più il database dei messaggi, un altro account o un disco lento, quindi la finestra e lo screen reader non si bloccano mentre le impostazioni vengono salvate.
 - Chat: il pulsante "Dati della conversazione" ora mostra il nome del contatto insieme alla presenza (per esempio, "Ana, online" o "Ana, ultimo accesso oggi alle 15:48"), e Alt+T legge il nome prima della presenza, anche quando non ci sono informazioni di presenza.
 - Conversazioni: digitare la lettera iniziale nell'elenco delle conversazioni (e in quello delle archiviate) torna a raggiungere i contatti non salvati. La "~" prima del nome resta, ma la ricerca per lettera la ignora.
+- Messaggi: selezionare molti messaggi insieme (Ctrl+Maiusc+Spazio, Maiusc+Home, Maiusc+Fine) non blocca più WinZapp né il lettore di schermo. La selezione e il conteggio valgono subito, e i segni " selezionato" sulle righe vengono scritti a piccoli passi che lasciano spazio al tasto successivo.
+- Gestione archiviazione: le dimensioni ora sono scritte in unità decimali, MB per impostazione predefinita e GB con la nuova opzione "Mostra le dimensioni dell'archiviazione in GB" in Impostazioni &gt; Conservazione. 1 MB sono 1000000 di byte, come nel Finder di macOS. Una dimensione inferiore a un centesimo di MB appare come "&lt;0,01 MB" invece di zero, e le somme si fanno in byte con un solo arrotondamento. L'opzione cambia solo come si scrivono le dimensioni: nulla viene misurato di nuovo. I campi di avviso, obiettivo e dimensione minima usano la stessa unità e i valori già salvati restano esattamente invariati. Con l'opzione attiva, una dimensione inferiore a 0,1 GB resta in MB; senza, una dimensione da 100 GB in su è in GB. La finestra "Pulizia dei media" usa la stessa unità. Esplora file di Windows mostra numeri più piccoli per lo stesso file, perché divide per 1024. In italiano i numeri decimali di WinZapp ora si scrivono con la virgola.
 - Messaggi: Alt+C, Ctrl+C e Ctrl+Shift+C non restano più in silenzio quando non c'è nulla da mostrare o copiare. WinZapp ora dice "Questo non è un messaggio." su un separatore o su un elenco vuoto, e "Questo messaggio non ha testo da mostrare." o "Questo messaggio non ha testo da copiare." per un messaggio senza testo; gli appunti restano intatti. Ctrl+Shift+C dice "Questo messaggio non ha didascalia da copiare." per un messaggio senza didascalia. Alt+C e Ctrl+C ora mostrano e copiano anche ciò che la riga legge per un sondaggio, un evento, un invito, un ordine, un messaggio con pulsanti di un'azienda e un avviso del gruppo. Alt+C mostra anche una trascrizione o una descrizione che la riga legge dopo il messaggio.
 - Date e ore: l'ultima sincronizzazione nella barra di stato, i dettagli del canale, gli elenchi di Gestione archiviazione, i messaggi pianificati, gli eventi, le date che scrivi per pianificare un messaggio, creare un evento o esportare una chat, la trascrizione in blocco e il mese in cui un'azienda è entrata in WhatsApp ora seguono il formato regionale di Windows (24 o 12 ore, ordine di giorno e mese), qualunque sia la lingua di WinZapp. Se cambi il formato regionale, WinZapp lo rileva quando torni alla sua finestra, senza riavvio, e aggiorna anche i messaggi e gli elenchi già sullo schermo.
 
@@ -3611,8 +3629,8 @@ CORREZIONI
 - Uscita: la chiusura di WinZapp non aspetta più 15 secondi per un account del motore Neonize scollegato dal telefono o bannato da WhatsApp. Il server di trascrizione whisper.cpp, che tiene un modello in memoria, ora termina durante la chiusura. Chiedere di nuovo di uscire mentre WinZapp si sta già chiudendo non avvia una seconda chiusura.
 - Meta AI (WPPConnect): l'accettazione dei termini di servizio nella finestra di WinZapp ora viene registrata davvero in WhatsApp, come con Neonize. Prima poteva sembrare accettata e il messaggio veniva comunque rifiutato, con l'avviso di accettare i termini sul telefono (issue 1428).
 - Notifiche: il testo del messaggio ora termina con un punto prima della riga "✉️ N messaggi non letti", così lo screen reader non legge le due cose insieme.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Format dates and times through the system regional format everywhere (#1439)
-- Say why Alt+C and copy do nothing when a row has no text (#1437)
+      <description xml:lang="cs" sparkle:format="plain-text">- Show storage sizes in MB, or in GB when the new setting is on (#1440)
+- Mark large selections in small steps so the window stays responsive (#1441)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -3686,6 +3704,8 @@ NOVINKY
 - Nastavení: ukládání nastavení už nečeká na databázi zpráv, na jiný účet ani na pomalý disk, takže okno ani čtečka obrazovky se při ukládání nezasekávají.
 - Konverzace: tlačítko s údaji o konverzaci nyní zobrazuje jméno kontaktu spolu s jeho přítomností (například „Ana, online“ nebo „Ana, naposledy viděn dnes v 15:48“) a Alt+T čte jméno před přítomností, i když informace o přítomnosti není k dispozici.
 - Konverzace: zadání první písmene v seznamu konverzací (i archivovaných) opět najde neuložené kontakty. Znak „~“ před jejich jménem zůstává, ale hledání podle písmene ho přeskočí.
+- Zprávy: výběr mnoha zpráv najednou (Ctrl+Shift+Mezerník, Shift+Home, Shift+End) už nezpomalí WinZapp ani čtečku obrazovky. Výběr a jeho počet platí okamžitě a značky " vybráno" na řádcích se zapisují po krátkých krocích, které nechají místo pro další klávesu.
+- Správce úložiště: velikosti se nyní zapisují v desítkových jednotkách, ve výchozím stavu v MB a v GB s novou volbou "Zobrazovat velikosti úložiště v GB" v Nastavení &gt; Úložiště. 1 MB je 1000000 bajtů, jako ve Finderu macOS. Velikost pod setinou MB se zobrazí jako "&lt;0,01 MB" místo nuly a součty se počítají v bajtech a zaokrouhlují jednou. Volba mění jen zápis velikostí: nic se znovu neměří. Pole upozornění, cíle a minimální velikosti používají stejnou jednotku a již uložené hodnoty zůstávají přesně zachovány. Se zapnutou volbou se velikost pod 0,1 GB dál píše v MB; s vypnutou se velikost od 100 GB píše v GB. Okno "Úklid médií" používá stejnou jednotku. Průzkumník souborů ve Windows ukazuje pro stejný soubor menší čísla, protože dělí 1024.
 - Zprávy: Alt+C, Ctrl+C a Ctrl+Shift+C už nemlčí, když není co zobrazit nebo zkopírovat. WinZapp nyní řekne "Toto není zpráva." na oddělovači nebo v prázdném seznamu a "Tato zpráva nemá žádný text k zobrazení." nebo "Tato zpráva nemá žádný text ke zkopírování." u zprávy bez textu; schránka zůstane nedotčená. Ctrl+Shift+C řekne "Tato zpráva nemá žádný popisek ke zkopírování." u zprávy bez popisku. Alt+C a Ctrl+C nyní zobrazí a zkopírují také to, co čte řádek ankety, události, pozvánky, objednávky, zprávy firmy s tlačítky a oznámení skupiny. Alt+C zobrazí také přepis nebo popis, který řádek čte za zprávou.
 - Data a časy: poslední synchronizace ve stavovém řádku, podrobnosti kanálu, seznamy Správce úložiště, naplánované zprávy, události, data zadávaná při plánování zprávy, vytváření události nebo exportu chatu, hromadný přepis a měsíc, kdy se firma připojila k WhatsAppu, se nyní řídí regionálním formátem Windows (24 nebo 12 hodin, pořadí dne a měsíce) bez ohledu na jazyk WinZapp. Když regionální formát změníte, WinZapp to zjistí po návratu do svého okna, bez restartu, a aktualizuje i zprávy a seznamy, které už byly na obrazovce.
 
@@ -4011,6 +4031,15 @@ OPRAVY
 - Ukončení: zavírání WinZappu už nečeká 15 sekund na účet enginu Neonize, jehož propojení bylo v telefonu zrušeno nebo který WhatsApp zabanoval. Přepisový server whisper.cpp, který drží model v paměti, se nyní ukončí během zavírání. Další požadavek na ukončení, když se WinZapp už zavírá, nespustí druhé zavírání.
 - Meta AI (WPPConnect): přijetí podmínek služby v okně WinZappu se nyní ve WhatsAppu skutečně zaznamená, stejně jako v Neonize. Dříve mohlo vypadat jako přijaté, a zpráva byla přesto odmítnuta s upozorněním, abyste podmínky přijali v telefonu (issue 1428).
 - Oznámení: text zprávy nyní před řádkem "✉️ N nepřečtených zpráv" končí tečkou, takže je čtečka obrazovky nečte dohromady.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6751alpha/WinZapp-macOS-arm64.zip" length="305389487" type="application/octet-stream" sparkle:edSignature="1vKkNU4NScZH5ag+6UFyFfQ5VeRTWHrz4rnzYX3jcZQvC5JY6bzQjIN1ll0217I+7vdS1QsDO3BU1vn/yPptDw=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6730alpha</title>
+      <pubDate>Wed, 30 Dec 2026 00:19:16 +0000</pubDate>
+      <sparkle:version>3.1.0.67301</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6730alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6730alpha/WinZapp-macOS-arm64.zip" length="310744925" type="application/octet-stream" sparkle:edSignature="IhdKZKGJPMzCxeLOvEhTS2kdliA6RDB70jbyDTlGICW6vO34oyYK2QRcZMYxqRI5JSc3k6M3O2hvHMJidEABBw=="></enclosure>
     </item>
     <item>
@@ -4039,15 +4068,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6697alpha/WinZapp-macOS-arm64.zip" length="305248240" type="application/octet-stream" sparkle:edSignature="4SxOlxKIAz+Jod7Dh6mziILuw48KGayVpAriARqPyxXC4QKWZAh6EqtAVOBBZeFuZSi6lFgqvOeHRpIO8IAgAQ=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6692alpha</title>
-      <pubDate>Tue, 29 Dec 2026 16:14:19 +0000</pubDate>
-      <sparkle:version>3.1.0.66921</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6692alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6692alpha/WinZapp-macOS-arm64.zip" length="305248769" type="application/octet-stream" sparkle:edSignature="PkEwH0N8EukZE5JXwfWei+oGVAhp8DpR6Xl83LhymyhBkgHrsdTWhiF6Quwajjhb9nMz7RIQeB+dBMnwa90xCQ=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -5165,6 +5185,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: vjRc7ZASOq0VZXPbnOQSnk3jq+c8PDA2Rbu+Q7CGWuq3ogfGOdFYWIwVrgjrTyqragrlZcvj/C4qpNMtFwI6BA==
-length: 1575686
+edSignature: lgh3mgbiMfhpkjt7WaTRRqLuoXePJcU52Fzx/6HKPiO+u9+cJQu4EDX59IMokA11K184HPriJuS9LjDtj66BCw==
+length: 1588034
 -->
