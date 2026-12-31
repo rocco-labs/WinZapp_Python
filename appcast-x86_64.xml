@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6866alpha</title>
-      <pubDate>Thu, 31 Dec 2026 05:00:43 +0000</pubDate>
-      <sparkle:version>3.1.0.68661</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6866alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6870alpha</title>
+      <pubDate>Thu, 31 Dec 2026 14:31:34 +0000</pubDate>
+      <sparkle:version>3.1.0.68701</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6870alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Automatic transcription: persistent queue, priorities, busy graphics card and old audio (#1454)
+      <description xml:lang="en" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -426,8 +426,9 @@ FIXES
 - Calls: when an incoming call stops ringing, the screen reader says what happened: "Missed call from" and the name of the person, or in the group and its name, "Call answered on another device" or "Call rejected on another device". It used to say only "Call ended", or nothing.
 - Calls: when somebody calls while you are already in a call, WinZapp plays a short beep and the screen reader says who is calling, without touching the current call. The "End current call and answer" button (or Ctrl+Alt+Shift+Enter, from any program) ends the current call and answers the new one; "Reject" (or Ctrl+Alt+Shift+Backspace) rejects only the new one. The window opens with the focus on "Close window", so that a key pressed by mistake does not drop your call. If the current call ends first, the new one starts ringing as usual. With WPPConnect, only one call waits at a time: another one that comes in meanwhile is not announced.
 - Calls: when you mute your microphone during a call, the other people's WhatsApp shows that your microphone is muted, as it does for a call made on the phone; when you unmute it, it shows that it is back. While you share desktop audio, the microphone is not shown as muted, because that sound is still heard. With WPPConnect, if the microphone cannot be turned back on for the others, the screen reader says so: mute it and unmute it again.
-- Calls (WPPConnect): the "Reject" button of an incoming call rejects the call again; a change in WhatsApp Web made it report an error while the caller's phone went on ringing.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Automatic transcription: persistent queue, priorities, busy graphics card and old audio (#1454)
+- Calls (WPPConnect): the "Reject" button of an incoming call rejects the call again; a change in WhatsApp Web made it report an error while the caller's phone went on ringing.
+- Scheduled messages (requested in issue 1063): in the message field, Ctrl+Shift+S opens the "Schedule message" window and Ctrl+Alt+Shift+S opens the chat's list of scheduled messages. Both shortcuts can be changed in Settings &gt; Interface &gt; Keyboard shortcuts. Outside the message field, these keys still save media and the selected messages, as before.</description>
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -842,8 +843,9 @@ CORREÇÕES
 - Chamadas: quando uma ligação recebida para de tocar, o leitor de tela diz o que aconteceu: "Ligação perdida de" com o nome da pessoa, ou no grupo com o nome dele, "Ligação atendida em outro dispositivo" ou "Ligação recusada em outro dispositivo". Antes, ele dizia só "Ligação encerrada" ou não dizia nada.
 - Chamadas: quando alguém liga enquanto você já está em uma ligação, o WinZapp toca um bipe curto e o leitor de tela diz quem está ligando, sem mexer na ligação atual. O botão "Desligar a atual e atender" (ou Ctrl+Alt+Shift+Enter, de qualquer programa) encerra a ligação atual e atende a nova; "Recusar" (ou Ctrl+Alt+Shift+Backspace) recusa só a nova. A janela abre com o foco em "Fechar janela", para que uma tecla apertada sem querer não derrube a sua ligação. Se a ligação atual terminar antes, a nova passa a tocar normalmente. Com o WPPConnect, só uma ligação espera por vez: outra que chegue enquanto isso não é anunciada.
 - Chamadas: quando você silencia o microfone durante uma ligação, o WhatsApp das outras pessoas passa a mostrar que o seu microfone está silenciado, como quando a ligação é feita pelo celular; ao reativar, mostra que ele voltou. Enquanto você compartilha o áudio da área de trabalho, o microfone não aparece como silenciado, porque esse som continua sendo ouvido. Com o WPPConnect, se o microfone não puder ser reativado para os outros, o leitor de tela avisa: silencie e ative de novo.
-- Chamadas (WPPConnect): o botão "Recusar" de uma ligação recebida voltou a recusar a ligação; uma mudança do WhatsApp Web fazia aparecer um erro e o telefone de quem ligava continuava chamando.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Automatic transcription: persistent queue, priorities, busy graphics card and old audio (#1454)
+- Chamadas (WPPConnect): o botão "Recusar" de uma ligação recebida voltou a recusar a ligação; uma mudança do WhatsApp Web fazia aparecer um erro e o telefone de quem ligava continuava chamando.
+- Mensagens agendadas (pedido na issue 1063): no campo de mensagem, Ctrl+Shift+S abre a janela "Agendar mensagem" e Ctrl+Alt+Shift+S abre a lista de mensagens agendadas da conversa. Os dois atalhos podem ser trocados em Configurações &gt; Interface &gt; Atalhos de teclado. Fora do campo de mensagem, essas teclas continuam salvando a mídia e as mensagens selecionadas, como antes.</description>
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -1258,8 +1260,9 @@ CORREÇÕES
 - Chamadas: quando uma chamada recebida deixa de tocar, o leitor de ecrã diz o que aconteceu: "Chamada perdida de" com o nome da pessoa, ou no grupo com o nome dele, "Chamada atendida noutro dispositivo" ou "Chamada recusada noutro dispositivo". Antes, dizia só "Chamada terminada" ou não dizia nada.
 - Chamadas: quando alguém liga enquanto já está numa chamada, o WinZapp toca um bipe curto e o leitor de ecrã diz quem está a ligar, sem mexer na chamada atual. O botão "Desligar a atual e atender" (ou Ctrl+Alt+Shift+Enter, a partir de qualquer programa) termina a chamada atual e atende a nova; "Recusar" (ou Ctrl+Alt+Shift+Backspace) recusa só a nova. A janela abre com o foco em "Fechar janela", para que uma tecla premida sem querer não termine a sua chamada. Se a chamada atual terminar antes, a nova passa a tocar normalmente. Com o WPPConnect, só uma chamada espera de cada vez: outra que chegue entretanto não é anunciada.
 - Chamadas: quando silencia o microfone durante uma chamada, o WhatsApp das outras pessoas passa a mostrar que o seu microfone está silenciado, como quando a chamada é feita pelo telemóvel; ao reativá-lo, mostra que voltou. Enquanto partilha o áudio do ambiente de trabalho, o microfone não aparece como silenciado, porque esse som continua a ser ouvido. Com o WPPConnect, se não for possível reativar o microfone para os outros, o leitor de ecrã avisa: silencie-o e ative-o de novo.
-- Chamadas (WPPConnect): o botão "Recusar" de uma chamada recebida voltou a recusar a chamada; uma alteração do WhatsApp Web fazia aparecer um erro e o telefone de quem ligava continuava a chamar.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Automatic transcription: persistent queue, priorities, busy graphics card and old audio (#1454)
+- Chamadas (WPPConnect): o botão "Recusar" de uma chamada recebida voltou a recusar a chamada; uma alteração do WhatsApp Web fazia aparecer um erro e o telefone de quem ligava continuava a chamar.
+- Mensagens agendadas (pedido na issue 1063): no campo de mensagem, Ctrl+Shift+S abre a janela "Agendar mensagem" e Ctrl+Alt+Shift+S abre a lista de mensagens agendadas da conversa. Os dois atalhos podem ser alterados em Definições &gt; Interface &gt; Atalhos de teclado. Fora do campo de mensagem, estas teclas continuam a guardar o multimédia e as mensagens selecionadas, como antes.</description>
+      <description xml:lang="es" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1674,8 +1677,9 @@ CORRECCIONES
 - Llamadas: cuando una llamada entrante deja de sonar, el lector de pantalla dice qué ha pasado: "Llamada perdida de" con el nombre de la persona, o en el grupo con su nombre, "Llamada contestada en otro dispositivo" o "Llamada rechazada en otro dispositivo". Antes decía solo "Llamada finalizada", o nada.
 - Llamadas: cuando alguien llama mientras ya estás en una llamada, WinZapp reproduce un pitido corto y el lector de pantalla dice quién llama, sin tocar la llamada actual. El botón "Colgar la actual y contestar" (o Ctrl+Alt+Shift+Enter, desde cualquier programa) termina la llamada actual y contesta la nueva; "Rechazar" (o Ctrl+Alt+Shift+Retroceso) rechaza solo la nueva. La ventana se abre con el foco en "Cerrar ventana", para que una tecla pulsada por error no corte tu llamada. Si la llamada actual termina antes, la nueva empieza a sonar con normalidad. Con WPPConnect, solo espera una llamada a la vez: otra que llegue mientras tanto no se anuncia.
 - Llamadas: cuando silencias el micrófono durante una llamada, el WhatsApp de las otras personas muestra que tu micrófono está silenciado, como en una llamada hecha desde el móvil; al activarlo, muestra que ha vuelto. Mientras compartes el audio del escritorio, el micrófono no aparece como silenciado, porque ese sonido se sigue oyendo. Con WPPConnect, si el micrófono no se puede volver a activar para los demás, el lector de pantalla lo dice: siléncialo y vuelve a activarlo.
-- Llamadas (WPPConnect): el botón "Rechazar" de una llamada entrante vuelve a rechazar la llamada; un cambio de WhatsApp Web hacía que diera un error mientras el teléfono de quien llamaba seguía sonando.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Automatic transcription: persistent queue, priorities, busy graphics card and old audio (#1454)
+- Llamadas (WPPConnect): el botón "Rechazar" de una llamada entrante vuelve a rechazar la llamada; un cambio de WhatsApp Web hacía que diera un error mientras el teléfono de quien llamaba seguía sonando.
+- Mensajes programados (pedido en la incidencia 1063): en el campo de mensaje, Ctrl+Shift+S abre la ventana "Programar mensaje" y Ctrl+Alt+Shift+S abre la lista de mensajes programados del chat. Los dos atajos se pueden cambiar en Configuración &gt; Interfaz &gt; Atajos de teclado. Fuera del campo de mensaje, estas teclas siguen guardando los archivos multimedia y los mensajes seleccionados, como antes.</description>
+      <description xml:lang="pl" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -2090,8 +2094,9 @@ POPRAWKI
 - Połączenia: gdy połączenie przychodzące przestaje dzwonić, czytnik ekranu mówi, co się stało: „Nieodebrane połączenie” z nazwą osoby lub grupy, „Połączenie odebrane na innym urządzeniu” albo „Połączenie odrzucone na innym urządzeniu”. Wcześniej mówił tylko „Połączenie zakończone” albo nic.
 - Połączenia: gdy ktoś dzwoni podczas trwającego połączenia, WinZapp odtwarza krótki sygnał, a czytnik ekranu mówi, kto dzwoni; bieżące połączenie trwa bez zmian. Przycisk „Zakończ bieżące i odbierz” (albo Ctrl+Alt+Shift+Enter w dowolnym programie) kończy bieżące połączenie i odbiera nowe; „Odrzuć” (albo Ctrl+Alt+Shift+Backspace) odrzuca tylko nowe. Okno otwiera się z fokusem na „Zamknij okno”, aby przypadkowo naciśnięty klawisz nie przerwał połączenia. Jeśli bieżące połączenie skończy się wcześniej, nowe zaczyna dzwonić normalnie. W przypadku WPPConnect czeka tylko jedno połączenie naraz: kolejne, które nadejdzie w tym czasie, nie jest zapowiadane.
 - Połączenia: gdy wyciszysz mikrofon podczas połączenia, WhatsApp innych osób pokazuje, że Twój mikrofon jest wyciszony, tak jak w połączeniu z telefonu; po włączeniu pokazuje, że znów działa. Gdy udostępniasz dźwięk pulpitu, mikrofon nie jest pokazywany jako wyciszony, bo ten dźwięk nadal słychać. W przypadku WPPConnect, jeśli mikrofonu nie uda się ponownie włączyć dla innych osób, czytnik ekranu o tym mówi: wycisz go i włącz ponownie.
-- Połączenia (WPPConnect): przycisk „Odrzuć” przy połączeniu przychodzącym znów odrzuca połączenie; po zmianie w WhatsApp Web zgłaszał błąd, a telefon dzwoniącego nadal dzwonił.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Automatic transcription: persistent queue, priorities, busy graphics card and old audio (#1454)
+- Połączenia (WPPConnect): przycisk „Odrzuć” przy połączeniu przychodzącym znów odrzuca połączenie; po zmianie w WhatsApp Web zgłaszał błąd, a telefon dzwoniącego nadal dzwonił.
+- Zaplanowane wiadomości (prośba ze zgłoszenia 1063): w polu wiadomości Ctrl+Shift+S otwiera okno „Zaplanuj wiadomość”, a Ctrl+Alt+Shift+S otwiera listę zaplanowanych wiadomości czatu. Oba skróty można zmienić w Ustawieniach &gt; Interfejs &gt; Skróty klawiszowe. Poza polem wiadomości te klawisze nadal zapisują multimedia i zaznaczone wiadomości, jak dotąd.</description>
+      <description xml:lang="tr" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -2506,8 +2511,9 @@ DÜZELTMELER
 - Aramalar: gelen bir arama çalmayı bıraktığında ekran okuyucu ne olduğunu söyler: kişinin veya grubun adıyla "Cevapsız arama", "Arama başka bir cihazda cevaplandı" ya da "Arama başka bir cihazda reddedildi". Önceden yalnızca "Arama sona erdi" diyor veya hiçbir şey söylemiyordu.
 - Aramalar: siz zaten bir aramadayken biri aradığında WinZapp kısa bir bip sesi çalar ve ekran okuyucu kimin aradığını söyler; geçerli aramaya dokunulmaz. "Geçerli aramayı bitir ve cevapla" düğmesi (veya herhangi bir programdan Ctrl+Alt+Shift+Enter) geçerli aramayı bitirip yenisini cevaplar; "Reddet" (veya Ctrl+Alt+Shift+Geri sil) yalnızca yeni aramayı reddeder. Pencere, yanlışlıkla basılan bir tuş aramanızı kesmesin diye odak "Pencereyi kapat" üzerindeyken açılır. Geçerli arama önce biterse yeni arama normal şekilde çalmaya başlar. WPPConnect ile aynı anda yalnızca bir arama bekler: bu sırada gelen başka bir arama bildirilmez.
 - Aramalar: bir arama sırasında mikrofonunuzu sessize aldığınızda diğer kişilerin WhatsApp'ı, telefondan yapılan bir aramada olduğu gibi, mikrofonunuzun kapalı olduğunu gösterir; yeniden açtığınızda açık olduğunu gösterir. Masaüstü sesini paylaşırken mikrofon kapalı görünmez, çünkü o ses duyulmaya devam eder. WPPConnect ile mikrofon diğerleri için yeniden açılamazsa ekran okuyucu bunu söyler: kapatıp yeniden açın.
-- Aramalar (WPPConnect): gelen aramadaki "Reddet" düğmesi aramayı yeniden reddediyor; WhatsApp Web'deki bir değişiklik yüzünden hata veriyor ve arayanın telefonu çalmaya devam ediyordu.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Automatic transcription: persistent queue, priorities, busy graphics card and old audio (#1454)
+- Aramalar (WPPConnect): gelen aramadaki "Reddet" düğmesi aramayı yeniden reddediyor; WhatsApp Web'deki bir değişiklik yüzünden hata veriyor ve arayanın telefonu çalmaya devam ediyordu.
+- Zamanlanmış iletiler (1063 numaralı istek): ileti alanında Ctrl+Shift+S "İletiyi zamanla" penceresini, Ctrl+Alt+Shift+S ise sohbetin zamanlanmış ileti listesini açar. İki kısayol da Ayarlar &gt; Arayüz &gt; Kısayollar bölümünden değiştirilebilir. İleti alanı dışında bu tuşlar eskisi gibi medyayı ve seçili iletileri kaydetmeye devam eder.</description>
+      <description xml:lang="ro" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2922,8 +2928,9 @@ CORECTĂRI
 - Apeluri: când un apel primit încetează să sune, cititorul de ecran spune ce s-a întâmplat: „Apel pierdut de la” și numele persoanei, sau în grupul și numele lui, „Apel preluat pe alt dispozitiv” ori „Apel respins pe alt dispozitiv”. Înainte spunea doar „Apel încheiat” sau nimic.
 - Apeluri: când sună cineva în timp ce sunteți deja într-un apel, WinZapp redă un bip scurt, iar cititorul de ecran spune cine sună, fără să atingă apelul curent. Butonul „Închideți apelul curent și răspundeți” (sau Ctrl+Alt+Shift+Enter, din orice program) încheie apelul curent și răspunde la cel nou; „Respingeți” (sau Ctrl+Alt+Shift+Backspace) respinge doar apelul nou. Fereastra se deschide cu focalizarea pe „Închide fereastra”, pentru ca o tastă apăsată din greșeală să nu vă întrerupă apelul. Dacă apelul curent se încheie mai devreme, cel nou începe să sune normal. Cu WPPConnect, așteaptă câte un singur apel: altul care sosește între timp nu este anunțat.
 - Apeluri: când dezactivați microfonul în timpul unui apel, WhatsApp-ul celorlalte persoane arată că microfonul dumneavoastră este dezactivat, ca la un apel făcut de pe telefon; când îl reactivați, arată că este din nou activ. Cât timp partajați sunetul desktopului, microfonul nu apare ca dezactivat, pentru că acel sunet se aude în continuare. Cu WPPConnect, dacă microfonul nu poate fi reactivat pentru ceilalți, cititorul de ecran anunță: dezactivați-l și activați-l din nou.
-- Apeluri (WPPConnect): butonul „Respingeți” al unui apel primit respinge din nou apelul; o schimbare din WhatsApp Web făcea să apară o eroare, iar telefonul celui care suna continua să sune.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Automatic transcription: persistent queue, priorities, busy graphics card and old audio (#1454)
+- Apeluri (WPPConnect): butonul „Respingeți” al unui apel primit respinge din nou apelul; o schimbare din WhatsApp Web făcea să apară o eroare, iar telefonul celui care suna continua să sune.
+- Mesaje programate (cerut în problema 1063): în câmpul de mesaj, Ctrl+Shift+S deschide fereastra „Programează mesajul”, iar Ctrl+Alt+Shift+S deschide lista mesajelor programate din conversație. Ambele scurtături pot fi schimbate în Setări &gt; Interfață &gt; Comenzi rapide. În afara câmpului de mesaj, aceste taste salvează în continuare fișierele media și mesajele selectate, ca înainte.</description>
+      <description xml:lang="ar" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -3338,8 +3345,9 @@ CORECTĂRI
 - المكالمات: عندما تتوقف مكالمة واردة عن الرنين، يذكر قارئ الشاشة ما حدث: «مكالمة فائتة من» مع اسم الشخص، أو في المجموعة مع اسمها، أو «تمت الإجابة على المكالمة على جهاز آخر» أو «تم رفض المكالمة على جهاز آخر». في السابق كان يقول «انتهت المكالمة» فقط، أو لا يقول شيئًا.
 - المكالمات: عندما يتصل بك شخص وأنت في مكالمة، يصدر WinZapp صفيرًا قصيرًا ويذكر قارئ الشاشة من المتصل، دون المساس بالمكالمة الحالية. زر «إنهاء المكالمة الحالية والرد» (أو Ctrl+Alt+Shift+Enter من أي برنامج) ينهي المكالمة الحالية ويرد على الجديدة؛ وزر «رفض» (أو Ctrl+Alt+Shift+Backspace) يرفض الجديدة فقط. تُفتح النافذة والتركيز على «إغلاق النافذة»، حتى لا يقطع مفتاح مضغوط بالخطأ مكالمتك. وإذا انتهت المكالمة الحالية أولًا، تبدأ الجديدة بالرنين كالمعتاد. مع WPPConnect تنتظر مكالمة واحدة فقط في كل مرة: أي مكالمة أخرى تصل في هذه الأثناء لا يُعلن عنها.
 - المكالمات: عندما تكتم الميكروفون أثناء مكالمة، يُظهر واتساب لدى الأشخاص الآخرين أن الميكروفون لديك مكتوم، كما في مكالمة تُجرى من الهاتف؛ وعند إلغاء الكتم يُظهر أنه عاد للعمل. وأثناء مشاركة صوت سطح المكتب لا يظهر الميكروفون مكتومًا، لأن ذلك الصوت يبقى مسموعًا. مع WPPConnect، إذا تعذّر إلغاء كتم الميكروفون لدى الآخرين، يخبرك قارئ الشاشة بذلك: اكتمه ثم ألغِ كتمه مرة أخرى.
-- المكالمات (WPPConnect): عاد زر «رفض» في المكالمة الواردة إلى رفض المكالمة؛ فقد أدى تغيير في واتساب ويب إلى ظهور خطأ مع استمرار رنين هاتف المتصل.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Automatic transcription: persistent queue, priorities, busy graphics card and old audio (#1454)
+- المكالمات (WPPConnect): عاد زر «رفض» في المكالمة الواردة إلى رفض المكالمة؛ فقد أدى تغيير في واتساب ويب إلى ظهور خطأ مع استمرار رنين هاتف المتصل.
+- الرسائل المجدولة (مطلوبة في المشكلة 1063): في حقل الرسالة، يفتح Ctrl+Shift+S نافذة «جدولة رسالة»، ويفتح Ctrl+Alt+Shift+S قائمة الرسائل المجدولة في المحادثة. يمكن تغيير الاختصارين من الإعدادات &gt; واجهة المستخدم &gt; اختصارات لوحة المفاتيح. خارج حقل الرسالة يظل هذان المفتاحان يحفظان الوسائط والرسائل المحددة كما كانا.</description>
+      <description xml:lang="it" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
@@ -3754,8 +3762,9 @@ CORREZIONI
 - Chiamate: quando una chiamata in arrivo smette di squillare, lo screen reader dice che cosa è successo: "Chiamata persa da" con il nome della persona, o nel gruppo con il suo nome, "Chiamata con risposta su un altro dispositivo" o "Chiamata rifiutata su un altro dispositivo". Prima diceva solo "Chiamata terminata", oppure niente.
 - Chiamate: quando qualcuno chiama mentre sei già in una chiamata, WinZapp emette un breve segnale acustico e lo screen reader dice chi sta chiamando, senza toccare la chiamata in corso. Il pulsante "Termina quella in corso e rispondi" (o Ctrl+Alt+Shift+Invio, da qualsiasi programma) chiude la chiamata in corso e risponde alla nuova; "Rifiuta" (o Ctrl+Alt+Shift+Backspace) rifiuta solo la nuova. La finestra si apre con il focus su "Chiudi finestra", così un tasto premuto per errore non fa cadere la tua chiamata. Se la chiamata in corso finisce prima, la nuova comincia a squillare normalmente. Con WPPConnect resta in attesa una sola chiamata alla volta: un'altra che arriva nel frattempo non viene annunciata.
 - Chiamate: quando disattivi il microfono durante una chiamata, il WhatsApp delle altre persone mostra che il tuo microfono è disattivato, come in una chiamata fatta dal telefono; quando lo riattivi, mostra che è tornato attivo. Mentre condividi l'audio del desktop, il microfono non risulta disattivato, perché quel suono si sente ancora. Con WPPConnect, se il microfono non può essere riattivato per gli altri, lo screen reader lo dice: disattivalo e riattivalo.
-- Chiamate (WPPConnect): il pulsante "Rifiuta" di una chiamata in arrivo torna a rifiutare la chiamata; una modifica di WhatsApp Web faceva comparire un errore mentre il telefono di chi chiamava continuava a squillare.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Automatic transcription: persistent queue, priorities, busy graphics card and old audio (#1454)
+- Chiamate (WPPConnect): il pulsante "Rifiuta" di una chiamata in arrivo torna a rifiutare la chiamata; una modifica di WhatsApp Web faceva comparire un errore mentre il telefono di chi chiamava continuava a squillare.
+- Messaggi pianificati (richiesto nella segnalazione 1063): nel campo del messaggio, Ctrl+Shift+S apre la finestra "Pianifica messaggio" e Ctrl+Alt+Shift+S apre l'elenco dei messaggi pianificati della chat. Entrambe le scorciatoie si possono cambiare in Impostazioni &gt; Interfaccia &gt; Scorciatoie da tastiera. Fuori dal campo del messaggio, questi tasti continuano a salvare i file multimediali e i messaggi selezionati, come prima.</description>
+      <description xml:lang="cs" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -4170,7 +4179,17 @@ OPRAVY
 - Hovory: když příchozí hovor přestane vyzvánět, čtečka obrazovky řekne, co se stalo: „Zmeškaný hovor“ se jménem osoby nebo skupiny, „Hovor přijat na jiném zařízení“ nebo „Hovor odmítnut na jiném zařízení“. Dříve řekla jen „Hovor ukončen“, nebo nic.
 - Hovory: když někdo volá během probíhajícího hovoru, WinZapp krátce pípne a čtečka obrazovky řekne, kdo volá, aniž by se současný hovor jakkoli změnil. Tlačítko „Ukončit současný a přijmout“ (nebo Ctrl+Alt+Shift+Enter z libovolného programu) ukončí současný hovor a přijme nový; „Odmítnout“ (nebo Ctrl+Alt+Shift+Backspace) odmítne jen nový. Okno se otevře s fokusem na „Zavřít okno“, aby omylem stisknutá klávesa váš hovor neukončila. Pokud současný hovor skončí dřív, nový začne normálně vyzvánět. S WPPConnect čeká vždy jen jeden hovor: další, který mezitím přijde, se neoznámí.
 - Hovory: když během hovoru ztlumíte mikrofon, WhatsApp ostatních lidí ukáže, že je váš mikrofon ztlumený, stejně jako u hovoru z telefonu; po zapnutí ukáže, že je zase aktivní. Když sdílíte zvuk počítače, mikrofon se jako ztlumený nezobrazí, protože tento zvuk je dál slyšet. S WPPConnect, pokud se mikrofon pro ostatní nepodaří znovu zapnout, čtečka obrazovky to řekne: ztlumte ho a znovu zapněte.
-- Hovory (WPPConnect): tlačítko „Odmítnout“ u příchozího hovoru hovor opět odmítne; kvůli změně ve WhatsApp Web hlásilo chybu a volajícímu telefon dál vyzváněl.</description>
+- Hovory (WPPConnect): tlačítko „Odmítnout“ u příchozího hovoru hovor opět odmítne; kvůli změně ve WhatsApp Web hlásilo chybu a volajícímu telefon dál vyzváněl.
+- Naplánované zprávy (požadavek z hlášení 1063): v poli zprávy otevře Ctrl+Shift+S okno „Naplánovat zprávu“ a Ctrl+Alt+Shift+S otevře seznam naplánovaných zpráv chatu. Obě zkratky lze změnit v Nastavení &gt; Rozhraní &gt; Klávesové zkratky. Mimo pole zprávy tyto klávesy dál ukládají média a vybrané zprávy jako dříve.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6870alpha/WinZapp-macOS-x86_64.zip" length="338081956" type="application/octet-stream" sparkle:edSignature="Xs64lsNM+13vrd7dShcO65uVI1zCd+dlKE43ziHCKopJ56+hZGrpFU/XD0x6RDRVclM/i84jVxyxxLmxVcYrDw=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6866alpha</title>
+      <pubDate>Thu, 31 Dec 2026 05:00:43 +0000</pubDate>
+      <sparkle:version>3.1.0.68661</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6866alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6866alpha/WinZapp-macOS-x86_64.zip" length="338217359" type="application/octet-stream" sparkle:edSignature="GVCMy2pxn/nLWPan1rAvMmkPEk9UxuQ0Jw8gfWWLnnqTw2VCU+CPGQrFkjLcBbrwBXcq5f32iAeudg5SZrd0Bw=="></enclosure>
     </item>
     <item>
@@ -4199,15 +4218,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6829alpha/WinZapp-macOS-x86_64.zip" length="337876295" type="application/octet-stream" sparkle:edSignature="TBLx2dKvyOuQN7IluKstQ9ZWn7zueHYyqgYmrWseR3g/MRuFJJZ++Bs/klTxao9iYV2aTWsk0r8mnI5hJBi0BQ=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6776alpha</title>
-      <pubDate>Wed, 30 Dec 2026 01:22:37 +0000</pubDate>
-      <sparkle:version>3.1.0.67761</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6776alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6776alpha/WinZapp-macOS-x86_64.zip" length="337695213" type="application/octet-stream" sparkle:edSignature="x3IcZqCrKQr5vqmtDqIS0oPP40VVAPjxPs4x5Ba7dLwNix27/8iNFu4Fkqx1VGM+y2V+cwev4EfVnfPRnznrBA=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -5325,6 +5335,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YYzhOIVve7iiNC384zb8/XYt0+dUG0kLUhoQiz8+j0xJP0WOiUGR2m67rDEwHQQpVQZjNrumzroBCvsh92a4BQ==
-length: 1660004
+edSignature: XZqA7LE79dCvxRuB/Ze2Kdht5ky0Jy3uNYydxT6ea6t/yTH8lw2QIvFXeDstrGEGrqRhrRRhDxhPWTMEfOYbCw==
+length: 1663795
 -->
