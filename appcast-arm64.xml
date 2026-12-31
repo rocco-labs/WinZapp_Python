@@ -5,13 +5,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (arm64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6870alpha</title>
-      <pubDate>Thu, 31 Dec 2026 14:31:34 +0000</pubDate>
-      <sparkle:version>3.1.0.68701</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6870alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6891alpha</title>
+      <pubDate>Thu, 31 Dec 2026 22:39:46 +0000</pubDate>
+      <sparkle:version>3.1.0.68911</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6891alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
+      <description xml:lang="en" sparkle:format="plain-text">- Faster CI builds: overlap independent steps, keep caches on main (#1455)
 
 This release brings fixes on top of 3.0.0.0.
 
@@ -428,7 +428,7 @@ FIXES
 - Calls: when you mute your microphone during a call, the other people's WhatsApp shows that your microphone is muted, as it does for a call made on the phone; when you unmute it, it shows that it is back. While you share desktop audio, the microphone is not shown as muted, because that sound is still heard. With WPPConnect, if the microphone cannot be turned back on for the others, the screen reader says so: mute it and unmute it again.
 - Calls (WPPConnect): the "Reject" button of an incoming call rejects the call again; a change in WhatsApp Web made it report an error while the caller's phone went on ringing.
 - Scheduled messages (requested in issue 1063): in the message field, Ctrl+Shift+S opens the "Schedule message" window and Ctrl+Alt+Shift+S opens the chat's list of scheduled messages. Both shortcuts can be changed in Settings &gt; Interface &gt; Keyboard shortcuts. Outside the message field, these keys still save media and the selected messages, as before.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Faster CI builds: overlap independent steps, keep caches on main (#1455)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -845,7 +845,7 @@ CORREÇÕES
 - Chamadas: quando você silencia o microfone durante uma ligação, o WhatsApp das outras pessoas passa a mostrar que o seu microfone está silenciado, como quando a ligação é feita pelo celular; ao reativar, mostra que ele voltou. Enquanto você compartilha o áudio da área de trabalho, o microfone não aparece como silenciado, porque esse som continua sendo ouvido. Com o WPPConnect, se o microfone não puder ser reativado para os outros, o leitor de tela avisa: silencie e ative de novo.
 - Chamadas (WPPConnect): o botão "Recusar" de uma ligação recebida voltou a recusar a ligação; uma mudança do WhatsApp Web fazia aparecer um erro e o telefone de quem ligava continuava chamando.
 - Mensagens agendadas (pedido na issue 1063): no campo de mensagem, Ctrl+Shift+S abre a janela "Agendar mensagem" e Ctrl+Alt+Shift+S abre a lista de mensagens agendadas da conversa. Os dois atalhos podem ser trocados em Configurações &gt; Interface &gt; Atalhos de teclado. Fora do campo de mensagem, essas teclas continuam salvando a mídia e as mensagens selecionadas, como antes.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Faster CI builds: overlap independent steps, keep caches on main (#1455)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
@@ -1262,7 +1262,7 @@ CORREÇÕES
 - Chamadas: quando silencia o microfone durante uma chamada, o WhatsApp das outras pessoas passa a mostrar que o seu microfone está silenciado, como quando a chamada é feita pelo telemóvel; ao reativá-lo, mostra que voltou. Enquanto partilha o áudio do ambiente de trabalho, o microfone não aparece como silenciado, porque esse som continua a ser ouvido. Com o WPPConnect, se não for possível reativar o microfone para os outros, o leitor de ecrã avisa: silencie-o e ative-o de novo.
 - Chamadas (WPPConnect): o botão "Recusar" de uma chamada recebida voltou a recusar a chamada; uma alteração do WhatsApp Web fazia aparecer um erro e o telefone de quem ligava continuava a chamar.
 - Mensagens agendadas (pedido na issue 1063): no campo de mensagem, Ctrl+Shift+S abre a janela "Agendar mensagem" e Ctrl+Alt+Shift+S abre a lista de mensagens agendadas da conversa. Os dois atalhos podem ser alterados em Definições &gt; Interface &gt; Atalhos de teclado. Fora do campo de mensagem, estas teclas continuam a guardar o multimédia e as mensagens selecionadas, como antes.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
+      <description xml:lang="es" sparkle:format="plain-text">- Faster CI builds: overlap independent steps, keep caches on main (#1455)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
@@ -1679,7 +1679,7 @@ CORRECCIONES
 - Llamadas: cuando silencias el micrófono durante una llamada, el WhatsApp de las otras personas muestra que tu micrófono está silenciado, como en una llamada hecha desde el móvil; al activarlo, muestra que ha vuelto. Mientras compartes el audio del escritorio, el micrófono no aparece como silenciado, porque ese sonido se sigue oyendo. Con WPPConnect, si el micrófono no se puede volver a activar para los demás, el lector de pantalla lo dice: siléncialo y vuelve a activarlo.
 - Llamadas (WPPConnect): el botón "Rechazar" de una llamada entrante vuelve a rechazar la llamada; un cambio de WhatsApp Web hacía que diera un error mientras el teléfono de quien llamaba seguía sonando.
 - Mensajes programados (pedido en la incidencia 1063): en el campo de mensaje, Ctrl+Shift+S abre la ventana "Programar mensaje" y Ctrl+Alt+Shift+S abre la lista de mensajes programados del chat. Los dos atajos se pueden cambiar en Configuración &gt; Interfaz &gt; Atajos de teclado. Fuera del campo de mensaje, estas teclas siguen guardando los archivos multimedia y los mensajes seleccionados, como antes.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
+      <description xml:lang="pl" sparkle:format="plain-text">- Faster CI builds: overlap independent steps, keep caches on main (#1455)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
@@ -2096,7 +2096,7 @@ POPRAWKI
 - Połączenia: gdy wyciszysz mikrofon podczas połączenia, WhatsApp innych osób pokazuje, że Twój mikrofon jest wyciszony, tak jak w połączeniu z telefonu; po włączeniu pokazuje, że znów działa. Gdy udostępniasz dźwięk pulpitu, mikrofon nie jest pokazywany jako wyciszony, bo ten dźwięk nadal słychać. W przypadku WPPConnect, jeśli mikrofonu nie uda się ponownie włączyć dla innych osób, czytnik ekranu o tym mówi: wycisz go i włącz ponownie.
 - Połączenia (WPPConnect): przycisk „Odrzuć” przy połączeniu przychodzącym znów odrzuca połączenie; po zmianie w WhatsApp Web zgłaszał błąd, a telefon dzwoniącego nadal dzwonił.
 - Zaplanowane wiadomości (prośba ze zgłoszenia 1063): w polu wiadomości Ctrl+Shift+S otwiera okno „Zaplanuj wiadomość”, a Ctrl+Alt+Shift+S otwiera listę zaplanowanych wiadomości czatu. Oba skróty można zmienić w Ustawieniach &gt; Interfejs &gt; Skróty klawiszowe. Poza polem wiadomości te klawisze nadal zapisują multimedia i zaznaczone wiadomości, jak dotąd.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
+      <description xml:lang="tr" sparkle:format="plain-text">- Faster CI builds: overlap independent steps, keep caches on main (#1455)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
@@ -2513,7 +2513,7 @@ DÜZELTMELER
 - Aramalar: bir arama sırasında mikrofonunuzu sessize aldığınızda diğer kişilerin WhatsApp'ı, telefondan yapılan bir aramada olduğu gibi, mikrofonunuzun kapalı olduğunu gösterir; yeniden açtığınızda açık olduğunu gösterir. Masaüstü sesini paylaşırken mikrofon kapalı görünmez, çünkü o ses duyulmaya devam eder. WPPConnect ile mikrofon diğerleri için yeniden açılamazsa ekran okuyucu bunu söyler: kapatıp yeniden açın.
 - Aramalar (WPPConnect): gelen aramadaki "Reddet" düğmesi aramayı yeniden reddediyor; WhatsApp Web'deki bir değişiklik yüzünden hata veriyor ve arayanın telefonu çalmaya devam ediyordu.
 - Zamanlanmış iletiler (1063 numaralı istek): ileti alanında Ctrl+Shift+S "İletiyi zamanla" penceresini, Ctrl+Alt+Shift+S ise sohbetin zamanlanmış ileti listesini açar. İki kısayol da Ayarlar &gt; Arayüz &gt; Kısayollar bölümünden değiştirilebilir. İleti alanı dışında bu tuşlar eskisi gibi medyayı ve seçili iletileri kaydetmeye devam eder.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
+      <description xml:lang="ro" sparkle:format="plain-text">- Faster CI builds: overlap independent steps, keep caches on main (#1455)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
@@ -2930,7 +2930,7 @@ CORECTĂRI
 - Apeluri: când dezactivați microfonul în timpul unui apel, WhatsApp-ul celorlalte persoane arată că microfonul dumneavoastră este dezactivat, ca la un apel făcut de pe telefon; când îl reactivați, arată că este din nou activ. Cât timp partajați sunetul desktopului, microfonul nu apare ca dezactivat, pentru că acel sunet se aude în continuare. Cu WPPConnect, dacă microfonul nu poate fi reactivat pentru ceilalți, cititorul de ecran anunță: dezactivați-l și activați-l din nou.
 - Apeluri (WPPConnect): butonul „Respingeți” al unui apel primit respinge din nou apelul; o schimbare din WhatsApp Web făcea să apară o eroare, iar telefonul celui care suna continua să sune.
 - Mesaje programate (cerut în problema 1063): în câmpul de mesaj, Ctrl+Shift+S deschide fereastra „Programează mesajul”, iar Ctrl+Alt+Shift+S deschide lista mesajelor programate din conversație. Ambele scurtături pot fi schimbate în Setări &gt; Interfață &gt; Comenzi rapide. În afara câmpului de mesaj, aceste taste salvează în continuare fișierele media și mesajele selectate, ca înainte.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
+      <description xml:lang="ar" sparkle:format="plain-text">- Faster CI builds: overlap independent steps, keep caches on main (#1455)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
@@ -3347,7 +3347,7 @@ CORECTĂRI
 - المكالمات: عندما تكتم الميكروفون أثناء مكالمة، يُظهر واتساب لدى الأشخاص الآخرين أن الميكروفون لديك مكتوم، كما في مكالمة تُجرى من الهاتف؛ وعند إلغاء الكتم يُظهر أنه عاد للعمل. وأثناء مشاركة صوت سطح المكتب لا يظهر الميكروفون مكتومًا، لأن ذلك الصوت يبقى مسموعًا. مع WPPConnect، إذا تعذّر إلغاء كتم الميكروفون لدى الآخرين، يخبرك قارئ الشاشة بذلك: اكتمه ثم ألغِ كتمه مرة أخرى.
 - المكالمات (WPPConnect): عاد زر «رفض» في المكالمة الواردة إلى رفض المكالمة؛ فقد أدى تغيير في واتساب ويب إلى ظهور خطأ مع استمرار رنين هاتف المتصل.
 - الرسائل المجدولة (مطلوبة في المشكلة 1063): في حقل الرسالة، يفتح Ctrl+Shift+S نافذة «جدولة رسالة»، ويفتح Ctrl+Alt+Shift+S قائمة الرسائل المجدولة في المحادثة. يمكن تغيير الاختصارين من الإعدادات &gt; واجهة المستخدم &gt; اختصارات لوحة المفاتيح. خارج حقل الرسالة يظل هذان المفتاحان يحفظان الوسائط والرسائل المحددة كما كانا.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
+      <description xml:lang="it" sparkle:format="plain-text">- Faster CI builds: overlap independent steps, keep caches on main (#1455)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
@@ -3764,7 +3764,7 @@ CORREZIONI
 - Chiamate: quando disattivi il microfono durante una chiamata, il WhatsApp delle altre persone mostra che il tuo microfono è disattivato, come in una chiamata fatta dal telefono; quando lo riattivi, mostra che è tornato attivo. Mentre condividi l'audio del desktop, il microfono non risulta disattivato, perché quel suono si sente ancora. Con WPPConnect, se il microfono non può essere riattivato per gli altri, lo screen reader lo dice: disattivalo e riattivalo.
 - Chiamate (WPPConnect): il pulsante "Rifiuta" di una chiamata in arrivo torna a rifiutare la chiamata; una modifica di WhatsApp Web faceva comparire un errore mentre il telefono di chi chiamava continuava a squillare.
 - Messaggi pianificati (richiesto nella segnalazione 1063): nel campo del messaggio, Ctrl+Shift+S apre la finestra "Pianifica messaggio" e Ctrl+Alt+Shift+S apre l'elenco dei messaggi pianificati della chat. Entrambe le scorciatoie si possono cambiare in Impostazioni &gt; Interfaccia &gt; Scorciatoie da tastiera. Fuori dal campo del messaggio, questi tasti continuano a salvare i file multimediali e i messaggi selezionati, come prima.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Add shortcuts to schedule a message and see the scheduled ones (#1456)
+      <description xml:lang="cs" sparkle:format="plain-text">- Faster CI builds: overlap independent steps, keep caches on main (#1455)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
@@ -4181,6 +4181,15 @@ OPRAVY
 - Hovory: když během hovoru ztlumíte mikrofon, WhatsApp ostatních lidí ukáže, že je váš mikrofon ztlumený, stejně jako u hovoru z telefonu; po zapnutí ukáže, že je zase aktivní. Když sdílíte zvuk počítače, mikrofon se jako ztlumený nezobrazí, protože tento zvuk je dál slyšet. S WPPConnect, pokud se mikrofon pro ostatní nepodaří znovu zapnout, čtečka obrazovky to řekne: ztlumte ho a znovu zapněte.
 - Hovory (WPPConnect): tlačítko „Odmítnout“ u příchozího hovoru hovor opět odmítne; kvůli změně ve WhatsApp Web hlásilo chybu a volajícímu telefon dál vyzváněl.
 - Naplánované zprávy (požadavek z hlášení 1063): v poli zprávy otevře Ctrl+Shift+S okno „Naplánovat zprávu“ a Ctrl+Alt+Shift+S otevře seznam naplánovaných zpráv chatu. Obě zkratky lze změnit v Nastavení &gt; Rozhraní &gt; Klávesové zkratky. Mimo pole zprávy tyto klávesy dál ukládají média a vybrané zprávy jako dříve.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6891alpha/WinZapp-macOS-arm64.zip" length="305659859" type="application/octet-stream" sparkle:edSignature="g580d62/h/ezmg0PLgaGcK8pyNt52AcPxyFn6kbXpExdNPvO2kEa8xoR+ethVtYfIef6xPY70WEKm5Z4l9oQAg=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6870alpha</title>
+      <pubDate>Thu, 31 Dec 2026 14:31:34 +0000</pubDate>
+      <sparkle:version>3.1.0.68701</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6870alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6870alpha/WinZapp-macOS-arm64.zip" length="305797712" type="application/octet-stream" sparkle:edSignature="62cc2FCwTJDSLjy++4zcG6vQRNnxb4p2QH76UBU60nA1YS1ahlk1dTJvsjSb/mqjb5To5O9IMMc6Y0mkK9MbBA=="></enclosure>
     </item>
     <item>
@@ -4209,15 +4218,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6832alpha/WinZapp-macOS-arm64.zip" length="305595530" type="application/octet-stream" sparkle:edSignature="3NGbEp/0Jfq0kYyoBThgft62Asdnq26LaeTHhzXCOyt1SGmegN+GjRQqTy/DyPDO09fPKHxcILDXwd0PbMygBQ=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6829alpha</title>
-      <pubDate>Wed, 30 Dec 2026 11:13:22 +0000</pubDate>
-      <sparkle:version>3.1.0.68291</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6829alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6829alpha/WinZapp-macOS-arm64.zip" length="305593716" type="application/octet-stream" sparkle:edSignature="F0QIKI4vsDqgNSo5BxlhRx2F0fOJ9ck0qMnKzVP74zZP1QCHBJ83IJ+QCP2dEOmAAzJcr8V8Kdyd0M7fLfq7CA=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -5335,6 +5335,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: w+Lr3iM0i+Oyup8p1R7pj+SkG/1OsROWqT1OWvtl1v83jYdFx9ygHccf8qjBlv85yFTf5sSRU+XCDCaRyjgkDg==
-length: 1663786
+edSignature: fHm98C9Kipb4+1XZ/t22yBMtVI59vxS0r/QupCyPWtkyPmg0zaduiB5gpQjQHfbo/q+LfWqP5oLZdrIqHeN3BA==
+length: 1663806
 -->
