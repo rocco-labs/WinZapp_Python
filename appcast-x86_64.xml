@@ -5,18 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>WinZapp for macOS (x86_64)</title>
     <language>en</language>
     <item>
-      <title>WinZapp 3.1.0.6892alpha</title>
-      <pubDate>Fri, 01 Jan 2027 15:10:37 +0000</pubDate>
-      <sparkle:version>3.1.0.68921</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6892alpha</sparkle:shortVersionString>
+      <title>WinZapp 3.1.0.6895alpha</title>
+      <pubDate>Fri, 01 Jan 2027 23:00:40 +0000</pubDate>
+      <sparkle:version>3.1.0.68951</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6895alpha</sparkle:shortVersionString>
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en" sparkle:format="plain-text">- Approve wppconnect-server 2.10.122 (#1457)
+      <description xml:lang="en" sparkle:format="plain-text">- Neonize: deleting a message no longer moves the chat to the top (#1458)
 
 This release brings fixes on top of 3.0.0.0.
 
 WHAT'S NEW
 
+- Chats (Neonize): when someone deleted a message for everyone, the chat could jump to the top of the list with no new message in it. It now stays where it was.
 - Notifications: activating a notification opens the chat and puts focus on exactly the message the notification is about, not on the unread separator or another message; a message older than the loaded page is read from the database in the background.
 - Chats: if saving a chat's details (unread count, name, archive state, last message) fails, for example because the database is locked for a moment, WinZapp now keeps the chat pending and tries again a few times, and once more when it exits, instead of forgetting it.
 - Exit: if a voice message is being recorded (also paused), WinZapp now asks before exiting: "A voice message is being recorded. Discard the recording and exit?". Cancel is the default and keeps the recording going; "Discard and exit" stops it and deletes it, and never sends it. The question does not appear when Windows ends the session. The question also appears when it is another open account that is recording, and names that account. Both questions have a "Don't show again" box, and each can be turned back on in Settings &gt; Interface, in the Confirmations list. If you check the box and choose "Discard and exit", recordings are discarded without asking from then on. The same questions appear before an update is installed, since that closes every account too; if you cancel, the update can be installed later.
@@ -428,12 +429,13 @@ FIXES
 - Calls: when you mute your microphone during a call, the other people's WhatsApp shows that your microphone is muted, as it does for a call made on the phone; when you unmute it, it shows that it is back. While you share desktop audio, the microphone is not shown as muted, because that sound is still heard. With WPPConnect, if the microphone cannot be turned back on for the others, the screen reader says so: mute it and unmute it again.
 - Calls (WPPConnect): the "Reject" button of an incoming call rejects the call again; a change in WhatsApp Web made it report an error while the caller's phone went on ringing.
 - Scheduled messages (requested in issue 1063): in the message field, Ctrl+Shift+S opens the "Schedule message" window and Ctrl+Alt+Shift+S opens the chat's list of scheduled messages. Both shortcuts can be changed in Settings &gt; Interface &gt; Keyboard shortcuts. Outside the message field, these keys still save media and the selected messages, as before.</description>
-      <description xml:lang="pt-BR" sparkle:format="plain-text">- Approve wppconnect-server 2.10.122 (#1457)
+      <description xml:lang="pt-BR" sparkle:format="plain-text">- Neonize: deleting a message no longer moves the chat to the top (#1458)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Conversas (Neonize): quando alguém apagava uma mensagem para todos, a conversa podia ir parar no topo da lista sem ter nenhuma mensagem nova. Agora ela fica onde estava.
 - Notificações: ao ativar uma notificação, o WinZapp abre a conversa e coloca o foco exatamente na mensagem da notificação, e não no separador de não lidas nem em outra mensagem; uma mensagem mais antiga que a página carregada é lida do banco em segundo plano.
 - Conversas: se o salvamento dos dados de uma conversa (contagem de não lidas, nome, estado de arquivada, última mensagem) falhar, por exemplo porque o banco de dados ficou bloqueado por um instante, o WinZapp agora mantém a conversa pendente e tenta de novo algumas vezes, e mais uma vez ao sair, em vez de esquecê-la.
 - Sair: se uma mensagem de voz estiver sendo gravada (mesmo em pausa), o WinZapp agora pergunta antes de sair: "Uma mensagem de voz está sendo gravada. Descartar a gravação e sair?". Cancelar é o padrão e mantém a gravação; "Descartar e sair" para a gravação e a apaga, sem nunca enviá-la. A pergunta não aparece quando o Windows encerra a sessão. A pergunta também aparece quando é outra conta aberta que está gravando, com o nome dela. As duas perguntas têm a caixa "Não mostrar novamente", e cada uma pode ser ligada de novo em Configurações &gt; Interface, na lista Confirmações. Se você marcar a caixa e escolher "Descartar e sair", a gravação passa a ser descartada sem perguntar. As mesmas perguntas aparecem antes de instalar uma atualização, que também fecha todas as contas; se você cancelar, a atualização pode ser instalada depois.
@@ -845,12 +847,13 @@ CORREÇÕES
 - Chamadas: quando você silencia o microfone durante uma ligação, o WhatsApp das outras pessoas passa a mostrar que o seu microfone está silenciado, como quando a ligação é feita pelo celular; ao reativar, mostra que ele voltou. Enquanto você compartilha o áudio da área de trabalho, o microfone não aparece como silenciado, porque esse som continua sendo ouvido. Com o WPPConnect, se o microfone não puder ser reativado para os outros, o leitor de tela avisa: silencie e ative de novo.
 - Chamadas (WPPConnect): o botão "Recusar" de uma ligação recebida voltou a recusar a ligação; uma mudança do WhatsApp Web fazia aparecer um erro e o telefone de quem ligava continuava chamando.
 - Mensagens agendadas (pedido na issue 1063): no campo de mensagem, Ctrl+Shift+S abre a janela "Agendar mensagem" e Ctrl+Alt+Shift+S abre a lista de mensagens agendadas da conversa. Os dois atalhos podem ser trocados em Configurações &gt; Interface &gt; Atalhos de teclado. Fora do campo de mensagem, essas teclas continuam salvando a mídia e as mensagens selecionadas, como antes.</description>
-      <description xml:lang="pt-PT" sparkle:format="plain-text">- Approve wppconnect-server 2.10.122 (#1457)
+      <description xml:lang="pt-PT" sparkle:format="plain-text">- Neonize: deleting a message no longer moves the chat to the top (#1458)
 
 Esta versão traz correções sobre a 3.0.0.0.
 
 NOVIDADES
 
+- Conversas (Neonize): quando alguém apagava uma mensagem para todos, a conversa podia ir parar ao topo da lista sem ter nenhuma mensagem nova. Agora fica onde estava.
 - Notificações: ao ativar uma notificação, o WinZapp abre a conversa e coloca o foco exatamente na mensagem da notificação, e não no separador de não lidas nem noutra mensagem; uma mensagem mais antiga do que a página carregada é lida da base de dados em segundo plano.
 - Conversas: se a gravação dos dados de uma conversa (contagem de não lidas, nome, estado de arquivada, última mensagem) falhar, por exemplo porque a base de dados ficou bloqueada por um instante, o WinZapp passa a manter a conversa pendente e tenta de novo algumas vezes, e mais uma vez ao sair, em vez de a esquecer.
 - Sair: se uma mensagem de voz estiver a ser gravada (mesmo em pausa), o WinZapp passa a perguntar antes de sair: "Está a ser gravada uma mensagem de voz. Descartar a gravação e sair?". Cancelar é a opção predefinida e mantém a gravação; "Descartar e sair" pára a gravação e apaga-a, sem nunca a enviar. A pergunta não aparece quando o Windows termina a sessão. A pergunta também aparece quando é outra conta aberta que está a gravar, com o nome dela. As duas perguntas têm a caixa "Não mostrar novamente", e cada uma pode ser ativada de novo em Definições &gt; Interface, na lista Confirmações. Se marcar a caixa e escolher "Descartar e sair", a gravação passa a ser descartada sem perguntar. As mesmas perguntas aparecem antes de instalar uma atualização, que também fecha todas as contas; se cancelar, a atualização pode ser instalada mais tarde.
@@ -1262,12 +1265,13 @@ CORREÇÕES
 - Chamadas: quando silencia o microfone durante uma chamada, o WhatsApp das outras pessoas passa a mostrar que o seu microfone está silenciado, como quando a chamada é feita pelo telemóvel; ao reativá-lo, mostra que voltou. Enquanto partilha o áudio do ambiente de trabalho, o microfone não aparece como silenciado, porque esse som continua a ser ouvido. Com o WPPConnect, se não for possível reativar o microfone para os outros, o leitor de ecrã avisa: silencie-o e ative-o de novo.
 - Chamadas (WPPConnect): o botão "Recusar" de uma chamada recebida voltou a recusar a chamada; uma alteração do WhatsApp Web fazia aparecer um erro e o telefone de quem ligava continuava a chamar.
 - Mensagens agendadas (pedido na issue 1063): no campo de mensagem, Ctrl+Shift+S abre a janela "Agendar mensagem" e Ctrl+Alt+Shift+S abre a lista de mensagens agendadas da conversa. Os dois atalhos podem ser alterados em Definições &gt; Interface &gt; Atalhos de teclado. Fora do campo de mensagem, estas teclas continuam a guardar o multimédia e as mensagens selecionadas, como antes.</description>
-      <description xml:lang="es" sparkle:format="plain-text">- Approve wppconnect-server 2.10.122 (#1457)
+      <description xml:lang="es" sparkle:format="plain-text">- Neonize: deleting a message no longer moves the chat to the top (#1458)
 
 Esta versión trae correcciones sobre la 3.0.0.0.
 
 NOVEDADES
 
+- Chats (Neonize): cuando alguien eliminaba un mensaje para todos, el chat podía subir al principio de la lista sin tener ningún mensaje nuevo. Ahora se queda donde estaba.
 - Notificaciones: al activar una notificación, WinZapp abre el chat y pone el foco exactamente en el mensaje de la notificación, y no en el separador de no leídos ni en otro mensaje; un mensaje más antiguo que la página cargada se lee de la base de datos en segundo plano.
 - Chats: si falla el guardado de los datos de un chat (contador de no leídos, nombre, estado de archivado, último mensaje), por ejemplo porque la base de datos quedó bloqueada un instante, WinZapp ahora mantiene el chat pendiente y lo intenta de nuevo varias veces, y una vez más al salir, en lugar de olvidarlo.
 - Salir: si se está grabando un mensaje de voz (incluso en pausa), WinZapp ahora pregunta antes de salir: "Se está grabando un mensaje de voz. ¿Descartar la grabación y salir?". Cancelar es la opción predeterminada y mantiene la grabación; "Descartar y salir" la detiene y la borra, sin enviarla nunca. La pregunta no aparece cuando Windows cierra la sesión. La pregunta también aparece cuando la que está grabando es otra cuenta abierta, con el nombre de esa cuenta. Las dos preguntas tienen la casilla "No volver a mostrar", y cada una se puede volver a activar en Configuración &gt; Interfaz, en la lista Confirmaciones. Si marca la casilla y elige "Descartar y salir", a partir de entonces la grabación se descarta sin preguntar. Las mismas preguntas aparecen antes de instalar una actualización, que también cierra todas las cuentas; si cancela, la actualización se puede instalar más tarde.
@@ -1679,12 +1683,13 @@ CORRECCIONES
 - Llamadas: cuando silencias el micrófono durante una llamada, el WhatsApp de las otras personas muestra que tu micrófono está silenciado, como en una llamada hecha desde el móvil; al activarlo, muestra que ha vuelto. Mientras compartes el audio del escritorio, el micrófono no aparece como silenciado, porque ese sonido se sigue oyendo. Con WPPConnect, si el micrófono no se puede volver a activar para los demás, el lector de pantalla lo dice: siléncialo y vuelve a activarlo.
 - Llamadas (WPPConnect): el botón "Rechazar" de una llamada entrante vuelve a rechazar la llamada; un cambio de WhatsApp Web hacía que diera un error mientras el teléfono de quien llamaba seguía sonando.
 - Mensajes programados (pedido en la incidencia 1063): en el campo de mensaje, Ctrl+Shift+S abre la ventana "Programar mensaje" y Ctrl+Alt+Shift+S abre la lista de mensajes programados del chat. Los dos atajos se pueden cambiar en Configuración &gt; Interfaz &gt; Atajos de teclado. Fuera del campo de mensaje, estas teclas siguen guardando los archivos multimedia y los mensajes seleccionados, como antes.</description>
-      <description xml:lang="pl" sparkle:format="plain-text">- Approve wppconnect-server 2.10.122 (#1457)
+      <description xml:lang="pl" sparkle:format="plain-text">- Neonize: deleting a message no longer moves the chat to the top (#1458)
 
 W tej wersji dodano tłumaczenie wiadomości głosowych, dyktowanie, napisy na żywo w połączeniach i wyszukiwanie we wszystkich czatach. Rozszerzono funkcje AI i wprowadzono poprawki do wersji 3.0.0.0.
 
 NOWOŚCI
 
+- Czaty (Neonize): gdy ktoś usunął wiadomość dla wszystkich, czat mógł przeskoczyć na początek listy, mimo że nie było w nim nowej wiadomości. Teraz zostaje na swoim miejscu.
 - Powiadomienia: po aktywowaniu powiadomienia WinZapp otwiera czat i ustawia fokus dokładnie na wiadomości, której dotyczy powiadomienie, a nie na separatorze nieprzeczytanych ani na innej wiadomości; wiadomość starsza niż wczytana strona jest czytana z bazy danych w tle.
 - Czaty: jeśli zapis danych czatu (liczby nieprzeczytanych, nazwy, stanu archiwizacji, ostatniej wiadomości) się nie powiedzie, na przykład z powodu chwilowej blokady bazy danych, WinZapp zachowuje czat jako oczekujący i próbuje ponownie kilka razy oraz jeszcze raz przy zamykaniu, zamiast o nim zapomnieć.
 - Zamykanie: jeśli nagrywana jest wiadomość głosowa (także wstrzymana), WinZapp pyta przed zamknięciem: "Trwa nagrywanie wiadomości głosowej. Odrzucić nagranie i zakończyć?". Domyślnie wybrane jest Anuluj i nagrywanie trwa dalej; "Odrzuć i zakończ" zatrzymuje je i usuwa, nigdy go nie wysyłając. Pytanie nie pojawia się, gdy Windows kończy sesję. Pytanie pojawia się także wtedy, gdy nagrywanie trwa na innym otwartym koncie, i podaje nazwę tego konta. Oba pytania mają pole "Nie pokazuj ponownie", a każde z nich można ponownie włączyć w Ustawienia &gt; Interfejs, na liście Potwierdzenia. Po zaznaczeniu pola i wybraniu "Odrzuć i zakończ" nagranie jest odtąd odrzucane bez pytania. Te same pytania pojawiają się przed zainstalowaniem aktualizacji, która też zamyka wszystkie konta; po anulowaniu aktualizację można zainstalować później.
@@ -2096,12 +2101,13 @@ POPRAWKI
 - Połączenia: gdy wyciszysz mikrofon podczas połączenia, WhatsApp innych osób pokazuje, że Twój mikrofon jest wyciszony, tak jak w połączeniu z telefonu; po włączeniu pokazuje, że znów działa. Gdy udostępniasz dźwięk pulpitu, mikrofon nie jest pokazywany jako wyciszony, bo ten dźwięk nadal słychać. W przypadku WPPConnect, jeśli mikrofonu nie uda się ponownie włączyć dla innych osób, czytnik ekranu o tym mówi: wycisz go i włącz ponownie.
 - Połączenia (WPPConnect): przycisk „Odrzuć” przy połączeniu przychodzącym znów odrzuca połączenie; po zmianie w WhatsApp Web zgłaszał błąd, a telefon dzwoniącego nadal dzwonił.
 - Zaplanowane wiadomości (prośba ze zgłoszenia 1063): w polu wiadomości Ctrl+Shift+S otwiera okno „Zaplanuj wiadomość”, a Ctrl+Alt+Shift+S otwiera listę zaplanowanych wiadomości czatu. Oba skróty można zmienić w Ustawieniach &gt; Interfejs &gt; Skróty klawiszowe. Poza polem wiadomości te klawisze nadal zapisują multimedia i zaznaczone wiadomości, jak dotąd.</description>
-      <description xml:lang="tr" sparkle:format="plain-text">- Approve wppconnect-server 2.10.122 (#1457)
+      <description xml:lang="tr" sparkle:format="plain-text">- Neonize: deleting a message no longer moves the chat to the top (#1458)
 
 Bu sürüm 3.0.0.0 üzerine düzeltmeler getirir.
 
 YENİLİKLER
 
+- Sohbetler (Neonize): biri bir mesajı herkesten sildiğinde, sohbet içinde yeni mesaj olmadan listenin en üstüne çıkabiliyordu. Artık olduğu yerde kalıyor.
 - Bildirimler: bir bildirimi etkinleştirdiğinizde WinZapp sohbeti açar ve odağı tam olarak bildirimin ait olduğu mesaja verir; okunmamış ayırıcısına ya da başka bir mesaja değil. Yüklenen sayfadan daha eski bir mesaj arka planda veritabanından okunur.
 - Sohbetler: bir sohbetin bilgilerinin (okunmamış sayısı, ad, arşiv durumu, son mesaj) kaydedilmesi başarısız olursa, örneğin veritabanı bir an kilitli kaldığı için, WinZapp artık sohbeti beklemede tutar ve birkaç kez, bir de çıkarken yeniden dener; onu unutmaz.
 - Çıkış: sesli bir mesaj kaydediliyorsa (duraklatılmış olsa bile) WinZapp artık çıkmadan önce sorar: "Sesli mesaj kaydediliyor. Kayıt silinsin ve çıkılsın mı?". Varsayılan düğme İptal'dir ve kayıt sürer; "Sil ve çık" kaydı durdurur ve siler, hiçbir zaman göndermez. Windows oturumu kapatırken bu soru sorulmaz. Kaydı yapan açık olan başka bir hesapsa da bu soru sorulur ve o hesabın adı söylenir. İki soruda da "Tekrar gösterme" kutusu vardır; her biri Ayarlar &gt; Arayüz içindeki Onaylar listesinden yeniden açılabilir. Kutuyu işaretleyip "Sil ve çık" seçeneğini seçerseniz kayıt bundan sonra sorulmadan silinir. Bir güncelleme yüklenmeden önce de aynı sorular sorulur, çünkü bu da tüm hesapları kapatır; iptal ederseniz güncelleme daha sonra yüklenebilir.
@@ -2513,12 +2519,13 @@ DÜZELTMELER
 - Aramalar: bir arama sırasında mikrofonunuzu sessize aldığınızda diğer kişilerin WhatsApp'ı, telefondan yapılan bir aramada olduğu gibi, mikrofonunuzun kapalı olduğunu gösterir; yeniden açtığınızda açık olduğunu gösterir. Masaüstü sesini paylaşırken mikrofon kapalı görünmez, çünkü o ses duyulmaya devam eder. WPPConnect ile mikrofon diğerleri için yeniden açılamazsa ekran okuyucu bunu söyler: kapatıp yeniden açın.
 - Aramalar (WPPConnect): gelen aramadaki "Reddet" düğmesi aramayı yeniden reddediyor; WhatsApp Web'deki bir değişiklik yüzünden hata veriyor ve arayanın telefonu çalmaya devam ediyordu.
 - Zamanlanmış iletiler (1063 numaralı istek): ileti alanında Ctrl+Shift+S "İletiyi zamanla" penceresini, Ctrl+Alt+Shift+S ise sohbetin zamanlanmış ileti listesini açar. İki kısayol da Ayarlar &gt; Arayüz &gt; Kısayollar bölümünden değiştirilebilir. İleti alanı dışında bu tuşlar eskisi gibi medyayı ve seçili iletileri kaydetmeye devam eder.</description>
-      <description xml:lang="ro" sparkle:format="plain-text">- Approve wppconnect-server 2.10.122 (#1457)
+      <description xml:lang="ro" sparkle:format="plain-text">- Neonize: deleting a message no longer moves the chat to the top (#1458)
 
 Această versiune aduce corectări față de 3.0.0.0.
 
 NOUTĂȚI
 
+- Conversații (Neonize): când cineva ștergea un mesaj pentru toată lumea, conversația putea urca în partea de sus a listei fără să aibă vreun mesaj nou. Acum rămâne unde era.
 - Notificări: la activarea unei notificări, WinZapp deschide conversația și pune focalizarea exact pe mesajul notificării, nu pe separatorul de necitite și nici pe alt mesaj; un mesaj mai vechi decât pagina încărcată este citit din baza de date în fundal.
 - Conversații: dacă salvarea datelor unei conversații (numărul de necitite, numele, starea de arhivare, ultimul mesaj) eșuează, de exemplu pentru că baza de date a fost blocată o clipă, WinZapp păstrează acum conversația în așteptare și încearcă din nou de câteva ori, și încă o dată la ieșire, în loc să o uite.
 - Ieșire: dacă se înregistrează un mesaj vocal (chiar și în pauză), WinZapp întreabă acum înainte de ieșire: "Se înregistrează un mesaj vocal. Eliminați înregistrarea și ieșiți?". Anulează este opțiunea implicită și păstrează înregistrarea; "Eliminați și ieșiți" o oprește și o șterge, fără a o trimite vreodată. Întrebarea nu apare când Windows încheie sesiunea. Întrebarea apare și când înregistrează un alt cont deschis, cu numele acelui cont. Ambele întrebări au caseta "Nu mai afișați", iar fiecare poate fi activată din nou în Setări &gt; Interfață, în lista Confirmări. Dacă bifați caseta și alegeți "Eliminați și ieșiți", de atunci înregistrarea este eliminată fără întrebare. Aceleași întrebări apar înainte de instalarea unei actualizări, care închide și ea toate conturile; dacă anulați, actualizarea poate fi instalată mai târziu.
@@ -2930,12 +2937,13 @@ CORECTĂRI
 - Apeluri: când dezactivați microfonul în timpul unui apel, WhatsApp-ul celorlalte persoane arată că microfonul dumneavoastră este dezactivat, ca la un apel făcut de pe telefon; când îl reactivați, arată că este din nou activ. Cât timp partajați sunetul desktopului, microfonul nu apare ca dezactivat, pentru că acel sunet se aude în continuare. Cu WPPConnect, dacă microfonul nu poate fi reactivat pentru ceilalți, cititorul de ecran anunță: dezactivați-l și activați-l din nou.
 - Apeluri (WPPConnect): butonul „Respingeți” al unui apel primit respinge din nou apelul; o schimbare din WhatsApp Web făcea să apară o eroare, iar telefonul celui care suna continua să sune.
 - Mesaje programate (cerut în problema 1063): în câmpul de mesaj, Ctrl+Shift+S deschide fereastra „Programează mesajul”, iar Ctrl+Alt+Shift+S deschide lista mesajelor programate din conversație. Ambele scurtături pot fi schimbate în Setări &gt; Interfață &gt; Comenzi rapide. În afara câmpului de mesaj, aceste taste salvează în continuare fișierele media și mesajele selectate, ca înainte.</description>
-      <description xml:lang="ar" sparkle:format="plain-text">- Approve wppconnect-server 2.10.122 (#1457)
+      <description xml:lang="ar" sparkle:format="plain-text">- Neonize: deleting a message no longer moves the chat to the top (#1458)
 
 يأتي هذا الإصدار من WinZapp بإصلاحات فوق الإصدار 3.0.0.0.
 
 ما الجديد
 
+- الدردشات (Neonize): عندما يحذف أحدهم رسالة لدى الجميع، كانت الدردشة قد تنتقل إلى أعلى القائمة دون وجود أي رسالة جديدة فيها. الآن تبقى في مكانها.
 - الإشعارات: عند تفعيل إشعار يفتح WinZapp الدردشة ويضع التركيز على الرسالة التي يخصها الإشعار تحديدًا، لا على فاصل الرسائل غير المقروءة ولا على رسالة أخرى؛ وتُقرأ الرسالة الأقدم من الصفحة المحمّلة من قاعدة البيانات في الخلفية.
 - الدردشات: إذا فشل حفظ بيانات دردشة (عدد غير المقروء، الاسم، حالة الأرشفة، آخر رسالة)، مثلًا لأن قاعدة البيانات كانت مقفلة للحظة، يُبقي WinZapp الدردشة معلّقة ويعيد المحاولة عدة مرات ثم مرة أخيرة عند الخروج، بدل أن ينساها.
 - الخروج: إذا كانت رسالة صوتية قيد التسجيل (حتى لو كانت متوقفة مؤقتًا)، يسأل WinZapp الآن قبل الخروج: "يجري تسجيل رسالة صوتية. هل تريد تجاهل التسجيل والخروج؟". الخيار الافتراضي هو إلغاء ويستمر التسجيل؛ أما "تجاهل التسجيل والخروج" فيوقفه ويحذفه ولا يرسله أبدًا. لا يظهر السؤال عندما ينهي Windows الجلسة. يظهر السؤال أيضًا عندما يكون التسجيل جاريًا في حساب آخر مفتوح، مع ذكر اسم ذلك الحساب. في كلا السؤالين مربع "لا تظهر مرة أخرى"، ويمكن إعادة تفعيل كل منهما من الإعدادات &gt; واجهة المستخدم، في قائمة التأكيدات. إذا حددت المربع واخترت "تجاهل التسجيل والخروج"، فسيتم تجاهل التسجيل من ذلك الحين دون سؤال. يظهر السؤالان نفساهما قبل تثبيت أي تحديث، لأنه يغلق جميع الحسابات أيضًا؛ وإذا ألغيت، فيمكن تثبيت التحديث لاحقًا.
@@ -3347,12 +3355,13 @@ CORECTĂRI
 - المكالمات: عندما تكتم الميكروفون أثناء مكالمة، يُظهر واتساب لدى الأشخاص الآخرين أن الميكروفون لديك مكتوم، كما في مكالمة تُجرى من الهاتف؛ وعند إلغاء الكتم يُظهر أنه عاد للعمل. وأثناء مشاركة صوت سطح المكتب لا يظهر الميكروفون مكتومًا، لأن ذلك الصوت يبقى مسموعًا. مع WPPConnect، إذا تعذّر إلغاء كتم الميكروفون لدى الآخرين، يخبرك قارئ الشاشة بذلك: اكتمه ثم ألغِ كتمه مرة أخرى.
 - المكالمات (WPPConnect): عاد زر «رفض» في المكالمة الواردة إلى رفض المكالمة؛ فقد أدى تغيير في واتساب ويب إلى ظهور خطأ مع استمرار رنين هاتف المتصل.
 - الرسائل المجدولة (مطلوبة في المشكلة 1063): في حقل الرسالة، يفتح Ctrl+Shift+S نافذة «جدولة رسالة»، ويفتح Ctrl+Alt+Shift+S قائمة الرسائل المجدولة في المحادثة. يمكن تغيير الاختصارين من الإعدادات &gt; واجهة المستخدم &gt; اختصارات لوحة المفاتيح. خارج حقل الرسالة يظل هذان المفتاحان يحفظان الوسائط والرسائل المحددة كما كانا.</description>
-      <description xml:lang="it" sparkle:format="plain-text">- Approve wppconnect-server 2.10.122 (#1457)
+      <description xml:lang="it" sparkle:format="plain-text">- Neonize: deleting a message no longer moves the chat to the top (#1458)
 
 Questa versione porta correzioni rispetto alla 3.0.0.0.
 
 NOVITÀ
 
+- Chat (Neonize): quando qualcuno eliminava un messaggio per tutti, la chat poteva salire in cima all'elenco senza avere nessun nuovo messaggio. Ora resta dov'era.
 - Notifiche: attivando una notifica, WinZapp apre la chat e porta il focus esattamente sul messaggio della notifica, non sul separatore dei non letti né su un altro messaggio; un messaggio più vecchio della pagina caricata viene letto dal database in background.
 - Chat: se il salvataggio dei dati di una chat (conteggio dei non letti, nome, stato di archiviazione, ultimo messaggio) non riesce, ad esempio perché il database è bloccato per un attimo, WinZapp ora tiene la chat in sospeso e riprova alcune volte, e ancora una volta all'uscita, invece di dimenticarla.
 - Uscita: se un messaggio vocale è in registrazione (anche in pausa), WinZapp ora chiede conferma prima di uscire: "È in corso la registrazione di un messaggio vocale. Eliminare la registrazione e uscire?". Annulla è il predefinito e lascia proseguire la registrazione; "Elimina ed esci" la ferma e la cancella, senza mai inviarla. La domanda non compare quando Windows termina la sessione. La domanda compare anche quando a registrare è un altro account aperto, con il nome di quell'account. Entrambe le domande hanno la casella "Non mostrare più", e ciascuna si può riattivare in Impostazioni &gt; Interfaccia, nell'elenco Conferme. Se selezioni la casella e scegli "Elimina ed esci", da quel momento la registrazione viene eliminata senza chiedere. Le stesse domande compaiono prima di installare un aggiornamento, che chiude anch'esso tutti gli account; se annulli, l'aggiornamento si può installare in seguito.
@@ -3764,12 +3773,13 @@ CORREZIONI
 - Chiamate: quando disattivi il microfono durante una chiamata, il WhatsApp delle altre persone mostra che il tuo microfono è disattivato, come in una chiamata fatta dal telefono; quando lo riattivi, mostra che è tornato attivo. Mentre condividi l'audio del desktop, il microfono non risulta disattivato, perché quel suono si sente ancora. Con WPPConnect, se il microfono non può essere riattivato per gli altri, lo screen reader lo dice: disattivalo e riattivalo.
 - Chiamate (WPPConnect): il pulsante "Rifiuta" di una chiamata in arrivo torna a rifiutare la chiamata; una modifica di WhatsApp Web faceva comparire un errore mentre il telefono di chi chiamava continuava a squillare.
 - Messaggi pianificati (richiesto nella segnalazione 1063): nel campo del messaggio, Ctrl+Shift+S apre la finestra "Pianifica messaggio" e Ctrl+Alt+Shift+S apre l'elenco dei messaggi pianificati della chat. Entrambe le scorciatoie si possono cambiare in Impostazioni &gt; Interfaccia &gt; Scorciatoie da tastiera. Fuori dal campo del messaggio, questi tasti continuano a salvare i file multimediali e i messaggi selezionati, come prima.</description>
-      <description xml:lang="cs" sparkle:format="plain-text">- Approve wppconnect-server 2.10.122 (#1457)
+      <description xml:lang="cs" sparkle:format="plain-text">- Neonize: deleting a message no longer moves the chat to the top (#1458)
 
 Toto vydání přináší opravy oproti verzi 3.0.0.0.
 
 NOVINKY
 
+- Chaty (Neonize): když někdo smazal zprávu pro všechny, chat mohl vyskočit na začátek seznamu, i když v něm žádná nová zpráva nebyla. Nyní zůstává na svém místě.
 - Oznámení: po aktivaci oznámení WinZapp otevře chat a přesune fokus přesně na zprávu, ke které oznámení patří, ne na oddělovač nepřečtených ani na jinou zprávu; zpráva starší než načtená stránka se na pozadí přečte z databáze.
 - Chaty: pokud se nepodaří uložit údaje chatu (počet nepřečtených, název, stav archivace, poslední zpráva), například protože je databáze na okamžik zamčená, WinZapp jej nyní ponechá čekající a zkusí to znovu několikrát a ještě jednou při ukončení, místo aby na něj zapomněl.
 - Ukončení: pokud se nahrává hlasová zpráva (i pozastavená), WinZapp se nyní před ukončením zeptá: "Nahrává se hlasová zpráva. Zahodit nahrávku a ukončit aplikaci?". Výchozí je Zrušit a nahrávání pokračuje; "Zahodit a ukončit" nahrávání zastaví a smaže, nikdy ho neodešle. Při ukončení relace systémem Windows se otázka nezobrazí. Otázka se zobrazí i tehdy, když nahrává jiný otevřený účet, a uvede jeho název. Obě otázky mají políčko "Už nezobrazovat" a každou lze znovu zapnout v Nastavení &gt; Rozhraní, v seznamu Potvrzení. Když políčko zaškrtnete a zvolíte "Zahodit a ukončit", nahrávka se od té chvíle zahodí bez dotazu. Stejné otázky se zobrazí i před instalací aktualizace, která také zavře všechny účty; když akci zrušíte, aktualizaci lze nainstalovat později.
@@ -4181,6 +4191,15 @@ OPRAVY
 - Hovory: když během hovoru ztlumíte mikrofon, WhatsApp ostatních lidí ukáže, že je váš mikrofon ztlumený, stejně jako u hovoru z telefonu; po zapnutí ukáže, že je zase aktivní. Když sdílíte zvuk počítače, mikrofon se jako ztlumený nezobrazí, protože tento zvuk je dál slyšet. S WPPConnect, pokud se mikrofon pro ostatní nepodaří znovu zapnout, čtečka obrazovky to řekne: ztlumte ho a znovu zapněte.
 - Hovory (WPPConnect): tlačítko „Odmítnout“ u příchozího hovoru hovor opět odmítne; kvůli změně ve WhatsApp Web hlásilo chybu a volajícímu telefon dál vyzváněl.
 - Naplánované zprávy (požadavek z hlášení 1063): v poli zprávy otevře Ctrl+Shift+S okno „Naplánovat zprávu“ a Ctrl+Alt+Shift+S otevře seznam naplánovaných zpráv chatu. Obě zkratky lze změnit v Nastavení &gt; Rozhraní &gt; Klávesové zkratky. Mimo pole zprávy tyto klávesy dál ukládají média a vybrané zprávy jako dříve.</description>
+      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6895alpha/WinZapp-macOS-x86_64.zip" length="337473618" type="application/octet-stream" sparkle:edSignature="NelSFRsI0tq3iI5pNIIS6Zae9ck3s1CewBO/Bt9V5n6O1IP+OF7+iWMfIBNoRuHdSyNjY3jnz9/5MnhyUsMpCg=="></enclosure>
+    </item>
+    <item>
+      <title>WinZapp 3.1.0.6892alpha</title>
+      <pubDate>Fri, 01 Jan 2027 15:10:37 +0000</pubDate>
+      <sparkle:version>3.1.0.68921</sparkle:version>
+      <sparkle:shortVersionString>3.1.0.6892alpha</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6892alpha/WinZapp-macOS-x86_64.zip" length="337478538" type="application/octet-stream" sparkle:edSignature="DhOpBKCKg0DFK0/je5eBB4ukbXCydT8MdDZmsl8glZEMvqqjgBjwj+shf+HBxi1Df/Jtie6K3hhTNLVrajEYBQ=="></enclosure>
     </item>
     <item>
@@ -4209,15 +4228,6 @@ OPRAVY
       <sparkle:channel>alpha</sparkle:channel>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6866alpha/WinZapp-macOS-x86_64.zip" length="338217359" type="application/octet-stream" sparkle:edSignature="GVCMy2pxn/nLWPan1rAvMmkPEk9UxuQ0Jw8gfWWLnnqTw2VCU+CPGQrFkjLcBbrwBXcq5f32iAeudg5SZrd0Bw=="></enclosure>
-    </item>
-    <item>
-      <title>WinZapp 3.1.0.6845alpha</title>
-      <pubDate>Wed, 30 Dec 2026 14:22:26 +0000</pubDate>
-      <sparkle:version>3.1.0.68451</sparkle:version>
-      <sparkle:shortVersionString>3.1.0.6845alpha</sparkle:shortVersionString>
-      <sparkle:channel>alpha</sparkle:channel>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/rocco-labs/WinZapp_Python/releases/download/v3.1.0.6845alpha/WinZapp-macOS-x86_64.zip" length="337888706" type="application/octet-stream" sparkle:edSignature="wyIifpsk8hDmICxit/ByAjgsj72A00Z3BzZT3561qvYVQ8SIfk7gphi9Wsop4VJlyzIO6qvjdXk8plqgNCFZCA=="></enclosure>
     </item>
     <item>
       <title>WinZapp 3.0.0.0</title>
@@ -5335,6 +5345,6 @@ OPRAVY
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: VFlsqMD/JaSClvw3BTXW+gDfrp2FbidDJ8x3gvEYiUhGMUIU/L6EYCk2+fEz6Vc1M/0T6CLaBGehDYuoOkFIAw==
-length: 1663515
+edSignature: 65XYja9M08yDA1CCBI15TJNTqmAzWUSPsu/BH4ZIy3ocFLQUZZej/bgKH+/fwikWwJGDOuDUqqcDASp8KFgWDg==
+length: 1665626
 -->
